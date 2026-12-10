@@ -11,27 +11,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Noir Alumine",
           "hex": "000000",
-          "sku": [
-            "RO1.75AB1KGB01"
-          ]
+          "sku": ["RO1.75AB1KGB01"]
         }
       ],
-      "bed_temp_range": [
-        90,
-        100
-      ]
+      "bed_temp_range": [90, 100]
     },
     {
       "name": "Phosphorescent {color_name}",
@@ -43,27 +33,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Phosphorescent",
           "hex": "CCFF00",
-          "sku": [
-            "RO1.75AB1KGB22"
-          ]
+          "sku": ["RO1.75AB1KGB22"]
         }
       ],
-      "bed_temp_range": [
-        90,
-        100
-      ]
+      "bed_temp_range": [90, 100]
     },
     {
       "name": "Standard {color_name}",
@@ -75,167 +55,117 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Aluminium",
           "hex": "A9A9A9",
-          "sku": [
-            "RO1.75AB1KGB21"
-          ]
+          "sku": ["RO1.75AB1KGB21"]
         },
         {
           "name": "Blanc",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75AB1KGB11"
-          ]
+          "sku": ["RO1.75AB1KGB11"]
         },
         {
           "name": "Blanc Crème",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75AB1KGB20"
-          ]
+          "sku": ["RO1.75AB1KGB20"]
         },
         {
           "name": "Blanc Gris",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75AB1KGB15"
-          ]
+          "sku": ["RO1.75AB1KGB15"]
         },
         {
           "name": "Bleu Ciel",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75AB1KGB17"
-          ]
+          "sku": ["RO1.75AB1KGB17"]
         },
         {
           "name": "Bleu Clair",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75AB1KGB04"
-          ]
+          "sku": ["RO1.75AB1KGB04"]
         },
         {
           "name": "Bleu Nuit",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75AB1KGB08"
-          ]
+          "sku": ["RO1.75AB1KGB08"]
         },
         {
           "name": "Bleu Turquoise",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75AB1KGB19"
-          ]
+          "sku": ["RO1.75AB1KGB19"]
         },
         {
           "name": "Gris",
           "hex": "474654",
-          "sku": [
-            "RO1.75AB1KGB13"
-          ]
+          "sku": ["RO1.75AB1KGB13"]
         },
         {
           "name": "Jaune",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75AB1KGB06"
-          ]
+          "sku": ["RO1.75AB1KGB06"]
         },
         {
           "name": "Jaune Fluo",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75AB1KGB03"
-          ]
+          "sku": ["RO1.75AB1KGB03"]
         },
         {
           "name": "Naturel",
           "hex": "F5DEB3",
-          "sku": [
-            "RO1.75AB1KGB00"
-          ]
+          "sku": ["RO1.75AB1KGB00"]
         },
         {
           "name": "Noir",
           "hex": "000000",
-          "sku": [
-            "RO1.75AB1KGB10"
-          ]
+          "sku": ["RO1.75AB1KGB10"]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75AB1KGB07"
-          ]
+          "sku": ["RO1.75AB1KGB07"]
         },
         {
           "name": "Orange Fluo",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75AB1KGB02"
-          ]
+          "sku": ["RO1.75AB1KGB02"]
         },
         {
           "name": "Rose",
           "hex": "FFC0CB",
-          "sku": [
-            "RO1.75AB1KGB14"
-          ]
+          "sku": ["RO1.75AB1KGB14"]
         },
         {
           "name": "Rouge",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75AB1KGB12"
-          ]
+          "sku": ["RO1.75AB1KGB12"]
         },
         {
           "name": "Vert Clair",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75AB1KGB05"
-          ]
+          "sku": ["RO1.75AB1KGB05"]
         },
         {
           "name": "Vert Foncé",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75AB1KGB09"
-          ]
+          "sku": ["RO1.75AB1KGB09"]
         },
         {
           "name": "Vert Mai",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75AB1KGB16"
-          ]
+          "sku": ["RO1.75AB1KGB16"]
         },
         {
           "name": "Violet",
           "hex": "800080",
-          "sku": [
-            "RO1.75AB1KGB18"
-          ]
+          "sku": ["RO1.75AB1KGB18"]
         }
       ],
-      "bed_temp_range": [
-        90,
-        100
-      ]
+      "bed_temp_range": [90, 100]
     },
     {
       "name": "{color_name}",
@@ -247,34 +177,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Blanc",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75ABPC1KGB11"
-          ]
+          "sku": ["RO1.75ABPC1KGB11"]
         },
         {
           "name": "Noir",
           "hex": "000000",
-          "sku": [
-            "RO1.75ABPC1KGB10"
-          ]
+          "sku": ["RO1.75ABPC1KGB10"]
         }
       ],
-      "bed_temp_range": [
-        90,
-        100
-      ]
+      "bed_temp_range": [90, 100]
     },
     {
       "name": "Alumine {color_name}",
@@ -286,83 +204,57 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Beige Nacré Alumine",
           "hex": "F5F5DC",
-          "sku": [
-            "RO1.75PL1KGB40"
-          ]
+          "sku": ["RO1.75PL1KGB40"]
         },
         {
           "name": "Bleu Nacré Alumine",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL1KGB41"
-          ]
+          "sku": ["RO1.75PL1KGB41"]
         },
         {
           "name": "Bleu nuit alumine",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL1KGB30"
-          ]
+          "sku": ["RO1.75PL1KGB30"]
         },
         {
           "name": "Noir alumine",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL1KGB32"
-          ]
+          "sku": ["RO1.75PL1KGB32"]
         },
         {
           "name": "Rouge alumine",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL1KGB29"
-          ]
+          "sku": ["RO1.75PL1KGB29"]
         },
         {
           "name": "Vert Nacré Alumine",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL1KGB39"
-          ]
+          "sku": ["RO1.75PL1KGB39"]
         },
         {
           "name": "Vert mai alumine",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL1KGB34"
-          ]
+          "sku": ["RO1.75PL1KGB34"]
         },
         {
           "name": "Vert militaire",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL1KGB42"
-          ]
+          "sku": ["RO1.75PL1KGB42"]
         },
         {
           "name": "Violet alumine",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL1KGB35"
-          ]
+          "sku": ["RO1.75PL1KGB35"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Alumine {color_name}",
@@ -374,41 +266,27 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Bleu nuit alumine",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL2KGB30"
-          ]
+          "sku": ["RO1.75PL2KGB30"]
         },
         {
           "name": "Noir alumine",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL2KGB32"
-          ]
+          "sku": ["RO1.75PL2KGB32"]
         },
         {
           "name": "Rouge alumine",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL2KGB29"
-          ]
+          "sku": ["RO1.75PL2KGB29"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Alumine {color_name}",
@@ -420,76 +298,52 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Bleu nuit alumine",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL0.5KGB30"
-          ]
+          "sku": ["RO1.75PL0.5KGB30"]
         },
         {
           "name": "Noir alumine",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL0.5KGB32"
-          ]
+          "sku": ["RO1.75PL0.5KGB32"]
         },
         {
           "name": "Rouge alumine",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL0.5KGB29"
-          ]
+          "sku": ["RO1.75PL0.5KGB29"]
         },
         {
           "name": "Vert mai alumine",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL0.5KGB34"
-          ]
+          "sku": ["RO1.75PL0.5KGB34"]
         },
         {
           "name": "Violet alumine",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL0.5KGB35"
-          ]
+          "sku": ["RO1.75PL0.5KGB35"]
         },
         {
           "name": "beige nacré alumine",
           "hex": "F5F5DC",
-          "sku": [
-            "RO1.75PL0.5KGB40"
-          ]
+          "sku": ["RO1.75PL0.5KGB40"]
         },
         {
           "name": "bleu nacré alumine",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL0.5KGB41"
-          ]
+          "sku": ["RO1.75PL0.5KGB41"]
         },
         {
           "name": "vert nacré alumine",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL0.5KGB39"
-          ]
+          "sku": ["RO1.75PL0.5KGB39"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Pastel {color_name}",
@@ -501,69 +355,47 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Bleu pastel",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL1KGB44"
-          ]
+          "sku": ["RO1.75PL1KGB44"]
         },
         {
           "name": "Jaune pastel",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75PL1KGB43"
-          ]
+          "sku": ["RO1.75PL1KGB43"]
         },
         {
           "name": "Orange pastel",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75PL1KGB45"
-          ]
+          "sku": ["RO1.75PL1KGB45"]
         },
         {
           "name": "Rose pastel",
           "hex": "FFC0CB",
-          "sku": [
-            "RO1.75PL1KGB47"
-          ]
+          "sku": ["RO1.75PL1KGB47"]
         },
         {
           "name": "Rouge Terracotta pastel",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL1KGB49"
-          ]
+          "sku": ["RO1.75PL1KGB49"]
         },
         {
           "name": "Vert pastel",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL1KGB46"
-          ]
+          "sku": ["RO1.75PL1KGB46"]
         },
         {
           "name": "Violet pastel",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL1KGB48"
-          ]
+          "sku": ["RO1.75PL1KGB48"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Pastel {color_name}",
@@ -575,62 +407,42 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Bleu pastel",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL2KGB44"
-          ]
+          "sku": ["RO1.75PL2KGB44"]
         },
         {
           "name": "Jaune pastel",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75PL2KGB43"
-          ]
+          "sku": ["RO1.75PL2KGB43"]
         },
         {
           "name": "Orange pastel",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75PL2KGB45"
-          ]
+          "sku": ["RO1.75PL2KGB45"]
         },
         {
           "name": "Rose pastel",
           "hex": "FFC0CB",
-          "sku": [
-            "RO1.75PL2KGB47"
-          ]
+          "sku": ["RO1.75PL2KGB47"]
         },
         {
           "name": "Vert pastel",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL2KGB46"
-          ]
+          "sku": ["RO1.75PL2KGB46"]
         },
         {
           "name": "Violet pastel",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL2KGB48"
-          ]
+          "sku": ["RO1.75PL2KGB48"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Pastel {color_name}",
@@ -642,69 +454,47 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Bleu pastel",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL0.5KGB44"
-          ]
+          "sku": ["RO1.75PL0.5KGB44"]
         },
         {
           "name": "Jaune pastel",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75PL0.5KGB43"
-          ]
+          "sku": ["RO1.75PL0.5KGB43"]
         },
         {
           "name": "Orange pastel",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75PL0.5KGB45"
-          ]
+          "sku": ["RO1.75PL0.5KGB45"]
         },
         {
           "name": "Rose pastel",
           "hex": "FFC0CB",
-          "sku": [
-            "RO1.75PL0.5KGB47"
-          ]
+          "sku": ["RO1.75PL0.5KGB47"]
         },
         {
           "name": "Rouge terracotta pastel",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL0.5KGB49"
-          ]
+          "sku": ["RO1.75PL0.5KGB49"]
         },
         {
           "name": "Vert pastel",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL0.5KGB46"
-          ]
+          "sku": ["RO1.75PL0.5KGB46"]
         },
         {
           "name": "Violet pastel",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL0.5KGB48"
-          ]
+          "sku": ["RO1.75PL0.5KGB48"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Standard {color_name}",
@@ -716,34 +506,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Blanc",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75PL10KGB11"
-          ]
+          "sku": ["RO1.75PL10KGB11"]
         },
         {
           "name": "Noir",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL10KGB10"
-          ]
+          "sku": ["RO1.75PL10KGB10"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Standard {color_name}",
@@ -755,153 +533,107 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Beige Nacré",
           "hex": "F5F5DC",
-          "sku": [
-            "RO1.75PL1KGB37"
-          ]
+          "sku": ["RO1.75PL1KGB37"]
         },
         {
           "name": "Blanc",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75PL1KGB11"
-          ]
+          "sku": ["RO1.75PL1KGB11"]
         },
         {
           "name": "Bleu Nacré",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL1KGB38"
-          ]
+          "sku": ["RO1.75PL1KGB38"]
         },
         {
           "name": "Bleu Turquoise",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL1KGB19"
-          ]
+          "sku": ["RO1.75PL1KGB19"]
         },
         {
           "name": "Bleu ciel",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL1KGB17"
-          ]
+          "sku": ["RO1.75PL1KGB17"]
         },
         {
           "name": "Bleu nuit",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL1KGB08"
-          ]
+          "sku": ["RO1.75PL1KGB08"]
         },
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "sku": [
-            "RO1.75PL1KGB23"
-          ]
+          "sku": ["RO1.75PL1KGB23"]
         },
         {
           "name": "Jaune",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75PL1KGB06"
-          ]
+          "sku": ["RO1.75PL1KGB06"]
         },
         {
           "name": "Marron clair",
           "hex": "8B4513",
-          "sku": [
-            "RO1.75PL1KGB31"
-          ]
+          "sku": ["RO1.75PL1KGB31"]
         },
         {
           "name": "Marron foncé",
           "hex": "8B4513",
-          "sku": [
-            "RO1.75PL1KGB27"
-          ]
+          "sku": ["RO1.75PL1KGB27"]
         },
         {
           "name": "Naturel",
           "hex": "F5DEB3",
-          "sku": [
-            "RO1.75PL1KGB00"
-          ]
+          "sku": ["RO1.75PL1KGB00"]
         },
         {
           "name": "Noir",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL1KGB10"
-          ]
+          "sku": ["RO1.75PL1KGB10"]
         },
         {
           "name": "Noir Bleuté",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL1KGB26"
-          ]
+          "sku": ["RO1.75PL1KGB26"]
         },
         {
           "name": "Orange Fluo",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75PL1KGB25"
-          ]
+          "sku": ["RO1.75PL1KGB25"]
         },
         {
           "name": "Rouge",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL1KGB12"
-          ]
+          "sku": ["RO1.75PL1KGB12"]
         },
         {
           "name": "Vert Fluo",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL1KGB24"
-          ]
+          "sku": ["RO1.75PL1KGB24"]
         },
         {
           "name": "Vert Nacré",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL1KGB36"
-          ]
+          "sku": ["RO1.75PL1KGB36"]
         },
         {
           "name": "Vert mai",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL1KGB16"
-          ]
+          "sku": ["RO1.75PL1KGB16"]
         },
         {
           "name": "Violet",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL1KGB18"
-          ]
+          "sku": ["RO1.75PL1KGB18"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Standard {color_name}",
@@ -913,139 +645,97 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Blanc",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75PL2KGB11"
-          ]
+          "sku": ["RO1.75PL2KGB11"]
         },
         {
           "name": "Bleu Nuit",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL2KGB08"
-          ]
+          "sku": ["RO1.75PL2KGB08"]
         },
         {
           "name": "Bleu ciel",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL2KGB17"
-          ]
+          "sku": ["RO1.75PL2KGB17"]
         },
         {
           "name": "Bleu turquoise",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL2KGB19"
-          ]
+          "sku": ["RO1.75PL2KGB19"]
         },
         {
           "name": "Gris aluminium",
           "hex": "858585",
-          "sku": [
-            "RO1.75PL2KGB21"
-          ]
+          "sku": ["RO1.75PL2KGB21"]
         },
         {
           "name": "Jaune",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75PL2KGB06"
-          ]
+          "sku": ["RO1.75PL2KGB06"]
         },
         {
           "name": "Marron clair",
           "hex": "8B4513",
-          "sku": [
-            "RO1.75PL2KGB31"
-          ]
+          "sku": ["RO1.75PL2KGB31"]
         },
         {
           "name": "Marron foncé",
           "hex": "8B4513",
-          "sku": [
-            "RO1.75PL2KGB27"
-          ]
+          "sku": ["RO1.75PL2KGB27"]
         },
         {
           "name": "Naturel",
           "hex": "F5DEB3",
-          "sku": [
-            "RO1.75PL2KGB00"
-          ]
+          "sku": ["RO1.75PL2KGB00"]
         },
         {
           "name": "Noir",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL2KGB10"
-          ]
+          "sku": ["RO1.75PL2KGB10"]
         },
         {
           "name": "Orange fluo",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75PL2KGB25"
-          ]
+          "sku": ["RO1.75PL2KGB25"]
         },
         {
           "name": "Rouge",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL2KGB12"
-          ]
+          "sku": ["RO1.75PL2KGB12"]
         },
         {
           "name": "Rouge Terracotta",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL2KGB49"
-          ]
+          "sku": ["RO1.75PL2KGB49"]
         },
         {
           "name": "Vert Mai",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL2KGB16"
-          ]
+          "sku": ["RO1.75PL2KGB16"]
         },
         {
           "name": "Vert fluo",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL2KGB24"
-          ]
+          "sku": ["RO1.75PL2KGB24"]
         },
         {
           "name": "Vert militaire",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL2KGB42"
-          ]
+          "sku": ["RO1.75PL2KGB42"]
         },
         {
           "name": "Violet",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL2KGB18"
-          ]
+          "sku": ["RO1.75PL2KGB18"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Standard {color_name}",
@@ -1057,160 +747,112 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Blanc",
           "hex": "FFFFFF",
-          "sku": [
-            "RO1.75PL0.5KGB11"
-          ]
+          "sku": ["RO1.75PL0.5KGB11"]
         },
         {
           "name": "Bleu Nuit",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL0.5KGB08"
-          ]
+          "sku": ["RO1.75PL0.5KGB08"]
         },
         {
           "name": "Bleu Turquoise",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL0.5KGB19"
-          ]
+          "sku": ["RO1.75PL0.5KGB19"]
         },
         {
           "name": "Bleu ciel",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL0.5KGB17"
-          ]
+          "sku": ["RO1.75PL0.5KGB17"]
         },
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "sku": [
-            "RO1.75PL0.5KGB23"
-          ]
+          "sku": ["RO1.75PL0.5KGB23"]
         },
         {
           "name": "Jaune",
           "hex": "FFFF00",
-          "sku": [
-            "RO1.75PL0.5KGB06"
-          ]
+          "sku": ["RO1.75PL0.5KGB06"]
         },
         {
           "name": "Marron clair",
           "hex": "8B4513",
-          "sku": [
-            "RO1.75PL0.5KGB31"
-          ]
+          "sku": ["RO1.75PL0.5KGB31"]
         },
         {
           "name": "Marron foncé",
           "hex": "8B4513",
-          "sku": [
-            "RO1.75PL0.5KGB27"
-          ]
+          "sku": ["RO1.75PL0.5KGB27"]
         },
         {
           "name": "Naturel",
           "hex": "F5DEB3",
-          "sku": [
-            "RO1.75PL0.5KGB00"
-          ]
+          "sku": ["RO1.75PL0.5KGB00"]
         },
         {
           "name": "Noir",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL0.5KGB10"
-          ]
+          "sku": ["RO1.75PL0.5KGB10"]
         },
         {
           "name": "Noir Bleuté",
           "hex": "000000",
-          "sku": [
-            "RO1.75PL0.5KGB26"
-          ]
+          "sku": ["RO1.75PL0.5KGB26"]
         },
         {
           "name": "Orange Fluo",
           "hex": "FFA500",
-          "sku": [
-            "RO1.75PL0.5KGB25"
-          ]
+          "sku": ["RO1.75PL0.5KGB25"]
         },
         {
           "name": "Rouge",
           "hex": "FF0000",
-          "sku": [
-            "RO1.75PL0.5KGB12"
-          ]
+          "sku": ["RO1.75PL0.5KGB12"]
         },
         {
           "name": "Vert Fluo",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL0.5KGB24"
-          ]
+          "sku": ["RO1.75PL0.5KGB24"]
         },
         {
           "name": "Vert Mai",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL0.5KGB16"
-          ]
+          "sku": ["RO1.75PL0.5KGB16"]
         },
         {
           "name": "Vert Militaire",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL0.5KGB42"
-          ]
+          "sku": ["RO1.75PL0.5KGB42"]
         },
         {
           "name": "Violet",
           "hex": "800080",
-          "sku": [
-            "RO1.75PL0.5KGB18"
-          ]
+          "sku": ["RO1.75PL0.5KGB18"]
         },
         {
           "name": "beige nacré",
           "hex": "F5F5DC",
-          "sku": [
-            "RO1.75PL0.5KGB37"
-          ]
+          "sku": ["RO1.75PL0.5KGB37"]
         },
         {
           "name": "bleu nacré",
           "hex": "0000FF",
-          "sku": [
-            "RO1.75PL0.5KGB38"
-          ]
+          "sku": ["RO1.75PL0.5KGB38"]
         },
         {
           "name": "vert nacré",
           "hex": "00FF00",
-          "sku": [
-            "RO1.75PL0.5KGB36"
-          ]
+          "sku": ["RO1.75PL0.5KGB36"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Standard {color_name}",
@@ -1222,34 +864,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [180, 200],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Blanc",
           "hex": "FFFFFF",
-          "sku": [
-            "RO3.00PL10KGB11"
-          ]
+          "sku": ["RO3.00PL10KGB11"]
         },
         {
           "name": "Noir",
           "hex": "000000",
-          "sku": [
-            "RO3.00PL10KGB10"
-          ]
+          "sku": ["RO3.00PL10KGB10"]
         }
       ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Fil {color_name}",
@@ -1261,9 +891,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aluminium",
@@ -1362,14 +990,8 @@
           "hex": "9D00B1"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "FR"
     },
     {
@@ -1382,9 +1004,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Fil Phosphorescent",
@@ -1392,14 +1012,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "FR"
     },
     {
@@ -1412,9 +1026,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige Nacré",
@@ -1537,14 +1149,8 @@
           "hex": "7F068C"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "FR"
     }
   ]

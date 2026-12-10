@@ -12,9 +12,7 @@
           "spool_weight": 160
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
       "bed_temp": 110,
       "colors": [
@@ -139,13 +137,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "colors": [
         {
@@ -298,17 +291,9 @@
           "spool_weight": 165
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 80],
       "colors": [
         {
           "name": "Black",
@@ -317,9 +302,7 @@
         {
           "name": "Grey",
           "hex": "737667",
-          "sku": [
-            "1.003"
-          ]
+          "sku": ["1.003"]
         },
         {
           "name": "Pure White",
@@ -513,13 +496,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "finish": "matte",
       "colors": [
@@ -576,13 +554,8 @@
           "spool_weight": 165
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "finish": "matte",
       "colors": [
         {
@@ -746,10 +719,7 @@
           "hex": "4B4F54"
         }
       ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "{color_name}",
@@ -761,13 +731,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "fill": "carbon fiber",
       "colors": [
@@ -808,13 +773,8 @@
           "spool_weight": 165
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "fill": "carbon fiber",
       "colors": [
@@ -833,9 +793,7 @@
         {
           "name": "Grey",
           "hex": "333235",
-          "sku": [
-            "7.025"
-          ]
+          "sku": ["7.025"]
         }
       ]
     },
@@ -849,13 +807,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "fill": "wood",
       "colors": [
@@ -875,13 +828,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "fill": "glass fiber",
       "colors": [
@@ -905,13 +853,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "finish": "glossy",
       "colors": [
@@ -959,13 +902,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "finish": "glossy",
       "colors": [
@@ -989,13 +927,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 70,
       "finish": "matte",
       "colors": [

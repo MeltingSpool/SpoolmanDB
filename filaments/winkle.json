@@ -11,39 +11,25 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "sku": [
-            "abs-winkle-filament-glacier-white-0250-kg-175-mm"
-          ]
+          "sku": ["abs-winkle-filament-glacier-white-0250-kg-175-mm"]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "sku": [
-            "abs-winkle-filament-0250-kg-175-mm-jet-black"
-          ]
+          "sku": ["abs-winkle-filament-0250-kg-175-mm-jet-black"]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "sku": [
-            "abs-winkle-filament-0250-kg-175-mm-natural"
-          ]
+          "sku": ["abs-winkle-filament-0250-kg-175-mm-natural"]
         }
       ]
     },
@@ -57,39 +43,25 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "sku": [
-            "asa-winkle-filament-0250-kg-175-mm-ash-gray"
-          ]
+          "sku": ["asa-winkle-filament-0250-kg-175-mm-ash-gray"]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "sku": [
-            "asa-winkle-filament-0250-kg-175-mm-jet-black"
-          ]
+          "sku": ["asa-winkle-filament-0250-kg-175-mm-jet-black"]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "sku": [
-            "asa-winkle-filament-0250-kg-175-mm-natural"
-          ]
+          "sku": ["asa-winkle-filament-0250-kg-175-mm-natural"]
         }
       ],
       "tds_url": "https://winkle.shop/en/product/asa-winkle-filament-175-mm-1-kg-natural/"
@@ -98,17 +70,9 @@
       "name": "{color_name}",
       "material": "ASA",
       "density": 1.07,
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "ES",
       "tds_url": "https://winkle.shop/en/product/asa-winkle-filament-175-mm-1-kg-natural/",
       "weights": [
@@ -142,17 +106,9 @@
           "spool_weight": 110
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "ES",
       "colors": [
         {
@@ -176,124 +132,86 @@
           "spool_weight": 110
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Amber",
           "hex": "942310",
-          "sku": [
-            "winkle-crystal-petg-filament-175-mm-0300-kg-amber"
-          ]
+          "sku": ["winkle-crystal-petg-filament-175-mm-0300-kg-amber"]
         },
         {
           "name": "Aquamarine blue",
           "hex": "1b4e9b",
-          "sku": [
-            "winkle-crystal-petg-filament-175-mm-0300-kg-aquamarine-blue"
-          ]
+          "sku": ["winkle-crystal-petg-filament-175-mm-0300-kg-aquamarine-blue"]
         },
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "sku": [
-            "winkle-petg-filament-175-mm-ash-gray-0300-kg"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-ash-gray-0300-kg"]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "rpetg-filament-en13501-1-fr-winkle-175-mm-1-kg-black"
-          ]
+          "sku": ["rpetg-filament-en13501-1-fr-winkle-175-mm-1-kg-black"]
         },
         {
           "name": "Deep Mauve",
           "hex": "e0b0ff",
-          "sku": [
-            "winkle-crystal-petg-filament-175-mm-0300-kg-deep-mauve"
-          ]
+          "sku": ["winkle-crystal-petg-filament-175-mm-0300-kg-deep-mauve"]
         },
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "sku": [
-            "winkle-petg-filament-175-mm-0300-kg-devil-red"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-0300-kg-devil-red"]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "sku": [
-            "winkle-petg-filament-glacier-white-175-mm-0300-kg"
-          ]
+          "sku": ["winkle-petg-filament-glacier-white-175-mm-0300-kg"]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "sku": [
-            "winkle-petg-filament-175-mm-jet-black-0300-kg"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-jet-black-0300-kg"]
         },
         {
           "name": "Lemon Yellow",
           "hex": "fff44f",
-          "sku": [
-            "winkle-petg-filament-175-mm-0300-kg-lemon-yellow"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-0300-kg-lemon-yellow"]
         },
         {
           "name": "Lime",
           "hex": "6E972A",
-          "sku": [
-            "winkle-crystal-petg-filament-175-mm-0300-kg-lime"
-          ]
+          "sku": ["winkle-crystal-petg-filament-175-mm-0300-kg-lime"]
         },
         {
           "name": "Pine Green",
           "hex": "01796f",
-          "sku": [
-            "winkle-petg-filament-175-mm-0300-kg-pine-green"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-0300-kg-pine-green"]
         },
         {
           "name": "Royal Blue",
           "hex": "4169e1",
-          "sku": [
-            "winkle-petg-filament-175-mm-0300-kg-royal-blue"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-0300-kg-royal-blue"]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "winkle-petg-filament-175-mm-0300-kg-silver"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-0300-kg-silver"]
         },
         {
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "sku": [
-            "winkle-petg-filament-175-mm-transparent-0300-kg"
-          ]
+          "sku": ["winkle-petg-filament-175-mm-transparent-0300-kg"]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "sku": [
-            "rpetg-filament-en13501-1-fr-winkle-175-mm-1-kg-white"
-          ]
+          "sku": ["rpetg-filament-en13501-1-fr-winkle-175-mm-1-kg-white"]
         },
         {
           "name": "Cristal Amber Orange",
@@ -338,17 +256,9 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "colors": [
         {
@@ -368,30 +278,22 @@
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-ash-gray-0300-kg"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-ash-gray-0300-kg"]
         },
         {
           "name": "Avocado Green",
           "hex": "568203",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-avocado-green-0300-kg"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-avocado-green-0300-kg"]
         },
         {
           "name": "BLUE GRANITE",
           "hex": "1b4e9b",
-          "sku": [
-            "texture-winkle-hd-pla-filament-175-mm-0300-kg-blue-granite"
-          ]
+          "sku": ["texture-winkle-hd-pla-filament-175-mm-0300-kg-blue-granite"]
         },
         {
           "name": "BRICK",
           "hex": "985226",
-          "sku": [
-            "texture-winkle-hd-pla-filament-175-mm-0300-kg-brick"
-          ]
+          "sku": ["texture-winkle-hd-pla-filament-175-mm-0300-kg-brick"]
         },
         {
           "name": "Banana Yellow",
@@ -403,9 +305,7 @@
         {
           "name": "Beige",
           "hex": "d4c4a8",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-beige"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-beige"]
         },
         {
           "name": "Blue Night",
@@ -417,37 +317,27 @@
         {
           "name": "Brown Acacia",
           "hex": "a0522d",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-brown-acacia"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-brown-acacia"]
         },
         {
           "name": "CONCRETE",
           "hex": "6D7671",
-          "sku": [
-            "texture-winkle-hd-pla-filament-175-mm-0300-kg-concrete"
-          ]
+          "sku": ["texture-winkle-hd-pla-filament-175-mm-0300-kg-concrete"]
         },
         {
           "name": "Canary Yellow",
           "hex": "ffef00",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-canary-yellow-0300-kg"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-canary-yellow-0300-kg"]
         },
         {
           "name": "Cloud blue",
           "hex": "1b4e9b",
-          "sku": [
-            "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-cloud-blue"
-          ]
+          "sku": ["pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-cloud-blue"]
         },
         {
           "name": "Copper",
           "hex": "b87333",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-copper"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-copper"]
         },
         {
           "name": "Coral",
@@ -473,23 +363,17 @@
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-devil-red"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-devil-red"]
         },
         {
           "name": "Ebony Brown",
           "hex": "3d2314",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-ebony-brown"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-ebony-brown"]
         },
         {
           "name": "Ecotisa Green",
           "hex": "228b22",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-ecotisa-green"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-ecotisa-green"]
         },
         {
           "name": "Electric Green",
@@ -543,79 +427,57 @@
         {
           "name": "Ghost white",
           "hex": "f8f8ff",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-1-kg-ghost-white"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-1-kg-ghost-white"]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "sku": [
-            "hd-winkle-pla-filament-glacier-white-175-mm-0300-kg"
-          ]
+          "sku": ["hd-winkle-pla-filament-glacier-white-175-mm-0300-kg"]
         },
         {
           "name": "Gold",
           "hex": "daa520",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-gold"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-gold"]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-jet-black-0300-kg"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-jet-black-0300-kg"]
         },
         {
           "name": "Mahogany Brown",
           "hex": "6d2e1f",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-mahogany-brown"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-mahogany-brown"]
         },
         {
           "name": "Marble",
           "hex": "e8e4df",
-          "sku": [
-            "texture-winkle-hd-pla-filament-175-mm-0300-kg-marble"
-          ]
+          "sku": ["texture-winkle-hd-pla-filament-175-mm-0300-kg-marble"]
         },
         {
           "name": "Mauve",
           "hex": "e0b0ff",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-mauve"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-mauve"]
         },
         {
           "name": "Mother-of-pearl",
           "hex": "f0e6d8",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-mother-of-pearl"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-mother-of-pearl"]
         },
         {
           "name": "Nemo Orange",
           "hex": "ff6600",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-nemo-orange"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-nemo-orange"]
         },
         {
           "name": "Pacific Blue",
           "hex": "1e90ff",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-pacific-blue"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-pacific-blue"]
         },
         {
           "name": "Pink Bubblegum",
           "hex": "ff85a2",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-pink-bubblegum"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-pink-bubblegum"]
         },
         {
           "name": "Purple",
@@ -627,59 +489,43 @@
         {
           "name": "Purple Winkle",
           "hex": "9966cc",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-purple-winkle"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-purple-winkle"]
         },
         {
           "name": "QUARTZ",
           "hex": "735955",
-          "sku": [
-            "texture-winkle-hd-pla-filament-175-mm-0300-kg-quartz"
-          ]
+          "sku": ["texture-winkle-hd-pla-filament-175-mm-0300-kg-quartz"]
         },
         {
           "name": "Royal Blue",
           "hex": "4169e1",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-royal-blue"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-royal-blue"]
         },
         {
           "name": "Sand",
           "hex": "c2b280",
-          "sku": [
-            "texture-winkle-hd-pla-filament-175-mm-0300-kg-sand"
-          ]
+          "sku": ["texture-winkle-hd-pla-filament-175-mm-0300-kg-sand"]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-silver"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-silver"]
         },
         {
           "name": "Sky Blue",
           "hex": "87ceeb",
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-0300-kg-sky-blue"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-0300-kg-sky-blue"]
         },
         {
           "name": "Soft Lilac",
           "hex": "B19DA3",
-          "sku": [
-            "pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-soft-lilac"
-          ]
+          "sku": ["pla-hd-pastel-winkle-pla-filament-175-mm-0300-kg-soft-lilac"]
         },
         {
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "sku": [
-            "hd-winkle-pla-filament-175-mm-transparent-0300-kg"
-          ]
+          "sku": ["hd-winkle-pla-filament-175-mm-transparent-0300-kg"]
         },
         {
           "name": "Turmeric Yellow",
@@ -705,9 +551,7 @@
         {
           "name": "YELLOW MARBLE",
           "hex": "fdd835",
-          "sku": [
-            "texture-winkle-hd-pla-filament-175-mm-0300-kg-yellow-marble"
-          ]
+          "sku": ["texture-winkle-hd-pla-filament-175-mm-0300-kg-yellow-marble"]
         }
       ]
     },
@@ -722,67 +566,45 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "sku": [
-            "pla-high-speed-winkle-filament-175-mm-1-kg-ash-gray"
-          ]
+          "sku": ["pla-high-speed-winkle-filament-175-mm-1-kg-ash-gray"]
         },
         {
           "name": "Avocado Green",
           "hex": "568203",
-          "sku": [
-            "pla-high-speed-winkle-filament-175-mm-1-kg-avocado-green"
-          ]
+          "sku": ["pla-high-speed-winkle-filament-175-mm-1-kg-avocado-green"]
         },
         {
           "name": "Canary Yellow",
           "hex": "ffef00",
-          "sku": [
-            "pla-high-speed-winkle-filament-175-mm-1-kg-canary-yellow"
-          ]
+          "sku": ["pla-high-speed-winkle-filament-175-mm-1-kg-canary-yellow"]
         },
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "sku": [
-            "pla-high-speed-winkle-filament-175-mm-1-kg-devil-red"
-          ]
+          "sku": ["pla-high-speed-winkle-filament-175-mm-1-kg-devil-red"]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "sku": [
-            "pla-high-speed-winkle-filament-glacier-white-175-mm-1-kg"
-          ]
+          "sku": ["pla-high-speed-winkle-filament-glacier-white-175-mm-1-kg"]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "sku": [
-            "pla-high-speed-winkle-filament-175-mm-1-kg-jet-black"
-          ]
+          "sku": ["pla-high-speed-winkle-filament-175-mm-1-kg-jet-black"]
         },
         {
           "name": "Sky Blue",
           "hex": "87ceeb",
-          "sku": [
-            "pla-high-speed-winkle-filament-175-mm-1-kg-sky-blue"
-          ]
+          "sku": ["pla-high-speed-winkle-filament-175-mm-1-kg-sky-blue"]
         }
       ]
     },
@@ -802,88 +624,60 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Irish green",
           "hex": "2e7d32",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-irish-green"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-irish-green"]
         },
         {
           "name": "King Gold",
           "hex": "daa520",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-king-gold"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-king-gold"]
         },
         {
           "name": "Mercury Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-mercury-silver"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-mercury-silver"]
         },
         {
           "name": "Old Copper",
           "hex": "b87333",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-old-copper"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-old-copper"]
         },
         {
           "name": "Ruby Pink",
           "hex": "ff69b4",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-ruby-pink"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-ruby-pink"]
         },
         {
           "name": "Ruby Red",
           "hex": "c41e2a",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-ruby-red"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-ruby-red"]
         },
         {
           "name": "Smile Blue by Maria",
           "hex": "1b4e9b",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-1-kg-smile-blue-by-maria"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-1-kg-smile-blue-by-maria"]
         },
         {
           "name": "Snow White",
           "hex": "f5f5f5",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-snow-white"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-snow-white"]
         },
         {
           "name": "Steel Blue",
           "hex": "1b4e9b",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-steel-blue"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-steel-blue"]
         },
         {
           "name": "White Gold",
           "hex": "f5f5f5",
-          "sku": [
-            "silk-winkle-pla-filament-175-mm-0300-kg-white-gold"
-          ]
+          "sku": ["silk-winkle-pla-filament-175-mm-0300-kg-white-gold"]
         },
         {
           "name": "Yellow-Green",
@@ -911,138 +705,96 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Ash Gray",
           "hex": "b2beb5",
-          "sku": [
-            "pla-850-winkle-filament-175-mm-ash-gray-0300-kg"
-          ]
+          "sku": ["pla-850-winkle-filament-175-mm-ash-gray-0300-kg"]
         },
         {
           "name": "Avocado Green",
           "hex": "568203",
-          "sku": [
-            "pla-pro-winkle-filament-175-mm-avocado-green-0300-kg"
-          ]
+          "sku": ["pla-pro-winkle-filament-175-mm-avocado-green-0300-kg"]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "tough-winkle-pla-filament-175-mm-0300-kg-black"
-          ]
+          "sku": ["tough-winkle-pla-filament-175-mm-0300-kg-black"]
         },
         {
           "name": "Canary Yellow",
           "hex": "ffef00",
-          "sku": [
-            "pla-pro-winkle-filament-175-mm-canary-yellow-0300-kg"
-          ]
+          "sku": ["pla-pro-winkle-filament-175-mm-canary-yellow-0300-kg"]
         },
         {
           "name": "Cobalt Blue",
           "hex": "1b4e9b",
-          "sku": [
-            "mate-winkle-pla-filament-175-mm-1-kg-cobalt-blue"
-          ]
+          "sku": ["mate-winkle-pla-filament-175-mm-1-kg-cobalt-blue"]
         },
         {
           "name": "Cream White",
           "hex": "f5f5f5",
-          "sku": [
-            "mate-winkle-pla-filament-175-mm-1-kg-cream-white"
-          ]
+          "sku": ["mate-winkle-pla-filament-175-mm-1-kg-cream-white"]
         },
         {
           "name": "Dark Blue",
           "hex": "1b4e9b",
-          "sku": [
-            "tough-winkle-pla-filament-175-mm-0300-kg-dark-blue"
-          ]
+          "sku": ["tough-winkle-pla-filament-175-mm-0300-kg-dark-blue"]
         },
         {
           "name": "Devil Red",
           "hex": "cc0000",
-          "sku": [
-            "pla-pro-winkle-filament-175-mm-0300-kg-devil-red"
-          ]
+          "sku": ["pla-pro-winkle-filament-175-mm-0300-kg-devil-red"]
         },
         {
           "name": "Glacier White",
           "hex": "f0f8ff",
-          "sku": [
-            "pla-850-winkle-filament-glacier-white-175-mm-0300-kg"
-          ]
+          "sku": ["pla-850-winkle-filament-glacier-white-175-mm-0300-kg"]
         },
         {
           "name": "Graphite Black",
           "hex": "1a1a1a",
-          "sku": [
-            "mate-winkle-pla-filament-175-mm-1-kg-graphite-black"
-          ]
+          "sku": ["mate-winkle-pla-filament-175-mm-1-kg-graphite-black"]
         },
         {
           "name": "Iron Gray",
           "hex": "242423",
-          "sku": [
-            "tough-winkle-pla-filament-175-mm-0300-kg-iron-gray"
-          ]
+          "sku": ["tough-winkle-pla-filament-175-mm-0300-kg-iron-gray"]
         },
         {
           "name": "Jet Black",
           "hex": "1a1a1a",
-          "sku": [
-            "pla-850-winkle-filament-175-mm-jet-black-0300-kg"
-          ]
+          "sku": ["pla-850-winkle-filament-175-mm-jet-black-0300-kg"]
         },
         {
           "name": "Maple",
           "hex": "9C928B",
-          "sku": [
-            "wood-winkle-pla-filament-175-mm-0300-kg-maple"
-          ]
+          "sku": ["wood-winkle-pla-filament-175-mm-0300-kg-maple"]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "sku": [
-            "tough-winkle-pla-filament-175-mm-natural-0300-kg"
-          ]
+          "sku": ["tough-winkle-pla-filament-175-mm-natural-0300-kg"]
         },
         {
           "name": "Pacific Blue",
           "hex": "1e90ff",
-          "sku": [
-            "pla-pro-winkle-filament-175-mm-0300-kg-pacific-blue"
-          ]
+          "sku": ["pla-pro-winkle-filament-175-mm-0300-kg-pacific-blue"]
         },
         {
           "name": "Raspberry Red",
           "hex": "c41e2a",
-          "sku": [
-            "mate-winkle-pla-filament-175-mm-1-kg-raspberry-red"
-          ]
+          "sku": ["mate-winkle-pla-filament-175-mm-1-kg-raspberry-red"]
         },
         {
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "sku": [
-            "pla-850-winkle-filament-175-mm-1-kg-transparent"
-          ]
+          "sku": ["pla-850-winkle-filament-175-mm-1-kg-transparent"]
         },
         {
           "name": "Wood Maple",
@@ -1065,39 +817,25 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "pp-polypropylene-winkle-filament-175-mm-black-700-g"
-          ]
+          "sku": ["pp-polypropylene-winkle-filament-175-mm-black-700-g"]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
-          "sku": [
-            "pp-polypropylene-winkle-filament-175-mm-natural-700-g"
-          ]
+          "sku": ["pp-polypropylene-winkle-filament-175-mm-natural-700-g"]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "sku": [
-            "pp-polypropylene-winkle-filament-175-mm-white-700-g"
-          ]
+          "sku": ["pp-polypropylene-winkle-filament-175-mm-white-700-g"]
         }
       ]
     },
@@ -1112,23 +850,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Carbon Black",
           "hex": "545252"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "ES",
       "fill": "carbon fiber"
     },
@@ -1143,9 +873,7 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "HD Glow Alien Green",
@@ -1153,14 +881,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1174,23 +896,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Acacia Brown",
           "hex": "875117"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1204,23 +918,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bubblegum Pink",
           "hex": "FC6D8E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1234,23 +940,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Fluorescent Electric Green",
           "hex": "70FA00"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1264,23 +962,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Fluorescent Electric Orange",
           "hex": "FF5F2E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1294,23 +984,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Fluorescent Electric Pink",
           "hex": "FF5786"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1324,23 +1006,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Fluorescent Electric Yellow",
           "hex": "E4FF33"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1354,23 +1028,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Coral",
           "hex": "D33D3D"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1384,23 +1050,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Galaxy Black",
           "hex": "3E413F"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1414,23 +1072,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Midnight Blue",
           "hex": "324485"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1444,23 +1094,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Military Green",
           "hex": "6E8451"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1474,23 +1116,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Purple",
           "hex": "453A72"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1504,23 +1138,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Interference Agate Violet",
           "hex": "71577E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1534,23 +1160,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Interference Dark Bronze",
           "hex": "573F35"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1564,23 +1182,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Interference Emerald Green",
           "hex": "5F7967"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1594,23 +1204,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Interference Galaxy Blue",
           "hex": "1E2C73"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1624,23 +1226,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Banana Yellow",
           "hex": "FCE575"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1654,23 +1248,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Cloud Blue",
           "hex": "94D0C0"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1684,23 +1270,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Cotton Candy Pink",
           "hex": "EAC2B7"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1714,23 +1292,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Soft Lilac",
           "hex": "DABCC8"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1744,23 +1314,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Turmeric Yellow",
           "hex": "F2B70A"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1774,23 +1336,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Turquoise Blue",
           "hex": "96D8C5"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1804,23 +1358,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pearl",
           "hex": "E8E8E6"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1834,23 +1380,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Phantom White",
           "hex": "EFEFEF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1864,23 +1402,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Texture Marble",
           "hex": "ECEFED"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1894,23 +1424,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Texture Sand",
           "hex": "E0DABB"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1924,9 +1446,7 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ash Gray",
@@ -1953,14 +1473,8 @@
           "hex": "0099E6"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1974,9 +1488,7 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Cobalt Blue",
@@ -1999,14 +1511,8 @@
           "hex": "A2AAAD"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "finish": "matte"
     },
@@ -2021,23 +1527,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Antique Copper",
           "hex": "C06341"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -2051,23 +1549,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Maria’s Smile",
           "hex": "8ED9F9"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -2081,23 +1571,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Tricolor Dubai Chocolate",
           "hex": "26A648"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -2111,9 +1593,7 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2128,14 +1608,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -2149,9 +1623,7 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ash Gray",
@@ -2216,14 +1688,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "ES"
     },
     {
@@ -2237,23 +1703,15 @@
           "spool_weight": 110
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Smoke Gray",
           "hex": "A2AAAD"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     }
   ]

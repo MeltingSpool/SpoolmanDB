@@ -322,7 +322,7 @@ def audit_package_weights(fil: Dict[str, Any], fname: str, mfr: str) -> List[Aud
 
 
 def audit_identifiers(
-    all_data: List[Tuple[str, str, Dict[str, Any]]]
+    all_data: List[Tuple[str, str, Dict[str, Any]]],
 ) -> List[AuditFinding]:
     findings: List[AuditFinding] = []
     sku_locations: Dict[str, List[Tuple[str, str, str, str]]] = defaultdict(list)
@@ -454,7 +454,14 @@ def run_physical_metadata_audit(
         "review_severity_count": sum(1 for f in findings if f.severity == "REVIEW"),
         "categories": {
             cat: sum(1 for f in findings if f.category == cat)
-            for cat in ["temperature", "temp_swap", "density", "package", "identifier", "structure"]
+            for cat in [
+                "temperature",
+                "temp_swap",
+                "density",
+                "package",
+                "identifier",
+                "structure",
+            ]
             if any(f.category == cat for f in findings)
         },
     }
@@ -487,7 +494,10 @@ def main() -> int:
     args = parser.parse_args()
 
     if not args.filaments_dir.is_dir():
-        print(f"Error: filaments directory not found at '{args.filaments_dir}'", file=sys.stderr)
+        print(
+            f"Error: filaments directory not found at '{args.filaments_dir}'",
+            file=sys.stderr,
+        )
         return 1
 
     findings, summary = run_physical_metadata_audit(args.filaments_dir)

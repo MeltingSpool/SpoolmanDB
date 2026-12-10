@@ -11,126 +11,86 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        90,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [90, 100],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ABS175XBLK"
-          ]
+          "sku": ["ABS175XBLK"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "ABS175XSBL"
-          ]
+          "sku": ["ABS175XSBL"]
         },
         {
           "name": "Dark Brown",
           "hex": "5c4033",
-          "sku": [
-            "ABS175XBRN"
-          ]
+          "sku": ["ABS175XBRN"]
         },
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "sku": [
-            "ABS175XRED"
-          ]
+          "sku": ["ABS175XRED"]
         },
         {
           "name": "Gold",
           "hex": "ffd700",
-          "sku": [
-            "ABS175XGLD"
-          ]
+          "sku": ["ABS175XGLD"]
         },
         {
           "name": "Gray",
           "hex": "7D7F76",
-          "sku": [
-            "ABS175XGRY",
-            "4251849600357"
-          ]
+          "sku": ["ABS175XGRY", "4251849600357"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "ABS175XFGN",
-            "ABS175XGGN"
-          ]
+          "sku": ["ABS175XFGN", "ABS175XGGN"]
         },
         {
           "name": "Magenta",
           "hex": "ff00ff",
-          "sku": [
-            "ABS175XMGA"
-          ]
+          "sku": ["ABS175XMGA"]
         },
         {
           "name": "Neon Orange",
           "hex": "ff6600",
-          "sku": [
-            "ABS175XFOR"
-          ]
+          "sku": ["ABS175XFOR"]
         },
         {
           "name": "Neon Yellow",
           "hex": "ccff00",
-          "sku": [
-            "ABS175XFYL"
-          ]
+          "sku": ["ABS175XFYL"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "ABS175XORG"
-          ]
+          "sku": ["ABS175XORG"]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "ABS175XSLV"
-          ]
+          "sku": ["ABS175XSLV"]
         },
         {
           "name": "Transparent",
           "hex": "ffffff80",
           "translucent": true,
-          "sku": [
-            "ABS175XCLR"
-          ]
+          "sku": ["ABS175XCLR"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "ABS175XWHT"
-          ]
+          "sku": ["ABS175XWHT"]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "sku": [
-            "ABS175XNYL"
-          ]
+          "sku": ["ABS175XNYL"]
         },
         {
           "name": "Default",
@@ -169,54 +129,35 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLAMTT175XBLK"
-          ]
+          "sku": ["PLAMTT175XBLK"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "PLAMTT175XBLU"
-          ]
+          "sku": ["PLAMTT175XBLU"]
         },
         {
           "name": "Gray",
           "hex": "8C8C83",
-          "sku": [
-            "PLAMTT175XGRY",
-            "4251849601446"
-          ]
+          "sku": ["PLAMTT175XGRY", "4251849601446"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "PLAMTT175XRED"
-          ]
+          "sku": ["PLAMTT175XRED"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLAMTT175XWHT"
-          ]
+          "sku": ["PLAMTT175XWHT"]
         }
       ],
       "finish": "matte",
@@ -232,99 +173,66 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        260
-      ],
-      "bed_temp_range": [
-        65,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 260],
+      "bed_temp_range": [65, 75],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PETG175XBLK"
-          ]
+          "sku": ["PETG175XBLK"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "PETG175XBLU",
-            "PETG175XMBL"
-          ]
+          "sku": ["PETG175XBLU", "PETG175XMBL"]
         },
         {
           "name": "Bronze",
           "hex": "cd7f32",
-          "sku": [
-            "PETG175XMBR"
-          ]
+          "sku": ["PETG175XMBR"]
         },
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "sku": [
-            "PETG175XRED"
-          ]
+          "sku": ["PETG175XRED"]
         },
         {
           "name": "Gray",
           "hex": "B3B2A9",
-          "sku": [
-            "PETG175XGRY",
-            "4251849600715"
-          ]
+          "sku": ["PETG175XGRY", "4251849600715"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "PETG175XGRN",
-            "PETG175XMGR"
-          ]
+          "sku": ["PETG175XGRN", "PETG175XMGR"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PETG175XORG"
-          ]
+          "sku": ["PETG175XORG"]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "PETG175XMSL"
-          ]
+          "sku": ["PETG175XMSL"]
         },
         {
           "name": "Transparent Clear",
           "hex": "ffffff66",
           "translucent": true,
-          "sku": [
-            "PETG175XCLR"
-          ]
+          "sku": ["PETG175XCLR"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PETG175XWHT"
-          ]
+          "sku": ["PETG175XWHT"]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "sku": [
-            "PETG175XYLW"
-          ]
+          "sku": ["PETG175XYLW"]
         },
         {
           "name": "Crystal Clear",
@@ -355,25 +263,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Anthracite",
           "hex": "383838",
-          "sku": [
-            "PLA175XLANT"
-          ]
+          "sku": ["PLA175XLANT"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -388,25 +286,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA175XBLK"
-          ]
+          "sku": ["PLA175XBLK"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -421,28 +309,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "MPLA175XBLGR",
-            "MPLA175XBLYE",
-            "PLA175XLNAV",
-            "PLA175XSBL"
-          ]
+          "sku": ["MPLA175XBLGR", "MPLA175XBLYE", "PLA175XLNAV", "PLA175XSBL"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -457,25 +332,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Dark Brown",
           "hex": "5c4033",
-          "sku": [
-            "PLA175XBRN"
-          ]
+          "sku": ["PLA175XBRN"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -490,25 +355,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "sku": [
-            "PLA175XRED"
-          ]
+          "sku": ["PLA175XRED"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -523,27 +378,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Gold",
           "hex": "ffd700",
-          "sku": [
-            "MPLA175XREGO",
-            "PLA175XGLD",
-            "PLAXBASX175XGLD"
-          ]
+          "sku": ["MPLA175XREGO", "PLA175XGLD", "PLAXBASX175XGLD"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -558,25 +401,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Gray",
           "hex": "7D7F76",
-          "sku": [
-            "PLA175XGRY"
-          ]
+          "sku": ["PLA175XGRY"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -591,27 +424,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "MPLA175XREGR",
-            "PLA175XFGN",
-            "PLA175XGGN"
-          ]
+          "sku": ["MPLA175XREGR", "PLA175XFGN", "PLA175XGGN"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -626,25 +447,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Magenta",
           "hex": "ff00ff",
-          "sku": [
-            "PLA175XMGA"
-          ]
+          "sku": ["PLA175XMGA"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -659,25 +470,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "sku": [
-            "PELXPLAXNAT"
-          ]
+          "sku": ["PELXPLAXNAT"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -692,25 +493,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Neon Orange",
           "hex": "ff6600",
-          "sku": [
-            "PLA175XFOR"
-          ]
+          "sku": ["PLA175XFOR"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -725,25 +516,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Neon Yellow",
           "hex": "ccff00",
-          "sku": [
-            "PLA175XFYL"
-          ]
+          "sku": ["PLA175XFYL"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -758,26 +539,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PLA175XORG",
-            "PLAXBASX175XORG"
-          ]
+          "sku": ["PLA175XORG", "PLAXBASX175XORG"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -792,26 +562,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "PLA175XSLV",
-            "PLAXBASX175XSLV"
-          ]
+          "sku": ["PLA175XSLV", "PLAXBASX175XSLV"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -826,26 +585,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Transparent",
           "hex": "ffffff80",
           "translucent": true,
-          "sku": [
-            "PLA175XCLR"
-          ]
+          "sku": ["PLA175XCLR"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -860,25 +609,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Violet",
           "hex": "8b00ff",
-          "sku": [
-            "MPLA175XGOVI"
-          ]
+          "sku": ["MPLA175XGOVI"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -893,25 +632,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA175XWHT"
-          ]
+          "sku": ["PLA175XWHT"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -926,25 +655,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "sku": [
-            "PLA175XNYL"
-          ]
+          "sku": ["PLA175XNYL"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -959,17 +678,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -989,17 +700,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1019,17 +722,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1049,17 +744,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1079,17 +766,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1109,17 +788,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1139,17 +810,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1169,17 +832,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1199,17 +854,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1229,17 +876,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1259,17 +898,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1289,17 +920,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1319,17 +942,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1349,17 +964,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1379,17 +986,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1409,17 +1008,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -1439,25 +1030,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Anthracite",
           "hex": "383838",
-          "sku": [
-            "PLA175XLANT"
-          ]
+          "sku": ["PLA175XLANT"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1472,25 +1053,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA175XBLK"
-          ]
+          "sku": ["PLA175XBLK"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1505,28 +1076,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "MPLA175XBLGR",
-            "MPLA175XBLYE",
-            "PLA175XLNAV",
-            "PLA175XSBL"
-          ]
+          "sku": ["MPLA175XBLGR", "MPLA175XBLYE", "PLA175XLNAV", "PLA175XSBL"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1541,25 +1099,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Dark Brown",
           "hex": "5c4033",
-          "sku": [
-            "PLA175XBRN"
-          ]
+          "sku": ["PLA175XBRN"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1574,25 +1122,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Fire Red",
           "hex": "cc0000",
-          "sku": [
-            "PLA175XRED"
-          ]
+          "sku": ["PLA175XRED"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1607,27 +1145,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Gold",
           "hex": "ffd700",
-          "sku": [
-            "MPLA175XREGO",
-            "PLA175XGLD",
-            "PLAXBASX175XGLD"
-          ]
+          "sku": ["MPLA175XREGO", "PLA175XGLD", "PLAXBASX175XGLD"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1642,25 +1168,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Gray",
           "hex": "7D7F76",
-          "sku": [
-            "PLA175XGRY"
-          ]
+          "sku": ["PLA175XGRY"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1675,27 +1191,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "MPLA175XREGR",
-            "PLA175XFGN",
-            "PLA175XGGN"
-          ]
+          "sku": ["MPLA175XREGR", "PLA175XFGN", "PLA175XGGN"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1710,25 +1214,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Magenta",
           "hex": "ff00ff",
-          "sku": [
-            "PLA175XMGA"
-          ]
+          "sku": ["PLA175XMGA"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1743,25 +1237,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "sku": [
-            "PELXPLAXNAT"
-          ]
+          "sku": ["PELXPLAXNAT"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1776,25 +1260,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Neon Orange",
           "hex": "ff6600",
-          "sku": [
-            "PLA175XFOR"
-          ]
+          "sku": ["PLA175XFOR"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1809,25 +1283,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Neon Yellow",
           "hex": "ccff00",
-          "sku": [
-            "PLA175XFYL"
-          ]
+          "sku": ["PLA175XFYL"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1842,26 +1306,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PLA175XORG",
-            "PLAXBASX175XORG"
-          ]
+          "sku": ["PLA175XORG", "PLAXBASX175XORG"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1876,26 +1329,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "PLA175XSLV",
-            "PLAXBASX175XSLV"
-          ]
+          "sku": ["PLA175XSLV", "PLAXBASX175XSLV"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1910,26 +1352,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Transparent",
           "hex": "ffffff80",
           "translucent": true,
-          "sku": [
-            "PLA175XCLR"
-          ]
+          "sku": ["PLA175XCLR"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1944,25 +1376,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Violet",
           "hex": "8b00ff",
-          "sku": [
-            "MPLA175XGOVI"
-          ]
+          "sku": ["MPLA175XGOVI"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -1977,25 +1399,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA175XWHT"
-          ]
+          "sku": ["PLA175XWHT"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2010,25 +1422,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "sku": [
-            "PLA175XNYL"
-          ]
+          "sku": ["PLA175XNYL"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2043,17 +1445,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2073,25 +1467,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Basic- Dark Green",
           "hex": "04A584",
-          "sku": [
-            "PLAXBASX175XDGR"
-          ]
+          "sku": ["PLAXBASX175XDGR"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2106,17 +1490,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2136,25 +1512,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "​​Light Gray",
           "hex": "F5F5F5",
-          "sku": [
-            "PLA175XLGRY"
-          ]
+          "sku": ["PLA175XLGRY"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2169,17 +1535,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2199,17 +1557,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2229,17 +1579,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2259,17 +1601,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2289,17 +1623,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2319,17 +1645,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2349,17 +1667,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2379,17 +1689,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2409,17 +1711,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2439,17 +1733,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2469,17 +1755,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2499,17 +1777,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
@@ -2529,25 +1799,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Dark Blue",
           "hex": "003366",
-          "sku": [
-            "PLAXBASX175XDBLU"
-          ]
+          "sku": ["PLAXBASX175XDBLU"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2562,25 +1822,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Gold",
           "hex": "ffd700",
-          "sku": [
-            "PLAXBASX175XGLD"
-          ]
+          "sku": ["PLAXBASX175XGLD"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2595,25 +1845,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PLAXBASX175XORG"
-          ]
+          "sku": ["PLAXBASX175XORG"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2628,25 +1868,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Pink",
           "hex": "ff69b4",
-          "sku": [
-            "PLAXBASX175XPNK"
-          ]
+          "sku": ["PLAXBASX175XPNK"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2661,25 +1891,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "PLAXBASX175XSLV"
-          ]
+          "sku": ["PLAXBASX175XSLV"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2694,25 +1914,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Wintershine White",
           "hex": "f5f5f5",
-          "sku": [
-            "PLAXBASX175WIN"
-          ]
+          "sku": ["PLAXBASX175WIN"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2727,25 +1937,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Wondrous White",
           "hex": "fafafa",
-          "sku": [
-            "PLAXBASX175WON"
-          ]
+          "sku": ["PLAXBASX175WON"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2760,67 +1960,45 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        1,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [1, 75],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLAPLU175XBLK"
-          ]
+          "sku": ["PLAPLU175XBLK"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "PLAPLU175XBLU"
-          ]
+          "sku": ["PLAPLU175XBLU"]
         },
         {
           "name": "Gray",
           "hex": "969CA1",
-          "sku": [
-            "PLAPLU175XGRY"
-          ]
+          "sku": ["PLAPLU175XGRY"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "PLAPLU175XGRN"
-          ]
+          "sku": ["PLAPLU175XGRN"]
         },
         {
           "name": "Natural",
           "hex": "d8d0c0",
-          "sku": [
-            "PLAPLU175XTRA"
-          ]
+          "sku": ["PLAPLU175XTRA"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "PLAPLU175XRED"
-          ]
+          "sku": ["PLAPLU175XRED"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLAPLU175XWHT"
-          ]
+          "sku": ["PLAPLU175XWHT"]
         }
       ],
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
@@ -2835,74 +2013,50 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLASLK175XBLK"
-          ]
+          "sku": ["PLASLK175XBLK"]
         },
         {
           "name": "Copper",
           "hex": "b87333",
-          "sku": [
-            "PLASLK175XCOP"
-          ]
+          "sku": ["PLASLK175XCOP"]
         },
         {
           "name": "Dark Blue",
           "hex": "003366",
-          "sku": [
-            "PLASLK175XDBLU"
-          ]
+          "sku": ["PLASLK175XDBLU"]
         },
         {
           "name": "Gold",
           "hex": "ffd700",
-          "sku": [
-            "PLASLK175XGLD"
-          ]
+          "sku": ["PLASLK175XGLD"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "PLASLK175XRED"
-          ]
+          "sku": ["PLASLK175XRED"]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "PLASLK175XGRY"
-          ]
+          "sku": ["PLASLK175XGRY"]
         },
         {
           "name": "Violet",
           "hex": "8b00ff",
-          "sku": [
-            "PLASLK175XVIO"
-          ]
+          "sku": ["PLASLK175XVIO"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLASLK175XWHT"
-          ]
+          "sku": ["PLASLK175XWHT"]
         },
         {
           "name": "Magic Blue-Green",
@@ -2946,9 +2100,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -2967,14 +2119,8 @@
           "hex": "BDC8C8"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "DE"
     }
   ]

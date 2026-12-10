@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        420,
-        440
-      ],
-      "bed_temp_range": [
-        160,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [420, 440],
+      "bed_temp_range": [160, 250],
       "colors": [
         {
           "name": "Natural",
@@ -39,17 +31,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        420,
-        440
-      ],
-      "bed_temp_range": [
-        160,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [420, 440],
+      "bed_temp_range": [160, 250],
       "colors": [
         {
           "name": "Natural",
@@ -75,17 +59,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        420,
-        460
-      ],
-      "bed_temp_range": [
-        160,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [420, 460],
+      "bed_temp_range": [160, 250],
       "colors": [
         {
           "name": "Black",
@@ -104,17 +80,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        420,
-        460
-      ],
-      "bed_temp_range": [
-        160,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [420, 460],
+      "bed_temp_range": [160, 250],
       "colors": [
         {
           "name": "Black",
@@ -133,17 +101,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        380,
-        420
-      ],
-      "bed_temp_range": [
-        160,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [380, 420],
+      "bed_temp_range": [160, 230],
       "colors": [
         {
           "name": "Blue",
@@ -161,17 +121,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        380,
-        420
-      ],
-      "bed_temp_range": [
-        160,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [380, 420],
+      "bed_temp_range": [160, 230],
       "colors": [
         {
           "name": "Blue",
@@ -205,17 +157,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        360,
-        390
-      ],
-      "bed_temp_range": [
-        160,
-        190
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [360, 390],
+      "bed_temp_range": [160, 190],
       "colors": [
         {
           "name": "Natural",
@@ -233,17 +177,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        240,
-        280
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [240, 280],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Natural",
@@ -265,17 +201,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        300,
-        330
-      ],
-      "bed_temp_range": [
-        100,
-        130
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [300, 330],
+      "bed_temp_range": [100, 130],
       "colors": [
         {
           "name": "Black",
@@ -294,17 +222,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        380,
-        430
-      ],
-      "bed_temp_range": [
-        180,
-        240
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [380, 430],
+      "bed_temp_range": [180, 240],
       "colors": [
         {
           "name": "Natural",

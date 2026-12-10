@@ -11,17 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Blueberry Muffin",
@@ -72,17 +64,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "finish": "glossy",
       "colors": [
         {
@@ -114,9 +98,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Magic",
@@ -151,14 +133,8 @@
           "hex": "6000B0"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -171,9 +147,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Magic",
@@ -184,14 +158,8 @@
           "hex": "FF72B6"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -204,9 +172,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Star Stuff",
@@ -258,14 +224,8 @@
           "hex": "AE00FF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US"
     },
     {
@@ -278,23 +238,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple, Blue & Green",
           "hex": "B894E2"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -307,23 +259,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple, Blue & Green",
           "hex": "BE2ED6"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -336,9 +280,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -521,14 +463,8 @@
           "hex": "EAECF5"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -541,9 +477,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bubblegum Elixir",
@@ -614,14 +548,8 @@
           "hex": "6000B0"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -634,23 +562,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple, Blue & Green",
           "hex": "C63DBA"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -663,9 +583,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Star Stuff",
@@ -736,14 +654,8 @@
           "hex": "0353BA"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     }
   ]

@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Glitter Green",
@@ -42,17 +34,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Marble",
@@ -73,17 +57,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "White",
@@ -102,17 +78,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 75],
       "colors": [
         {
           "name": "Black",
@@ -148,17 +116,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Galaxy Black",
@@ -202,17 +162,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Blue",
@@ -259,17 +211,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Beige",
@@ -296,17 +240,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Brown",

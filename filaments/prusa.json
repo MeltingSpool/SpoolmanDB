@@ -11,17 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Silver",
@@ -45,17 +37,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "Galaxy Black",
@@ -75,17 +59,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 230],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Silver",
@@ -105,17 +81,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Silver",
@@ -137,17 +105,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [60, 70],
       "colors": [
         {
           "name": "Jet Black",
@@ -187,17 +147,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        220
-      ],
-      "bed_temp_range": [
-        10,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 220],
+      "bed_temp_range": [10, 40],
       "colors": [
         {
           "name": "Azure blue",
@@ -269,17 +221,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Sweet mint",
@@ -300,17 +244,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Lithophane",
@@ -330,17 +266,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "Natural",
@@ -360,17 +288,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        80,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [80, 80],
       "colors": [
         {
           "name": "Clear",

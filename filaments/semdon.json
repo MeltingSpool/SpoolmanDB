@@ -11,25 +11,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Silk Red Blue Green",
-          "hex": [
-            "FF0000",
-            "0000FF",
-            "008000"
-          ],
+          "hex": ["FF0000", "0000FF", "008000"],
           "multi_color_direction": "coaxial"
         },
         {
@@ -59,47 +47,27 @@
         },
         {
           "name": "Silk Dual Blue Green",
-          "hex": [
-            "0000FF",
-            "008000"
-          ],
+          "hex": ["0000FF", "008000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Dual Red Black",
-          "hex": [
-            "FF0000",
-            "000000"
-          ],
+          "hex": ["FF0000", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Tri-color Blue Green Orange",
-          "hex": [
-            "0000FF",
-            "008000",
-            "FFA500"
-          ],
+          "hex": ["0000FF", "008000", "FFA500"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Rainbow Candy",
-          "hex": [
-            "FFC0CB",
-            "FFB6C1",
-            "FFD700",
-            "87CEEB"
-          ],
+          "hex": ["FFC0CB", "FFB6C1", "FFD700", "87CEEB"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Universe",
-          "hex": [
-            "00008B",
-            "4B0082",
-            "483D8B",
-            "000000"
-          ],
+          "hex": ["00008B", "4B0082", "483D8B", "000000"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -128,17 +96,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Cherry Wood",

@@ -125,9 +125,7 @@ def test_upstream_model_accepts_community_metadata_and_rejects_bad_spool_type():
 
 
 def test_upstream_source_is_parsed_without_execution():
-    source_with_top_level_side_effect = (
-        'raise RuntimeError("downloaded source was executed")\n' + UPSTREAM_MODEL
-    )
+    source_with_top_level_side_effect = 'raise RuntimeError("downloaded source was executed")\n' + UPSTREAM_MODEL
     contract = load_spoolman_contract(source_with_top_level_side_effect)
     validate_compiled_data([compiled_record()], contract)
 
@@ -145,12 +143,9 @@ def test_upstream_source_is_parsed_without_execution():
     with pytest.raises(RuntimeError, match="added validation options: gt"):
         load_spoolman_contract(source_with_constraint)
 
-    source_with_dynamic_default = (
-        "REQUIRED = ...\n"
-        + UPSTREAM_MODEL.replace(
-            'id: str = Field(description="id")',
-            'id: str = Field(REQUIRED, description="id")',
-        )
+    source_with_dynamic_default = "REQUIRED = ...\n" + UPSTREAM_MODEL.replace(
+        'id: str = Field(description="id")',
+        'id: str = Field(REQUIRED, description="id")',
     )
     with pytest.raises(RuntimeError, match="dynamic default"):
         load_spoolman_contract(source_with_dynamic_default)
@@ -158,15 +153,7 @@ def test_upstream_source_is_parsed_without_execution():
 
 def test_compiled_schema_spool_values_must_be_upstream_compatible():
     contract = load_spoolman_contract(UPSTREAM_MODEL)
-    schema = {
-        "items": {
-            "properties": {
-                "spool_type": {
-                    "enum": ["plastic", "cardboard", "metal", None]
-                }
-            }
-        }
-    }
+    schema = {"items": {"properties": {"spool_type": {"enum": ["plastic", "cardboard", "metal", None]}}}}
 
     validate_schema_spool_types(schema, contract)
 
@@ -202,12 +189,8 @@ def test_upstream_config_is_sole_stable_pin_source():
     assert config.repository == raw["repository"]
     assert config.contract_path == raw["contract_path"]
     assert config.local_snapshot == (ROOT / raw["local_snapshot"]).resolve()
-    assert config.stable_url.endswith(
-        f"/{raw['stable']['commit']}/{raw['contract_path']}"
-    )
-    assert config.canary_url.endswith(
-        f"/{raw['canary']['ref']}/{raw['contract_path']}"
-    )
+    assert config.stable_url.endswith(f"/{raw['stable']['commit']}/{raw['contract_path']}")
+    assert config.canary_url.endswith(f"/{raw['canary']['ref']}/{raw['contract_path']}")
     # Structured pin fields must be non-empty and not redefined in this test module.
     assert config.stable_commit
     assert config.stable_version
@@ -240,12 +223,8 @@ def test_stable_mode_is_deterministic_offline():
     contract_a = load_spoolman_contract(source_a)
     contract_b = load_stable_contract(config)
     assert set(contract_a.fields) == set(contract_b.fields)
-    assert {
-        name: (ast_unparse(field.annotation), field.required)
-        for name, field in contract_a.fields.items()
-    } == {
-        name: (ast_unparse(field.annotation), field.required)
-        for name, field in contract_b.fields.items()
+    assert {name: (ast_unparse(field.annotation), field.required) for name, field in contract_a.fields.items()} == {
+        name: (ast_unparse(field.annotation), field.required) for name, field in contract_b.fields.items()
     }
 
 
@@ -259,19 +238,24 @@ def test_compare_external_filament_fields_reports_exact_drift():
     """Master/canary mode detects field and type drift vs the stable pin."""
     stable = load_spoolman_contract(UPSTREAM_MODEL)
 
-    drifted_source = UPSTREAM_MODEL.replace(
-        "    density: float = Field(description=\"density\")",
-        "    density: int = Field(description=\"density\")",
-    ).replace(
-        "    glow: bool = Field(default=False, description=\"glow\")",
-        "    glow: bool = Field(default=False, description=\"glow\")\n"
-        "    custom_field: bool | None = Field(default=None, description=\"custom\")",
-    ).replace(
-        "    weight: float = Field(description=\"weight\")\n",
-        "",
-    ).replace(
-        "    spool_weight: float | None = Field(default=None, description=\"spool weight\")",
-        "    spool_weight: float = Field(description=\"spool weight\")",
+    drifted_source = (
+        UPSTREAM_MODEL.replace(
+            '    density: float = Field(description="density")',
+            '    density: int = Field(description="density")',
+        )
+        .replace(
+            '    glow: bool = Field(default=False, description="glow")',
+            '    glow: bool = Field(default=False, description="glow")\n'
+            '    custom_field: bool | None = Field(default=None, description="custom")',
+        )
+        .replace(
+            '    weight: float = Field(description="weight")\n',
+            "",
+        )
+        .replace(
+            '    spool_weight: float | None = Field(default=None, description="spool weight")',
+            '    spool_weight: float = Field(description="spool weight")',
+        )
     )
     canary = load_spoolman_contract(drifted_source)
     changes = compare_external_filament_fields(stable, canary)
@@ -309,10 +293,7 @@ def test_compare_reports_enum_member_drift():
     canary = load_spoolman_contract(canary_source)
     changes = compare_external_filament_fields(stable, canary)
     assert any(
-        change.field == "enum:SpoolType"
-        and change.kind == "added"
-        and change.canary == "wood"
-        for change in changes
+        change.field == "enum:SpoolType" and change.kind == "added" and change.canary == "wood" for change in changes
     )
 
 
@@ -358,8 +339,8 @@ def test_cli_canary_diff_only_detects_master_drift(tmp_path, monkeypatch, capsys
     config = load_upstream_config(UPSTREAM_CONFIG)
     stable_source = STABLE_SNAPSHOT.read_text(encoding="utf-8")
     drifted = stable_source.replace(
-        "density: float = Field(description=\"Density in g/cm3.\")",
-        "density: int = Field(description=\"Density in g/cm3.\")",
+        'density: float = Field(description="Density in g/cm3.")',
+        'density: int = Field(description="Density in g/cm3.")',
     )
     assert drifted != stable_source
 
@@ -404,14 +385,11 @@ def test_verify_pin_integrity_matches_when_remote_equals_local():
 def test_verify_pin_integrity_detects_snapshot_drift():
     config = load_upstream_config(UPSTREAM_CONFIG)
     drifted = STABLE_SNAPSHOT.read_text(encoding="utf-8").replace(
-        "density: float = Field(description=\"Density in g/cm3.\")",
-        "density: int = Field(description=\"Density in g/cm3.\")",
+        'density: float = Field(description="Density in g/cm3.")',
+        'density: int = Field(description="Density in g/cm3.")',
     )
     changes, _label, _etag = verify_pin_integrity(config, remote_source=drifted)
-    assert any(
-        change.field == "density" and change.kind == "type_changed"
-        for change in changes
-    )
+    assert any(change.field == "density" and change.kind == "type_changed" for change in changes)
 
 
 def test_cli_verify_pin_fetches_stable_url_only(monkeypatch, capsys):
@@ -441,8 +419,8 @@ def test_cli_verify_pin_fetches_stable_url_only(monkeypatch, capsys):
 def test_cli_verify_pin_fails_on_drift(monkeypatch, capsys):
     config = load_upstream_config(UPSTREAM_CONFIG)
     drifted = STABLE_SNAPSHOT.read_text(encoding="utf-8").replace(
-        "density: float = Field(description=\"Density in g/cm3.\")",
-        "density: int = Field(description=\"Density in g/cm3.\")",
+        'density: float = Field(description="Density in g/cm3.")',
+        'density: int = Field(description="Density in g/cm3.")',
     )
 
     monkeypatch.setattr(

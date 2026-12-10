@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        225
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 225],
+      "bed_temp_range": [30, 60],
       "colors": [
         {
           "name": "Black",
@@ -44,17 +36,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        225
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 225],
+      "bed_temp_range": [30, 60],
       "finish": "matte",
       "colors": [
         {
@@ -75,17 +59,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 80],
       "colors": [
         {
           "name": "Clear",
@@ -105,17 +81,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Light Green",

@@ -11,17 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [25, 60],
       "country_of_origin": "US",
       "colors": [
         {
@@ -56,17 +48,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 230],
+      "bed_temp_range": [50, 80],
       "country_of_origin": "US",
       "colors": [
         {
@@ -89,17 +73,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 230],
+      "bed_temp_range": [50, 80],
       "country_of_origin": "US",
       "colors": [
         {

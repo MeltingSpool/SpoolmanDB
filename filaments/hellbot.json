@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 50],
       "country_of_origin": "AR",
       "colors": [
         {
@@ -76,17 +68,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 230],
+      "bed_temp_range": [40, 40],
       "country_of_origin": "AR",
       "colors": [
         {
@@ -104,17 +88,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70],
       "colors": [
         {
           "name": "Amarillo",
@@ -295,17 +271,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 220],
+      "bed_temp_range": [0, 70],
       "colors": [
         {
           "name": "Rojo",
@@ -358,17 +326,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 220],
+      "bed_temp_range": [0, 70],
       "colors": [
         {
           "name": "Duo Azul/Rojo",
@@ -401,17 +361,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 220],
+      "bed_temp_range": [0, 70],
       "colors": [
         {
           "name": "Rainbow",
@@ -436,9 +388,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Rojo",

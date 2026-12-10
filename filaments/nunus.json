@@ -10,66 +10,44 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 80],
       "colors": [
         {
           "name": "Yellow",
           "hex": "E2C62E",
-          "sku": [
-            "105376"
-          ]
+          "sku": ["105376"]
         },
         {
           "name": "Light Blue",
           "hex": "60A8D8",
-          "sku": [
-            "105378"
-          ]
+          "sku": ["105378"]
         },
         {
           "name": "Black",
           "hex": "1A1A1A",
-          "sku": [
-            "105380"
-          ]
+          "sku": ["105380"]
         },
         {
           "name": "Beige",
           "hex": "C8B69B",
-          "sku": [
-            "105420"
-          ]
+          "sku": ["105420"]
         },
         {
           "name": "Silver",
           "hex": "A6AAAD",
-          "sku": [
-            "105475"
-          ]
+          "sku": ["105475"]
         },
         {
           "name": "Red",
           "hex": "C43B3B",
-          "sku": [
-            "105496"
-          ]
+          "sku": ["105496"]
         },
         {
           "name": "Grey",
           "hex": "777B7E",
-          "sku": [
-            "105498"
-          ]
+          "sku": ["105498"]
         }
       ]
     },
@@ -82,24 +60,14 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Orange",
           "hex": "ED702D",
-          "sku": [
-            "104329"
-          ]
+          "sku": ["104329"]
         }
       ]
     }

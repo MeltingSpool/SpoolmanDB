@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "ID",
       "tds_url": "https://drive.google.com/uc?export=download&id=1ebw8-gIu4THD-prhy_7TyV2O26TFSHSH",
       "colors": [
@@ -45,17 +37,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        65,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [65, 90],
       "country_of_origin": "ID",
       "tds_url": "https://drive.google.com/uc?export=download&id=1ebw8-gIu4THD-prhy_7TyV2O26TFSHSH",
       "colors": [
@@ -83,9 +67,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 240,
       "bed_temp": 100,
       "country_of_origin": "ID",
@@ -115,17 +97,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        85,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [85, 100],
       "country_of_origin": "ID",
       "tds_url": "https://drive.google.com/uc?export=download&id=1ebw8-gIu4THD-prhy_7TyV2O26TFSHSH",
       "colors": [

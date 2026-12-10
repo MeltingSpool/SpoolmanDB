@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        175,
-        220
-      ],
-      "bed_temp_range": [
-        85,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [175, 220],
+      "bed_temp_range": [85, 85],
       "colors": [
         {
           "name": "BLACK",
@@ -40,17 +32,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "BLACK PAILLETTÉ",
@@ -69,17 +53,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "MARBLE RED",
@@ -100,17 +76,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "BLACK",
@@ -133,17 +101,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "BLACK",
@@ -178,17 +138,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        35,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [35, 60],
       "colors": [
         {
           "name": "BEIGE",
@@ -283,24 +235,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "BLACK/PURPLE",
-          "hex": [
-            "000000",
-            "800080"
-          ],
+          "hex": ["000000", "800080"],
           "multi_color_direction": "longitudinal"
         }
       ],

@@ -15,10 +15,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Natural",
@@ -44,10 +41,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",

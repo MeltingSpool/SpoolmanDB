@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        215
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 215],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Aluminium White",
@@ -48,17 +40,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Gold Metallic",
@@ -81,17 +65,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        215
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 215],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Neon green (RAL 6018)",
@@ -110,17 +86,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 50],
       "colors": [
         {
           "name": "Azurblau (RAL 5009)",
@@ -231,17 +199,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "RAL 2000 - orange",
@@ -260,17 +220,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "RAL 3001 - red",
@@ -289,17 +241,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "RAL 9005 - black",
@@ -318,17 +262,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Transparent",
@@ -348,17 +284,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Transparent – Shore 58D",

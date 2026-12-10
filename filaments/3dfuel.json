@@ -12,9 +12,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
@@ -191,9 +189,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brightest White",
@@ -230,14 +226,8 @@
           "hex": "F5F5F4"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -250,9 +240,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brightest White",
@@ -353,14 +341,8 @@
           "hex": "FF8133"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US"
     },
     {
@@ -373,9 +355,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brightest White",
@@ -433,14 +413,8 @@
           "hex": "EFEFEF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US"
     },
     {
@@ -453,9 +427,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Orange",
@@ -478,14 +450,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -498,23 +464,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "filamento",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "finish": "matte"
     },
@@ -528,9 +486,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black Hills Gold",
@@ -553,14 +509,8 @@
           "hex": "67D8BC"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -573,9 +523,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Almond",
@@ -739,14 +687,8 @@
           "hex": "FFCCCD"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -759,9 +701,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Almond",
@@ -926,14 +866,8 @@
           "hex": "EAC2B7"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     }
   ]

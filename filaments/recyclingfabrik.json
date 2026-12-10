@@ -12,17 +12,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Schwarz (Black)",
@@ -58,17 +50,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [70, 80],
       "colors": [
         {
           "name": "Schwarz (Black)",
@@ -103,9 +87,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bloody Orange (Red Orange)",
@@ -157,14 +139,8 @@
           "hex": "FF7A33"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "DE"
     },
     {
@@ -177,23 +153,15 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Misty Night (Black-Satin )",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE",
       "finish": "matte"
     },
@@ -207,9 +175,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Calming Lavender (Violet)",
@@ -349,14 +315,8 @@
           "hex": "697272"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE"
     },
     {
@@ -369,9 +329,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Polished Glass (Transparent)",
@@ -379,14 +337,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE"
     }
   ]

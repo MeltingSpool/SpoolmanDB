@@ -98,7 +98,11 @@ def records(data: dict | None):
 
 def bucket_key(rec: dict) -> tuple:
     """What must match exactly before two filaments are worth comparing."""
-    return (squash(rec["manufacturer"]), squash(rec["material"]), f"{rec['weight']:.0f}")
+    return (
+        squash(rec["manufacturer"]),
+        squash(rec["material"]),
+        f"{rec['weight']:.0f}",
+    )
 
 
 def dup_key(rec: dict) -> tuple:
@@ -162,7 +166,13 @@ def fuzzy_match(rec: dict, siblings: list[dict]):
 
 def verbatim(rec: dict) -> tuple:
     """The record exactly as written, used to ignore filaments a PR didn't touch."""
-    return (rec["manufacturer"], rec["material"], rec["weight"], rec["line"], rec["color"])
+    return (
+        rec["manufacturer"],
+        rec["material"],
+        rec["weight"],
+        rec["line"],
+        rec["color"],
+    )
 
 
 def removed_by(files: list[tuple[Path, dict]], base_dir: str | None) -> set:
@@ -230,8 +240,7 @@ def render_dupes(dupes: list[dict]) -> list[str]:
     plural = "" if len(dupes) == 1 else "s"
     out = [
         "> [!WARNING]",
-        f"> ## :rotating_light: {len(dupes)} possible duplicate{plural} - "
-        "this probably needs fixing",
+        f"> ## :rotating_light: {len(dupes)} possible duplicate{plural} - " "this probably needs fixing",
         ">",
         f"> {'This' if len(dupes) == 1 else 'These'} look{'s' if len(dupes) == 1 else ''} "
         "like filament the catalog already has. Nothing will fail the build: the "
@@ -251,11 +260,9 @@ def render_dupes(dupes: list[dict]) -> list[str]:
         if d["words"] is None:
             why = "same name, written differently"
         else:
-            why = (f"{d['field']} differs by one word: "
-                   f"**{d['words'][0]}** vs **{d['words'][1]}**")
+            why = f"{d['field']} differs by one word: " f"**{d['words'][0]}** vs **{d['words'][1]}**"
         out.append(
-            f"> - **{describe(d['new'])}** looks like **{describe(d['old'])}** "
-            f"({why}) - {weights}, {d['origin']}"
+            f"> - **{describe(d['new'])}** looks like **{describe(d['old'])}** " f"({why}) - {weights}, {d['origin']}"
         )
     if len(dupes) > 40:
         out.append(f"> - *...and {len(dupes) - 40} more*")
@@ -389,9 +396,7 @@ def main() -> int:
     # Compute removed entries before base_index (which uses removed_by)
     all_removed = removed_entries(changed, args.base_dir)
 
-    base_ids, unchanged, by_name, buckets = base_index(
-        args.base_dir, removed_by(changed, args.base_dir)
-    )
+    base_ids, unchanged, by_name, buckets = base_index(args.base_dir, removed_by(changed, args.base_dir))
 
     new_entries = []
     findings = {}
@@ -401,7 +406,10 @@ def main() -> int:
             # Deleted file: all entries are removals, nothing to add
             continue
         for data_filament in head.get("filaments", []):
-            single = {"manufacturer": head["manufacturer"], "filaments": [data_filament]}
+            single = {
+                "manufacturer": head["manufacturer"],
+                "filaments": [data_filament],
+            }
             new_entries += [e for e in entries(single) if e["id"] not in base_ids]
 
         for rec in records(head):
@@ -425,8 +433,15 @@ def main() -> int:
                 continue
 
             # One product sold in several weights is one finding, not several.
-            key = (verbatim(rec)[:2], rec["line"], rec["color"],
-                   match["line"], match["color"], field, words)
+            key = (
+                verbatim(rec)[:2],
+                rec["line"],
+                rec["color"],
+                match["line"],
+                match["color"],
+                field,
+                words,
+            )
             if key in findings:
                 findings[key]["weights"].add(rec["weight"])
                 continue
@@ -437,9 +452,7 @@ def main() -> int:
                 "words": words,
                 "weights": {rec["weight"]},
                 "origin": (
-                    "which is already in the catalog"
-                    if verbatim(match) in unchanged
-                    else "which this PR also adds"
+                    "which is already in the catalog" if verbatim(match) in unchanged else "which this PR also adds"
                 ),
             }
 

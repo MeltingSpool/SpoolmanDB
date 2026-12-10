@@ -12,97 +12,57 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Art White",
           "hex": "f8f6f0",
-          "sku": [
-            "[S]5.11.19155A01"
-          ],
-          "eans": [
-            "6942267303743"
-          ]
+          "sku": ["[S]5.11.19155A01"],
+          "eans": ["6942267303743"]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19151A01"
-          ],
-          "eans": [
-            "6942267303705"
-          ]
+          "sku": ["[S]5.11.19151A01"],
+          "eans": ["6942267303705"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "[S]5.11.19154A01"
-          ],
-          "eans": [
-            "6942267303736"
-          ]
+          "sku": ["[S]5.11.19154A01"],
+          "eans": ["6942267303736"]
         },
         {
           "name": "Grey",
           "hex": "91999F",
-          "sku": [
-            "[S]5.11.19156A01"
-          ],
-          "eans": [
-            "6942267303750"
-          ]
+          "sku": ["[S]5.11.19156A01"],
+          "eans": ["6942267303750"]
         },
         {
           "name": "Orange",
           "hex": "ff6600",
-          "sku": [
-            "[S]5.11.19153A01"
-          ],
-          "eans": [
-            "6942267303729"
-          ]
+          "sku": ["[S]5.11.19153A01"],
+          "eans": ["6942267303729"]
         },
         {
           "name": "Red",
           "hex": "c41e3a",
-          "sku": [
-            "[S]5.11.19149A01"
-          ],
-          "eans": [
-            "6942267303682"
-          ]
+          "sku": ["[S]5.11.19149A01"],
+          "eans": ["6942267303682"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "[S]5.11.19152A01"
-          ],
-          "eans": [
-            "6942267303712"
-          ]
+          "sku": ["[S]5.11.19152A01"],
+          "eans": ["6942267303712"]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "sku": [
-            "[S]5.11.19150A01"
-          ],
-          "eans": [
-            "6942267303699"
-          ]
+          "sku": ["[S]5.11.19150A01"],
+          "eans": ["6942267303699"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2024/12/Raise3D-Premium_PLA_TDS_V6.0_EN.pdf",
@@ -119,44 +79,26 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19103A01"
-          ],
-          "eans": [
-            "6970240724513"
-          ]
+          "sku": ["[S]5.11.19103A01"],
+          "eans": ["6970240724513"]
         },
         {
           "name": "Grey",
           "hex": "8C959E",
-          "sku": [
-            "[S]5.11.19105A01"
-          ]
+          "sku": ["[S]5.11.19105A01"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "[S]5.11.19104A01"
-          ],
-          "eans": [
-            "6970240724520"
-          ]
+          "sku": ["[S]5.11.19104A01"],
+          "eans": ["6970240724520"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2025/08/Raise3D_Premium_ABS_TDS_V7.2.pdf",
@@ -173,27 +115,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19106A01"
-          ],
-          "eans": [
-            "6970240724544"
-          ]
+          "sku": ["[S]5.11.19106A01"],
+          "eans": ["6970240724544"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2024/07/Raise3D-Premium-ASA_TDS_v6.0.pdf",
@@ -210,57 +140,33 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19147A01"
-          ],
-          "eans": [
-            "6942267303668"
-          ]
+          "sku": ["[S]5.11.19147A01"],
+          "eans": ["6942267303668"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "[S]5.11.19146A01"
-          ],
-          "eans": [
-            "6942267303651"
-          ]
+          "sku": ["[S]5.11.19146A01"],
+          "eans": ["6942267303651"]
         },
         {
           "name": "Red",
           "hex": "c41e3a",
-          "sku": [
-            "[S]5.11.19145A01"
-          ],
-          "eans": [
-            "6942267303644"
-          ]
+          "sku": ["[S]5.11.19145A01"],
+          "eans": ["6942267303644"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "[S]5.11.19144A01"
-          ],
-          "eans": [
-            "6942267303637"
-          ]
+          "sku": ["[S]5.11.19144A01"],
+          "eans": ["6942267303637"]
         }
       ],
       "country_of_origin": "CN"
@@ -276,48 +182,28 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 280],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19136A01"
-          ],
-          "eans": [
-            "6942267303552"
-          ]
+          "sku": ["[S]5.11.19136A01"],
+          "eans": ["6942267303552"]
         },
         {
           "name": "Transparent",
           "hex": "B5AFB2",
           "translucent": true,
-          "sku": [
-            "[S]5.11.19134A01"
-          ],
-          "eans": [
-            "6942267303538"
-          ]
+          "sku": ["[S]5.11.19134A01"],
+          "eans": ["6942267303538"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "[S]5.11.19135A01"
-          ],
-          "eans": [
-            "6942267303545"
-          ]
+          "sku": ["[S]5.11.19135A01"],
+          "eans": ["6942267303545"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2024/07/Raise3d_Premium_PC_Black_White__TDS_V6.pdf",
@@ -334,47 +220,27 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19163A01"
-          ],
-          "eans": [
-            "6942267303828"
-          ]
+          "sku": ["[S]5.11.19163A01"],
+          "eans": ["6942267303828"]
         },
         {
           "name": "Natural",
           "hex": "f5f0e1",
-          "sku": [
-            "[S]5.11.19162A01"
-          ],
-          "eans": [
-            "6942267303811"
-          ]
+          "sku": ["[S]5.11.19162A01"],
+          "eans": ["6942267303811"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "[S]5.11.19164A01"
-          ],
-          "eans": [
-            "6942267303835"
-          ]
+          "sku": ["[S]5.11.19164A01"],
+          "eans": ["6942267303835"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2024/10/Raise3D-Premium-TPU95A_TDS_V2.2.pdf",
@@ -390,24 +256,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Natural",
           "hex": "f5f0e1",
-          "sku": [
-            "[S]5.11.05011A01"
-          ]
+          "sku": ["[S]5.11.05011A01"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2021/06/Raise3D-Premium-PVA_TDS_V2.1-2021_06.pdf",
@@ -428,68 +284,44 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19131A01",
-            "[S]5.11.19254A01"
-          ]
+          "sku": ["[S]5.11.19131A01", "[S]5.11.19254A01"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "[S]5.11.19127A01"
-          ]
+          "sku": ["[S]5.11.19127A01"]
         },
         {
           "name": "Grey",
           "hex": "91999F",
-          "sku": [
-            "[S]5.11.19125A01"
-          ]
+          "sku": ["[S]5.11.19125A01"]
         },
         {
           "name": "Orange",
           "hex": "ff6600",
-          "sku": [
-            "[S]5.11.19129A01"
-          ]
+          "sku": ["[S]5.11.19129A01"]
         },
         {
           "name": "Red",
           "hex": "c41e3a",
-          "sku": [
-            "[S]5.11.19126A01"
-          ]
+          "sku": ["[S]5.11.19126A01"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "[S]5.11.19130A01",
-            "[S]5.11.19117A01"
-          ]
+          "sku": ["[S]5.11.19130A01", "[S]5.11.19117A01"]
         },
         {
           "name": "Yellow",
           "hex": "ffd700",
-          "sku": [
-            "[S]5.11.19128A01"
-          ]
+          "sku": ["[S]5.11.19128A01"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2024/12/Raise3D_Hyper-Speed-PLA-Filament_TDS-V4.0_EN.pdf",
@@ -510,40 +342,24 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19114A01",
-            "[S]5.11.19112A01"
-          ]
+          "sku": ["[S]5.11.19114A01", "[S]5.11.19112A01"]
         },
         {
           "name": "Grey",
           "hex": "BCBEC4",
-          "sku": [
-            "[S]5.11.19116A01",
-            "[S]5.11.19113A01"
-          ]
+          "sku": ["[S]5.11.19116A01", "[S]5.11.19113A01"]
         },
         {
           "name": "Natural",
           "hex": "f5f0e1",
-          "sku": [
-            "[S]5.11.19115A01"
-          ]
+          "sku": ["[S]5.11.19115A01"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2023/10/Raise3D_Hyper-Speed-ABS-V2-Filament_TDS_V1.0.pdf",
@@ -560,57 +376,33 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19222A01"
-          ],
-          "eans": [
-            "6942267305686"
-          ]
+          "sku": ["[S]5.11.19222A01"],
+          "eans": ["6942267305686"]
         },
         {
           "name": "Brick Red",
           "hex": "8b3a3a",
-          "sku": [
-            "[S]5.11.19220A01"
-          ],
-          "eans": [
-            "6942267305709"
-          ]
+          "sku": ["[S]5.11.19220A01"],
+          "eans": ["6942267305709"]
         },
         {
           "name": "Dark Blue",
           "hex": "375171",
-          "sku": [
-            "[S]5.11.19219A01"
-          ],
-          "eans": [
-            "6942267305693"
-          ]
+          "sku": ["[S]5.11.19219A01"],
+          "eans": ["6942267305693"]
         },
         {
           "name": "Dark Green",
           "hex": "4A6C6E",
-          "sku": [
-            "[S]5.11.19221A01"
-          ],
-          "eans": [
-            "6942267305716"
-          ]
+          "sku": ["[S]5.11.19221A01"],
+          "eans": ["6942267305716"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2025/07/Raise3D-Hyper-Speed-PLA-Pro-_TDS_V1.0_1.pdf",
@@ -631,17 +423,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 280],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
@@ -663,27 +447,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        300,
-        320
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [300, 320],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19109A01"
-          ],
-          "eans": [
-            "6970240724919"
-          ]
+          "sku": ["[S]5.11.19109A01"],
+          "eans": ["6970240724919"]
         }
       ],
       "fill": "carbon fiber",
@@ -701,27 +473,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        300,
-        320
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [300, 320],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "[S]5.11.19061A01"
-          ],
-          "eans": [
-            "6970240729549"
-          ]
+          "sku": ["[S]5.11.19061A01"],
+          "eans": ["6970240729549"]
         }
       ],
       "fill": "glass fiber",
@@ -739,17 +499,9 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        270,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [270, 290],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
@@ -771,17 +523,9 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 270],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Black",
@@ -803,24 +547,14 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        280,
-        300
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [280, 300],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Pink",
           "hex": "F9E4E2",
-          "sku": [
-            "[S]5.11.19132A01"
-          ]
+          "sku": ["[S]5.11.19132A01"]
         }
       ],
       "fill": "carbon fiber",
@@ -838,27 +572,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        280,
-        300
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [280, 300],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19133A01"
-          ],
-          "eans": [
-            "6970240729952"
-          ]
+          "sku": ["[S]5.11.19133A01"],
+          "eans": ["6970240729952"]
         }
       ],
       "fill": "carbon fiber",
@@ -876,27 +598,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        300,
-        320
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [300, 320],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19157A01"
-          ],
-          "eans": [
-            "6942267303767"
-          ]
+          "sku": ["[S]5.11.19157A01"],
+          "eans": ["6942267303767"]
         }
       ],
       "fill": "carbon fiber",
@@ -914,37 +624,21 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        300,
-        320
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [300, 320],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Natural",
           "hex": "f5f0e1",
-          "sku": [
-            "[S]5.11.19003A01"
-          ],
-          "eans": [
-            "6970240723660"
-          ]
+          "sku": ["[S]5.11.19003A01"],
+          "eans": ["6970240723660"]
         },
         {
           "name": "Orange",
           "hex": "ff6600",
-          "sku": [
-            "[S]5.11.19005A01"
-          ],
-          "eans": [
-            "6970240723684"
-          ]
+          "sku": ["[S]5.11.19005A01"],
+          "eans": ["6970240723684"]
         }
       ],
       "fill": "glass fiber",
@@ -962,27 +656,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        280,
-        300
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [280, 300],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Purple",
           "hex": "C5B5E3",
-          "sku": [
-            "[S]5.11.19160A01"
-          ],
-          "eans": [
-            "6942267303798"
-          ]
+          "sku": ["[S]5.11.19160A01"],
+          "eans": ["6942267303798"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2021/12/Raise3D-Industrial-PPA-Support_TDS.pdf",
@@ -1003,17 +685,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        270,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [270, 290],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
@@ -1035,65 +709,33 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        270,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [270, 290],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
           "hex": "3F4442",
-          "sku": [
-            "[S]5.11.19142A01",
-            "[S]5.11.19037A01"
-          ],
-          "eans": [
-            "6942267303613",
-            "6970240728535"
-          ]
+          "sku": ["[S]5.11.19142A01", "[S]5.11.19037A01"],
+          "eans": ["6942267303613", "6970240728535"]
         },
         {
           "name": "Grey",
           "hex": "A1AAAC",
-          "sku": [
-            "[S]5.11.19140A01",
-            "[S]5.11.19035A01"
-          ],
-          "eans": [
-            "6942267303590",
-            "6970240728511"
-          ]
+          "sku": ["[S]5.11.19140A01", "[S]5.11.19035A01"],
+          "eans": ["6942267303590", "6970240728511"]
         },
         {
           "name": "Orange",
           "hex": "FF8200",
-          "sku": [
-            "[S]5.11.19141A01",
-            "[S]5.11.19036A01"
-          ],
-          "eans": [
-            "6942267303606",
-            "6970240728528"
-          ]
+          "sku": ["[S]5.11.19141A01", "[S]5.11.19036A01"],
+          "eans": ["6942267303606", "6970240728528"]
         },
         {
           "name": "Red",
           "hex": "CC001A",
-          "sku": [
-            "[S]5.11.19139A01",
-            "[S]5.11.19034A01"
-          ],
-          "eans": [
-            "6942267303583",
-            "6970240728504"
-          ]
+          "sku": ["[S]5.11.19139A01", "[S]5.11.19034A01"],
+          "eans": ["6942267303583", "6970240728504"]
         }
       ],
       "fill": "glass fiber",
@@ -1111,27 +753,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 270],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Natural",
           "hex": "f5f0e1",
-          "sku": [
-            "[S]5.11.19143A01"
-          ],
-          "eans": [
-            "6942267303620"
-          ]
+          "sku": ["[S]5.11.19143A01"],
+          "eans": ["6942267303620"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2023/03/Raise3D-Industrial-PET-Support_TDS_V1.pdf",
@@ -1148,27 +778,15 @@
           "spool_weight": 360
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "[S]5.11.19148A01"
-          ],
-          "eans": [
-            "6942267303675"
-          ]
+          "sku": ["[S]5.11.19148A01"],
+          "eans": ["6942267303675"]
         }
       ],
       "tds_url": "https://s1.raise3d.com/2024/12/Raise3D_Industrial-PETG-ESD_TDS_V3.pdf",
@@ -1185,17 +803,9 @@
           "spool_weight": 250
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        310,
-        330
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [310, 330],
+      "bed_temp_range": [100, 120],
       "colors": [
         {
           "name": "Black",

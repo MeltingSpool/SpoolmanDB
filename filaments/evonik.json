@@ -19,9 +19,7 @@
           "weight": 2000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 410,
       "bed_temp": 120,
       "colors": [

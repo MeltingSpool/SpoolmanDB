@@ -10,19 +10,11 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
+      "extruder_temp_range": [200, 230],
       "bed_temp": 55,
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Black",
@@ -80,19 +72,11 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
+      "extruder_temp_range": [200, 230],
       "bed_temp": 55,
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Blue",
@@ -150,19 +134,11 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
+      "extruder_temp_range": [200, 230],
       "bed_temp": 55,
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Black Gold",
@@ -196,19 +172,11 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
+      "extruder_temp_range": [200, 230],
       "bed_temp": 55,
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Blue",
@@ -231,19 +199,11 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
+      "extruder_temp_range": [200, 230],
       "bed_temp": 55,
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Marble Grey",
@@ -263,13 +223,8 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
       "bed_temp": 60,
       "colors": [
         {
@@ -306,13 +261,8 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
       "bed_temp": 60,
       "colors": [
         {
@@ -334,19 +284,11 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "bed_temp": 80,
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Black",
@@ -400,19 +342,11 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "bed_temp": 80,
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Black",
@@ -435,19 +369,11 @@
           "weight": 750.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "extruder_temp_range": [
-        250,
-        270
-      ],
+      "extruder_temp_range": [250, 270],
       "bed_temp": 110,
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "bed_temp_range": [100, 120],
       "colors": [
         {
           "name": "Natural",
@@ -481,15 +407,10 @@
           "weight": 750.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 255,
       "bed_temp": 100,
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "bed_temp_range": [80, 110],
       "colors": [
         {
           "name": "Black",
@@ -511,19 +432,11 @@
           "weight": 750.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 255,
-      "extruder_temp_range": [
-        240,
-        265
-      ],
+      "extruder_temp_range": [240, 265],
       "bed_temp": 100,
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "bed_temp_range": [80, 110],
       "colors": [
         {
           "name": "Black",
@@ -541,9 +454,7 @@
           "weight": 750.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -562,14 +473,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        265
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "extruder_temp_range": [240, 265],
+      "bed_temp_range": [80, 110],
       "tds_url": "https://www.prusa3d.com/file/2626592/buddy3d-abs-technical-data-sheet.pdf",
       "extruder_temp": 255,
       "bed_temp": 100
@@ -583,23 +488,15 @@
           "weight": 750
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Matt BLACK",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        265
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "extruder_temp_range": [240, 265],
+      "bed_temp_range": [80, 110],
       "finish": "matte",
       "extruder_temp": 255,
       "bed_temp": 100
@@ -613,23 +510,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pink",
           "hex": "F09BB5"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -640,23 +529,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Radioactive Green",
           "hex": "70FA00"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -667,9 +548,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Violet Transparent",
@@ -677,14 +556,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -695,23 +568,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -722,23 +587,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0099E6"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -749,23 +606,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
           "hex": "694D3F"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -776,23 +625,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "089A45"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -803,23 +644,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Grey",
           "hex": "727376"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -830,23 +663,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lila",
           "hex": "8D65C7"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -857,23 +682,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pink",
           "hex": "F09BB5"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -884,23 +701,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Radioactive Green",
           "hex": "70FA00"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -911,23 +720,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0505"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -938,23 +739,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Silver",
           "hex": "A8B0BD"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -965,9 +758,7 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Violet Transparent",
@@ -975,14 +766,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -993,23 +778,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -1020,23 +797,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "F2DE00"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "Glow {color_name}",
@@ -1047,9 +816,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "In the dark",
@@ -1057,14 +824,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1078,23 +839,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
           "hex": "F2EFBF"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1108,23 +861,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Chewi gum Pink",
           "hex": "FF5786"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1138,23 +883,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Blue",
           "hex": "0066D9"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1168,23 +905,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Stone Sandstone",
           "hex": "F1E6B2"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1198,9 +927,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Transparent",
@@ -1208,14 +935,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1229,23 +950,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
           "hex": "F2EFBF"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1259,23 +972,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1289,23 +994,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0099E6"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1319,23 +1016,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
           "hex": "875117"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1349,23 +1038,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Chewi gum Pink",
           "hex": "FF5786"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1379,23 +1060,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Black/Gold",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1409,23 +1082,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glitter Blue",
           "hex": "0066D9"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1439,23 +1104,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "26A648"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1469,23 +1126,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Grey",
           "hex": "B8BAB8"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1499,23 +1148,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lila",
           "hex": "7142A3"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1529,23 +1170,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pink",
           "hex": "F6ABD7"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1559,23 +1192,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0505"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1589,23 +1214,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Silver",
           "hex": "A8B0BD"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1619,23 +1236,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Stone Sandstone",
           "hex": "F1E6B2"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1649,9 +1258,7 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Transparent",
@@ -1659,14 +1266,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1680,23 +1281,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1710,23 +1303,15 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "F2DE00"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55
@@ -1740,23 +1325,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://www.prusa3d.com/file/2626589/technical-data-sheet.pdf",
       "extruder_temp": 215,
       "bed_temp": 55

@@ -10,10 +10,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Army Green",
@@ -34,10 +31,7 @@
         {
           "name": "Gray",
           "hex": "A8A5AB",
-          "sku": [
-            "794020307583",
-            "794020307576"
-          ]
+          "sku": ["794020307583", "794020307576"]
         },
         {
           "name": "Green",
@@ -126,10 +120,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Army Green",
@@ -150,10 +141,7 @@
         {
           "name": "Gray",
           "hex": "B9B7BC",
-          "sku": [
-            "794020307118",
-            "794020307064"
-          ]
+          "sku": ["794020307118", "794020307064"]
         },
         {
           "name": "Green",
@@ -230,10 +218,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -289,10 +274,7 @@
           "weight": 2500
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",

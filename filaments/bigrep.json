@@ -13,17 +13,9 @@
           "weight": 4500
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70],
       "colors": [
         {
           "name": "White",
@@ -43,17 +35,9 @@
           "weight": 4500
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 70],
       "colors": [
         {
           "name": "Nature",
@@ -70,17 +54,9 @@
           "weight": 8000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 70],
       "colors": [
         {
           "name": "Black",
@@ -105,17 +81,9 @@
           "weight": 8000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Black",
@@ -141,17 +109,9 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "Black",
@@ -168,17 +128,9 @@
           "weight": 4500
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [80, 110],
       "colors": [
         {
           "name": "Black",
@@ -198,17 +150,9 @@
           "weight": 8000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [80, 110],
       "colors": [
         {
           "name": "White",
@@ -229,17 +173,9 @@
           "weight": 5000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "Black",
@@ -259,17 +195,9 @@
           "weight": 8000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Black",
@@ -291,17 +219,9 @@
           "weight": 8000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Red",

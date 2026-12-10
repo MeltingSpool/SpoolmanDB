@@ -11,54 +11,29 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 80],
       "country_of_origin": "AU",
       "colors": [
         {
           "name": "Blue Purple Yellow",
-          "hex": [
-            "0000FF",
-            "800080",
-            "FFFF00"
-          ],
+          "hex": ["0000FF", "800080", "FFFF00"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Gold Green Black",
-          "hex": [
-            "FFD700",
-            "008000",
-            "000000"
-          ],
+          "hex": ["FFD700", "008000", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Dark Blue Fuchsia Dark Green",
-          "hex": [
-            "00008B",
-            "FF00FF",
-            "006400"
-          ],
+          "hex": ["00008B", "FF00FF", "006400"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red Copper Purple Dark Green",
-          "hex": [
-            "FF0000",
-            "B87333",
-            "800080",
-            "006400"
-          ],
+          "hex": ["FF0000", "B87333", "800080", "006400"],
           "multi_color_direction": "coaxial"
         }
       ]

@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        215
-      ],
-      "bed_temp_range": [
-        65,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 215],
+      "bed_temp_range": [65, 65],
       "colors": [
         {
           "name": "Beige Marble",
@@ -42,17 +34,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Grey Dark",
@@ -83,17 +67,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        215
-      ],
-      "bed_temp_range": [
-        65,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 215],
+      "bed_temp_range": [65, 65],
       "colors": [
         {
           "name": "Brown",
@@ -120,17 +96,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [45, 60],
       "colors": [
         {
           "name": "Dark Violet",

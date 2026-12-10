@@ -11,17 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [70, 85],
       "colors": [
         {
           "name": "Fluorescent Green",
@@ -52,17 +44,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 85],
       "colors": [
         {
           "name": "Green Glow",
@@ -81,17 +65,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        250
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 250],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Olive Green",
@@ -123,17 +99,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        50,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [50, 80],
       "colors": [
         {
           "name": "Aqua Blue",
@@ -321,17 +289,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 240],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Pink - Purple",
@@ -350,17 +310,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        271
-      ],
-      "bed_temp_range": [
-        85,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 271],
+      "bed_temp_range": [85, 85],
       "colors": [
         {
           "name": "Translucent Blue",

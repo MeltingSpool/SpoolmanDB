@@ -158,7 +158,11 @@ This version also supports the following properties:
 - Don't commit system files like `.DS_Store` or local workspace files like `.venv`.
 - Don't change the workflows, schema or compile script in a data PR. If the
   schema needs changing, open a separate PR and say why.
-- Run `python scripts/format_filaments.py` to format filament files before committing them.
+- Use Prettier and Black to format files before committing them.
+    - ```sh
+      npx prettier --write .
+      python -m black --write .
+      ```
 - Spell the field names exactly. Unknown keys will fail validation.
 
 ## Things we don't store
@@ -179,7 +183,6 @@ _(Extension)_ Upstream decided not to add diameter tolerance as it is not consis
 
 ```sh
 python scripts/readme_snapshot.py --write
-python scripts/format_filaments.py
 python scripts/compile_filaments.py
 python scripts/validate.py
 python scripts/audit_duplicates.py --all

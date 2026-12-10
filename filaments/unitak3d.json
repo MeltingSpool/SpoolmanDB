@@ -15,54 +15,36 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 65],
       "finish": "matte",
       "country_of_origin": "CN",
       "colors": [
         {
           "name": "Apple Green",
           "hex": "8db600",
-          "sku": [
-            "B0FJL52LJX"
-          ]
+          "sku": ["B0FJL52LJX"]
         },
         {
           "name": "Ash Grey",
           "hex": "b2beb5",
-          "sku": [
-            "B0FJL39L61"
-          ]
+          "sku": ["B0FJL39L61"]
         },
         {
           "name": "Charcoal",
           "hex": "36454f",
-          "sku": [
-            "B0FJKYM47K"
-          ]
+          "sku": ["B0FJKYM47K"]
         },
         {
           "name": "Ivory White",
           "hex": "fffff0",
-          "sku": [
-            "B0FJL533DX"
-          ]
+          "sku": ["B0FJL533DX"]
         },
         {
           "name": "Ivory White + Charcoal",
           "hex": "d4d4c8",
-          "sku": [
-            "B0FJL9MWRK"
-          ]
+          "sku": ["B0FJL9MWRK"]
         }
       ]
     }

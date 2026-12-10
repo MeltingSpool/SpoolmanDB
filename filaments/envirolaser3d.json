@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        240
-      ],
-      "bed_temp_range": [
-        45,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 240],
+      "bed_temp_range": [45, 45],
       "colors": [
         {
           "name": "Bronze",
@@ -30,9 +22,7 @@
         {
           "name": "Milk White",
           "hex": "D5D9D8",
-          "sku": [
-            "D-H3-HSPLA-MW"
-          ]
+          "sku": ["D-H3-HSPLA-MW"]
         }
       ],
       "country_of_origin": "AU"
@@ -47,73 +37,49 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Army Green",
           "hex": "837E58",
-          "sku": [
-            "D-H3-PLA-MAGRN"
-          ]
+          "sku": ["D-H3-PLA-MAGRN"]
         },
         {
           "name": "Blue",
           "hex": "1E5093",
-          "sku": [
-            "D-H3-PLA-MBLUE"
-          ]
+          "sku": ["D-H3-PLA-MBLUE"]
         },
         {
           "name": "Cheese Yellow",
           "hex": "E5BD47",
-          "sku": [
-            "D-H3-PLA-MCY"
-          ]
+          "sku": ["D-H3-PLA-MCY"]
         },
         {
           "name": "Graphite",
           "hex": "2E2E39",
-          "sku": [
-            "D-H3-PLA-MGRT"
-          ]
+          "sku": ["D-H3-PLA-MGRT"]
         },
         {
           "name": "Gray",
           "hex": "474747",
-          "sku": [
-            "D-H3-PLA-MGRY"
-          ]
+          "sku": ["D-H3-PLA-MGRY"]
         },
         {
           "name": "Matte Black",
           "hex": "2F2F30",
-          "sku": [
-            "D-H3-PLA-MBLK"
-          ]
+          "sku": ["D-H3-PLA-MBLK"]
         },
         {
           "name": "Purple",
           "hex": "2D175B",
-          "sku": [
-            "D-H3-PLA-MPUR"
-          ]
+          "sku": ["D-H3-PLA-MPUR"]
         },
         {
           "name": "White",
           "hex": "EDEDEA",
-          "sku": [
-            "D-H3-PLA-MWHT"
-          ]
+          "sku": ["D-H3-PLA-MWHT"]
         }
       ],
       "finish": "matte",
@@ -129,17 +95,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        35,
-        35
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [35, 35],
       "colors": [
         {
           "name": "Forest Green",
@@ -162,190 +120,130 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Black",
           "hex": "2C2E34",
-          "sku": [
-            "D-H3-PLA-SL-BLK"
-          ]
+          "sku": ["D-H3-PLA-SL-BLK"]
         },
         {
           "name": "Blue Purple",
           "hex": "35287B",
-          "sku": [
-            "D-H3-PLA-SL-BP"
-          ]
+          "sku": ["D-H3-PLA-SL-BP"]
         },
         {
           "name": "Brick Red",
           "hex": "A43045",
-          "sku": [
-            "D-H3-PLA-SL-BR"
-          ]
+          "sku": ["D-H3-PLA-SL-BR"]
         },
         {
           "name": "Copper",
           "hex": "824920",
-          "sku": [
-            "D-H3-PLA-SL-COP"
-          ]
+          "sku": ["D-H3-PLA-SL-COP"]
         },
         {
           "name": "Dark Blue",
           "hex": "14258C",
-          "sku": [
-            "D-H3-PLA-SL-DBL"
-          ]
+          "sku": ["D-H3-PLA-SL-DBL"]
         },
         {
           "name": "Deep Teal",
           "hex": "1B4F87",
-          "sku": [
-            "D-H3-PLA-SL-DT"
-          ]
+          "sku": ["D-H3-PLA-SL-DT"]
         },
         {
           "name": "Fog Blue",
           "hex": "4B4090",
-          "sku": [
-            "D-H3-PLA-SL-FB"
-          ]
+          "sku": ["D-H3-PLA-SL-FB"]
         },
         {
           "name": "Gold",
           "hex": "E8B615",
-          "sku": [
-            "D-H3-PLA-SL-GLD"
-          ]
+          "sku": ["D-H3-PLA-SL-GLD"]
         },
         {
           "name": "Green",
           "hex": "2AA40D",
-          "sku": [
-            "D-H3-PLA-SL-GRN"
-          ]
+          "sku": ["D-H3-PLA-SL-GRN"]
         },
         {
           "name": "Lavender",
           "hex": "8861A9",
-          "sku": [
-            "D-H3-PLA-SL-LAV"
-          ]
+          "sku": ["D-H3-PLA-SL-LAV"]
         },
         {
           "name": "Lemonade",
           "hex": "D69D22",
-          "sku": [
-            "D-H3-PLA-SL-LEM"
-          ]
+          "sku": ["D-H3-PLA-SL-LEM"]
         },
         {
           "name": "Off White",
           "hex": "D5D5D5",
-          "sku": [
-            "D-H3-PLA-SL-OW"
-          ]
+          "sku": ["D-H3-PLA-SL-OW"]
         },
         {
           "name": "Orange",
           "hex": "D67A4F",
-          "sku": [
-            "D-H3-PLA-SL-ORG"
-          ]
+          "sku": ["D-H3-PLA-SL-ORG"]
         },
         {
           "name": "Pink",
           "hex": "CA5A78",
-          "sku": [
-            "D-H3-PLA-SL-PNK"
-          ]
+          "sku": ["D-H3-PLA-SL-PNK"]
         },
         {
           "name": "Raging Red",
           "hex": "CC2A31",
-          "sku": [
-            "D-H3-PLA-SL-RR"
-          ]
+          "sku": ["D-H3-PLA-SL-RR"]
         },
         {
           "name": "Red",
           "hex": "D12135",
-          "sku": [
-            "D-H3-PLA-SL-RED"
-          ]
+          "sku": ["D-H3-PLA-SL-RED"]
         },
         {
           "name": "Silver",
           "hex": "605F62",
-          "sku": [
-            "D-H3-PLA-SL-SIL"
-          ]
+          "sku": ["D-H3-PLA-SL-SIL"]
         },
         {
           "name": "Silver Grey",
           "hex": "454350",
-          "sku": [
-            "D-H3-PLA-SL-SG"
-          ]
+          "sku": ["D-H3-PLA-SL-SG"]
         },
         {
           "name": "Sky Blue",
           "hex": "2681C5",
-          "sku": [
-            "D-H3-PLA-SL-SBL"
-          ]
+          "sku": ["D-H3-PLA-SL-SBL"]
         },
         {
           "name": "Tri-Colour: Gold Red and Black",
-          "hex": [
-            "E1C658",
-            "D12135",
-            "2C2E34"
-          ],
-          "sku": [
-            "D-H3-PLA-ST-GRK"
-          ],
+          "hex": ["E1C658", "D12135", "2C2E34"],
+          "sku": ["D-H3-PLA-ST-GRK"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "White",
           "hex": "D7D9CF",
-          "sku": [
-            "D-H3-PLA-SL-WHT"
-          ]
+          "sku": ["D-H3-PLA-SL-WHT"]
         },
         {
           "name": "Wine Red",
           "hex": "934052",
-          "sku": [
-            "D-H3-PLA-SL-WR"
-          ]
+          "sku": ["D-H3-PLA-SL-WR"]
         },
         {
           "name": "Yellow",
           "hex": "D0D819",
-          "sku": [
-            "D-H3-PLA-SL-YEL"
-          ]
+          "sku": ["D-H3-PLA-SL-YEL"]
         },
         {
           "name": "Youth Red",
           "hex": "DF2060",
-          "sku": [
-            "D-H3-PLA-SL-YRE"
-          ]
+          "sku": ["D-H3-PLA-SL-YRE"]
         }
       ],
       "country_of_origin": "AU"

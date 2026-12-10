@@ -11,17 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 220],
+      "bed_temp_range": [0, 60],
       "country_of_origin": "GB",
       "tds_url": "https://dl.airtable.com/J3ELufMQRnmp9hRM4xnU_rigid.ink_PLA.pdf",
       "colors": [
@@ -62,17 +54,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "GB",
       "tds_url": "https://dl.airtable.com/MgItdBLSclv4C6DGB6gt_rigid.ink_ABS.pdf",
       "colors": [

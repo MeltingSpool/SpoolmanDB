@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        45,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [45, 55],
       "colors": [
         {
           "name": "Boutique Carbón",
@@ -44,27 +36,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        245
-      ],
-      "bed_temp_range": [
-        75,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 245],
+      "bed_temp_range": [75, 85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "M08ING175CJ"
-          ],
-          "eans": [
-            "7798049653136"
-          ]
+          "sku": ["M08ING175CJ"],
+          "eans": ["7798049653136"]
         }
       ],
       "country_of_origin": "AR"
@@ -79,27 +59,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
-      "bed_temp_range": [
-        65,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 245],
+      "bed_temp_range": [65, 80],
       "colors": [
         {
           "name": "Clear Azul",
           "hex": "2e35ff",
-          "sku": [
-            "M77IAZ175CJ"
-          ],
-          "eans": [
-            "7798049653778"
-          ]
+          "sku": ["M77IAZ175CJ"],
+          "eans": ["7798049653778"]
         }
       ],
       "country_of_origin": "AR"
@@ -114,31 +82,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        175,
-        215
-      ],
-      "bed_temp_range": [
-        45,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [175, 215],
+      "bed_temp_range": [45, 45],
       "colors": [
         {
           "name": "Dorado/Gold",
-          "hex": [
-            "edc244",
-            "ffd700"
-          ],
+          "hex": ["edc244", "ffd700"],
           "multi_color_direction": "longitudinal",
-          "sku": [
-            "M10IGE175CJ-1"
-          ],
-          "eans": [
-            "7798049654492"
-          ]
+          "sku": ["M10IGE175CJ-1"],
+          "eans": ["7798049654492"]
         }
       ],
       "country_of_origin": "AR"
@@ -154,257 +107,153 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [40, 55],
       "colors": [
         {
           "name": "Amarillo",
           "hex": "fedf00",
-          "sku": [
-            "M10IAM175CJ"
-          ],
-          "eans": [
-            "7798049652832"
-          ]
+          "sku": ["M10IAM175CJ"],
+          "eans": ["7798049652832"]
         },
         {
           "name": "Amarillo Fluo",
           "hex": "e0e721",
-          "sku": [
-            "M10IAF175CJ"
-          ],
-          "eans": [
-            "7798049652979"
-          ]
+          "sku": ["M10IAF175CJ"],
+          "eans": ["7798049652979"]
         },
         {
           "name": "Azul",
           "hex": "0033ab",
-          "sku": [
-            "M10IAZ175CJ"
-          ],
-          "eans": [
-            "7798049652856"
-          ]
+          "sku": ["M10IAZ175CJ"],
+          "eans": ["7798049652856"]
         },
         {
           "name": "Azul Prusia",
           "hex": "00629b",
-          "sku": [
-            "M10IAF175CJ-1"
-          ],
-          "eans": [
-            "7798049654706"
-          ]
+          "sku": ["M10IAF175CJ-1"],
+          "eans": ["7798049654706"]
         },
         {
           "name": "Blanco",
           "hex": "ffffff",
-          "sku": [
-            "M10IBL175CJ"
-          ],
-          "eans": [
-            "7798049652788"
-          ]
+          "sku": ["M10IBL175CJ"],
+          "eans": ["7798049652788"]
         },
         {
           "name": "Bordó",
           "hex": "9d2235",
-          "sku": [
-            "M10IBO175CJ"
-          ],
-          "eans": [
-            "7798049652948"
-          ]
+          "sku": ["M10IBO175CJ"],
+          "eans": ["7798049652948"]
         },
         {
           "name": "Carpincho",
           "hex": "7a4a2a",
-          "sku": [
-            "M10ICA175CJ"
-          ],
-          "eans": [
-            "7798049657387"
-          ]
+          "sku": ["M10ICA175CJ"],
+          "eans": ["7798049657387"]
         },
         {
           "name": "Celeste",
           "hex": "009cde",
-          "sku": [
-            "M10ICE175CJ"
-          ],
-          "eans": [
-            "7798049652900"
-          ]
+          "sku": ["M10ICE175CJ"],
+          "eans": ["7798049652900"]
         },
         {
           "name": "Dorado",
           "hex": "f2c037",
-          "sku": [
-            "M10IDO175CJ"
-          ],
-          "eans": [
-            "7798049657370"
-          ]
+          "sku": ["M10IDO175CJ"],
+          "eans": ["7798049657370"]
         },
         {
           "name": "Fucsia",
           "hex": "e93cac",
-          "sku": [
-            "M10IFU175CJ"
-          ],
-          "eans": [
-            "7798049652870"
-          ]
+          "sku": ["M10IFU175CJ"],
+          "eans": ["7798049652870"]
         },
         {
           "name": "Gris Espacial",
           "hex": "c8c9c7",
-          "sku": [
-            "M10IGE175CJ"
-          ],
-          "eans": [
-            "7798049652986"
-          ]
+          "sku": ["M10IGE175CJ"],
+          "eans": ["7798049652986"]
         },
         {
           "name": "Gris Plata",
           "hex": "75787b",
-          "sku": [
-            "M10IGR175CJ"
-          ],
-          "eans": [
-            "7798049652818"
-          ]
+          "sku": ["M10IGR175CJ"],
+          "eans": ["7798049652818"]
         },
         {
           "name": "Magenta",
           "hex": "d81b60",
-          "sku": [
-            "M10IMF175CJ"
-          ],
-          "eans": [
-            "7798049657363"
-          ]
+          "sku": ["M10IMF175CJ"],
+          "eans": ["7798049657363"]
         },
         {
           "name": "Naranja Flúo",
           "hex": "fa4616",
-          "sku": [
-            "M10INF175CJ"
-          ],
-          "eans": [
-            "7798049652863"
-          ]
+          "sku": ["M10INF175CJ"],
+          "eans": ["7798049652863"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M10INT175CJ"
-          ],
-          "eans": [
-            "7798049652801"
-          ]
+          "sku": ["M10INT175CJ"],
+          "eans": ["7798049652801"]
         },
         {
           "name": "Negro",
           "hex": "2d2926",
-          "sku": [
-            "M10ING175CJ"
-          ],
-          "eans": [
-            "7798049652795"
-          ]
+          "sku": ["M10ING175CJ"],
+          "eans": ["7798049652795"]
         },
         {
           "name": "Piel 162",
           "hex": "ffbe9f",
-          "sku": [
-            "M10IPI175CJ"
-          ],
-          "eans": [
-            "7798049654577"
-          ]
+          "sku": ["M10IPI175CJ"],
+          "eans": ["7798049654577"]
         },
         {
           "name": "Piel 720",
           "hex": "e7b78a",
-          "sku": [
-            "M10IPI175CJ-1"
-          ],
-          "eans": [
-            "7798049654560"
-          ]
+          "sku": ["M10IPI175CJ-1"],
+          "eans": ["7798049654560"]
         },
         {
           "name": "Rojo",
           "hex": "da291c",
-          "sku": [
-            "M10IRJ175CJ"
-          ],
-          "eans": [
-            "7798049652825"
-          ]
+          "sku": ["M10IRJ175CJ"],
+          "eans": ["7798049652825"]
         },
         {
           "name": "Rosa",
           "hex": "f57eb6",
-          "sku": [
-            "M10IRS175CJ"
-          ],
-          "eans": [
-            "7798049652894"
-          ]
+          "sku": ["M10IRS175CJ"],
+          "eans": ["7798049652894"]
         },
         {
           "name": "Turquesa",
           "hex": "0092bc",
-          "sku": [
-            "M10ITU175CJ"
-          ],
-          "eans": [
-            "7798049652931"
-          ]
+          "sku": ["M10ITU175CJ"],
+          "eans": ["7798049652931"]
         },
         {
           "name": "Verde",
           "hex": "009959",
-          "sku": [
-            "M10IVR175CJ"
-          ],
-          "eans": [
-            "7798049652849"
-          ]
+          "sku": ["M10IVR175CJ"],
+          "eans": ["7798049652849"]
         },
         {
           "name": "Verde Manzana",
           "hex": "97d700",
-          "sku": [
-            "M10IVM175CJ"
-          ],
-          "eans": [
-            "7798049652993"
-          ]
+          "sku": ["M10IVM175CJ"],
+          "eans": ["7798049652993"]
         },
         {
           "name": "Violeta",
           "hex": "702082",
-          "sku": [
-            "M10IVI175CJ"
-          ],
-          "eans": [
-            "7798049652887"
-          ]
+          "sku": ["M10IVI175CJ"],
+          "eans": ["7798049652887"]
         }
       ],
       "country_of_origin": "AR"
@@ -419,57 +268,33 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Blanco",
           "hex": "f5f5f5",
-          "sku": [
-            "M03IBL175CJ"
-          ],
-          "eans": [
-            "7798049654010"
-          ]
+          "sku": ["M03IBL175CJ"],
+          "eans": ["7798049654010"]
         },
         {
           "name": "Gris Acero",
           "hex": "73777b",
-          "sku": [
-            "M03IGA175CJ"
-          ],
-          "eans": [
-            "7798049653686"
-          ]
+          "sku": ["M03IGA175CJ"],
+          "eans": ["7798049653686"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M03ING175CJ"
-          ],
-          "eans": [
-            "7798049654003"
-          ]
+          "sku": ["M03ING175CJ"],
+          "eans": ["7798049654003"]
         },
         {
           "name": "Rojo",
           "hex": "c62828",
-          "sku": [
-            "M03IRJ175CJ"
-          ],
-          "eans": [
-            "7798049653990"
-          ]
+          "sku": ["M03IRJ175CJ"],
+          "eans": ["7798049653990"]
         }
       ],
       "country_of_origin": "AR"
@@ -484,120 +309,72 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        245
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 245],
       "colors": [
         {
           "name": "Fucsia",
           "hex": "d81b60",
-          "sku": [
-            "M09IFU175CJ"
-          ],
-          "eans": [
-            "7798049653099"
-          ]
+          "sku": ["M09IFU175CJ"],
+          "eans": ["7798049653099"]
         },
         {
           "name": "Naranja Flúo",
           "hex": "ef6c00",
-          "sku": [
-            "M09INF175CJ"
-          ],
-          "eans": [
-            "7798049653082"
-          ]
+          "sku": ["M09INF175CJ"],
+          "eans": ["7798049653082"]
         },
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M09IAZ175CJ"
-          ],
-          "eans": [
-            "7798049653075"
-          ]
+          "sku": ["M09IAZ175CJ"],
+          "eans": ["7798049653075"]
         },
         {
           "name": "Verde",
           "hex": "2e7d32",
-          "sku": [
-            "M09IVR175CJ"
-          ],
-          "eans": [
-            "7798049653068"
-          ]
+          "sku": ["M09IVR175CJ"],
+          "eans": ["7798049653068"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M09INT175CJ"
-          ],
-          "eans": [
-            "7798049653020"
-          ]
+          "sku": ["M09INT175CJ"],
+          "eans": ["7798049653020"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M09ING175C"
-          ],
-          "eans": [
-            "7798049653013"
-          ]
+          "sku": ["M09ING175C"],
+          "eans": ["7798049653013"]
         },
         {
           "name": "Amarillo",
           "hex": "f2c037",
-          "sku": [
-            "M09IAM175CJ"
-          ],
-          "eans": [
-            "7798049653051"
-          ]
+          "sku": ["M09IAM175CJ"],
+          "eans": ["7798049653051"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M09IBL175CJ"
-          ],
-          "eans": [
-            "7798049653006"
-          ]
+          "sku": ["M09IBL175CJ"],
+          "eans": ["7798049653006"]
         },
         {
           "name": "Gris Plata",
           "hex": "80868b",
-          "sku": [
-            "M09IGR175CJ"
-          ],
-          "eans": [
-            "7798049653037"
-          ]
+          "sku": ["M09IGR175CJ"],
+          "eans": ["7798049653037"]
         },
         {
           "name": "Rojo",
           "hex": "c62828",
-          "sku": [
-            "M09IRJ175CJ"
-          ],
-          "eans": [
-            "7798049653044"
-          ]
+          "sku": ["M09IRJ175CJ"],
+          "eans": ["7798049653044"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        85,
-        95
-      ]
+      "bed_temp_range": [85, 95]
     },
     {
       "name": "{color_name}",
@@ -609,140 +386,84 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 245],
       "colors": [
         {
           "name": "Clear Ámbar",
           "hex": "e6dfcf",
-          "sku": [
-            "M77IAM175CJ-1"
-          ],
-          "eans": [
-            "7798049653785"
-          ]
+          "sku": ["M77IAM175CJ-1"],
+          "eans": ["7798049653785"]
         },
         {
           "name": "Gris Plata",
           "hex": "80868b",
-          "sku": [
-            "M77IGA175CJ-1"
-          ],
-          "eans": [
-            "7798049654157"
-          ]
+          "sku": ["M77IGA175CJ-1"],
+          "eans": ["7798049654157"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M77IBL175CJ"
-          ],
-          "eans": [
-            "7798049653693"
-          ]
+          "sku": ["M77IBL175CJ"],
+          "eans": ["7798049653693"]
         },
         {
           "name": "Clear Amarillo",
           "hex": "e6dfcf",
-          "sku": [
-            "M77IAM175CJ"
-          ],
-          "eans": [
-            "7798049653754"
-          ]
+          "sku": ["M77IAM175CJ"],
+          "eans": ["7798049653754"]
         },
         {
           "name": "Grís Acero",
           "hex": "80868b",
-          "sku": [
-            "M77IGA175CJ"
-          ],
-          "eans": [
-            "7798049653730"
-          ]
+          "sku": ["M77IGA175CJ"],
+          "eans": ["7798049653730"]
         },
         {
           "name": "Naranja Praga",
           "hex": "ef6c00",
-          "sku": [
-            "M77INP175CJ"
-          ],
-          "eans": [
-            "7798049653716"
-          ]
+          "sku": ["M77INP175CJ"],
+          "eans": ["7798049653716"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M77INT175CJ"
-          ],
-          "eans": [
-            "7798049653723"
-          ]
+          "sku": ["M77INT175CJ"],
+          "eans": ["7798049653723"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M77ING175CJ"
-          ],
-          "eans": [
-            "7798049653709"
-          ]
+          "sku": ["M77ING175CJ"],
+          "eans": ["7798049653709"]
         },
         {
           "name": "Chocolate",
           "hex": "7a4a2a",
-          "sku": [
-            "M77ICH175CJ"
-          ],
-          "eans": [
-            "7798049654065"
-          ]
+          "sku": ["M77ICH175CJ"],
+          "eans": ["7798049654065"]
         },
         {
           "name": "Clear Nova",
           "hex": "e6dfcf",
-          "sku": [
-            "M77INV175CJ"
-          ],
-          "eans": [
-            "7798049653808"
-          ]
+          "sku": ["M77INV175CJ"],
+          "eans": ["7798049653808"]
         },
         {
           "name": "Clear Rojo",
           "hex": "e6dfcf",
-          "sku": [
-            "M77IRJ175CJ"
-          ],
-          "eans": [
-            "7798049653747"
-          ]
+          "sku": ["M77IRJ175CJ"],
+          "eans": ["7798049653747"]
         },
         {
           "name": "Clear Verde",
           "hex": "e6dfcf",
-          "sku": [
-            "M77IVR175CJ"
-          ],
-          "eans": [
-            "7798049653761"
-          ]
+          "sku": ["M77IVR175CJ"],
+          "eans": ["7798049653761"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        65,
-        80
-      ]
+      "bed_temp_range": [65, 80]
     },
     {
       "name": "Acetal {color_name}",
@@ -754,27 +475,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
       "colors": [
         {
           "name": "Gris Plata",
           "hex": "80868b",
-          "sku": [
-            "M03IGR175CJ"
-          ]
+          "sku": ["M03IGR175CJ"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "{color_name}",
@@ -786,70 +497,42 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        245
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 245],
       "colors": [
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M08ING175CJ-2-1"
-          ],
-          "eans": [
-            "7798049653174"
-          ]
+          "sku": ["M08ING175CJ-2-1"],
+          "eans": ["7798049653174"]
         },
         {
           "name": "Rojo",
           "hex": "c62828",
-          "sku": [
-            "M08ING175CJ-2"
-          ],
-          "eans": [
-            "7798049653150"
-          ]
+          "sku": ["M08ING175CJ-2"],
+          "eans": ["7798049653150"]
         },
         {
           "name": "Verde",
           "hex": "2e7d32",
-          "sku": [
-            "M08ING175CJ-1"
-          ],
-          "eans": [
-            "7798049653167"
-          ]
+          "sku": ["M08ING175CJ-1"],
+          "eans": ["7798049653167"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M08INT175CJ"
-          ],
-          "eans": [
-            "7798049653143"
-          ]
+          "sku": ["M08INT175CJ"],
+          "eans": ["7798049653143"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M08IBL175CJ"
-          ],
-          "eans": [
-            "7798049653129"
-          ]
+          "sku": ["M08IBL175CJ"],
+          "eans": ["7798049653129"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        75,
-        85
-      ]
+      "bed_temp_range": [75, 85]
     },
     {
       "name": "Astra {color_name}",
@@ -861,80 +544,48 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
       "colors": [
         {
           "name": "Roby",
           "hex": "777777",
-          "sku": [
-            "M22IRO175CJ"
-          ],
-          "eans": [
-            "7798049654515"
-          ]
+          "sku": ["M22IRO175CJ"],
+          "eans": ["7798049654515"]
         },
         {
           "name": "Nebula",
           "hex": "2456a6",
-          "sku": [
-            "M22INE175CJ"
-          ],
-          "eans": [
-            "7798049654546"
-          ]
+          "sku": ["M22INE175CJ"],
+          "eans": ["7798049654546"]
         },
         {
           "name": "Dark",
           "hex": "1b1b1b",
-          "sku": [
-            "M22IDA175CJ"
-          ],
-          "eans": [
-            "7798049654508"
-          ]
+          "sku": ["M22IDA175CJ"],
+          "eans": ["7798049654508"]
         },
         {
           "name": "Noche",
           "hex": "2456a6",
-          "sku": [
-            "M22INO175CJ"
-          ],
-          "eans": [
-            "7798049654539"
-          ]
+          "sku": ["M22INO175CJ"],
+          "eans": ["7798049654539"]
         },
         {
           "name": "Jade",
           "hex": "2e7d32",
-          "sku": [
-            "M22IJA175CJ"
-          ],
-          "eans": [
-            "7798049654522"
-          ]
+          "sku": ["M22IJA175CJ"],
+          "eans": ["7798049654522"]
         },
         {
           "name": "Calipso",
           "hex": "35a9c5",
-          "sku": [
-            "M22ICA175CJ"
-          ],
-          "eans": [
-            "7798049654553"
-          ]
+          "sku": ["M22ICA175CJ"],
+          "eans": ["7798049654553"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        40,
-        55
-      ]
+      "bed_temp_range": [40, 55]
     },
     {
       "name": "Silk {color_name}",
@@ -946,90 +597,54 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        175,
-        215
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [175, 215],
       "colors": [
         {
           "name": "Tutti Frutti",
           "hex": "777777",
-          "sku": [
-            "M10IGE175CJ-1-3-2-1-1"
-          ],
-          "eans": [
-            "7798049654645"
-          ]
+          "sku": ["M10IGE175CJ-1-3-2-1-1"],
+          "eans": ["7798049654645"]
         },
         {
           "name": "Platino",
           "hex": "80868b",
-          "sku": [
-            "M10IGE175CJ-1-3-2-1"
-          ],
-          "eans": [
-            "7798049654638"
-          ]
+          "sku": ["M10IGE175CJ-1-3-2-1"],
+          "eans": ["7798049654638"]
         },
         {
           "name": "Cobre",
           "hex": "7a4a2a",
-          "sku": [
-            "M10IGE175CJ-1-3-2"
-          ],
-          "eans": [
-            "7798049654652"
-          ]
+          "sku": ["M10IGE175CJ-1-3-2"],
+          "eans": ["7798049654652"]
         },
         {
           "name": "Azabache",
           "hex": "1b1b1b",
-          "sku": [
-            "M10IGE175CJ-1-3-1"
-          ],
-          "eans": [
-            "7798049654584"
-          ]
+          "sku": ["M10IGE175CJ-1-3-1"],
+          "eans": ["7798049654584"]
         },
         {
           "name": "Verde",
           "hex": "2e7d32",
-          "sku": [
-            "M10IGE175CJ-1-3"
-          ],
-          "eans": [
-            "7798049654485"
-          ]
+          "sku": ["M10IGE175CJ-1-3"],
+          "eans": ["7798049654485"]
         },
         {
           "name": "Blanco Perla",
           "hex": "f2f2ee",
-          "sku": [
-            "M10IGE175CJ-1-2"
-          ],
-          "eans": [
-            "7798049654461"
-          ]
+          "sku": ["M10IGE175CJ-1-2"],
+          "eans": ["7798049654461"]
         },
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M10IGE175CJ-1-1"
-          ],
-          "eans": [
-            "7798049654478"
-          ]
+          "sku": ["M10IGE175CJ-1-1"],
+          "eans": ["7798049654478"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        45,
-        45
-      ]
+      "bed_temp_range": [45, 45]
     },
     {
       "name": "Wood {color_name}",
@@ -1041,60 +656,36 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        200
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 200],
       "colors": [
         {
           "name": "Cerezo",
           "hex": "d3b48f",
-          "sku": [
-            "M20ICE175CJ"
-          ],
-          "eans": [
-            "7798049654379"
-          ]
+          "sku": ["M20ICE175CJ"],
+          "eans": ["7798049654379"]
         },
         {
           "name": "Nogal",
           "hex": "7a4a2a",
-          "sku": [
-            "M20INO175CJ"
-          ],
-          "eans": [
-            "7798049654355"
-          ]
+          "sku": ["M20INO175CJ"],
+          "eans": ["7798049654355"]
         },
         {
           "name": "Pino",
           "hex": "d3b48f",
-          "sku": [
-            "M20IPI175CJ"
-          ],
-          "eans": [
-            "7798049654348"
-          ]
+          "sku": ["M20IPI175CJ"],
+          "eans": ["7798049654348"]
         },
         {
           "name": "Caoba",
           "hex": "7a4a2a",
-          "sku": [
-            "M20ICA175CJ"
-          ],
-          "eans": [
-            "7798049654362"
-          ]
+          "sku": ["M20ICA175CJ"],
+          "eans": ["7798049654362"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        50,
-        50
-      ]
+      "bed_temp_range": [50, 50]
     },
     {
       "name": "Simpliflex {color_name}",
@@ -1106,83 +697,50 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        245
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 245],
       "colors": [
         {
           "name": "Celeste",
           "hex": "35a9c5",
-          "sku": [
-            "M13ICE175CJ"
-          ],
-          "eans": [
-            "7798049653860"
-          ]
+          "sku": ["M13ICE175CJ"],
+          "eans": ["7798049653860"]
         },
         {
           "name": "Naranja",
           "hex": "ef6c00",
-          "sku": [
-            "M13INA175CJ"
-          ],
-          "eans": [
-            "7798049653877"
-          ]
+          "sku": ["M13INA175CJ"],
+          "eans": ["7798049653877"]
         },
         {
           "name": "Verde",
           "hex": "2e7d32",
-          "sku": [
-            "M13IVR175CJ"
-          ],
-          "eans": [
-            "7798049653853"
-          ]
+          "sku": ["M13IVR175CJ"],
+          "eans": ["7798049653853"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M13INT175CJ"
-          ],
-          "eans": [
-            "7798049653822"
-          ]
+          "sku": ["M13INT175CJ"],
+          "eans": ["7798049653822"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M13ING175CJ"
-          ],
-          "eans": [
-            "7798049653846"
-          ]
+          "sku": ["M13ING175CJ"],
+          "eans": ["7798049653846"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M13IBL175CJ"
-          ],
-          "eans": [
-            "7798049653839"
-          ]
+          "sku": ["M13IBL175CJ"],
+          "eans": ["7798049653839"]
         },
         {
           "name": "Nova",
           "hex": "777777",
-          "sku": [
-            "M13INV175CJ"
-          ],
-          "eans": [
-            "7798049653983"
-          ]
+          "sku": ["M13INV175CJ"],
+          "eans": ["7798049653983"]
         }
       ],
       "country_of_origin": "AR"
@@ -1197,70 +755,42 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 250],
       "colors": [
         {
           "name": "Titanio",
           "hex": "80868b",
-          "sku": [
-            "M12ITI175CJ"
-          ],
-          "eans": [
-            "7798049653273"
-          ]
+          "sku": ["M12ITI175CJ"],
+          "eans": ["7798049653273"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M12INT175CJ"
-          ],
-          "eans": [
-            "7798049653266"
-          ]
+          "sku": ["M12INT175CJ"],
+          "eans": ["7798049653266"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M12ING175CJ"
-          ],
-          "eans": [
-            "7798049653259"
-          ]
+          "sku": ["M12ING175CJ"],
+          "eans": ["7798049653259"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M12IBL175CJ"
-          ],
-          "eans": [
-            "7798049653242"
-          ]
+          "sku": ["M12IBL175CJ"],
+          "eans": ["7798049653242"]
         },
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M12IAZ175CJ"
-          ],
-          "eans": [
-            "7798049653280"
-          ]
+          "sku": ["M12IAZ175CJ"],
+          "eans": ["7798049653280"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "{color_name}",
@@ -1272,80 +802,48 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "colors": [
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M01INT175CJ"
-          ],
-          "eans": [
-            "7798049653204"
-          ]
+          "sku": ["M01INT175CJ"],
+          "eans": ["7798049653204"]
         },
         {
           "name": "Verde Flúo",
           "hex": "7ed321",
-          "sku": [
-            "M01IVF175CJ"
-          ],
-          "eans": [
-            "7798049653228"
-          ]
+          "sku": ["M01IVF175CJ"],
+          "eans": ["7798049653228"]
         },
         {
           "name": "Óptico",
           "hex": "777777",
-          "sku": [
-            "M01IOT175CJ"
-          ],
-          "eans": [
-            "7798049653235"
-          ]
+          "sku": ["M01IOT175CJ"],
+          "eans": ["7798049653235"]
         },
         {
           "name": "Naranja Flúo",
           "hex": "ef6c00",
-          "sku": [
-            "M01INF175CJ"
-          ],
-          "eans": [
-            "7798049653211"
-          ]
+          "sku": ["M01INF175CJ"],
+          "eans": ["7798049653211"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M01ING175CJ"
-          ],
-          "eans": [
-            "7798049653198"
-          ]
+          "sku": ["M01ING175CJ"],
+          "eans": ["7798049653198"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M01IBL175CJ"
-          ],
-          "eans": [
-            "7798049653181"
-          ]
+          "sku": ["M01IBL175CJ"],
+          "eans": ["7798049653181"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "850 {color_name}",
@@ -1357,100 +855,60 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
       "colors": [
         {
           "name": "Turquesa",
           "hex": "35a9c5",
-          "sku": [
-            "M11ITU175CJ"
-          ],
-          "eans": [
-            "7798049653440"
-          ]
+          "sku": ["M11ITU175CJ"],
+          "eans": ["7798049653440"]
         },
         {
           "name": "Rojo",
           "hex": "c62828",
-          "sku": [
-            "M11IRJ175CJ"
-          ],
-          "eans": [
-            "7798049653402"
-          ]
+          "sku": ["M11IRJ175CJ"],
+          "eans": ["7798049653402"]
         },
         {
           "name": "Gris Plata",
           "hex": "80868b",
-          "sku": [
-            "M11IGR175CJ"
-          ],
-          "eans": [
-            "7798049653396"
-          ]
+          "sku": ["M11IGR175CJ"],
+          "eans": ["7798049653396"]
         },
         {
           "name": "Bronce",
           "hex": "7a4a2a",
-          "sku": [
-            "M11IBR175CJ"
-          ],
-          "eans": [
-            "7798049653792"
-          ]
+          "sku": ["M11IBR175CJ"],
+          "eans": ["7798049653792"]
         },
         {
           "name": "Bordó",
           "hex": "c62828",
-          "sku": [
-            "M11IBO175CJ"
-          ],
-          "eans": [
-            "7798049653457"
-          ]
+          "sku": ["M11IBO175CJ"],
+          "eans": ["7798049653457"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M11IBL175CJ"
-          ],
-          "eans": [
-            "7798049653372"
-          ]
+          "sku": ["M11IBL175CJ"],
+          "eans": ["7798049653372"]
         },
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M11IAZ175CJ"
-          ],
-          "eans": [
-            "7798049653419"
-          ]
+          "sku": ["M11IAZ175CJ"],
+          "eans": ["7798049653419"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M11ING175C"
-          ],
-          "eans": [
-            "7798049653389"
-          ]
+          "sku": ["M11ING175C"],
+          "eans": ["7798049653389"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        40,
-        55
-      ]
+      "bed_temp_range": [40, 55]
     },
     {
       "name": "870 {color_name}",
@@ -1462,80 +920,48 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
       "colors": [
         {
           "name": "Turquesa",
           "hex": "35a9c5",
-          "sku": [
-            "M15ITU175CJ"
-          ],
-          "eans": [
-            "7798049653495"
-          ]
+          "sku": ["M15ITU175CJ"],
+          "eans": ["7798049653495"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M15ING175CJ"
-          ],
-          "eans": [
-            "7798049653471"
-          ]
+          "sku": ["M15ING175CJ"],
+          "eans": ["7798049653471"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M15INT175CJ"
-          ],
-          "eans": [
-            "7798049653945"
-          ]
+          "sku": ["M15INT175CJ"],
+          "eans": ["7798049653945"]
         },
         {
           "name": "Bordó",
           "hex": "c62828",
-          "sku": [
-            "M15IBO175CJ"
-          ],
-          "eans": [
-            "7798049653501"
-          ]
+          "sku": ["M15IBO175CJ"],
+          "eans": ["7798049653501"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M15IBL175CJ"
-          ],
-          "eans": [
-            "7798049653464"
-          ]
+          "sku": ["M15IBL175CJ"],
+          "eans": ["7798049653464"]
         },
         {
           "name": "Gris Plata",
           "hex": "80868b",
-          "sku": [
-            "M15IGR175CJ"
-          ],
-          "eans": [
-            "7798049653488"
-          ]
+          "sku": ["M15IGR175CJ"],
+          "eans": ["7798049653488"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        45,
-        55
-      ]
+      "bed_temp_range": [45, 55]
     },
     {
       "name": "Zeta {color_name}",
@@ -1547,40 +973,24 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
       "colors": [
         {
           "name": "Clear Cristal",
           "hex": "e6dfcf",
-          "sku": [
-            "M16ICR175CJ"
-          ],
-          "eans": [
-            "7798049653624"
-          ]
+          "sku": ["M16ICR175CJ"],
+          "eans": ["7798049653624"]
         },
         {
           "name": "Azabache",
           "hex": "1b1b1b",
-          "sku": [
-            "M16IZB175CJ"
-          ],
-          "eans": [
-            "7798049653617"
-          ]
+          "sku": ["M16IZB175CJ"],
+          "eans": ["7798049653617"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        60,
-        75
-      ]
+      "bed_temp_range": [60, 75]
     },
     {
       "name": "PP-T {color_name}",
@@ -1592,60 +1002,36 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 230],
       "colors": [
         {
           "name": "Verde",
           "hex": "2e7d32",
-          "sku": [
-            "M04IVR175CJ"
-          ],
-          "eans": [
-            "7798049654737"
-          ]
+          "sku": ["M04IVR175CJ"],
+          "eans": ["7798049654737"]
         },
         {
           "name": "Amarillo",
           "hex": "f2c037",
-          "sku": [
-            "M04IAM175CJ"
-          ],
-          "eans": [
-            "7798049654720"
-          ]
+          "sku": ["M04IAM175CJ"],
+          "eans": ["7798049654720"]
         },
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M04IAZ175CJ"
-          ],
-          "eans": [
-            "7798049654447"
-          ]
+          "sku": ["M04IAZ175CJ"],
+          "eans": ["7798049654447"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M04INT175CJ"
-          ],
-          "eans": [
-            "7798049654423"
-          ]
+          "sku": ["M04INT175CJ"],
+          "eans": ["7798049654423"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        90,
-        100
-      ]
+      "bed_temp_range": [90, 100]
     },
     {
       "name": "Soluble {color_name}",
@@ -1657,30 +1043,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
       "colors": [
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "M18INT175CI"
-          ],
-          "eans": [
-            "7798049653815"
-          ]
+          "sku": ["M18INT175CI"],
+          "eans": ["7798049653815"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        60,
-        60
-      ]
+      "bed_temp_range": [60, 60]
     },
     {
       "name": "{color_name}",
@@ -1692,13 +1066,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        245
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 245],
       "colors": [
         {
           "name": "Negro",
@@ -1710,10 +1079,7 @@
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        85,
-        95
-      ]
+      "bed_temp_range": [85, 95]
     },
     {
       "name": "{color_name}",
@@ -1725,13 +1091,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [225, 245],
       "colors": [
         {
           "name": "Negro",
@@ -1743,10 +1104,7 @@
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        65,
-        80
-      ]
+      "bed_temp_range": [65, 80]
     },
     {
       "name": "Maxicarrete {color_name}",
@@ -1758,50 +1116,30 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        245
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 245],
       "colors": [
         {
           "name": "Turquesa",
           "hex": "35a9c5",
-          "sku": [
-            "M09IFU175CJ-1-1-1"
-          ],
-          "eans": [
-            "7798049654393"
-          ]
+          "sku": ["M09IFU175CJ-1-1-1"],
+          "eans": ["7798049654393"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M09IFU175CJ-1-1"
-          ],
-          "eans": [
-            "7798049654713"
-          ]
+          "sku": ["M09IFU175CJ-1-1"],
+          "eans": ["7798049654713"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M09IFU175CJ-1"
-          ],
-          "eans": [
-            "7798049654386"
-          ]
+          "sku": ["M09IFU175CJ-1"],
+          "eans": ["7798049654386"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        85,
-        95
-      ]
+      "bed_temp_range": [85, 95]
     },
     {
       "name": "Maxicarrete {color_name}",
@@ -1813,40 +1151,24 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 245],
       "colors": [
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M77IBL175CJ-1-1"
-          ],
-          "eans": [
-            "7798049654232"
-          ]
+          "sku": ["M77IBL175CJ-1-1"],
+          "eans": ["7798049654232"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M77IBL175CJ-1"
-          ],
-          "eans": [
-            "7798049654225"
-          ]
+          "sku": ["M77IBL175CJ-1"],
+          "eans": ["7798049654225"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        65,
-        80
-      ]
+      "bed_temp_range": [65, 80]
     },
     {
       "name": "Maxicarrete 850 {color_name}",
@@ -1858,80 +1180,48 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
       "colors": [
         {
           "name": "Gris Plata",
           "hex": "80868b",
-          "sku": [
-            "M11IGR175C2"
-          ],
-          "eans": [
-            "7798049654195"
-          ]
+          "sku": ["M11IGR175C2"],
+          "eans": ["7798049654195"]
         },
         {
           "name": "Bronce",
           "hex": "7a4a2a",
-          "sku": [
-            "M11IBR175C2"
-          ],
-          "eans": [
-            "7798049654188"
-          ]
+          "sku": ["M11IBR175C2"],
+          "eans": ["7798049654188"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M11IBL175C2"
-          ],
-          "eans": [
-            "7798049654164"
-          ]
+          "sku": ["M11IBL175C2"],
+          "eans": ["7798049654164"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M11ING175C2"
-          ],
-          "eans": [
-            "7798049654171"
-          ]
+          "sku": ["M11ING175C2"],
+          "eans": ["7798049654171"]
         },
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M11IAZ175C2"
-          ],
-          "eans": [
-            "7798049654218"
-          ]
+          "sku": ["M11IAZ175C2"],
+          "eans": ["7798049654218"]
         },
         {
           "name": "Rojo",
           "hex": "c62828",
-          "sku": [
-            "M11IRJ175C2"
-          ],
-          "eans": [
-            "7798049654201"
-          ]
+          "sku": ["M11IRJ175C2"],
+          "eans": ["7798049654201"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        40,
-        55
-      ]
+      "bed_temp_range": [40, 55]
     },
     {
       "name": "{color_name} Megafill",
@@ -1943,100 +1233,60 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
       "colors": [
         {
           "name": "Piel 162",
           "hex": "d3b48f",
-          "sku": [
-            "M10IPI175C4"
-          ],
-          "eans": [
-            "7798049654812"
-          ]
+          "sku": ["M10IPI175C4"],
+          "eans": ["7798049654812"]
         },
         {
           "name": "Amarillo",
           "hex": "f2c037",
-          "sku": [
-            "M10IAM175C4"
-          ],
-          "eans": [
-            "7798049654782"
-          ]
+          "sku": ["M10IAM175C4"],
+          "eans": ["7798049654782"]
         },
         {
           "name": "Gris Plata",
           "hex": "80868b",
-          "sku": [
-            "M10IGR175C4"
-          ],
-          "eans": [
-            "7798049654768"
-          ]
+          "sku": ["M10IGR175C4"],
+          "eans": ["7798049654768"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M10ING175C4"
-          ],
-          "eans": [
-            "7798049654751"
-          ]
+          "sku": ["M10ING175C4"],
+          "eans": ["7798049654751"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M10IBL175C4"
-          ],
-          "eans": [
-            "7798049654744"
-          ]
+          "sku": ["M10IBL175C4"],
+          "eans": ["7798049654744"]
         },
         {
           "name": "Azul",
           "hex": "2456a6",
-          "sku": [
-            "M10IAZ175C4"
-          ],
-          "eans": [
-            "7798049654799"
-          ]
+          "sku": ["M10IAZ175C4"],
+          "eans": ["7798049654799"]
         },
         {
           "name": "Rojo",
           "hex": "c62828",
-          "sku": [
-            "M10IRJ175C4"
-          ],
-          "eans": [
-            "7798049654775"
-          ]
+          "sku": ["M10IRJ175C4"],
+          "eans": ["7798049654775"]
         },
         {
           "name": "Turquesa",
           "hex": "35a9c5",
-          "sku": [
-            "M10ITU175C4"
-          ],
-          "eans": [
-            "7798049654805"
-          ]
+          "sku": ["M10ITU175C4"],
+          "eans": ["7798049654805"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        40,
-        55
-      ]
+      "bed_temp_range": [40, 55]
     },
     {
       "name": "Megafill {color_name}",
@@ -2048,47 +1298,29 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 245],
       "colors": [
         {
           "name": "Clear Verde",
           "hex": "e6dfcf",
-          "sku": [
-            "M77IVR175C4"
-          ]
+          "sku": ["M77IVR175C4"]
         },
         {
           "name": "Blanco",
           "hex": "f2f2ee",
-          "sku": [
-            "M77IBL175C4"
-          ],
-          "eans": [
-            "7798049657424"
-          ]
+          "sku": ["M77IBL175C4"],
+          "eans": ["7798049657424"]
         },
         {
           "name": "Negro",
           "hex": "1b1b1b",
-          "sku": [
-            "M77ING175C4"
-          ],
-          "eans": [
-            "7798049657431"
-          ]
+          "sku": ["M77ING175C4"],
+          "eans": ["7798049657431"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        65,
-        80
-      ]
+      "bed_temp_range": [65, 80]
     },
     {
       "name": "Boutique {color_name} Megafill",
@@ -2100,30 +1332,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
       "colors": [
         {
           "name": "Perla",
           "hex": "f2f2ee",
-          "sku": [
-            "M17IPE175C4"
-          ],
-          "eans": [
-            "7798049654829"
-          ]
+          "sku": ["M17IPE175C4"],
+          "eans": ["7798049654829"]
         }
       ],
       "country_of_origin": "AR",
-      "bed_temp_range": [
-        45,
-        55
-      ]
+      "bed_temp_range": [45, 55]
     },
     {
       "name": "Boutique {color_name}",
@@ -2135,174 +1355,104 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        45,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [45, 55],
       "colors": [
         {
           "name": "Perla frío",
           "hex": "f2f2ee",
-          "sku": [
-            "M17IPE175CJ-1"
-          ]
+          "sku": ["M17IPE175CJ-1"]
         },
         {
           "name": "Rubí",
           "hex": "c62828",
-          "sku": [
-            "M17IRU175CJ"
-          ],
-          "eans": [
-            "7798049653570"
-          ]
+          "sku": ["M17IRU175CJ"],
+          "eans": ["7798049653570"]
         },
         {
           "name": "Verde Aviador",
           "hex": "2e7d32",
-          "sku": [
-            "M17IVA175CJ"
-          ],
-          "eans": [
-            "7798049654287"
-          ]
+          "sku": ["M17IVA175CJ"],
+          "eans": ["7798049654287"]
         },
         {
           "name": "Frutilla",
           "hex": "ec7aa8",
-          "sku": [
-            "M17IFR175CJ"
-          ],
-          "eans": [
-            "7798049654263"
-          ]
+          "sku": ["M17IFR175CJ"],
+          "eans": ["7798049654263"]
         },
         {
           "name": "Dulce de Leche",
           "hex": "d3b48f",
-          "sku": [
-            "M17IDL175CJ"
-          ],
-          "eans": [
-            "7798049654256"
-          ]
+          "sku": ["M17IDL175CJ"],
+          "eans": ["7798049654256"]
         },
         {
           "name": "Crema del Cielo",
           "hex": "d3b48f",
-          "sku": [
-            "M17ICI175CJ"
-          ],
-          "eans": [
-            "7798049654270"
-          ]
+          "sku": ["M17ICI175CJ"],
+          "eans": ["7798049654270"]
         },
         {
           "name": "Arena",
           "hex": "d3b48f",
-          "sku": [
-            "M17IAR175CJ"
-          ],
-          "eans": [
-            "7798049654249"
-          ]
+          "sku": ["M17IAR175CJ"],
+          "eans": ["7798049654249"]
         },
         {
           "name": "Zafiro",
           "hex": "2456a6",
-          "sku": [
-            "M17IZA175CJ"
-          ],
-          "eans": [
-            "7798049653587"
-          ]
+          "sku": ["M17IZA175CJ"],
+          "eans": ["7798049653587"]
         },
         {
           "name": "Salmón",
           "hex": "ec7aa8",
-          "sku": [
-            "M17ISA175CJ"
-          ],
-          "eans": [
-            "7798049653532"
-          ]
+          "sku": ["M17ISA175CJ"],
+          "eans": ["7798049653532"]
         },
         {
           "name": "Perla",
           "hex": "f2f2ee",
-          "sku": [
-            "M17IPE175CJ"
-          ],
-          "eans": [
-            "7798049653518"
-          ]
+          "sku": ["M17IPE175CJ"],
+          "eans": ["7798049653518"]
         },
         {
           "name": "Lavanda",
           "hex": "7b4aa8",
-          "sku": [
-            "M17ILA175CJ"
-          ],
-          "eans": [
-            "7798049653525"
-          ]
+          "sku": ["M17ILA175CJ"],
+          "eans": ["7798049653525"]
         },
         {
           "name": "Esmeralda",
           "hex": "2e7d32",
-          "sku": [
-            "M17IES175CJ"
-          ],
-          "eans": [
-            "7798049653600"
-          ]
+          "sku": ["M17IES175CJ"],
+          "eans": ["7798049653600"]
         },
         {
           "name": "Chocolate",
           "hex": "7a4a2a",
-          "sku": [
-            "M17ICH175CJ"
-          ],
-          "eans": [
-            "7798049653563"
-          ]
+          "sku": ["M17ICH175CJ"],
+          "eans": ["7798049653563"]
         },
         {
           "name": "Carbón",
           "hex": "1b1b1b",
-          "sku": [
-            "M17ICB175CJ"
-          ],
-          "eans": [
-            "7798049653594"
-          ]
+          "sku": ["M17ICB175CJ"],
+          "eans": ["7798049653594"]
         },
         {
           "name": "Acqua",
           "hex": "35a9c5",
-          "sku": [
-            "M17IAQ175CJ"
-          ],
-          "eans": [
-            "7798049653549"
-          ]
+          "sku": ["M17IAQ175CJ"],
+          "eans": ["7798049653549"]
         },
         {
           "name": "Caribe",
           "hex": "35a9c5",
-          "sku": [
-            "M17ICA175CJ"
-          ],
-          "eans": [
-            "7798049653556"
-          ]
+          "sku": ["M17ICA175CJ"],
+          "eans": ["7798049653556"]
         }
       ],
       "country_of_origin": "AR"
@@ -2318,77 +1468,45 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        40,
-        55
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [40, 55],
       "colors": [
         {
           "name": "Azul",
           "hex": "0033ab",
-          "sku": [
-            "M10IAZ175CJ"
-          ],
-          "eans": [
-            "7798049652856"
-          ]
+          "sku": ["M10IAZ175CJ"],
+          "eans": ["7798049652856"]
         },
         {
           "name": "Blanco",
           "hex": "ffffff",
-          "sku": [
-            "M10IBL175CJ"
-          ],
-          "eans": [
-            "7798049652788"
-          ]
+          "sku": ["M10IBL175CJ"],
+          "eans": ["7798049652788"]
         },
         {
           "name": "Gris Plata",
           "hex": "75787b",
-          "sku": [
-            "M10IGR175CJ"
-          ],
-          "eans": [
-            "7798049652818"
-          ]
+          "sku": ["M10IGR175CJ"],
+          "eans": ["7798049652818"]
         },
         {
           "name": "Negro",
           "hex": "2d2926",
-          "sku": [
-            "M10ING175CJ"
-          ],
-          "eans": [
-            "7798049652795"
-          ]
+          "sku": ["M10ING175CJ"],
+          "eans": ["7798049652795"]
         },
         {
           "name": "Rojo",
           "hex": "da291c",
-          "sku": [
-            "M10IRJ175CJ"
-          ],
-          "eans": [
-            "7798049652825"
-          ]
+          "sku": ["M10IRJ175CJ"],
+          "eans": ["7798049652825"]
         },
         {
           "name": "Verde",
           "hex": "009959",
-          "sku": [
-            "M10IVR175CJ"
-          ],
-          "eans": [
-            "7798049652849"
-          ]
+          "sku": ["M10IVR175CJ"],
+          "eans": ["7798049652849"]
         }
       ],
       "country_of_origin": "AR"

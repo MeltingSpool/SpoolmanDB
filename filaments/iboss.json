@@ -12,17 +12,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Dot Purple",
@@ -69,17 +61,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "Transparent Glitter Purple",
@@ -102,17 +86,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "White",
@@ -132,17 +108,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "White with Blue Glow",
@@ -166,17 +134,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue White",
@@ -266,17 +226,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Transparent Purple Blue",
@@ -297,17 +249,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Marble Gray",
@@ -334,17 +278,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "Pink Blue",
@@ -369,17 +305,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        250
-      ],
-      "bed_temp_range": [
-        50,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 250],
+      "bed_temp_range": [50, 75],
       "colors": [
         {
           "name": "Black",
@@ -419,17 +347,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "blue",
@@ -457,17 +377,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "Black",
@@ -491,17 +403,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue & Purple Dual Color",
@@ -577,17 +481,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "orange",
@@ -631,17 +527,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Candy Rainbow",
@@ -666,24 +554,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Black / Purple",
-          "hex": [
-            "000000",
-            "800080"
-          ],
+          "hex": ["000000", "800080"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -700,24 +577,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue / Gold",
-          "hex": [
-            "0000ff",
-            "ffd700"
-          ],
+          "hex": ["0000ff", "ffd700"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -734,24 +600,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue / Silver",
-          "hex": [
-            "0000ff",
-            "65b8f5"
-          ],
+          "hex": ["0000ff", "65b8f5"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -768,17 +623,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue Green",
@@ -798,17 +645,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue Purple",
@@ -828,24 +667,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Pink / Gold",
-          "hex": [
-            "dba1c5",
-            "ffd700"
-          ],
+          "hex": ["dba1c5", "ffd700"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -862,24 +690,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Red / Black",
-          "hex": [
-            "ff0000",
-            "000000"
-          ],
+          "hex": ["ff0000", "000000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -896,24 +713,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Red / Gold",
-          "hex": [
-            "ff0000",
-            "ffd700"
-          ],
+          "hex": ["ff0000", "ffd700"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -930,24 +736,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Red / Green",
-          "hex": [
-            "ff0000",
-            "008000"
-          ],
+          "hex": ["ff0000", "008000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -964,17 +759,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "RedBlack",
@@ -994,17 +781,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "RedBlueGold",
@@ -1024,24 +803,13 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Yellow / Green",
-          "hex": [
-            "ffff00",
-            "008000"
-          ],
+          "hex": ["ffff00", "008000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -1058,17 +826,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "SILK MACARON",
@@ -1088,17 +848,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Rainbow Candy",
@@ -1122,17 +874,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue Green Purple",
@@ -1140,11 +884,7 @@
         },
         {
           "name": "Gold / Green / Purple",
-          "hex": [
-            "ffd700",
-            "008000",
-            "800080"
-          ],
+          "hex": ["ffd700", "008000", "800080"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -1161,18 +901,12 @@
         },
         {
           "name": "Tri-Color Black/Red/Copper",
-          "hex": [
-            "0d0d0d",
-            "ff0000"
-          ],
+          "hex": ["0d0d0d", "ff0000"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Yellow/Orange/White",
-          "hex": [
-            "ffff00",
-            "d7dbb8"
-          ],
+          "hex": ["ffff00", "d7dbb8"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -1189,17 +923,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "Green",
@@ -1219,17 +945,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Transparent Light Orange Green",
@@ -1250,17 +968,9 @@
           "spool_weight": 215
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "Green",

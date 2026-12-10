@@ -22,17 +22,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CN",
       "colors": [
         {
@@ -100,17 +92,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [50, 80],
       "country_of_origin": "CN",
       "colors": [
         {
@@ -174,17 +158,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 80],
       "country_of_origin": "CN",
       "colors": [
         {
@@ -219,20 +195,13 @@
         },
         {
           "name": "Blue Purple Gradient",
-          "hex": [
-            "4A7FD4",
-            "9B7FD4"
-          ],
+          "hex": ["4A7FD4", "9B7FD4"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Ocean Sunset Gradient",
-          "hex": [
-            "F08040",
-            "E85080",
-            "8060C0"
-          ],
+          "hex": ["F08040", "E85080", "8060C0"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         }
@@ -249,17 +218,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [60, 75],
       "fill": "carbon fiber",
       "finish": "matte",
       "country_of_origin": "CN",
@@ -287,17 +248,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        35,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [35, 60],
       "country_of_origin": "CN",
       "colors": [
         {
@@ -331,17 +284,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        250
-      ],
-      "bed_temp_range": [
-        35,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 250],
+      "bed_temp_range": [35, 50],
       "country_of_origin": "CN",
       "colors": [
         {
@@ -364,9 +309,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow Orange Brown",
@@ -387,9 +330,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gradiant Blue-Purple",

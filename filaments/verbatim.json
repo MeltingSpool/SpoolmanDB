@@ -11,23 +11,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 60,
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Black",
           "hex": "050505",
-          "sku": [
-            "55318",
-            "55327"
-          ]
+          "sku": ["55318", "55327"]
         }
       ],
       "country_of_origin": "JP"
@@ -42,23 +34,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 60,
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "55315",
-            "55328"
-          ]
+          "sku": ["55315", "55328"]
         }
       ],
       "country_of_origin": "JP"
@@ -73,13 +57,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 60,
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "colors": [
@@ -87,9 +66,7 @@
           "name": "Natural Transparent",
           "hex": "dbfbff",
           "translucent": true,
-          "sku": [
-            "55317"
-          ]
+          "sku": ["55317"]
         }
       ],
       "country_of_origin": "JP"
@@ -104,23 +81,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 60,
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "55320",
-            "55330"
-          ]
+          "sku": ["55320", "55330"]
         }
       ],
       "country_of_origin": "JP"
@@ -135,23 +104,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 60,
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Green",
           "hex": "005900",
-          "sku": [
-            "55324",
-            "55334"
-          ]
+          "sku": ["55324", "55334"]
         }
       ],
       "country_of_origin": "JP"
@@ -166,23 +127,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 60,
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Aluminium Grey",
           "hex": "666666",
-          "sku": [
-            "55319",
-            "55329"
-          ]
+          "sku": ["55319", "55329"]
         }
       ],
       "country_of_origin": "JP"
@@ -197,23 +150,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 60,
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Blue",
           "hex": "1900ff",
-          "sku": [
-            "55322",
-            "55332"
-          ]
+          "sku": ["55322", "55332"]
         }
       ],
       "country_of_origin": "JP"
@@ -228,26 +173,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Black",
           "hex": "050505",
-          "sku": [
-            "55052",
-            "55060"
-          ]
+          "sku": ["55052", "55060"]
         }
       ],
       "country_of_origin": "JP"
@@ -262,26 +196,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "55050",
-            "55058"
-          ]
+          "sku": ["55050", "55058"]
         }
       ],
       "country_of_origin": "JP"
@@ -296,26 +219,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "55053",
-            "55061"
-          ]
+          "sku": ["55053", "55061"]
         }
       ],
       "country_of_origin": "JP"
@@ -330,26 +242,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Blue",
           "hex": "1900ff",
-          "sku": [
-            "55055",
-            "55063"
-          ]
+          "sku": ["55055", "55063"]
         }
       ],
       "country_of_origin": "JP"
@@ -364,27 +265,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Clear",
           "hex": "d9fff8",
           "translucent": true,
-          "sku": [
-            "55051",
-            "55059"
-          ]
+          "sku": ["55051", "55059"]
         }
       ],
       "country_of_origin": "JP"
@@ -399,27 +289,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Red Transparent",
           "hex": "a80000",
           "translucent": true,
-          "sku": [
-            "55054",
-            "55062"
-          ]
+          "sku": ["55054", "55062"]
         }
       ],
       "country_of_origin": "JP"
@@ -434,26 +313,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Blue Transparent",
           "hex": "1e16e0",
           "translucent": true,
-          "sku": [
-            "55056"
-          ]
+          "sku": ["55056"]
         }
       ],
       "country_of_origin": "JP"
@@ -468,27 +337,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Green Transparent",
           "hex": "094709",
           "translucent": true,
-          "sku": [
-            "55057",
-            "55065"
-          ]
+          "sku": ["55057", "55065"]
         }
       ],
       "country_of_origin": "JP"
@@ -503,26 +361,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [0, 100],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Black",
           "hex": "050505",
-          "sku": [
-            "55026",
-            "55033"
-          ]
+          "sku": ["55026", "55033"]
         }
       ],
       "country_of_origin": "JP"
@@ -537,26 +384,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [0, 100],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "55027",
-            "55034"
-          ]
+          "sku": ["55027", "55034"]
         }
       ],
       "country_of_origin": "JP"
@@ -571,27 +407,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [0, 100],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Natural Milky",
           "hex": "fff0ba",
           "translucent": true,
-          "sku": [
-            "55028",
-            "55035"
-          ]
+          "sku": ["55028", "55035"]
         }
       ],
       "country_of_origin": "JP"
@@ -606,25 +431,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [0, 100],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "55030"
-          ]
+          "sku": ["55030"]
         }
       ],
       "country_of_origin": "JP"
@@ -639,25 +454,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [0, 100],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Green",
           "hex": "005900",
-          "sku": [
-            "55031"
-          ]
+          "sku": ["55031"]
         }
       ],
       "country_of_origin": "JP"
@@ -672,26 +477,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [0, 100],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Aluminium Grey",
           "hex": "666666",
-          "sku": [
-            "55032",
-            "55036"
-          ]
+          "sku": ["55032", "55036"]
         }
       ],
       "country_of_origin": "JP"
@@ -706,25 +500,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [0, 100],
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "colors": [
         {
           "name": "Blue",
           "hex": "1900ff",
-          "sku": [
-            "55029"
-          ]
+          "sku": ["55029"]
         }
       ],
       "country_of_origin": "JP"
@@ -739,22 +523,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aluminium Grey",
           "hex": "9F9F9F",
-          "sku": [
-            "55032"
-          ]
+          "sku": ["55032"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "extruder_temp": 250,
@@ -770,22 +547,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "55026"
-          ]
+          "sku": ["55026"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "extruder_temp": 250,
@@ -801,22 +571,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "2C3294",
-          "sku": [
-            "55029"
-          ]
+          "sku": ["55029"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "bed_temp": 90
@@ -831,22 +594,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "739549",
-          "sku": [
-            "55031"
-          ]
+          "sku": ["55031"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "bed_temp": 90
@@ -861,22 +617,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural/Milky",
           "hex": "DFDFD3",
-          "sku": [
-            "55028"
-          ]
+          "sku": ["55028"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "extruder_temp": 250,
@@ -892,22 +641,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "E60000",
-          "sku": [
-            "55030"
-          ]
+          "sku": ["55030"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "bed_temp": 90
@@ -922,22 +664,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "55027"
-          ]
+          "sku": ["55027"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/ABS_Datasheet_2018_EN.pdf",
       "extruder_temp": 250,
@@ -953,23 +688,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "DFDFD3"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "DE"
     },
     {
@@ -982,22 +709,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "55052"
-          ]
+          "sku": ["55052"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "extruder_temp": 235,
@@ -1013,22 +733,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "2C3294",
-          "sku": [
-            "55055"
-          ]
+          "sku": ["55055"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "extruder_temp": 235,
@@ -1044,23 +757,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Transparent",
           "hex": "0099E6",
           "translucent": true,
-          "sku": [
-            "55056"
-          ]
+          "sku": ["55056"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "bed_temp": 90
@@ -1075,23 +781,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Clear",
           "hex": "DFDFD3",
           "translucent": true,
-          "sku": [
-            "55051"
-          ]
+          "sku": ["55051"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "extruder_temp": 235,
@@ -1107,23 +806,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green Transparent",
           "hex": "58C91B",
           "translucent": true,
-          "sku": [
-            "55057"
-          ]
+          "sku": ["55057"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "extruder_temp": 235,
@@ -1139,22 +831,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "E60000",
-          "sku": [
-            "55053"
-          ]
+          "sku": ["55053"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "extruder_temp": 235,
@@ -1170,23 +855,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red Transparent",
           "hex": "E60000",
           "translucent": true,
-          "sku": [
-            "55054"
-          ]
+          "sku": ["55054"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "extruder_temp": 235,
@@ -1202,22 +880,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "55050"
-          ]
+          "sku": ["55050"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
+      "extruder_temp_range": [225, 245],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PET_G_Datasheet_2018_EN.pdf",
       "extruder_temp": 235,
@@ -1233,22 +904,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aluminium Grey",
           "hex": "9F9F9F",
-          "sku": [
-            "55319"
-          ]
+          "sku": ["55319"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "extruder_temp": 210,
@@ -1264,22 +928,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "55318"
-          ]
+          "sku": ["55318"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "extruder_temp": 210,
@@ -1295,22 +952,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "2C3294",
-          "sku": [
-            "55322"
-          ]
+          "sku": ["55322"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "extruder_temp": 210,
@@ -1326,22 +976,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "739549",
-          "sku": [
-            "55324"
-          ]
+          "sku": ["55324"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "extruder_temp": 210,
@@ -1357,23 +1000,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural/Transparent",
           "hex": "DFDFD3",
           "translucent": true,
-          "sku": [
-            "55317"
-          ]
+          "sku": ["55317"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "bed_temp": 60
@@ -1388,22 +1024,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "E60000",
-          "sku": [
-            "55320"
-          ]
+          "sku": ["55320"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "extruder_temp": 210,
@@ -1419,22 +1048,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "55315"
-          ]
+          "sku": ["55315"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "country_of_origin": "JP",
       "tds_url": "https://3d-druckershop.com/mediafiles/Sonstiges/Datenblaetter/Filament/Verbatim/PLA_Datasheet_2018_EN.pdf",
       "extruder_temp": 210,
@@ -1450,9 +1072,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1460,14 +1080,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "DE"
     },
     {
@@ -1480,9 +1094,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1493,14 +1105,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "DE"
     }
   ]

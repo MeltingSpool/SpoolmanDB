@@ -5,18 +5,9 @@
       "name": "{color_name}",
       "material": "ABS",
       "density": 1.04,
-      "extruder_temp_range": [
-        235,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        100
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [235, 250],
+      "bed_temp_range": [60, 100],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 850,
@@ -104,18 +95,9 @@
       "name": "{color_name}",
       "material": "ASA",
       "density": 1.07,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [80, 100],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 850,
@@ -146,17 +128,9 @@
       "name": "FleX-920 {color_name}",
       "material": "TPU",
       "density": 1.2,
-      "extruder_temp_range": [
-        220,
-        245
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [220, 245],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -235,18 +209,9 @@
       "name": "{color_name}",
       "material": "HIPS",
       "density": 1.04,
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [90, 110],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -272,18 +237,9 @@
       "name": "{color_name}",
       "material": "PETG",
       "density": 1.27,
-      "extruder_temp_range": [
-        225,
-        245
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [225, 245],
+      "bed_temp_range": [60, 80],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -396,17 +352,9 @@
       "material": "PETG-CF15",
       "density": 1.3,
       "fill": "carbon fiber",
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -428,17 +376,9 @@
       "name": "V0 {color_name}",
       "material": "PETG",
       "density": 1.27,
-      "extruder_temp_range": [
-        225,
-        245
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [225, 245],
+      "bed_temp_range": [60, 80],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -465,18 +405,9 @@
       "name": "700 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        185,
-        195
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [185, 195],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 2500,
@@ -510,18 +441,9 @@
       "name": "850 Glass {color_name}",
       "material": "PLA-GF",
       "density": 1.24,
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        70
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 70],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -579,18 +501,9 @@
       "name": "850 Magic {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        70
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 70],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -672,18 +585,9 @@
       "name": "850 Silk {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        70
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 70],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -761,18 +665,9 @@
       "name": "850 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        70
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 70],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -957,18 +852,9 @@
       "name": "GO&PRINT {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        185,
-        205
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [185, 205],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1050,17 +936,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1082,17 +960,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1114,17 +984,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1146,17 +1008,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1178,17 +1032,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1211,17 +1057,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1243,17 +1081,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1275,17 +1105,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1307,17 +1129,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1339,17 +1153,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1371,17 +1177,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1403,17 +1201,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1435,17 +1225,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1467,17 +1249,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1499,17 +1273,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1532,17 +1298,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1564,17 +1322,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1596,17 +1346,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1628,17 +1370,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1660,17 +1394,9 @@
       "name": "HR-870 {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        2.85
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [50, 70],
+      "diameters": [2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1692,17 +1418,9 @@
       "name": "HS High Speed PRO {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1772,17 +1490,9 @@
       "material": "PLA",
       "density": 1.24,
       "fill": "wood",
-      "extruder_temp_range": [
-        200,
-        255
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
-      "diameters": [
-        1.75
-      ],
+      "extruder_temp_range": [200, 255],
+      "bed_temp_range": [50, 70],
+      "diameters": [1.75],
       "weights": [
         {
           "weight": 1000,
@@ -1820,18 +1530,9 @@
       "name": "M {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        190,
-        200
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "extruder_temp_range": [190, 200],
+      "bed_temp_range": [40, 60],
+      "diameters": [1.75, 2.85],
       "weights": [
         {
           "weight": 1000,
@@ -1881,23 +1582,15 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "E Surf Green",
           "hex": "67D8BC"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "ES",
       "tds_url": "https://sakata3d.com/es/content/21-abs-e",
       "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz"
@@ -1913,23 +1606,15 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "PET-G CF15",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "ES",
       "tds_url": "https://sakata3d.com/es/content/25-pet-g-cf15",
       "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz",
@@ -1946,9 +1631,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gold",
@@ -1983,14 +1666,8 @@
           "hex": "67D8BC"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "tds_url": "https://sakata3d.com/es/content/34-pla-goprint",
       "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz"
@@ -2006,9 +1683,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2039,14 +1714,8 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "tds_url": "https://sakata3d.com/es/content/41-pla-hs-high-speed-pro",
       "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz"
@@ -2062,9 +1731,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "M Black",
@@ -2091,14 +1758,8 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "finish": "matte",
       "tds_url": "https://sakata3d.com/es/content/38-pla-m",
@@ -2115,9 +1776,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic",
@@ -2156,14 +1815,8 @@
           "hex": "751A39"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "tds_url": "https://sakata3d.com/es/content/35-pla-850",
       "sds_url": "https://drive.google.com/drive/folders/1l8lkHw5dHbj9eKl3LXrE0zRbvEQvVTJz"

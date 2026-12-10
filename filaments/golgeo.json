@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [30, 60],
       "colors": [
         {
           "name": "Silk-like Black",
@@ -29,93 +21,52 @@
         },
         {
           "name": "Silk Dual Colors Black Blue",
-          "hex": [
-            "000000",
-            "0000FF"
-          ],
+          "hex": ["000000", "0000FF"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Dual Colors Black Red",
-          "hex": [
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["000000", "FF0000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Dual Colors Blue Green",
-          "hex": [
-            "0000FF",
-            "008000"
-          ],
+          "hex": ["0000FF", "008000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Dual Colors Gold Black",
-          "hex": [
-            "FFD700",
-            "000000"
-          ],
+          "hex": ["FFD700", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Tricolor Purple Orange Blue",
-          "hex": [
-            "800080",
-            "FFA500",
-            "0000FF"
-          ],
+          "hex": ["800080", "FFA500", "0000FF"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Tricolor Red Green Blue",
-          "hex": [
-            "FF0000",
-            "008000",
-            "0000FF"
-          ],
+          "hex": ["FF0000", "008000", "0000FF"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk Tricolor Orange Blue Green",
-          "hex": [
-            "FFA500",
-            "0000FF",
-            "008000"
-          ],
+          "hex": ["FFA500", "0000FF", "008000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silk-like Rainbow Bright",
-          "hex": [
-            "FF0000",
-            "FFA500",
-            "FFFF00",
-            "008000",
-            "0000FF",
-            "800080"
-          ],
+          "hex": ["FF0000", "FFA500", "FFFF00", "008000", "0000FF", "800080"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Silk-like Rainbow Kingfisher",
-          "hex": [
-            "008080",
-            "0087BD",
-            "0000FF",
-            "00FFFF"
-          ],
+          "hex": ["008080", "0087BD", "0000FF", "00FFFF"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Silk-like Rainbow Metal",
-          "hex": [
-            "FFD700",
-            "C0C0C0",
-            "B87333",
-            "CD7F32"
-          ],
+          "hex": ["FFD700", "C0C0C0", "B87333", "CD7F32"],
           "multi_color_direction": "longitudinal"
         }
       ],

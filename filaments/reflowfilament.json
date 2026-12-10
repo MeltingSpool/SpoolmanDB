@@ -11,18 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "White",
@@ -54,17 +45,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        255
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 255],
+      "bed_temp_range": [70, 80],
       "colors": [
         {
           "name": "White",

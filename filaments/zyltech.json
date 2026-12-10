@@ -12,17 +12,9 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "US",
       "colors": [
         {
@@ -62,17 +54,9 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US",
       "colors": [
         {
@@ -206,23 +190,15 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Composite",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -237,9 +213,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Haunted Embor Glow in Dark Luminous",
@@ -257,14 +231,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -278,9 +246,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -291,14 +257,8 @@
           "hex": "B645A9"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "finish": "matte"
     },
@@ -313,9 +273,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Army Green",
@@ -442,14 +400,8 @@
           "hex": "FFFB00"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -463,9 +415,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amber Oxide Tri-Color",
@@ -645,14 +595,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -666,9 +610,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Matte Midnight Marble",
@@ -700,14 +642,8 @@
           "finish": "glossy"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -721,9 +657,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -738,14 +672,8 @@
           "hex": "E72F1D"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     },
     {
@@ -759,9 +687,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -772,14 +698,8 @@
           "hex": "3B3E3F"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -793,9 +713,7 @@
           "spool_weight": 179
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Eggshell",
@@ -814,14 +732,8 @@
           "hex": "E60000"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "finish": "matte"
     }

@@ -11,24 +11,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Blue Green",
           "hex": "D8D9CF",
-          "sku": [
-            "AM-029008A-10-01-US"
-          ]
+          "sku": ["AM-029008A-10-01-US"]
         },
         {
           "name": "Violet Phosphorescent",
@@ -47,29 +37,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Marine Canopy",
-          "hex": [
-            "33A15A",
-            "168263",
-            "048185"
-          ],
+          "hex": ["33A15A", "168263", "048185"],
           "multi_color_direction": "longitudinal",
-          "sku": [
-            "AM-039002A-10-01-US"
-          ]
+          "sku": ["AM-039002A-10-01-US"]
         },
         {
           "name": "Mystic haze",
@@ -97,17 +73,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Black",
@@ -158,24 +126,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Black / Red",
-          "hex": [
-            "000000",
-            "ff0000"
-          ],
+          "hex": ["000000", "ff0000"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -184,14 +141,9 @@
         },
         {
           "name": "Dual Gold/Black",
-          "hex": [
-            "D1B05D",
-            "000000"
-          ],
+          "hex": ["D1B05D", "000000"],
           "multi_color_direction": "longitudinal",
-          "sku": [
-            "AM-012004A-10-01-US"
-          ]
+          "sku": ["AM-012004A-10-01-US"]
         },
         {
           "name": "Gold to Red",
@@ -218,17 +170,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Gold",

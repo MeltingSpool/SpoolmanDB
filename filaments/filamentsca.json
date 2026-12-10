@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "CA",
       "colors": [
         {
@@ -55,9 +47,7 @@
         {
           "name": "Grey",
           "hex": "778281",
-          "sku": [
-            "3DP-06-00006"
-          ]
+          "sku": ["3DP-06-00006"]
         },
         {
           "name": "Natural",
@@ -75,17 +65,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 85],
       "country_of_origin": "CA",
       "colors": [
         {
@@ -121,17 +103,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        95,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [95, 110],
       "country_of_origin": "CA",
       "colors": [
         {

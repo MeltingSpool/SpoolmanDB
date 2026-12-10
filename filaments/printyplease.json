@@ -12,9 +12,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
       "bed_temp": 105,
       "pattern": "sparkle",

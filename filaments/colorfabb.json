@@ -17,18 +17,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Standard Black",
@@ -85,18 +76,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Black",
@@ -129,18 +111,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        235,
-        255
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [235, 255],
+      "bed_temp_range": [70, 80],
       "colors": [
         {
           "name": "Black",
@@ -181,18 +154,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        75,
-        85
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [75, 85],
       "colors": [
         {
           "name": "Black",
@@ -242,18 +206,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Copper",
@@ -274,18 +229,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Bronze",
@@ -306,18 +252,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Brass",
@@ -337,9 +274,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -358,14 +293,8 @@
           "hex": "F2EFE9"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -379,9 +308,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "HT Black",
@@ -416,14 +343,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -437,9 +358,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Economy Black",
@@ -470,14 +389,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -491,9 +404,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "glowFill",
@@ -516,9 +427,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "all Black",
@@ -603,9 +512,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -632,14 +539,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -653,9 +554,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Agate Grey",
@@ -754,14 +653,8 @@
           "hex": "41A840"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -775,9 +668,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -796,14 +687,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -817,9 +702,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "LW- Black",
@@ -862,14 +745,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "finish": "matte",
       "tds_url": "https://colorfabb.com"
@@ -884,9 +761,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Regrind",
@@ -901,14 +776,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -922,9 +791,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -955,14 +822,8 @@
           "hex": "B4C8A2"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -976,9 +837,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -989,14 +848,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -1010,23 +863,15 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple",
           "hex": "7D3C55"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -1040,9 +885,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Gray",
@@ -1057,14 +900,8 @@
           "hex": "B47D6C"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     },
@@ -1078,9 +915,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "85A Black",
@@ -1167,14 +1002,8 @@
           "hex": "BB2E33"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "NL",
       "tds_url": "https://colorfabb.com"
     }

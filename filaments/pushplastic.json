@@ -22,125 +22,86 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        30,
-        70
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [30, 70],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PLA_Technical_Data_sheet.pdf",
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "PLA175-1KG-BLK"
-          ]
+          "sku": ["PLA175-1KG-BLK"]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "sku": [
-            "PLA175-1KG-WHT"
-          ]
+          "sku": ["PLA175-1KG-WHT"]
         },
         {
           "name": "Red",
           "hex": "c41e2a",
-          "sku": [
-            "PLA175-1KG-RED"
-          ]
+          "sku": ["PLA175-1KG-RED"]
         },
         {
           "name": "Green",
           "hex": "2e7d32",
-          "sku": [
-            "PLA175-1KG-GRN"
-          ]
+          "sku": ["PLA175-1KG-GRN"]
         },
         {
           "name": "Yellow",
           "hex": "fdd835",
-          "sku": [
-            "PLA175-1KG-YLW"
-          ]
+          "sku": ["PLA175-1KG-YLW"]
         },
         {
           "name": "Orange",
           "hex": "f57c00",
-          "sku": [
-            "PLA175-1KG-ORG"
-          ]
+          "sku": ["PLA175-1KG-ORG"]
         },
         {
           "name": "Purple",
           "hex": "6a1b9a",
-          "sku": [
-            "PLA175-1KG-PRP"
-          ]
+          "sku": ["PLA175-1KG-PRP"]
         },
         {
           "name": "Pink",
           "hex": "e873a5",
-          "sku": [
-            "PLA175-1KG-PNK"
-          ]
+          "sku": ["PLA175-1KG-PNK"]
         },
         {
           "name": "Natural",
           "hex": "e8e0d0",
-          "sku": [
-            "PLA175-1KG-NAT"
-          ]
+          "sku": ["PLA175-1KG-NAT"]
         },
         {
           "name": "Beige",
           "hex": "d4c4a8",
-          "sku": [
-            "PLA175-1KG-BGE"
-          ]
+          "sku": ["PLA175-1KG-BGE"]
         },
         {
           "name": "Light Grey",
           "hex": "a0a0a0",
-          "sku": [
-            "PLA175-1KG-LGY"
-          ]
+          "sku": ["PLA175-1KG-LGY"]
         },
         {
           "name": "Dark Grey",
           "hex": "4a4a4a",
-          "sku": [
-            "PLA175-1KG-DGY"
-          ]
+          "sku": ["PLA175-1KG-DGY"]
         },
         {
           "name": "Navy Blue",
           "hex": "1a2a5e",
-          "sku": [
-            "PLA175-1KG-NVY"
-          ]
+          "sku": ["PLA175-1KG-NVY"]
         },
         {
           "name": "Ultra Blue",
           "hex": "005fe8",
-          "sku": [
-            "PLA175-1KG-UBL"
-          ]
+          "sku": ["PLA175-1KG-UBL"]
         },
         {
           "name": "Ocean Blue",
           "hex": "1b6b8a",
-          "sku": [
-            "PLA175-1KG-OBL"
-          ]
+          "sku": ["PLA175-1KG-OBL"]
         }
       ]
     },
@@ -155,13 +116,8 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -183,13 +139,8 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -211,13 +162,8 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -239,13 +185,8 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -267,13 +208,8 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -295,13 +231,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -323,13 +254,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -351,13 +277,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -379,13 +300,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -407,13 +323,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -435,13 +346,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -463,13 +369,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -491,13 +392,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -519,13 +415,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -547,13 +438,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -575,13 +461,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -603,13 +484,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -631,13 +507,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -659,13 +530,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -687,13 +553,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -716,13 +577,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -745,13 +601,8 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -774,13 +625,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -802,13 +648,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -830,13 +671,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -858,13 +694,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -886,13 +717,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -914,13 +740,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -942,13 +763,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -970,13 +786,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -998,13 +809,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1026,13 +832,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1054,13 +855,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1082,13 +878,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1110,13 +901,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1138,13 +924,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1166,13 +947,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1195,13 +971,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1224,13 +995,8 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf",
@@ -1253,17 +1019,9 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1284,17 +1042,9 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1315,17 +1065,9 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1346,17 +1088,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1377,17 +1111,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1408,17 +1134,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1439,17 +1157,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1470,17 +1180,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1501,17 +1203,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1532,17 +1226,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1563,17 +1249,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1594,17 +1272,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1625,17 +1295,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1656,17 +1318,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1687,17 +1341,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1718,17 +1364,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1749,17 +1387,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1780,17 +1410,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1811,17 +1433,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1842,17 +1456,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1873,17 +1479,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1904,17 +1502,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1935,17 +1525,9 @@
           "spool_weight": 580
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1966,17 +1548,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -1997,17 +1571,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2028,17 +1594,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2059,17 +1617,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2090,17 +1640,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2121,17 +1663,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2152,17 +1686,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2183,17 +1709,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2214,17 +1732,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2245,17 +1755,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2276,17 +1778,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2307,17 +1801,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2338,17 +1824,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2369,17 +1847,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2400,17 +1870,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2431,17 +1893,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2462,17 +1916,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2493,17 +1939,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2524,17 +1962,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2555,17 +1985,9 @@
           "spool_weight": 1600
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf",
       "colors": [
@@ -2586,23 +2008,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Army Green",
           "hex": "515234"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2617,23 +2031,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2648,23 +2054,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bronze Metallic",
           "hex": "805F3C"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2679,23 +2077,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
           "hex": "694D3F"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2710,23 +2100,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Grey",
           "hex": "6A6C6E"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2741,23 +2123,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Flat Dark Earth",
           "hex": "90785E"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2772,23 +2146,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gold Metallic",
           "hex": "6E5E2F"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2803,23 +2169,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "26A648"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2834,23 +2192,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lavender",
           "hex": "5C50E0"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2865,23 +2215,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Grey",
           "hex": "C5C5BF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2896,23 +2238,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Teal",
           "hex": "00B4BC"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2927,23 +2261,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lime Green",
           "hex": "9AED51"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2958,23 +2284,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Maroon",
           "hex": "C75072"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -2989,23 +2307,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "DFDFD3"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3020,23 +2330,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ocean Blue",
           "hex": "40B6E4"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3051,23 +2353,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF5F2E"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3082,23 +2376,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "PC/ Natural",
           "hex": "DFDFD3"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3113,23 +2399,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pink",
           "hex": "FF72B6"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3144,23 +2422,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple",
           "hex": "AE00FF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3175,23 +2445,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "E60000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3206,23 +2468,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Silver Metallic",
           "hex": "848484"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3237,23 +2491,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ultra Blue",
           "hex": "0022FF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3268,23 +2514,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3299,23 +2537,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "F2DE00"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_ABS_Technical_Data_sheet_8f0e2174-914e-4312-8018-fb4d1a5d2e9b.pdf"
     },
@@ -3330,23 +2560,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -3361,9 +2583,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3386,14 +2606,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "finish": "matte"
     },
@@ -3408,9 +2622,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3429,14 +2641,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -3450,23 +2656,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "EAECF5"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -3480,9 +2678,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -3512,9 +2708,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3529,14 +2723,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US"
     },
     {
@@ -3550,23 +2738,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "E6B535"
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US"
     },
     {
@@ -3580,9 +2760,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3661,10 +2839,7 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        250
-      ],
+      "extruder_temp_range": [235, 250],
       "bed_temp": 90,
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0260/7421/files/Push_Plastic_PETG_Technical_Data_sheet_6b420a6b-aea1-47d5-b931-464a8804abb4.pdf"
@@ -3680,9 +2855,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3709,14 +2882,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -3730,9 +2897,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Filament",
@@ -3755,23 +2920,15 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "100A",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     },
     {
@@ -3785,9 +2942,7 @@
           "spool_weight": 235
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3806,14 +2961,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US"
     }
   ]

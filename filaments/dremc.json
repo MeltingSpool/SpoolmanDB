@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        25
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [25, 25],
       "colors": [
         {
           "name": "Black",
@@ -44,17 +36,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        95,
-        95
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [95, 95],
       "colors": [
         {
           "name": "Black",
@@ -113,17 +97,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        290
-      ],
-      "bed_temp_range": [
-        95,
-        95
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 290],
+      "bed_temp_range": [95, 95],
       "colors": [
         {
           "name": "Aegean Blue",
@@ -155,17 +131,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        270,
-        300
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [270, 300],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "Black",
@@ -185,17 +153,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "Pitch Black",
@@ -215,17 +175,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        100,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [100, 100],
       "colors": [
         {
           "name": "Black",
@@ -257,24 +209,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 240],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "DR-PLAHS-BLK"
-          ]
+          "sku": ["DR-PLAHS-BLK"]
         }
       ],
       "country_of_origin": "CN"
@@ -289,17 +231,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "Metallic Silver",
@@ -318,17 +252,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        95,
-        95
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [95, 95],
       "colors": [
         {
           "name": "Black",
@@ -347,17 +273,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Matte Black",
@@ -381,17 +299,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Copper",
@@ -410,17 +320,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        240
-      ],
-      "bed_temp_range": [
-        35,
-        35
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 240],
+      "bed_temp_range": [35, 35],
       "colors": [
         {
           "name": "White",

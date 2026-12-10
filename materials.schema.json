@@ -3,10 +3,7 @@
   "items": {
     "type": "object",
     "additionalProperties": false,
-    "required": [
-      "material",
-      "density"
-    ],
+    "required": ["material", "density"],
     "properties": {
       "material": {
         "type": "string",

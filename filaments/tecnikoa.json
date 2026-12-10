@@ -15,17 +15,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        235
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 235],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Strawberry Red",
@@ -56,17 +48,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        235
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 235],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Stone Grey",

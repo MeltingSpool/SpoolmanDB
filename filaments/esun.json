@@ -12,232 +12,160 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Orange",
           "hex": "fda42e",
-          "sku": [
-            "PLA-Basic175O1P1"
-          ]
+          "sku": ["PLA-Basic175O1P1"]
         },
         {
           "name": "Concrete Grey",
           "hex": "b3b3b3",
-          "sku": [
-            "PLA-Basic175O-CH1P1"
-          ]
+          "sku": ["PLA-Basic175O-CH1P1"]
         },
         {
           "name": "Purple",
           "hex": "a60056",
-          "sku": [
-            "PLA-Basic175Z1P1"
-          ]
+          "sku": ["PLA-Basic175Z1P1"]
         },
         {
           "name": "Light Grey",
           "hex": "536c8b",
-          "sku": [
-            "PLA-Basic175Q-H1P1"
-          ]
+          "sku": ["PLA-Basic175Q-H1P1"]
         },
         {
           "name": "Green",
           "hex": "068e1f",
-          "sku": [
-            "PLA-Basic175G1P1"
-          ]
+          "sku": ["PLA-Basic175G1P1"]
         },
         {
           "name": "Grey",
           "hex": "536782",
-          "sku": [
-            "PLA-Basic175H1P1"
-          ]
+          "sku": ["PLA-Basic175H1P1"]
         },
         {
           "name": "Light Blue",
           "hex": "4d9ce1",
-          "sku": [
-            "PLA-Basic175Q-U1P1"
-          ]
+          "sku": ["PLA-Basic175Q-U1P1"]
         },
         {
           "name": "Pink",
           "hex": "ff6762",
-          "sku": [
-            "PLA-Basic175P1P1"
-          ]
+          "sku": ["PLA-Basic175P1P1"]
         },
         {
           "name": "Barbie Pink",
           "hex": "fd838e",
-          "sku": [
-            "PLA-Basic175O-BB1P1"
-          ]
+          "sku": ["PLA-Basic175O-BB1P1"]
         },
         {
           "name": "Beige",
           "hex": "e1ac8c",
-          "sku": [
-            "PLA-Basic175O-BG1P1"
-          ]
+          "sku": ["PLA-Basic175O-BG1P1"]
         },
         {
           "name": "Black",
           "hex": "0f0f0f",
-          "sku": [
-            "PLA-Basic175B1P1"
-          ],
-          "eans": [
-            "6922572210929"
-          ]
+          "sku": ["PLA-Basic175B1P1"],
+          "eans": ["6922572210929"]
         },
         {
           "name": "Blue",
           "hex": "1533c5",
-          "sku": [
-            "PLA-Basic175U1P1"
-          ]
+          "sku": ["PLA-Basic175U1P1"]
         },
         {
           "name": "Bone White",
           "hex": "dcc7b2",
-          "sku": [
-            "PLA-Basic175O-BW1P1"
-          ],
-          "eans": [
-            "6922572218499"
-          ]
+          "sku": ["PLA-Basic175O-BW1P1"],
+          "eans": ["6922572218499"]
         },
         {
           "name": "Brown",
           "hex": "634432",
-          "sku": [
-            "PLA-Basic175C1P1"
-          ]
+          "sku": ["PLA-Basic175C1P1"]
         },
         {
           "name": "Cold White",
           "hex": "dbeefd",
-          "sku": [
-            "PLA-Basic175C-W1P1"
-          ],
-          "eans": [
-            "6922572210943"
-          ]
+          "sku": ["PLA-Basic175C-W1P1"],
+          "eans": ["6922572210943"]
         },
         {
           "name": "Dark Blue",
           "hex": "3a4056",
-          "sku": [
-            "PLA-Basic175D-U1P1"
-          ]
+          "sku": ["PLA-Basic175D-U1P1"]
         },
         {
           "name": "Fire Engine Red",
           "hex": "8d091e",
-          "sku": [
-            "PLA-Basic175O-FR1P1"
-          ],
-          "eans": [
-            "6922572210998"
-          ]
+          "sku": ["PLA-Basic175O-FR1P1"],
+          "eans": ["6922572210998"]
         },
         {
           "name": "Grape Purple",
           "hex": "6e2d91",
-          "sku": [
-            "PLA-Basic175O-GZ1P1"
-          ]
+          "sku": ["PLA-Basic175O-GZ1P1"]
         },
         {
           "name": "Holly Green",
           "hex": "3f8278",
-          "sku": [
-            "PLA-Basic175O-HG1P1"
-          ]
+          "sku": ["PLA-Basic175O-HG1P1"]
         },
         {
           "name": "Olive Green",
           "hex": "535645",
-          "sku": [
-            "PLA-Basic175O-OG1P1"
-          ]
+          "sku": ["PLA-Basic175O-OG1P1"]
         },
         {
           "name": "Red",
           "hex": "d54837",
-          "sku": [
-            "PLA-Basic175R1P1"
-          ]
+          "sku": ["PLA-Basic175R1P1"]
         },
         {
           "name": "Silver",
           "hex": "888d93",
-          "sku": [
-            "PLA-Basic175S1P1"
-          ],
-          "eans": [
-            "6922572211445"
-          ]
+          "sku": ["PLA-Basic175S1P1"],
+          "eans": ["6922572211445"]
         },
         {
           "name": "Sky Blue",
           "hex": "63d0f9",
-          "sku": [
-            "PLA-Basic175O-SU1P1"
-          ]
+          "sku": ["PLA-Basic175O-SU1P1"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA-Basic175W1P1"
-          ],
-          "eans": [
-            "6922572210936"
-          ]
+          "sku": ["PLA-Basic175W1P1"],
+          "eans": ["6922572210936"]
         },
         {
           "name": "Yellow",
           "hex": "f8df20",
-          "sku": [
-            "PLA-Basic175Y1P1"
-          ]
+          "sku": ["PLA-Basic175Y1P1"]
         },
         {
           "name": "Aqua",
           "hex": "42c3d7",
-          "sku": [
-            "PLA-Basic175O-AQ1P1"
-          ]
+          "sku": ["PLA-Basic175O-AQ1P1"]
         },
         {
           "name": "Peak Green",
           "hex": "a9d47b",
-          "sku": [
-            "PLA-Basic175O-V1P1"
-          ]
+          "sku": ["PLA-Basic175O-V1P1"]
         },
         {
           "name": "Gold",
           "hex": "eda10f",
-          "sku": [
-            "PLA-Basic175J1P1"
-          ]
+          "sku": ["PLA-Basic175J1P1"]
         },
         {
           "name": "RGB Red",
           "hex": "e6413f",
-          "sku": [
-            "PLA-Basic175P-R1P1"
-          ]
+          "sku": ["PLA-Basic175P-R1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -253,52 +181,32 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "eans": [
-            "6922572219021"
-          ],
-          "sku": [
-            "PLA+175B1P1",
-            "PLA+175B1A"
-          ]
+          "eans": ["6922572219021"],
+          "sku": ["PLA+175B1P1", "PLA+175B1A"]
         },
         {
           "name": "Purple",
           "hex": "793eb6",
-          "eans": [
-            "6922572219144"
-          ],
-          "sku": [
-            "PLA+175Z1P1",
-            "PLA+175Z1A"
-          ]
+          "eans": ["6922572219144"],
+          "sku": ["PLA+175Z1P1", "PLA+175Z1A"]
         },
         {
           "name": "Red",
           "hex": "dc4638",
-          "sku": [
-            "PLA+175R1P1",
-            "PLA+175R1A"
-          ]
+          "sku": ["PLA+175R1P1", "PLA+175R1A"]
         },
         {
           "name": "Silver",
           "hex": "9b9aa2",
-          "eans": [
-            "6922572219113"
-          ],
-          "sku": [
-            "PLA+175S1P1",
-            "PLA+175S1A"
-          ]
+          "eans": ["6922572219113"],
+          "sku": ["PLA+175S1P1", "PLA+175S1A"]
         },
         {
           "name": "Sky Blue",
@@ -307,362 +215,234 @@
         {
           "name": "Space Blue",
           "hex": "33aaee",
-          "sku": [
-            "PLA+175SP-U1P1",
-            "PLA+175SU1A"
-          ]
+          "sku": ["PLA+175SP-U1P1", "PLA+175SU1A"]
         },
         {
           "name": "Very Peri",
           "hex": "8683ea",
-          "sku": [
-            "PLA+175O-VP1P1",
-            "PLA+175F1A"
-          ]
+          "sku": ["PLA+175O-VP1P1", "PLA+175F1A"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "eans": [
-            "6922572219038"
-          ],
-          "sku": [
-            "PLA+175W1P1",
-            "PLA+175W1A"
-          ]
+          "eans": ["6922572219038"],
+          "sku": ["PLA+175W1P1", "PLA+175W1A"]
         },
         {
           "name": "Yellow",
           "hex": "d9aa26",
-          "sku": [
-            "PLA+175Y1P1",
-            "PLA+175Y1A",
-            "PLA+175Y1KG"
-          ]
+          "sku": ["PLA+175Y1P1", "PLA+175Y1A", "PLA+175Y1KG"]
         },
         {
           "name": "Beige",
           "hex": "eabca2",
-          "sku": [
-            "PLA+175O-BG1P1",
-            "PLA+175BG1A",
-            "PLA+175SK1A"
-          ]
+          "sku": ["PLA+175O-BG1P1", "PLA+175BG1A", "PLA+175SK1A"]
         },
         {
           "name": "Blue",
           "hex": "1932b3",
-          "sku": [
-            "PLA+175U1P1",
-            "PLA+175U1A"
-          ]
+          "sku": ["PLA+175U1P1", "PLA+175U1A"]
         },
         {
           "name": "Bone White",
           "hex": "e0d7b6",
-          "sku": [
-            "PLA+175O-BW1P1",
-            "PLA+175BW1A"
-          ]
+          "sku": ["PLA+175O-BW1P1", "PLA+175BW1A"]
         },
         {
           "name": "Brown",
           "hex": "935931",
-          "sku": [
-            "PLA+175C1P1",
-            "PLA+175C1A"
-          ]
+          "sku": ["PLA+175C1P1", "PLA+175C1A"]
         },
         {
           "name": "Cold White",
           "hex": "e2f6f7",
-          "sku": [
-            "PLA+175C-W1P1",
-            "PLA+175CW1A"
-          ]
+          "sku": ["PLA+175C-W1P1", "PLA+175CW1A"]
         },
         {
           "name": "Dark Blue",
           "hex": "232845",
-          "sku": [
-            "PLA+175D-U1P1",
-            "PLA+175DU1A"
-          ]
+          "sku": ["PLA+175D-U1P1", "PLA+175DU1A"]
         },
         {
           "name": "Fire Engine Red",
           "hex": "952426",
-          "eans": [
-            "6922572219236"
-          ],
-          "sku": [
-            "PLA+175O-FR1P1",
-            "PLA+175FR1A"
-          ]
+          "eans": ["6922572219236"],
+          "sku": ["PLA+175O-FR1P1", "PLA+175FR1A"]
         },
         {
           "name": "Gold",
           "hex": "f2b01c",
-          "sku": [
-            "PLA+175J1P1",
-            "PLA+175J1A"
-          ]
+          "sku": ["PLA+175J1P1", "PLA+175J1A"]
         },
         {
           "name": "Green",
           "hex": "00101a",
-          "sku": [
-            "PLA+175G1P1",
-            "PLA+175G1A"
-          ]
+          "sku": ["PLA+175G1P1", "PLA+175G1A"]
         },
         {
           "name": "Grey",
           "hex": "606783",
-          "eans": [
-            "6922572219120"
-          ],
-          "sku": [
-            "PLA+175H1P1",
-            "PLA+175H1A"
-          ]
+          "eans": ["6922572219120"],
+          "sku": ["PLA+175H1P1", "PLA+175H1A"]
         },
         {
           "name": "Light Blue",
           "hex": "169bea",
-          "sku": [
-            "PLA+175Q-U1P1",
-            "PLA+175D1A"
-          ]
+          "sku": ["PLA+175Q-U1P1", "PLA+175D1A"]
         },
         {
           "name": "Light Brown",
           "hex": "9e744a",
-          "eans": [
-            "6922572219243"
-          ],
-          "sku": [
-            "PLA+175Q-C1P1",
-            "PLA+175LC1A"
-          ]
+          "eans": ["6922572219243"],
+          "sku": ["PLA+175Q-C1P1", "PLA+175LC1A"]
         },
         {
           "name": "Magenta",
           "hex": "e02552",
-          "sku": [
-            "PLA+175O-PP1P1",
-            "PLA+175M1A"
-          ]
+          "sku": ["PLA+175O-PP1P1", "PLA+175M1A"]
         },
         {
           "name": "Olive Green",
           "hex": "455c40",
-          "eans": [
-            "6922572219250"
-          ],
-          "sku": [
-            "PLA+175O-OG1P1",
-            "PLA+175OG1A"
-          ]
+          "eans": ["6922572219250"],
+          "sku": ["PLA+175O-OG1P1", "PLA+175OG1A"]
         },
         {
           "name": "Orange",
           "hex": "e47b20",
-          "eans": [
-            "6922572219083"
-          ],
-          "sku": [
-            "PLA+175O1P1",
-            "PLA+175O1A"
-          ]
+          "eans": ["6922572219083"],
+          "sku": ["PLA+175O1P1", "PLA+175O1A"]
         },
         {
           "name": "Peak Green",
           "hex": "46ca43",
-          "sku": [
-            "PLA+175O-V1P1",
-            "PLA+175V1A"
-          ]
+          "sku": ["PLA+175O-V1P1", "PLA+175V1A"]
         },
         {
           "name": "Pine Green",
           "hex": "063c22",
-          "eans": [
-            "6922572219175"
-          ],
-          "sku": [
-            "PLA+175O-PG1P1",
-            "PLA+175PG1A"
-          ]
+          "eans": ["6922572219175"],
+          "sku": ["PLA+175O-PG1P1", "PLA+175PG1A"]
         },
         {
           "name": "Pink",
           "hex": "ef7aa4",
-          "sku": [
-            "PLA+175P1P1",
-            "PLA+175P1A"
-          ]
+          "sku": ["PLA+175P1P1", "PLA+175P1A"]
         },
         {
           "name": "Grass Green",
           "hex": "049840",
-          "sku": [
-            "PLA+175O-GG1P1"
-          ]
+          "sku": ["PLA+175O-GG1P1"]
         },
         {
           "name": "Mustard Green",
           "hex": "dedf93",
-          "sku": [
-            "PLA+175O-JMG1P1"
-          ]
+          "sku": ["PLA+175O-JMG1P1"]
         },
         {
           "name": "Jade Green",
           "hex": "02c5a7",
-          "sku": [
-            "PLA+175O-JG1P1"
-          ]
+          "sku": ["PLA+175O-JG1P1"]
         },
         {
           "name": "Holly Green",
           "hex": "014d41",
-          "sku": [
-            "PLA+175O-HG1P1"
-          ]
+          "sku": ["PLA+175O-HG1P1"]
         },
         {
           "name": "Haze Blue",
           "hex": "468db9",
-          "sku": [
-            "PLA+175O-HU1P1"
-          ]
+          "sku": ["PLA+175O-HU1P1"]
         },
         {
           "name": "RGB RED",
           "hex": "e62409",
-          "sku": [
-            "PLA+175P-R1P1"
-          ]
+          "sku": ["PLA+175P-R1P1"]
         },
         {
           "name": "ALMOND YELLOW",
           "hex": "dfd590",
-          "sku": [
-            "PLA+175O-AY1P1"
-          ]
+          "sku": ["PLA+175O-AY1P1"]
         },
         {
           "name": "APRICOT",
           "hex": "e68a1d",
-          "sku": [
-            "PLA+175O-AP1P1"
-          ]
+          "sku": ["PLA+175O-AP1P1"]
         },
         {
           "name": "Soft Blue",
           "hex": "75c2ca",
-          "sku": [
-            "PLA+175O-BU1P1"
-          ]
+          "sku": ["PLA+175O-BU1P1"]
         },
         {
           "name": "Soft Pink",
           "hex": "cd8e89",
-          "sku": [
-            "PLA+175O-BP1P1"
-          ]
+          "sku": ["PLA+175O-BP1P1"]
         },
         {
           "name": "CORAL ORANGE",
           "hex": "ff7e23",
-          "sku": [
-            "PLA+175O-CO1P1"
-          ]
+          "sku": ["PLA+175O-CO1P1"]
         },
         {
           "name": "LIGHT KHAKI",
           "hex": "bdb7a1",
-          "sku": [
-            "PLA+175Q-K1P1"
-          ]
+          "sku": ["PLA+175Q-K1P1"]
         },
         {
           "name": "LILAC",
           "hex": "c78dbf",
-          "sku": [
-            "PLA+175O-ZA1P1"
-          ]
+          "sku": ["PLA+175O-ZA1P1"]
         },
         {
           "name": "MATCHA GREEN",
           "hex": "91994c",
-          "sku": [
-            "PLA+175O-MC1P1"
-          ]
+          "sku": ["PLA+175O-MC1P1"]
         },
         {
           "name": "MILKY WHITE",
           "hex": "d6d5d0",
-          "sku": [
-            "PLA+175O-MW1P1"
-          ]
+          "sku": ["PLA+175O-MW1P1"]
         },
         {
           "name": "MINT GREEN",
           "hex": "69c296",
-          "sku": [
-            "PLA+175O-MG1P1"
-          ]
+          "sku": ["PLA+175O-MG1P1"]
         },
         {
           "name": "PEACH PINK",
           "hex": "dab4b1",
-          "sku": [
-            "PLA+175O-PF1P1"
-          ]
+          "sku": ["PLA+175O-PF1P1"]
         },
         {
           "name": "RGB BLUE",
           "hex": "303ed2",
-          "sku": [
-            "PLA+175P-U1P1"
-          ]
+          "sku": ["PLA+175P-U1P1"]
         },
         {
           "name": "RGB GREEN",
           "hex": "0cb234",
-          "sku": [
-            "PLA+175P-G1P1"
-          ]
+          "sku": ["PLA+175P-G1P1"]
         },
         {
           "name": "Aqua",
           "hex": "6bbfe3",
-          "sku": [
-            "PLA+175O-AQ1P1"
-          ]
+          "sku": ["PLA+175O-AQ1P1"]
         },
         {
           "name": "Brick Red",
           "hex": "9b5347",
-          "sku": [
-            "PLA+175O-BR1P1"
-          ]
+          "sku": ["PLA+175O-BR1P1"]
         },
         {
           "name": "Concrete Grey",
           "hex": "b7b7b5",
-          "sku": [
-            "PLA+175O-CH1P1"
-          ]
+          "sku": ["PLA+175O-CH1P1"]
         },
         {
           "name": "Light Beige",
           "hex": "e5c0a3",
-          "sku": [
-            "PLA+175Q-BG1P1"
-          ]
+          "sku": ["PLA+175Q-BG1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -677,355 +457,249 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA+175B1R1",
-            "PLA+REFILL175B1A"
-          ]
+          "sku": ["PLA+175B1R1", "PLA+REFILL175B1A"]
         },
         {
           "name": "Purple",
           "hex": "793eb6",
-          "sku": [
-            "PLA+175Z1R1"
-          ]
+          "sku": ["PLA+175Z1R1"]
         },
         {
           "name": "Red",
           "hex": "dc4638",
-          "sku": [
-            "PLA+175R1R1",
-            "PLA+REFILL175R1A"
-          ]
+          "sku": ["PLA+175R1R1", "PLA+REFILL175R1A"]
         },
         {
           "name": "Silver",
           "hex": "9b9aa2",
-          "sku": [
-            "PLA+175S1R1",
-            "PLA+REFILL175S1A"
-          ]
+          "sku": ["PLA+175S1R1", "PLA+REFILL175S1A"]
         },
         {
           "name": "Space Blue",
           "hex": "33aaee",
-          "sku": [
-            "PLA+175SP-U1R1"
-          ]
+          "sku": ["PLA+175SP-U1R1"]
         },
         {
           "name": "Very Peri",
           "hex": "8683ea",
-          "sku": [
-            "PLA+175O-VP1R1"
-          ]
+          "sku": ["PLA+175O-VP1R1"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA+175W1R1"
-          ]
+          "sku": ["PLA+175W1R1"]
         },
         {
           "name": "Yellow",
           "hex": "d9aa26",
-          "sku": [
-            "PLA+175Y1R1"
-          ]
+          "sku": ["PLA+175Y1R1"]
         },
         {
           "name": "Beige",
           "hex": "eabca2",
-          "sku": [
-            "PLA+175O-BG1R1"
-          ]
+          "sku": ["PLA+175O-BG1R1"]
         },
         {
           "name": "Blue",
           "hex": "1932b3",
-          "sku": [
-            "PLA+175U1R1",
-            "PLA+REFILL175U1A"
-          ]
+          "sku": ["PLA+175U1R1", "PLA+REFILL175U1A"]
         },
         {
           "name": "Bone White",
           "hex": "e0d7b6",
-          "sku": [
-            "PLA+175O-BW1R1"
-          ]
+          "sku": ["PLA+175O-BW1R1"]
         },
         {
           "name": "Brown",
           "hex": "935931",
-          "sku": [
-            "PLA+175C1R1"
-          ]
+          "sku": ["PLA+175C1R1"]
         },
         {
           "name": "Cold White",
           "hex": "e2f6f7",
-          "sku": [
-            "PLA+175C-W1R1",
-            "PLA+REFILL175CW1A"
-          ]
+          "sku": ["PLA+175C-W1R1", "PLA+REFILL175CW1A"]
         },
         {
           "name": "Dark Blue",
           "hex": "232845",
-          "sku": [
-            "PLA+175D-U1R1",
-            "PLA+175D-U1RS1"
-          ]
+          "sku": ["PLA+175D-U1R1", "PLA+175D-U1RS1"]
         },
         {
           "name": "Fire Engine Red",
           "hex": "952426",
-          "sku": [
-            "PLA+175O-FR1R1",
-            "PLA+REFILL175FR1A"
-          ]
+          "sku": ["PLA+175O-FR1R1", "PLA+REFILL175FR1A"]
         },
         {
           "name": "Gold",
           "hex": "f2b01c",
-          "sku": [
-            "PLA+175J1R1"
-          ]
+          "sku": ["PLA+175J1R1"]
         },
         {
           "name": "Green",
           "hex": "00101a",
-          "sku": [
-            "PLA+175G1R1"
-          ]
+          "sku": ["PLA+175G1R1"]
         },
         {
           "name": "Grey",
           "hex": "606783",
-          "sku": [
-            "PLA+175H1R1",
-            "PLA+REFILL175H1A"
-          ]
+          "sku": ["PLA+175H1R1", "PLA+REFILL175H1A"]
         },
         {
           "name": "Light Blue",
           "hex": "169bea",
-          "sku": [
-            "PLA+175Q-U1R1"
-          ]
+          "sku": ["PLA+175Q-U1R1"]
         },
         {
           "name": "Light Brown",
           "hex": "9e744a",
-          "sku": [
-            "PLA+175Q-C1R1"
-          ]
+          "sku": ["PLA+175Q-C1R1"]
         },
         {
           "name": "Magenta",
           "hex": "e02552",
-          "sku": [
-            "PLA+175O-PP1R1"
-          ]
+          "sku": ["PLA+175O-PP1R1"]
         },
         {
           "name": "Olive Green",
           "hex": "455c40",
-          "sku": [
-            "PLA+175O-OG1R1"
-          ]
+          "sku": ["PLA+175O-OG1R1"]
         },
         {
           "name": "Orange",
           "hex": "e47b20",
-          "sku": [
-            "PLA+175O1R1"
-          ]
+          "sku": ["PLA+175O1R1"]
         },
         {
           "name": "Peak Green",
           "hex": "46ca43",
-          "sku": [
-            "PLA+175O-V1R1"
-          ]
+          "sku": ["PLA+175O-V1R1"]
         },
         {
           "name": "Pine Green",
           "hex": "063c22",
-          "sku": [
-            "PLA+175O-PG1R1"
-          ]
+          "sku": ["PLA+175O-PG1R1"]
         },
         {
           "name": "Pink",
           "hex": "ef7aa4",
-          "sku": [
-            "PLA+175P1R1"
-          ]
+          "sku": ["PLA+175P1R1"]
         },
         {
           "name": "Grass Green",
           "hex": "049840",
-          "sku": [
-            "PLA+175O-GG1R1"
-          ]
+          "sku": ["PLA+175O-GG1R1"]
         },
         {
           "name": "Mustard Green",
           "hex": "dedf93",
-          "sku": [
-            "PLA+175O-JMG1R1"
-          ]
+          "sku": ["PLA+175O-JMG1R1"]
         },
         {
           "name": "Jade Green",
           "hex": "02c5a7",
-          "sku": [
-            "PLA+175O-JG1R1"
-          ]
+          "sku": ["PLA+175O-JG1R1"]
         },
         {
           "name": "Holly Green",
           "hex": "014d41",
-          "sku": [
-            "PLA+175O-HG1R1"
-          ]
+          "sku": ["PLA+175O-HG1R1"]
         },
         {
           "name": "Haze Blue",
           "hex": "468db9",
-          "sku": [
-            "PLA+175O-HU1R1"
-          ]
+          "sku": ["PLA+175O-HU1R1"]
         },
         {
           "name": "RGB RED",
           "hex": "e62409",
-          "sku": [
-            "PLA+175P-R1R1"
-          ]
+          "sku": ["PLA+175P-R1R1"]
         },
         {
           "name": "ALMOND YELLOW",
           "hex": "dfd590",
-          "sku": [
-            "PLA+175O-AY1R1"
-          ]
+          "sku": ["PLA+175O-AY1R1"]
         },
         {
           "name": "APRICOT",
           "hex": "e68a1d",
-          "sku": [
-            "PLA+175O-AP1R1"
-          ]
+          "sku": ["PLA+175O-AP1R1"]
         },
         {
           "name": "CORAL ORANGE",
           "hex": "ff7e23",
-          "sku": [
-            "PLA+175O-CO1R1"
-          ]
+          "sku": ["PLA+175O-CO1R1"]
         },
         {
           "name": "LIGHT KHAKI",
           "hex": "bdb7a1",
-          "sku": [
-            "PLA+175Q-K1R1"
-          ]
+          "sku": ["PLA+175Q-K1R1"]
         },
         {
           "name": "LILAC",
           "hex": "c78dbf",
-          "sku": [
-            "PLA+175O-ZA1R1"
-          ]
+          "sku": ["PLA+175O-ZA1R1"]
         },
         {
           "name": "MATCHA GREEN",
           "hex": "91994c",
-          "sku": [
-            "PLA+175O-MC1R1"
-          ]
+          "sku": ["PLA+175O-MC1R1"]
         },
         {
           "name": "MILKY WHITE",
           "hex": "d6d5d0",
-          "sku": [
-            "PLA+175O-MW1R1"
-          ]
+          "sku": ["PLA+175O-MW1R1"]
         },
         {
           "name": "MINT GREEN",
           "hex": "69c296",
-          "sku": [
-            "PLA+175O-MG1R1"
-          ]
+          "sku": ["PLA+175O-MG1R1"]
         },
         {
           "name": "PEACH PINK",
           "hex": "dab4b1",
-          "sku": [
-            "PLA+175O-PF1R1"
-          ]
+          "sku": ["PLA+175O-PF1R1"]
         },
         {
           "name": "RGB BLUE",
           "hex": "303ed2",
-          "sku": [
-            "PLA+175P-U1R1"
-          ]
+          "sku": ["PLA+175P-U1R1"]
         },
         {
           "name": "RGB GREEN",
           "hex": "0cb234",
-          "sku": [
-            "PLA+175P-G1R1"
-          ]
+          "sku": ["PLA+175P-G1R1"]
         },
         {
           "name": "Aqua",
           "hex": "6bbfe3",
-          "sku": [
-            "PLA+175O-AQ1R1"
-          ]
+          "sku": ["PLA+175O-AQ1R1"]
         },
         {
           "name": "Brick Red",
           "hex": "9b5347",
-          "sku": [
-            "PLA+175O-BR1R1"
-          ]
+          "sku": ["PLA+175O-BR1R1"]
         },
         {
           "name": "Concrete Grey",
           "hex": "b7b7b5",
-          "sku": [
-            "PLA+175O-CH1R1"
-          ]
+          "sku": ["PLA+175O-CH1R1"]
         },
         {
           "name": "Soft Pink",
           "hex": "cd8e89",
-          "sku": [
-            "PLA+175O-BP1R1"
-          ]
+          "sku": ["PLA+175O-BP1R1"]
         },
         {
           "name": "Soft Blue",
           "hex": "75c2ca",
-          "sku": [
-            "PLA+175O-BU1R1"
-          ]
+          "sku": ["PLA+175O-BU1R1"]
         }
       ],
       "country_of_origin": "CN"
@@ -1041,144 +715,104 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA+175B3B1"
-          ]
+          "sku": ["PLA+175B3B1"]
         },
         {
           "name": "Purple",
           "hex": "793eb6",
-          "sku": [
-            "PLA+175Z3B1"
-          ]
+          "sku": ["PLA+175Z3B1"]
         },
         {
           "name": "Red",
           "hex": "dc4638",
-          "sku": [
-            "PLA+175R3B1"
-          ]
+          "sku": ["PLA+175R3B1"]
         },
         {
           "name": "Silver",
           "hex": "9b9aa2",
-          "sku": [
-            "PLA+175S3B1"
-          ]
+          "sku": ["PLA+175S3B1"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA+175W3B1"
-          ]
+          "sku": ["PLA+175W3B1"]
         },
         {
           "name": "Yellow",
           "hex": "d9aa26",
-          "sku": [
-            "PLA+175Y3B1"
-          ]
+          "sku": ["PLA+175Y3B1"]
         },
         {
           "name": "Blue",
           "hex": "1932b3",
-          "sku": [
-            "PLA+175U3B1"
-          ]
+          "sku": ["PLA+175U3B1"]
         },
         {
           "name": "Bone White",
           "hex": "e0d7b6",
-          "sku": [
-            "PLA+175O-BW3B1"
-          ]
+          "sku": ["PLA+175O-BW3B1"]
         },
         {
           "name": "Brown",
           "hex": "935931",
-          "sku": [
-            "PLA+175C3B1"
-          ]
+          "sku": ["PLA+175C3B1"]
         },
         {
           "name": "Cold White",
           "hex": "e2f6f7",
-          "sku": [
-            "PLA+175C-W3B1"
-          ]
+          "sku": ["PLA+175C-W3B1"]
         },
         {
           "name": "Dark Blue",
           "hex": "232845",
-          "sku": [
-            "PLA+175D-U3B1"
-          ]
+          "sku": ["PLA+175D-U3B1"]
         },
         {
           "name": "Fire Engine Red",
           "hex": "952426",
-          "sku": [
-            "PLA+175O-FR3B1"
-          ]
+          "sku": ["PLA+175O-FR3B1"]
         },
         {
           "name": "Green",
           "hex": "00101a",
-          "sku": [
-            "PLA+175G3B1"
-          ]
+          "sku": ["PLA+175G3B1"]
         },
         {
           "name": "Grey",
           "hex": "606783",
-          "sku": [
-            "PLA+175H3B1"
-          ]
+          "sku": ["PLA+175H3B1"]
         },
         {
           "name": "Light Blue",
           "hex": "169bea",
-          "sku": [
-            "PLA+175Q-U3B1"
-          ]
+          "sku": ["PLA+175Q-U3B1"]
         },
         {
           "name": "Olive Green",
           "hex": "455c40",
-          "sku": [
-            "PLA+175O-OG3B1"
-          ]
+          "sku": ["PLA+175O-OG3B1"]
         },
         {
           "name": "Orange",
           "hex": "e47b20",
-          "sku": [
-            "PLA+175O3B1"
-          ]
+          "sku": ["PLA+175O3B1"]
         },
         {
           "name": "Peak Green",
           "hex": "46ca43",
-          "sku": [
-            "PLA+175O-V3B1"
-          ]
+          "sku": ["PLA+175O-V3B1"]
         },
         {
           "name": "Pine Green",
           "hex": "063c22",
-          "sku": [
-            "PLA+175O-PG3B1"
-          ]
+          "sku": ["PLA+175O-PG3B1"]
         }
       ],
       "country_of_origin": "CN"
@@ -1198,58 +832,39 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Wood",
           "hex": "ebcfa7",
-          "sku": [
-            "WOOD175N1KG"
-          ]
+          "sku": ["WOOD175N1KG"]
         },
         {
           "name": "Plain Wood",
           "hex": "fff2c1",
-          "sku": [
-            "PLA-Wood175O-PW1P1",
-            "PLA-Wood175O-PW1R1"
-          ]
+          "sku": ["PLA-Wood175O-PW1P1", "PLA-Wood175O-PW1R1"]
         },
         {
           "name": "Birch",
           "hex": "fffde6",
-          "sku": [
-            "PLA-Wood175O-BI1P1",
-            "PLA-Wood175O-BI1R1"
-          ]
+          "sku": ["PLA-Wood175O-BI1P1", "PLA-Wood175O-BI1R1"]
         },
         {
           "name": "Aspen",
           "hex": "eccfb2",
-          "sku": [
-            "PLA-Wood175O-AS1P1",
-            "PLA-Wood175O-AS1R1"
-          ]
+          "sku": ["PLA-Wood175O-AS1P1", "PLA-Wood175O-AS1R1"]
         },
         {
           "name": "Walnut",
           "hex": "77645c",
-          "sku": [
-            "PLA-Wood175O-WA1P1",
-            "PLA-Wood175O-WA1R1"
-          ]
+          "sku": ["PLA-Wood175O-WA1P1", "PLA-Wood175O-WA1R1"]
         },
         {
           "name": "Oak",
           "hex": "c3a48a",
-          "sku": [
-            "PLA-Wood175O-OK1P1",
-            "PLA-Wood175O-OK1R1"
-          ]
+          "sku": ["PLA-Wood175O-OK1P1", "PLA-Wood175O-OK1R1"]
         }
       ],
       "country_of_origin": "CN"
@@ -1265,58 +880,39 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Beige",
           "hex": "e8b99f",
-          "sku": [
-            "PLA+HS175O-BG1P1"
-          ]
+          "sku": ["PLA+HS175O-BG1P1"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA+HS175B1P1",
-            "ePLA+HS-P175B1A"
-          ]
+          "sku": ["PLA+HS175B1P1", "ePLA+HS-P175B1A"]
         },
         {
           "name": "Blue",
           "hex": "12296f",
-          "sku": [
-            "PLA+HS175U1P1",
-            "ePLA+HS-P175U1A"
-          ]
+          "sku": ["PLA+HS175U1P1", "ePLA+HS-P175U1A"]
         },
         {
           "name": "Bone White",
           "hex": "a88567",
-          "sku": [
-            "PLA+HS175O-BW1P1",
-            "EPLA+HS-P175BW1A"
-          ]
+          "sku": ["PLA+HS175O-BW1P1", "EPLA+HS-P175BW1A"]
         },
         {
           "name": "Brown",
           "hex": "6a4a3d",
-          "sku": [
-            "PLA+HS175C1P1",
-            "EPLA+HS-P175C1A"
-          ]
+          "sku": ["PLA+HS175C1P1", "EPLA+HS-P175C1A"]
         },
         {
           "name": "Cold White",
           "hex": "efeef3",
-          "sku": [
-            "PLA+HS175C-W1P1",
-            "ePLA+HS-P175CW1A"
-          ]
+          "sku": ["PLA+HS175C-W1P1", "ePLA+HS-P175CW1A"]
         },
         {
           "name": "Dark Blue",
@@ -1325,10 +921,7 @@
         {
           "name": "Fire Engine Red",
           "hex": "a40f15",
-          "sku": [
-            "PLA+HS175O-FR1P1",
-            "ePLA+HS-P175FR1A"
-          ]
+          "sku": ["PLA+HS175O-FR1P1", "ePLA+HS-P175FR1A"]
         },
         {
           "name": "Gold",
@@ -1337,32 +930,22 @@
         {
           "name": "Green",
           "hex": "4b585e",
-          "sku": [
-            "EPLA+HS-P175G1A"
-          ]
+          "sku": ["EPLA+HS-P175G1A"]
         },
         {
           "name": "Grey",
           "hex": "a6a9ae",
-          "sku": [
-            "PLA+HS175H1P1",
-            "ePLA+HS-P175H1A"
-          ]
+          "sku": ["PLA+HS175H1P1", "ePLA+HS-P175H1A"]
         },
         {
           "name": "Light Blue",
           "hex": "29b9de",
-          "sku": [
-            "PLA+HS175Q-U1P1",
-            "EPLA+HS-P175D1A"
-          ]
+          "sku": ["PLA+HS175Q-U1P1", "EPLA+HS-P175D1A"]
         },
         {
           "name": "Light Brown",
           "hex": "b47f5f",
-          "sku": [
-            "PLA+HS175Q-C1P1"
-          ]
+          "sku": ["PLA+HS175Q-C1P1"]
         },
         {
           "name": "Magenta",
@@ -1371,66 +954,42 @@
         {
           "name": "Olive Green",
           "hex": "6d6b5e",
-          "sku": [
-            "PLA+HS175O-OG1P1",
-            "EPLA+HS-P175OG1A"
-          ]
+          "sku": ["PLA+HS175O-OG1P1", "EPLA+HS-P175OG1A"]
         },
         {
           "name": "Orange",
           "hex": "ff5216",
-          "sku": [
-            "PLA+HS175O1P1",
-            "ePLA+HS-P175O1A"
-          ]
+          "sku": ["PLA+HS175O1P1", "ePLA+HS-P175O1A"]
         },
         {
           "name": "Peak Green",
           "hex": "7ac163",
-          "sku": [
-            "PLA+HS175O-V1P1",
-            "EPLA+HS-P175V1A"
-          ]
+          "sku": ["PLA+HS175O-V1P1", "EPLA+HS-P175V1A"]
         },
         {
           "name": "Pine Green",
           "hex": "43634e",
-          "sku": [
-            "PLA+HS175O-PG1P1",
-            "EPLA+HS-P175PG1A"
-          ]
+          "sku": ["PLA+HS175O-PG1P1", "EPLA+HS-P175PG1A"]
         },
         {
           "name": "Pink",
           "hex": "ff7083",
-          "sku": [
-            "PLA+HS175P1P1",
-            "EPLA+HS-P175P1A"
-          ]
+          "sku": ["PLA+HS175P1P1", "EPLA+HS-P175P1A"]
         },
         {
           "name": "Purple",
           "hex": "3b1d4f",
-          "sku": [
-            "PLA+HS175Z1P1",
-            "EPLA+HS-P175Z1A"
-          ]
+          "sku": ["PLA+HS175Z1P1", "EPLA+HS-P175Z1A"]
         },
         {
           "name": "Red",
           "hex": "fe4a3b",
-          "sku": [
-            "PLA+HS175R1P1",
-            "ePLA+HS-P175R1A"
-          ]
+          "sku": ["PLA+HS175R1P1", "ePLA+HS-P175R1A"]
         },
         {
           "name": "Silver",
           "hex": "757376",
-          "sku": [
-            "PLA+HS175S1P1",
-            "ePLA+HS-P175S1A"
-          ]
+          "sku": ["PLA+HS175S1P1", "ePLA+HS-P175S1A"]
         },
         {
           "name": "Space Blue",
@@ -1443,165 +1002,117 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA+HS175W1P1",
-            "ePLA+HS-P175W1A"
-          ]
+          "sku": ["PLA+HS175W1P1", "ePLA+HS-P175W1A"]
         },
         {
           "name": "Yellow",
           "hex": "fad900",
-          "sku": [
-            "PLA+HS175Y1P1",
-            "ePLA+HS-P175Y1A"
-          ]
+          "sku": ["PLA+HS175Y1P1", "ePLA+HS-P175Y1A"]
         },
         {
           "name": "Grass Green",
           "hex": "2b6439",
-          "sku": [
-            "PLA+HS175O-GG1P1"
-          ]
+          "sku": ["PLA+HS175O-GG1P1"]
         },
         {
           "name": "Mustard Green",
           "hex": "e4e6a5",
-          "sku": [
-            "PLA+HS175O-JMG1P1"
-          ]
+          "sku": ["PLA+HS175O-JMG1P1"]
         },
         {
           "name": "Haze Blue",
           "hex": "7ab9ef",
-          "sku": [
-            "PLA+HS175O-HU1P1"
-          ]
+          "sku": ["PLA+HS175O-HU1P1"]
         },
         {
           "name": "Jade Green",
           "hex": "53ecd0",
-          "sku": [
-            "PLA+HS175O-JG1P1"
-          ]
+          "sku": ["PLA+HS175O-JG1P1"]
         },
         {
           "name": "Holly Green",
           "hex": "03594e",
-          "sku": [
-            "PLA+HS175O-HG1P1"
-          ]
+          "sku": ["PLA+HS175O-HG1P1"]
         },
         {
           "name": "Coral Orange",
           "hex": "ff8c49",
-          "sku": [
-            "PLA+HS175O-CO1P1"
-          ]
+          "sku": ["PLA+HS175O-CO1P1"]
         },
         {
           "name": "RGB Red",
           "hex": "e6413f",
-          "sku": [
-            "PLA+HS175P-R1P1"
-          ]
+          "sku": ["PLA+HS175P-R1P1"]
         },
         {
           "name": "RGB Blue",
           "hex": "1e4fcf",
-          "sku": [
-            "PLA+HS175P-U1P1"
-          ]
+          "sku": ["PLA+HS175P-U1P1"]
         },
         {
           "name": "RGB Green",
           "hex": "9aee74",
-          "sku": [
-            "PLA+HS175P-G1P1"
-          ]
+          "sku": ["PLA+HS175P-G1P1"]
         },
         {
           "name": "Mint Green",
           "hex": "69c296",
-          "sku": [
-            "PLA+HS175O-MG1P1"
-          ]
+          "sku": ["PLA+HS175O-MG1P1"]
         },
         {
           "name": "Light Khaki",
           "hex": "c6c0a8",
-          "sku": [
-            "PLA+HS175Q-K1P1"
-          ]
+          "sku": ["PLA+HS175Q-K1P1"]
         },
         {
           "name": "Lilac",
           "hex": "c78dbf",
-          "sku": [
-            "PLA+HS175O-ZA1P1"
-          ]
+          "sku": ["PLA+HS175O-ZA1P1"]
         },
         {
           "name": "Matcha Green",
           "hex": "989f4f",
-          "sku": [
-            "PLA+HS175O-MC1P1"
-          ]
+          "sku": ["PLA+HS175O-MC1P1"]
         },
         {
           "name": "Peach Pink",
           "hex": "eeb9b3",
-          "sku": [
-            "PLA+HS175O-PF1P1"
-          ]
+          "sku": ["PLA+HS175O-PF1P1"]
         },
         {
           "name": "Milky White",
           "hex": "c9c9c9",
-          "sku": [
-            "PLA+HS175O-MW1P1"
-          ]
+          "sku": ["PLA+HS175O-MW1P1"]
         },
         {
           "name": "Almond Yellow",
           "hex": "e9e199",
-          "sku": [
-            "PLA+HS175O-AY1P1"
-          ]
+          "sku": ["PLA+HS175O-AY1P1"]
         },
         {
           "name": "Apricot",
           "hex": "e68a1d",
-          "sku": [
-            "PLA+HS175O-AP1P1"
-          ]
+          "sku": ["PLA+HS175O-AP1P1"]
         },
         {
           "name": "Brick Red",
           "hex": "9b5347",
-          "sku": [
-            "PLA+HS175O-BR1P1"
-          ]
+          "sku": ["PLA+HS175O-BR1P1"]
         },
         {
           "name": "Concrete Grey",
           "hex": "b7b7b5",
-          "sku": [
-            "PLA+HS175O-CH1P1"
-          ]
+          "sku": ["PLA+HS175O-CH1P1"]
         },
         {
           "name": "Soft Pink",
           "hex": "f89f93",
-          "sku": [
-            "PLA+HS175O-BP1P1"
-          ]
+          "sku": ["PLA+HS175O-BP1P1"]
         },
         {
           "name": "Soft Blue",
           "hex": "71d6e8",
-          "sku": [
-            "PLA+HS175O-BU1P1"
-          ]
+          "sku": ["PLA+HS175O-BU1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -1617,18 +1128,14 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 50,
       "colors": [
         {
           "name": "Lime",
           "hex": "a7e51e",
-          "sku": [
-            "ESILK-PLA175LI1KG"
-          ]
+          "sku": ["ESILK-PLA175LI1KG"]
         },
         {
           "name": "Jacinth",
@@ -1637,150 +1144,99 @@
         {
           "name": "Green",
           "hex": "00cd20",
-          "sku": [
-            "PLA-SK175G1P1",
-            "eSilk-PLA175G1KG"
-          ]
+          "sku": ["PLA-SK175G1P1", "eSilk-PLA175G1KG"]
         },
         {
           "name": "Gold",
           "hex": "e89104",
-          "sku": [
-            "ESILK-PLA175J1A",
-            "PLA-SK175J1P1"
-          ],
-          "eans": [
-            "6922572204263"
-          ]
+          "sku": ["ESILK-PLA175J1A", "PLA-SK175J1P1"],
+          "eans": ["6922572204263"]
         },
         {
           "name": "Dark Yellow",
           "hex": "fbb351",
-          "sku": [
-            "eSilk-PLA175DY1KG"
-          ]
+          "sku": ["eSilk-PLA175DY1KG"]
         },
         {
           "name": "Cyan",
           "hex": "0a75c3",
-          "sku": [
-            "PLA-SK175CY1P1",
-            "ESILK-PLA175CY1KG"
-          ]
+          "sku": ["PLA-SK175CY1P1", "ESILK-PLA175CY1KG"]
         },
         {
           "name": "Copper",
           "hex": "ee771b",
-          "sku": [
-            "PLA-SK175CO1P1",
-            "ESILK-PLA175CO1A"
-          ]
+          "sku": ["PLA-SK175CO1P1", "ESILK-PLA175CO1A"]
         },
         {
           "name": "Bronze",
           "hex": "5b5f50",
-          "sku": [
-            "PLA-SK175O-FB1P1"
-          ]
+          "sku": ["PLA-SK175O-FB1P1"]
         },
         {
           "name": "Blue",
           "hex": "0064ee",
-          "sku": [
-            "PLA-SK175U1P1",
-            "eSilk-PLA175U1KG"
-          ]
+          "sku": ["PLA-SK175U1P1", "eSilk-PLA175U1KG"]
         },
         {
           "name": "Yellow",
           "hex": "e1be1a",
-          "sku": [
-            "eSilk-PLA175Y1KG"
-          ]
+          "sku": ["eSilk-PLA175Y1KG"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA-SK175W1P1",
-            "eSilk-PLA175W1KG"
-          ]
+          "sku": ["PLA-SK175W1P1", "eSilk-PLA175W1KG"]
         },
         {
           "name": "Violet",
           "hex": "fb78bc",
-          "sku": [
-            "eSilk-PLA175VI1KG"
-          ]
+          "sku": ["eSilk-PLA175VI1KG"]
         },
         {
           "name": "Silver",
           "hex": "b1b1b3",
-          "sku": [
-            "ESILK-PLA175S1A",
-            "PLA-SK175S1P1"
-          ],
-          "eans": [
-            "6922572204270"
-          ]
+          "sku": ["ESILK-PLA175S1A", "PLA-SK175S1P1"],
+          "eans": ["6922572204270"]
         },
         {
           "name": "Rose Gold",
           "hex": "ed5973",
-          "sku": [
-            "PLA-SK175O-IO1P1"
-          ]
+          "sku": ["PLA-SK175O-IO1P1"]
         },
         {
           "name": "Red",
           "hex": "ff2c30",
-          "sku": [
-            "PLA-SK175R1P1",
-            "eSilk-PLA175R1KG"
-          ]
+          "sku": ["PLA-SK175R1P1", "eSilk-PLA175R1KG"]
         },
         {
           "name": "Purple",
           "hex": "6d22a3",
-          "sku": [
-            "PLA-SK175Z1P1",
-            "eSilk-PLA175Z1KG"
-          ]
+          "sku": ["PLA-SK175Z1P1", "eSilk-PLA175Z1KG"]
         },
         {
           "name": "Pink",
           "hex": "ff8fca",
-          "sku": [
-            "PLA-SK175P1P1"
-          ]
+          "sku": ["PLA-SK175P1P1"]
         },
         {
           "name": "Aqua",
           "hex": "6bbfe3",
-          "sku": [
-            "PLA-SK175O-AQ1P1"
-          ]
+          "sku": ["PLA-SK175O-AQ1P1"]
         },
         {
           "name": "Orange",
           "hex": "ff821b",
-          "sku": [
-            "PLA-SK175O1P1"
-          ]
+          "sku": ["PLA-SK175O1P1"]
         },
         {
           "name": "Grey",
           "hex": "606783",
-          "sku": [
-            "PLA-SK175H1P1"
-          ]
+          "sku": ["PLA-SK175H1P1"]
         },
         {
           "name": "Black",
           "hex": "272729",
-          "sku": [
-            "PLA-SK175B1P1"
-          ]
+          "sku": ["PLA-SK175B1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -1796,9 +1252,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 60,
       "colors": [
@@ -1809,10 +1263,7 @@
         {
           "name": "GOLD GREEN BLACK",
           "hex": "534737",
-          "sku": [
-            "PLA-SKMC175S-JGB1P1",
-            "EPLA-SILKMYSTIC175JGB1"
-          ]
+          "sku": ["PLA-SKMC175S-JGB1P1", "EPLA-SILKMYSTIC175JGB1"]
         },
         {
           "name": "GOLD GREEN PURPLE",
@@ -1821,24 +1272,17 @@
         {
           "name": "GOLD RED GREEN",
           "hex": "b5334d",
-          "sku": [
-            "PLA-SKMC175S-JRG1P1",
-            "EPLA-SILKMYSTIC175JRG1"
-          ]
+          "sku": ["PLA-SKMC175S-JRG1P1", "EPLA-SILKMYSTIC175JRG1"]
         },
         {
           "name": "GOLD SILVER COPPER",
           "hex": "bdbab1",
-          "sku": [
-            "PLA-SKMC175S-JSCO1P1"
-          ]
+          "sku": ["PLA-SKMC175S-JSCO1P1"]
         },
         {
           "name": "RED BLACK GOLD",
           "hex": "2a2426",
-          "sku": [
-            "PLA-SKMC175S-RBJ1P1"
-          ]
+          "sku": ["PLA-SKMC175S-RBJ1P1"]
         },
         {
           "name": "RED GOLD PURPLE",
@@ -1847,9 +1291,7 @@
         {
           "name": "RED GREEN BLUE",
           "hex": "223265",
-          "sku": [
-            "PLA-SKMC175S-RGU1P1"
-          ]
+          "sku": ["PLA-SKMC175S-RGU1P1"]
         },
         {
           "name": "RED YELLOW BLUE",
@@ -1858,10 +1300,7 @@
         {
           "name": "BLUE ORANGE GREEN",
           "hex": "f7b585",
-          "sku": [
-            "PLA-SKMC175S-UOG1P1",
-            "EPLA-SILKMYSTIC175UOG1"
-          ]
+          "sku": ["PLA-SKMC175S-UOG1P1", "EPLA-SILKMYSTIC175UOG1"]
         },
         {
           "name": "BLUE RED PURPLE",
@@ -1870,9 +1309,7 @@
         {
           "name": "COPPER PURPLE GREEN",
           "hex": "7c5f95",
-          "sku": [
-            "PLA-SKMC175S-COZG1P1"
-          ]
+          "sku": ["PLA-SKMC175S-COZG1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -1888,59 +1325,39 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "BLACK",
           "hex": "101211",
-          "sku": [
-            "PLA-Lite175B1P1",
-            "EPLA-LITE175B1"
-          ]
+          "sku": ["PLA-Lite175B1P1", "EPLA-LITE175B1"]
         },
         {
           "name": "BLUE",
           "hex": "0d2c7c",
-          "sku": [
-            "PLA-Lite175U1P1",
-            "EPLA-LITE175U1"
-          ]
+          "sku": ["PLA-Lite175U1P1", "EPLA-LITE175U1"]
         },
         {
           "name": "COLD WHITE",
           "hex": "ffffff",
-          "sku": [
-            "PLA-Lite175C-W1P1",
-            "EPLA-LITE175CW1"
-          ]
+          "sku": ["PLA-Lite175C-W1P1", "EPLA-LITE175CW1"]
         },
         {
           "name": "FIRE ENGINE RED",
           "hex": "8b282d",
-          "sku": [
-            "PLA-Lite175O-FR1P1",
-            "EPLA-LITE175FR1"
-          ]
+          "sku": ["PLA-Lite175O-FR1P1", "EPLA-LITE175FR1"]
         },
         {
           "name": "GREEN",
           "hex": "3e484a",
-          "sku": [
-            "PLA-Lite175G1P1",
-            "EPLA-LITE175G1"
-          ]
+          "sku": ["PLA-Lite175G1P1", "EPLA-LITE175G1"]
         },
         {
           "name": "GREY",
           "hex": "1a3059",
-          "sku": [
-            "PLA-Lite175H1P1",
-            "EPLA-LITE175H1"
-          ]
+          "sku": ["PLA-Lite175H1P1", "EPLA-LITE175H1"]
         },
         {
           "name": "ORANGE",
@@ -1949,32 +1366,22 @@
         {
           "name": "VERY PERI",
           "hex": "675df1",
-          "sku": [
-            "PLA-Lite175O-VP1P1",
-            "EPLA-LITE175F1"
-          ]
+          "sku": ["PLA-Lite175O-VP1P1", "EPLA-LITE175F1"]
         },
         {
           "name": "WHITE",
           "hex": "c2c1bd",
-          "sku": [
-            "PLA-Lite175W1P1"
-          ]
+          "sku": ["PLA-Lite175W1P1"]
         },
         {
           "name": "YELLOW",
           "hex": "f6dc01",
-          "sku": [
-            "PLA-Lite175Y1P1",
-            "EPLA-LITE175Y1"
-          ]
+          "sku": ["PLA-Lite175Y1P1", "EPLA-LITE175Y1"]
         },
         {
           "name": "RED",
           "hex": "b40200",
-          "sku": [
-            "PLA-Lite175R1P1"
-          ]
+          "sku": ["PLA-Lite175R1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -1990,104 +1397,61 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "GREEN PINK",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "7dd274",
-            "d556bd"
-          ],
-          "sku": [
-            "PLA-MTD175B-GP1P1"
-          ]
+          "hex": ["7dd274", "d556bd"],
+          "sku": ["PLA-MTD175B-GP1P1"]
         },
         {
           "name": "BLUE GREEN",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "2c4772",
-            "79b9a1"
-          ]
+          "hex": ["2c4772", "79b9a1"]
         },
         {
           "name": "BLACK RED",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "3d3d3f",
-            "ec4235"
-          ],
-          "sku": [
-            "PLA-MTD175B-BR1P1"
-          ]
+          "hex": ["3d3d3f", "ec4235"],
+          "sku": ["PLA-MTD175B-BR1P1"]
         },
         {
           "name": "BLACK WHITE",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "292a2c",
-            "dadae2"
-          ],
-          "sku": [
-            "PLA-MTD175B-BW1R1"
-          ]
+          "hex": ["292a2c", "dadae2"],
+          "sku": ["PLA-MTD175B-BW1R1"]
         },
         {
           "name": "BLUE PURPLE",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "5f71f1",
-            "c683d0"
-          ],
-          "sku": [
-            "PLA-MTD175B-UZ1P1"
-          ]
+          "hex": ["5f71f1", "c683d0"],
+          "sku": ["PLA-MTD175B-UZ1P1"]
         },
         {
           "name": "GREEN PURPLE",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "81da7e",
-            "423270"
-          ],
-          "sku": [
-            "PLA-MTD175B-GZ1P1"
-          ]
+          "hex": ["81da7e", "423270"],
+          "sku": ["PLA-MTD175B-GZ1P1"]
         },
         {
           "name": "PURPLE YELLOW",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "8d57d1",
-            "ffcc23"
-          ]
+          "hex": ["8d57d1", "ffcc23"]
         },
         {
           "name": "RED BLUE",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "b93c44",
-            "526be2"
-          ],
-          "sku": [
-            "PLA-MTD175B-RU1P1"
-          ]
+          "hex": ["b93c44", "526be2"],
+          "sku": ["PLA-MTD175B-RU1P1"]
         },
         {
           "name": "RED YELLOW",
           "multi_color_direction": "coaxial",
-          "hex": [
-            "f9634a",
-            "fe8f64"
-          ],
-          "sku": [
-            "PLA-MTD175B-RY1P1"
-          ]
+          "hex": ["f9634a", "fe8f64"],
+          "sku": ["PLA-MTD175B-RY1P1"]
         }
       ],
       "finish": "matte",
@@ -2104,163 +1468,106 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Rainbow",
           "hex": "d1d8ae",
-          "sku": [
-            "ePLA-Matte175RBA1KG"
-          ]
+          "sku": ["ePLA-Matte175RBA1KG"]
         },
         {
           "name": "TANGERINE",
           "hex": "ff7537",
-          "sku": [
-            "PLA-MT175O-TA1P1",
-            "ePLA-Matte-P175T1"
-          ]
+          "sku": ["PLA-MT175O-TA1P1", "ePLA-Matte-P175T1"]
         },
         {
           "name": "STRAWBERRY RED",
           "hex": "f88ba2",
-          "sku": [
-            "PLA-MT175O-CR1P1",
-            "ePLA-Matte-P175SR1"
-          ]
+          "sku": ["PLA-MT175O-CR1P1", "ePLA-Matte-P175SR1"]
         },
         {
           "name": "PEACH PINK",
           "hex": "f4b1c2",
-          "sku": [
-            "PLA-MT175O-PF1P1",
-            "EPLA-Matte-P175TP1A"
-          ]
+          "sku": ["PLA-MT175O-PF1P1", "EPLA-Matte-P175TP1A"]
         },
         {
           "name": "MORANDI PURPLE",
           "hex": "C17B7D",
-          "sku": [
-            "PLA-MT175MO-Z1P1",
-            "ePLA-Matte-P175MDP1"
-          ]
+          "sku": ["PLA-MT175MO-Z1P1", "ePLA-Matte-P175MDP1"]
         },
         {
           "name": "MORANDI GREEN",
           "hex": "0d353d",
-          "sku": [
-            "PLA-MT175MO-G1P1",
-            "ePLA-Matte-P175MDG1"
-          ]
+          "sku": ["PLA-MT175MO-G1P1", "ePLA-Matte-P175MDG1"]
         },
         {
           "name": "MINT GREEN",
           "hex": "8dbda3",
-          "sku": [
-            "PLA-MT175O-MG1P1",
-            "EPLA-Matte-P175MG1A"
-          ]
+          "sku": ["PLA-MT175O-MG1P1", "EPLA-Matte-P175MG1A"]
         },
         {
           "name": "MILKY WHITE",
           "hex": "dfdbd8",
-          "sku": [
-            "PLA-MT175O-MW1P1",
-            "EPLA-Matte-P175MW1A"
-          ]
+          "sku": ["PLA-MT175O-MW1P1", "EPLA-Matte-P175MW1A"]
         },
         {
           "name": "MATCHA GREEN",
           "hex": "90ba66",
-          "sku": [
-            "PLA-MT175O-MC1P1",
-            "ePLA-Matte-P175MCG1"
-          ]
+          "sku": ["PLA-MT175O-MC1P1", "ePLA-Matte-P175MCG1"]
         },
         {
           "name": "LILAC",
           "hex": "e1bae6",
-          "sku": [
-            "PLA-MT175O-ZA1P1",
-            "ePLA-Matte-P175L1"
-          ]
+          "sku": ["PLA-MT175O-ZA1P1", "ePLA-Matte-P175L1"]
         },
         {
           "name": "LIGHT KHAKI",
           "hex": "c7b8a5",
-          "sku": [
-            "PLA-MT175Q-K1P1",
-            "EPLA-MATTE-P175LK1KG"
-          ]
+          "sku": ["PLA-MT175Q-K1P1", "EPLA-MATTE-P175LK1KG"]
         },
         {
           "name": "LIGHT BLUE",
           "hex": "85baca",
-          "sku": [
-            "PLA-MT175Q-U1P1"
-          ]
+          "sku": ["PLA-MT175Q-U1P1"]
         },
         {
           "name": "DARK GREY",
           "hex": "596484",
-          "sku": [
-            "EPLA-MATTE-P175DH1A",
-            "PLA-MT175D-H1P1"
-          ],
-          "eans": [
-            "6922572201828"
-          ]
+          "sku": ["EPLA-MATTE-P175DH1A", "PLA-MT175D-H1P1"],
+          "eans": ["6922572201828"]
         },
         {
           "name": "BLACK",
           "hex": "272928",
-          "sku": [
-            "EPLA-MATTE-P175DB1A",
-            "PLA-MT175B1P1"
-          ],
-          "eans": [
-            "6922572201798"
-          ]
+          "sku": ["EPLA-MATTE-P175DB1A", "PLA-MT175B1P1"],
+          "eans": ["6922572201798"]
         },
         {
           "name": "ALMOND YELLOW",
           "hex": "ddecb3",
-          "sku": [
-            "PLA-MT175O-AY1P1",
-            "EPLA-Matte-P175AY1A"
-          ]
+          "sku": ["PLA-MT175O-AY1P1", "EPLA-Matte-P175AY1A"]
         },
         {
           "name": "FIRE ENGINE RED",
           "hex": "bb2028",
-          "sku": [
-            "PLA-MT175O-FR1P1"
-          ]
+          "sku": ["PLA-MT175O-FR1P1"]
         },
         {
           "name": "OLIVE GREEN",
           "hex": "1b1f11",
-          "sku": [
-            "PLA-MT175O-OG1P1"
-          ]
+          "sku": ["PLA-MT175O-OG1P1"]
         },
         {
           "name": "AQUA",
           "hex": "6bbfe3",
-          "sku": [
-            "PLA-MT175O-AQ1P1"
-          ]
+          "sku": ["PLA-MT175O-AQ1P1"]
         },
         {
           "name": "CONCRETE GREY",
           "hex": "b7b7b5",
-          "sku": [
-            "PLA-MT175O-CH1P1"
-          ]
+          "sku": ["PLA-MT175O-CH1P1"]
         }
       ],
       "finish": "matte",
@@ -2277,189 +1584,129 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Red Gold",
           "hex": "ee3137",
-          "sku": [
-            "PLA-SKMG175B-RJ1P1",
-            "EPLA-SILKMAGIC175RJ1A"
-          ]
+          "sku": ["PLA-SKMG175B-RJ1P1", "EPLA-SILKMAGIC175RJ1A"]
         },
         {
           "name": "Red Blue",
           "hex": "0061af",
-          "sku": [
-            "PLA-SKMG175B-RU1P1",
-            "EPLA-SILKMAGIC175RU1"
-          ]
+          "sku": ["PLA-SKMG175B-RU1P1", "EPLA-SILKMAGIC175RU1"]
         },
         {
           "name": "Purple Gold",
           "hex": "c592a5",
-          "sku": [
-            "PLA-SKMG175B-ZJ1P1",
-            "EPLA-SILKMAGIC175ZJ1A"
-          ]
+          "sku": ["PLA-SKMG175B-ZJ1P1", "EPLA-SILKMAGIC175ZJ1A"]
         },
         {
           "name": "Gold Silver",
           "hex": "fdcf91",
-          "sku": [
-            "PLA-SKMG175B-JS1P1",
-            "EPLA-SILKMAGIC175JS1"
-          ]
+          "sku": ["PLA-SKMG175B-JS1P1", "EPLA-SILKMAGIC175JS1"]
         },
         {
           "name": "Blue Green",
           "hex": "02254b",
-          "sku": [
-            "PLA-SKMG175B-UG1P1",
-            "EPLA-SILKMAGIC175GU1"
-          ]
+          "sku": ["PLA-SKMG175B-UG1P1", "EPLA-SILKMAGIC175GU1"]
         },
         {
           "name": "Black Red",
           "hex": "a82c2c",
-          "sku": [
-            "PLA-SKMG175B-BR1P1",
-            "EPLA-SILKMAGIC175BR1A"
-          ]
+          "sku": ["PLA-SKMG175B-BR1P1", "EPLA-SILKMAGIC175BR1A"]
         },
         {
           "name": "Black Purple",
           "hex": "583a60",
-          "sku": [
-            "PLA-SKMG175B-BZ1P1",
-            "EPLA-SILKMAGIC175BZ1A"
-          ]
+          "sku": ["PLA-SKMG175B-BZ1P1", "EPLA-SILKMAGIC175BZ1A"]
         },
         {
           "name": "Black Green",
           "hex": "5d9288",
-          "sku": [
-            "PLA-SKMG175B-BG1P1",
-            "EPLA-SILKMAGIC175BG1A"
-          ]
+          "sku": ["PLA-SKMG175B-BG1P1", "EPLA-SILKMAGIC175BG1A"]
         },
         {
           "name": "Black Gold",
           "hex": "ab5b26",
-          "sku": [
-            "PLA-SKMG175B-BJ1P1",
-            "EPLA-SILKMAGIC175BJ1A"
-          ]
+          "sku": ["PLA-SKMG175B-BJ1P1", "EPLA-SILKMAGIC175BJ1A"]
         },
         {
           "name": "Silver Blue",
           "hex": "0e2f8e",
-          "sku": [
-            "PLA-SKMG175B-SU1P1",
-            "EPLA-SILKMAGIC175US1A"
-          ]
+          "sku": ["PLA-SKMG175B-SU1P1", "EPLA-SILKMAGIC175US1A"]
         },
         {
           "name": "Red Green",
           "hex": "0a4c1e",
-          "sku": [
-            "EPLA-SILKMAGIC175RG1A"
-          ]
+          "sku": ["EPLA-SILKMAGIC175RG1A"]
         },
         {
           "name": "Black Silver",
           "hex": "3a3a3a",
-          "sku": [
-            "PLA-SKMG175B-BS1P1"
-          ]
+          "sku": ["PLA-SKMG175B-BS1P1"]
         },
         {
           "name": "Gold Green",
           "hex": "6b8e23",
-          "sku": [
-            "PLA-SKMG175B-JG1P1"
-          ]
+          "sku": ["PLA-SKMG175B-JG1P1"]
         },
         {
           "name": "Black Pink",
           "hex": "3a1a2a",
-          "sku": [
-            "PLA-SKMG175B-BP1P1"
-          ]
+          "sku": ["PLA-SKMG175B-BP1P1"]
         },
         {
           "name": "Purple Silver",
           "hex": "725b83",
-          "sku": [
-            "PLA-SKMG175B-ZS1P1"
-          ]
+          "sku": ["PLA-SKMG175B-ZS1P1"]
         },
         {
           "name": "Gold Pink",
           "hex": "d4a0a0",
-          "sku": [
-            "PLA-SKMG175B-JP1P1"
-          ]
+          "sku": ["PLA-SKMG175B-JP1P1"]
         },
         {
           "name": "Lime Cyan",
           "hex": "67a587",
-          "sku": [
-            "PLA-SKMG175B-LICY1P1"
-          ]
+          "sku": ["PLA-SKMG175B-LICY1P1"]
         },
         {
           "name": "Fuchsia Green",
           "hex": "6b8b3a",
-          "sku": [
-            "PLA-SKMG175B-FG1P1"
-          ]
+          "sku": ["PLA-SKMG175B-FG1P1"]
         },
         {
           "name": "Green Silver",
           "hex": "467269",
-          "sku": [
-            "PLA-SKMG175B-GS1P1"
-          ]
+          "sku": ["PLA-SKMG175B-GS1P1"]
         },
         {
           "name": "Green Pink",
           "hex": "8b6b6b",
-          "sku": [
-            "PLA-SKMG175B-GP1P1"
-          ]
+          "sku": ["PLA-SKMG175B-GP1P1"]
         },
         {
           "name": "Red Silver",
           "hex": "b06a6a",
-          "sku": [
-            "PLA-SKMG175B-RS1P1"
-          ]
+          "sku": ["PLA-SKMG175B-RS1P1"]
         },
         {
           "name": "Blue Gold",
           "hex": "4a6a8b",
-          "sku": [
-            "PLA-SKMG175B-UJ1P1"
-          ]
+          "sku": ["PLA-SKMG175B-UJ1P1"]
         },
         {
           "name": "Black Coral Pink",
           "hex": "3a1a2a",
-          "sku": [
-            "PLA-SKMG175B-BCP1P1"
-          ]
+          "sku": ["PLA-SKMG175B-BCP1P1"]
         },
         {
           "name": "Green Purple",
           "hex": "4a3a5a",
-          "sku": [
-            "PLA-SKMG175B-GZ1P1"
-          ]
+          "sku": ["PLA-SKMG175B-GZ1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -2475,32 +1722,24 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Orange",
           "hex": "ff977f",
-          "sku": [
-            "PLA-LM175CL-O1P1"
-          ]
+          "sku": ["PLA-LM175CL-O1P1"]
         },
         {
           "name": "Purple",
           "hex": "997abd",
-          "sku": [
-            "PLA-LM175CL-Z1P1"
-          ]
+          "sku": ["PLA-LM175CL-Z1P1"]
         },
         {
           "name": "Blue",
           "hex": "2c95cc",
-          "sku": [
-            "PLA-LM175CL-U1P1"
-          ]
+          "sku": ["PLA-LM175CL-U1P1"]
         },
         {
           "name": "Green",
@@ -2520,27 +1759,19 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 220,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Green",
           "hex": "3c4242",
-          "sku": [
-            "PLA-LM175L-G1P1",
-            "PLA+175L1A"
-          ]
+          "sku": ["PLA-LM175L-G1P1", "PLA+175L1A"]
         },
         {
           "name": "Blue",
           "hex": "2c95cc",
-          "sku": [
-            "PLA-LM175L-U1P1",
-            "PLA+175LU1A"
-          ]
+          "sku": ["PLA-LM175L-U1P1", "PLA+175LU1A"]
         }
       ],
       "country_of_origin": "CN"
@@ -2549,14 +1780,8 @@
       "name": "Basic {color_name}",
       "material": "PETG",
       "density": 1.27,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        75,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [75, 90],
       "weights": [
         {
           "weight": 1000,
@@ -2564,17 +1789,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Translucent Orange",
           "hex": "ff8126",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-O1P1"
-          ]
+          "sku": ["PETG-Basic175T-O1P1"]
         }
       ],
       "country_of_origin": "CN",
@@ -2584,137 +1805,99 @@
       "name": "Basic {color_name}",
       "material": "PETG",
       "density": 1.27,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        75,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [75, 90],
       "weights": [
         {
           "weight": 1000,
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "070707",
-          "sku": [
-            "PETG-Basic175B1P1"
-          ]
+          "sku": ["PETG-Basic175B1P1"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PETG-Basic175W1P1"
-          ]
+          "sku": ["PETG-Basic175W1P1"]
         },
         {
           "name": "Blue",
           "hex": "0D1553",
-          "sku": [
-            "PETG-Basic175U1P1"
-          ]
+          "sku": ["PETG-Basic175U1P1"]
         },
         {
           "name": "Clear",
           "hex": "F5F5F5",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T1P1"
-          ]
+          "sku": ["PETG-Basic175T1P1"]
         },
         {
           "name": "Grey",
           "hex": "878696",
-          "sku": [
-            "PETG-Basic175H1P1"
-          ]
+          "sku": ["PETG-Basic175H1P1"]
         },
         {
           "name": "Red",
           "hex": "D82A33",
-          "sku": [
-            "PETG-Basic175R1P1"
-          ]
+          "sku": ["PETG-Basic175R1P1"]
         },
         {
           "name": "Silver",
           "hex": "878286",
-          "sku": [
-            "PETG-Basic175S1P1"
-          ]
+          "sku": ["PETG-Basic175S1P1"]
         },
         {
           "name": "Translucent Blue",
           "hex": "4A90D9",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-U1P1"
-          ]
+          "sku": ["PETG-Basic175T-U1P1"]
         },
         {
           "name": "Translucent Green",
           "hex": "3CB371",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-G1P1"
-          ]
+          "sku": ["PETG-Basic175T-G1P1"]
         },
         {
           "name": "Translucent Light Blue",
           "hex": "87CEEB",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-QU1P1"
-          ]
+          "sku": ["PETG-Basic175T-QU1P1"]
         },
         {
           "name": "Translucent Light Green",
           "hex": "90EE90",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-QG1P1"
-          ]
+          "sku": ["PETG-Basic175T-QG1P1"]
         },
         {
           "name": "Translucent Light Orange",
           "hex": "FFB366",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-QO1P1"
-          ]
+          "sku": ["PETG-Basic175T-QO1P1"]
         },
         {
           "name": "Translucent Light Pink",
           "hex": "FFB6C1",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-QP1P1"
-          ]
+          "sku": ["PETG-Basic175T-QP1P1"]
         },
         {
           "name": "Translucent Light Purple",
           "hex": "D8BFD8",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-QZ1P1"
-          ]
+          "sku": ["PETG-Basic175T-QZ1P1"]
         },
         {
           "name": "Translucent Red",
           "hex": "E57373",
           "translucent": true,
-          "sku": [
-            "PETG-Basic175T-R1P1"
-          ]
+          "sku": ["PETG-Basic175T-R1P1"]
         }
       ],
       "country_of_origin": "CN",
@@ -2731,58 +1914,36 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 240,
       "bed_temp": 80,
       "colors": [
         {
           "name": "Solid Black",
           "hex": "070707",
-          "sku": [
-            "PETG175B1S1",
-            "PETG175SB1A",
-            "PETG175B1P1"
-          ],
-          "eans": [
-            "6922572264083"
-          ]
+          "sku": ["PETG175B1S1", "PETG175SB1A", "PETG175B1P1"],
+          "eans": ["6922572264083"]
         },
         {
           "name": "Solid White",
           "hex": "d4cad2",
-          "sku": [
-            "PETG175W1S1",
-            "PETG175SW1A",
-            "PETG175W1P1"
-          ],
-          "eans": [
-            "6922572264090"
-          ]
+          "sku": ["PETG175W1S1", "PETG175SW1A", "PETG175W1P1"],
+          "eans": ["6922572264090"]
         },
         {
           "name": "Solid Grey",
           "hex": "878696",
-          "sku": [
-            "PETG175H1S1",
-            "PETG175SH1A"
-          ]
+          "sku": ["PETG175H1S1", "PETG175SH1A"]
         },
         {
           "name": "Natural",
           "hex": "beb4b5",
-          "sku": [
-            "PETG175N1A"
-          ]
+          "sku": ["PETG175N1A"]
         },
         {
           "name": "Blue",
           "hex": "0d1553",
-          "sku": [
-            "PETG175SU1A",
-            "PETG175U1A"
-          ]
+          "sku": ["PETG175SU1A", "PETG175U1A"]
         },
         {
           "name": "Yellow",
@@ -2791,9 +1952,7 @@
         {
           "name": "Magenta",
           "hex": "c1484f",
-          "sku": [
-            "PETG175M1A"
-          ]
+          "sku": ["PETG175M1A"]
         },
         {
           "name": "Green",
@@ -2806,74 +1965,47 @@
         {
           "name": "Solid Red",
           "hex": "d82a33",
-          "sku": [
-            "PETG175R1S1",
-            "PETG175SR1A"
-          ]
+          "sku": ["PETG175R1S1", "PETG175SR1A"]
         },
         {
           "name": "Solid Silver",
           "hex": "878286",
-          "sku": [
-            "PETG175S1S1",
-            "PETG175SS1A"
-          ]
+          "sku": ["PETG175S1S1", "PETG175SS1A"]
         },
         {
           "name": "Solid Blue",
           "hex": "0f1d5c",
-          "sku": [
-            "PETG175U1S1"
-          ]
+          "sku": ["PETG175U1S1"]
         },
         {
           "name": "Solid Gold",
           "hex": "e0a000",
-          "sku": [
-            "PETG175SJ1A"
-          ]
+          "sku": ["PETG175SJ1A"]
         },
         {
           "name": "Solid Yellow",
           "hex": "e0a000",
-          "sku": [
-            "PETG175Y1S1",
-            "PETG175SY1A",
-            "PETG175Y1A"
-          ]
+          "sku": ["PETG175Y1S1", "PETG175SY1A", "PETG175Y1A"]
         },
         {
           "name": "Solid Green",
           "hex": "015a44",
-          "sku": [
-            "PETG175G1S1",
-            "PETG175SG1A",
-            "PETG175G1A"
-          ]
+          "sku": ["PETG175G1S1", "PETG175SG1A", "PETG175G1A"]
         },
         {
           "name": "Solid Purple",
           "hex": "865d97",
-          "sku": [
-            "PETG175SZ1A"
-          ]
+          "sku": ["PETG175SZ1A"]
         },
         {
           "name": "Solid Orange",
           "hex": "ff6924",
-          "sku": [
-            "PETG175O1S1",
-            "PETG175SO1A",
-            "PETG175O1A"
-          ]
+          "sku": ["PETG175O1S1", "PETG175SO1A", "PETG175O1A"]
         },
         {
           "name": "Fire Engine Red",
           "hex": "bd363a",
-          "sku": [
-            "PETG175O-FR1S1",
-            "PETG175FR1A"
-          ]
+          "sku": ["PETG175O-FR1S1", "PETG175FR1A"]
         },
         {
           "name": "Grey",
@@ -2886,152 +2018,112 @@
         {
           "name": "Clear",
           "hex": "dedbcc",
-          "sku": [
-            "PETG175T1S1"
-          ],
+          "sku": ["PETG175T1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Green",
           "hex": "a8e6cf",
-          "sku": [
-            "PETG175T-G1S1"
-          ],
+          "sku": ["PETG175T-G1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Blue",
           "hex": "01458e",
-          "sku": [
-            "PETG175T-U1S1"
-          ],
+          "sku": ["PETG175T-U1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Orange",
           "hex": "d65400",
-          "sku": [
-            "PETG175T-O1S1"
-          ],
+          "sku": ["PETG175T-O1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Light Pink",
           "hex": "e298b3",
-          "sku": [
-            "PETG175T-QP1S1"
-          ],
+          "sku": ["PETG175T-QP1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Light Green",
           "hex": "05a59b",
-          "sku": [
-            "PETG175T-QG1S1"
-          ],
+          "sku": ["PETG175T-QG1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Light Blue",
           "hex": "0053b0",
-          "sku": [
-            "PETG175T-QU1S1"
-          ],
+          "sku": ["PETG175T-QU1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Light Purple",
           "hex": "463c9d",
-          "sku": [
-            "PETG175T-QZ1S1"
-          ],
+          "sku": ["PETG175T-QZ1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Light Orange",
           "hex": "ffbd3a",
-          "sku": [
-            "PETG175T-QO1S1"
-          ],
+          "sku": ["PETG175T-QO1S1"],
           "translucent": true
         },
         {
           "name": "Translucent Red",
           "hex": "7c1317",
-          "sku": [
-            "PETG175T-R1S1"
-          ],
+          "sku": ["PETG175T-R1S1"],
           "translucent": true
         },
         {
           "name": "Pink",
           "hex": "ff7f6f",
-          "sku": [
-            "PETG175P1S1"
-          ]
+          "sku": ["PETG175P1S1"]
         },
         {
           "name": "Oak",
           "hex": "c3a48a",
-          "sku": [
-            "PETG175O-OK1S1"
-          ]
+          "sku": ["PETG175O-OK1S1"]
         },
         {
           "name": "Olive Green",
           "hex": "1b1f11",
-          "sku": [
-            "PETG175O-OG1S1"
-          ]
+          "sku": ["PETG175O-OG1S1"]
         },
         {
           "name": "Soft Pink",
           "hex": "f89f93",
-          "sku": [
-            "PETG175O-BP1S1"
-          ]
+          "sku": ["PETG175O-BP1S1"]
         },
         {
           "name": "RGB Green",
           "hex": "9aee74",
-          "sku": [
-            "PETG175P-G1S1"
-          ]
+          "sku": ["PETG175P-G1S1"]
         },
         {
           "name": "Bone White",
           "hex": "c7b494",
-          "sku": [
-            "PETG175O-BW1S1"
-          ]
+          "sku": ["PETG175O-BW1S1"]
         },
         {
           "name": "Brown",
           "hex": "664033",
-          "sku": [
-            "PETG175C1S1"
-          ]
+          "sku": ["PETG175C1S1"]
         },
         {
           "name": "Light Beige",
           "hex": "e5c0a3",
-          "sku": [
-            "PETG175Q-BG1S1"
-          ]
+          "sku": ["PETG175Q-BG1S1"]
         },
         {
           "name": "Light Green",
           "hex": "90ee90",
-          "sku": [
-            "PETG175Q-G1S1"
-          ]
+          "sku": ["PETG175Q-G1S1"]
         },
         {
           "name": "Cold White",
           "hex": "dbd6dc",
-          "sku": [
-            "PETG175C-W1S1"
-          ]
+          "sku": ["PETG175C-W1S1"]
         }
       ],
       "country_of_origin": "CN"
@@ -3047,111 +2139,74 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 240,
       "bed_temp": 100,
       "colors": [
         {
           "name": "Black",
           "hex": "111214",
-          "sku": [
-            "ABS+175B1P1",
-            "ABS+175B1KG"
-          ]
+          "sku": ["ABS+175B1P1", "ABS+175B1KG"]
         },
         {
           "name": "Cold White",
           "hex": "dbdbdd",
-          "sku": [
-            "ABS+175C-W1P1",
-            "ABS+175CW1KG"
-          ]
+          "sku": ["ABS+175C-W1P1", "ABS+175CW1KG"]
         },
         {
           "name": "Solid Grey",
           "hex": "435a83",
-          "sku": [
-            "ABS+175H1P1",
-            "ABS+175H1KG"
-          ]
+          "sku": ["ABS+175H1P1", "ABS+175H1KG"]
         },
         {
           "name": "Natural",
           "hex": "beb8ac",
-          "sku": [
-            "ABS+175N1KG"
-          ]
+          "sku": ["ABS+175N1KG"]
         },
         {
           "name": "Blue",
           "hex": "153a66",
-          "sku": [
-            "ABS+175U1P1",
-            "ABS+175U1KG"
-          ]
+          "sku": ["ABS+175U1P1", "ABS+175U1KG"]
         },
         {
           "name": "Yellow",
           "hex": "eae412",
-          "sku": [
-            "ABS+175Y1P1",
-            "ABS+175Y1KG"
-          ]
+          "sku": ["ABS+175Y1P1", "ABS+175Y1KG"]
         },
         {
           "name": "Brown",
           "hex": "5b4337",
-          "sku": [
-            "ABS+175C1P1"
-          ]
+          "sku": ["ABS+175C1P1"]
         },
         {
           "name": "Green",
           "hex": "00ab84",
-          "sku": [
-            "ABS+175G1P1",
-            "ABS+175G1KG"
-          ]
+          "sku": ["ABS+175G1P1", "ABS+175G1KG"]
         },
         {
           "name": "Orange",
           "hex": "e89746",
-          "sku": [
-            "ABS+175O1P1",
-            "ABS+175O1KG"
-          ]
+          "sku": ["ABS+175O1P1", "ABS+175O1KG"]
         },
         {
           "name": "Red",
           "hex": "d12a31",
-          "sku": [
-            "ABS+175R1P1",
-            "ABS+175R1KG"
-          ]
+          "sku": ["ABS+175R1P1", "ABS+175R1KG"]
         },
         {
           "name": "Silver",
           "hex": "797876",
-          "sku": [
-            "ABS+175S1P1",
-            "ABS+175S1KG"
-          ]
+          "sku": ["ABS+175S1P1", "ABS+175S1KG"]
         },
         {
           "name": "Light Blue",
           "hex": "0097b7",
-          "sku": [
-            "ABS+175Q-U1P1"
-          ]
+          "sku": ["ABS+175Q-U1P1"]
         },
         {
           "name": "Peak Green",
           "hex": "4da036",
-          "sku": [
-            "ABS+175O-V1P1"
-          ]
+          "sku": ["ABS+175O-V1P1"]
         },
         {
           "name": "Pine Green",
@@ -3164,24 +2219,17 @@
         {
           "name": "Fire Engine Red",
           "hex": "952428",
-          "sku": [
-            "ABS+175O-FR1P1",
-            "ABS+175FR1A"
-          ]
+          "sku": ["ABS+175O-FR1P1", "ABS+175FR1A"]
         },
         {
           "name": "White",
           "hex": "f2f7f7",
-          "sku": [
-            "ABS+175W1P1"
-          ]
+          "sku": ["ABS+175W1P1"]
         },
         {
           "name": "Purple",
           "hex": "793eb6",
-          "sku": [
-            "ABS+175Z1P1"
-          ]
+          "sku": ["ABS+175Z1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -3197,17 +2245,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        270
-      ],
-      "bed_temp_range": [
-        100,
-        115
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [100, 115],
       "colors": [
         {
           "name": "Black",
@@ -3216,9 +2256,7 @@
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "HIPS175W1P1"
-          ]
+          "sku": ["HIPS175W1P1"]
         },
         {
           "name": "Natural",
@@ -3238,118 +2276,78 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 240,
       "bed_temp": 60,
       "colors": [
         {
           "name": "Black",
           "hex": "050503",
-          "sku": [
-            "ETPU-95A175B1A",
-            "TPU-95A175B1P1"
-          ],
-          "eans": [
-            "6922572277014"
-          ]
+          "sku": ["ETPU-95A175B1A", "TPU-95A175B1P1"],
+          "eans": ["6922572277014"]
         },
         {
           "name": "White",
           "hex": "d0cbc2",
-          "sku": [
-            "TPU-95A175W1P1",
-            "ETPU-95A175W1A"
-          ]
+          "sku": ["TPU-95A175W1P1", "ETPU-95A175W1A"]
         },
         {
           "name": "Grey",
           "hex": "777b7c",
-          "sku": [
-            "TPU-95A175H1P1",
-            "ETPU-95A175H1A"
-          ]
+          "sku": ["TPU-95A175H1P1", "ETPU-95A175H1A"]
         },
         {
           "name": "Clear",
           "hex": "cdc1b1",
-          "sku": [
-            "TPU-95A175T1P1",
-            "ETPU-95A175N1A"
-          ],
+          "sku": ["TPU-95A175T1P1", "ETPU-95A175N1A"],
           "translucent": true
         },
         {
           "name": "Transparent Red",
           "hex": "982a2b",
           "translucent": true,
-          "sku": [
-            "TPU-95A175T-R1P1",
-            "ETPU-95A175GR1A"
-          ]
+          "sku": ["TPU-95A175T-R1P1", "ETPU-95A175GR1A"]
         },
         {
           "name": "Transparent Yellow",
           "hex": "e5e002",
           "translucent": true,
-          "sku": [
-            "TPU-95A175T-Y1P1",
-            "ETPU-95A175GY1A"
-          ]
+          "sku": ["TPU-95A175T-Y1P1", "ETPU-95A175GY1A"]
         },
         {
           "name": "Transparent Green",
           "hex": "02b31a",
           "translucent": true,
-          "sku": [
-            "TPU-95A175T-G1P1",
-            "ETPU-95A175GG1A"
-          ]
+          "sku": ["TPU-95A175T-G1P1", "ETPU-95A175GG1A"]
         },
         {
           "name": "Transparent Blue",
           "hex": "108edb",
-          "sku": [
-            "TPU-95A175T-U1P1",
-            "ETPU-95A175GU1A"
-          ],
+          "sku": ["TPU-95A175T-U1P1", "ETPU-95A175GU1A"],
           "translucent": true
         },
         {
           "name": "Transparent Pink",
           "hex": "d53857",
           "translucent": true,
-          "sku": [
-            "TPU-95A175T-P1P1",
-            "ETPU-95A175GP1A"
-          ]
+          "sku": ["TPU-95A175T-P1P1", "ETPU-95A175GP1A"]
         },
         {
           "name": "Transparent Orange",
           "hex": "ff8126",
           "translucent": true,
-          "sku": [
-            "TPU-95A175T-O1P1",
-            "ETPU-95A175GO1A"
-          ]
+          "sku": ["TPU-95A175T-O1P1", "ETPU-95A175GO1A"]
         },
         {
           "name": "Translucent Light Purple",
           "hex": "851d4e",
           "translucent": true,
-          "sku": [
-            "TPU-95A175T-QZ1P1",
-            "ETPU-95A175GZ1A"
-          ]
+          "sku": ["TPU-95A175T-QZ1P1", "ETPU-95A175GZ1A"]
         },
         {
           "name": "Rainbow C",
           "hex": "889874",
-          "sku": [
-            "TPU-95-RB175RB-C1P1",
-            "ETPU-95A175RBBA"
-          ]
+          "sku": ["TPU-95-RB175RB-C1P1", "ETPU-95A175RBBA"]
         },
         {
           "name": "Change by temp",
@@ -3358,45 +2356,33 @@
         {
           "name": "Orange",
           "hex": "ff821b",
-          "sku": [
-            "TPU-95A175O1P1"
-          ]
+          "sku": ["TPU-95A175O1P1"]
         },
         {
           "name": "Red",
           "hex": "b40200",
-          "sku": [
-            "TPU-95A175R1P1"
-          ]
+          "sku": ["TPU-95A175R1P1"]
         },
         {
           "name": "Yellow",
           "hex": "fffc01",
-          "sku": [
-            "TPU-95A175Y1P1"
-          ]
+          "sku": ["TPU-95A175Y1P1"]
         },
         {
           "name": "Blue",
           "hex": "01378d",
-          "sku": [
-            "TPU-95A175U1P1"
-          ]
+          "sku": ["TPU-95A175U1P1"]
         },
         {
           "name": "Green",
           "hex": "1b2d39",
-          "sku": [
-            "TPU-95A175G1P1"
-          ]
+          "sku": ["TPU-95A175G1P1"]
         },
         {
           "name": "Translucent Aqua",
           "hex": "80b3a0",
           "translucent": true,
-          "sku": [
-            "TPU-95A175T-AQ1P1"
-          ]
+          "sku": ["TPU-95A175T-AQ1P1"]
         }
       ],
       "country_of_origin": "CN"
@@ -3412,53 +2398,39 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
       "bed_temp": 80,
       "colors": [
         {
           "name": "Antique Brass",
           "hex": "a8918b",
-          "sku": [
-            "PETG-CF175O-AB1TZ1"
-          ]
+          "sku": ["PETG-CF175O-AB1TZ1"]
         },
         {
           "name": "Dark Green",
           "hex": "60706f",
-          "sku": [
-            "PETG-CF175D-G1TZ1"
-          ]
+          "sku": ["PETG-CF175D-G1TZ1"]
         },
         {
           "name": "Dark Grey",
           "hex": "5f6366",
-          "sku": [
-            "PETG-CF175D-H1TZ1"
-          ]
+          "sku": ["PETG-CF175D-H1TZ1"]
         },
         {
           "name": "Black",
           "hex": "2c2c2a",
-          "sku": [
-            "PETG-CF175B1TZ1"
-          ]
+          "sku": ["PETG-CF175B1TZ1"]
         },
         {
           "name": "Dark Blue",
           "hex": "5c626e",
-          "sku": [
-            "PETG-CF175D-U1TZ1"
-          ]
+          "sku": ["PETG-CF175D-U1TZ1"]
         },
         {
           "name": "Black Red",
           "hex": "423c3e",
-          "sku": [
-            "PETG-CF175B-BR1TZ1"
-          ]
+          "sku": ["PETG-CF175B-BR1TZ1"]
         }
       ],
       "country_of_origin": "CN",
@@ -3474,24 +2446,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [60, 90],
       "colors": [
         {
           "name": "Black",
           "hex": "272729",
-          "sku": [
-            "PA-CF175B1TZ1"
-          ]
+          "sku": ["PA-CF175B1TZ1"]
         }
       ],
       "fill": "carbon fiber",
@@ -3508,17 +2470,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        270
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 270],
+      "bed_temp_range": [45, 60],
       "colors": [
         {
           "name": "Natural",
@@ -3543,59 +2497,39 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 280],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
           "hex": "272729",
-          "sku": [
-            "ASA+175B1P1"
-          ]
+          "sku": ["ASA+175B1P1"]
         },
         {
           "name": "Cold White",
           "hex": "dbd6dc",
-          "sku": [
-            "ASA+175C-W1P1"
-          ]
+          "sku": ["ASA+175C-W1P1"]
         },
         {
           "name": "Grey",
           "hex": "606783",
-          "sku": [
-            "ASA+175H1P1"
-          ]
+          "sku": ["ASA+175H1P1"]
         },
         {
           "name": "Red",
           "hex": "b40200",
-          "sku": [
-            "ASA+175R1P1"
-          ]
+          "sku": ["ASA+175R1P1"]
         },
         {
           "name": "Silver",
           "hex": "68676c",
-          "sku": [
-            "ASA+175S1P1"
-          ]
+          "sku": ["ASA+175S1P1"]
         },
         {
           "name": "Green",
           "hex": "1b2d39",
-          "sku": [
-            "ASA+175G1P1"
-          ]
+          "sku": ["ASA+175G1P1"]
         },
         {
           "name": "Yellow",
@@ -3608,9 +2542,7 @@
         {
           "name": "Warm White",
           "hex": "e1d7d6",
-          "sku": [
-            "ASA+175W-W1P1"
-          ]
+          "sku": ["ASA+175W-W1P1"]
         }
       ],
       "country_of_origin": "CN",
@@ -3626,38 +2558,24 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [45, 60],
       "colors": [
         {
           "name": "Black",
           "hex": "272729",
-          "sku": [
-            "PLA-ST175B1P1"
-          ]
+          "sku": ["PLA-ST175B1P1"]
         },
         {
           "name": "White",
           "hex": "e3e4d4",
-          "sku": [
-            "PLA-ST175W1P1"
-          ]
+          "sku": ["PLA-ST175W1P1"]
         },
         {
           "name": "Grey",
           "hex": "606783",
-          "sku": [
-            "PLA-ST175H1P1"
-          ]
+          "sku": ["PLA-ST175H1P1"]
         }
       ],
       "country_of_origin": "CN",

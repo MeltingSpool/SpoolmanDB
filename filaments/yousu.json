@@ -10,9 +10,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -35,10 +33,7 @@
           "hex": "0000FF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        240
-      ],
+      "extruder_temp_range": [190, 240],
       "tds_url": "https://ysfilament.com/u_file/2206/14/file/YOUSUPLATDS-081b.pdf"
     }
   ]

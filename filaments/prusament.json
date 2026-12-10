@@ -17,19 +17,11 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "bed_temp": 90,
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Matte Black",
@@ -124,19 +116,11 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 275,
-      "extruder_temp_range": [
-        265,
-        285
-      ],
+      "extruder_temp_range": [265, 285],
       "bed_temp": 110,
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "bed_temp_range": [100, 120],
       "colors": [
         {
           "name": "Jet Black",
@@ -173,19 +157,11 @@
           "spool_weight": 220.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 230,
-      "extruder_temp_range": [
-        230,
-        240
-      ],
+      "extruder_temp_range": [230, 240],
       "bed_temp": 65,
-      "bed_temp_range": [
-        55,
-        75
-      ],
+      "bed_temp_range": [55, 75],
       "colors": [
         {
           "name": "Natural",
@@ -206,19 +182,11 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
+      "extruder_temp_range": [205, 225],
       "bed_temp": 75,
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "bed_temp_range": [70, 80],
       "colors": [
         {
           "name": "Dark Blue",
@@ -260,19 +228,11 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "extruder_temp_range": [
-        250,
-        270
-      ],
+      "extruder_temp_range": [250, 270],
       "bed_temp": 110,
-      "bed_temp_range": [
-        105,
-        115
-      ],
+      "bed_temp_range": [105, 115],
       "colors": [
         {
           "name": "Natural",
@@ -325,19 +285,11 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "extruder_temp_range": [
-        250,
-        270
-      ],
+      "extruder_temp_range": [250, 270],
       "bed_temp": 110,
-      "bed_temp_range": [
-        105,
-        115
-      ],
+      "bed_temp_range": [105, 115],
       "colors": [
         {
           "name": "Natural",
@@ -390,19 +342,11 @@
           "spool_weight": 193.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
+      "extruder_temp_range": [205, 225],
       "bed_temp": 50,
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "Galaxy Silver",
@@ -495,19 +439,11 @@
           "spool_weight": 219.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
+      "extruder_temp_range": [205, 225],
       "bed_temp": 50,
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "Galaxy Silver",
@@ -600,19 +536,11 @@
           "spool_weight": 219.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 225,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
+      "extruder_temp_range": [205, 225],
       "bed_temp": 50,
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Ms. Pink",
@@ -636,9 +564,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
@@ -677,14 +603,8 @@
           "hex": "E3DFD7"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [250, 270],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-asa/"
     },
@@ -702,23 +622,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "535456"
         }
       ],
-      "extruder_temp_range": [
-        275,
-        295
-      ],
-      "bed_temp_range": [
-        95,
-        115
-      ],
+      "extruder_temp_range": [275, 295],
+      "bed_temp_range": [95, 115],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/",
       "fill": "carbon fiber"
@@ -737,9 +649,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blend Prusa Green",
@@ -750,14 +660,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        265,
-        285
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [265, 285],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/"
     },
@@ -780,9 +684,7 @@
           "spool_weight": 380
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -793,14 +695,8 @@
           "hex": "262727"
         }
       ],
-      "extruder_temp_range": [
-        275,
-        295
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [275, 295],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/",
       "fill": "carbon fiber"
@@ -820,9 +716,7 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -844,23 +738,15 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "3B3539"
         }
       ],
-      "extruder_temp_range": [
-        255,
-        275
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-petg/",
       "fill": "carbon fiber"
@@ -879,9 +765,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Prusa Pro Green",
@@ -902,14 +786,8 @@
           "hex": "346CE3"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-petg/"
     },
@@ -927,19 +805,11 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "bed_temp": 80,
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Recycled",
@@ -967,19 +837,11 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "extruder_temp_range": [
-        250,
-        270
-      ],
+      "extruder_temp_range": [250, 270],
       "bed_temp": 80,
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Tungsten 75%",
@@ -999,9 +861,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Prusa Galaxy Black (NFC)",
@@ -1012,14 +872,8 @@
           "hex": "EB5403"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-petg/"
     },
@@ -1033,9 +887,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Grey",
@@ -1044,14 +896,8 @@
       ],
       "country_of_origin": "CZ",
       "tds_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2025/01/7cdc9586-technical-data-sheet-2.pdf",
-      "extruder_temp_range": [
-        265,
-        275
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "extruder_temp_range": [265, 275],
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "V0 {color_name}",
@@ -1063,9 +909,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
@@ -1095,9 +939,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lime Green",
@@ -1128,14 +970,8 @@
           "hex": "B38E3E"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1149,9 +985,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
@@ -1185,9 +1019,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite Grey",
@@ -1226,14 +1058,8 @@
           "hex": "00C389"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1247,23 +1073,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lime Green",
           "hex": "A7B852"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1277,23 +1095,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "My Silverness",
           "hex": "AEB8C0"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1311,23 +1121,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Mystic Brown",
           "hex": "482E31"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1345,23 +1147,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Mystic Green",
           "hex": "555845"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1375,23 +1169,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Oh My Gold",
           "hex": "CE9F2D"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1405,23 +1191,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pearl White",
           "hex": "D0D7D6"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1439,23 +1217,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "r Algae Pigment",
           "hex": "674B42"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1473,23 +1243,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "r Corn Pigment",
           "hex": "B37B47"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1507,23 +1269,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "r Risotto Pigment",
           "hex": "CCC9C0"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1541,23 +1295,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "r Wine Pigment",
           "hex": "5E4940"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1571,23 +1317,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Royal Blue",
           "hex": "04518E"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1601,23 +1339,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Viva La Bronze",
           "hex": "B38E3E"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1631,9 +1361,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Army Green",
@@ -1712,14 +1440,8 @@
           "hex": "D9D4C4"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pla/"
     },
@@ -1737,9 +1459,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Algae",
@@ -1762,14 +1482,8 @@
       "extruder_temp": 205,
       "bed_temp": 50,
       "tds_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2023/11/0eaa8597-prusament-rpla-natural-pigments-technical-data-sheet.pdf",
-      "extruder_temp_range": [
-        195,
-        215
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
+      "extruder_temp_range": [195, 215],
+      "bed_temp_range": [40, 60]
     },
     {
       "name": "Woodfill {color_name}",
@@ -1781,9 +1495,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Chocolate Brown",
@@ -1813,23 +1525,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "292929"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        280
-      ],
-      "bed_temp_range": [
-        75,
-        95
-      ],
+      "extruder_temp_range": [260, 280],
+      "bed_temp_range": [75, 95],
       "country_of_origin": "CZ",
       "tds_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2025/01/b4ef2bf6-technical-data-sheet-1.pdf",
       "fill": "carbon fiber"
@@ -1844,23 +1548,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        255
-      ],
-      "bed_temp_range": [
-        85,
-        105
-      ],
+      "extruder_temp_range": [235, 255],
+      "bed_temp_range": [85, 105],
       "country_of_origin": "CZ",
       "tds_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2025/07/512923fd-tds_pp_glass_fiber_en.pdf",
       "fill": "glass fiber"
@@ -1875,9 +1571,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bright Green",
@@ -1934,14 +1628,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [60, 80],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-pvb/"
     },
@@ -1956,23 +1644,15 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
           "hex": "232323"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        55,
-        75
-      ],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [55, 75],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/materials/prusament-tpu/"
     },
@@ -1990,23 +1670,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Recycled",
           "hex": "0D210C"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "CZ",
       "tds_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
       "extruder_temp": 210,
@@ -2016,14 +1688,8 @@
       "name": "{color_name} (NFC)",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "tds_url": "https://prusament.com/materials/prusament-pla/",
       "weights": [
         {
@@ -2032,9 +1698,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Prusa Galaxy Black",
@@ -2161,9 +1825,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
@@ -2179,14 +1841,8 @@
       "name": "{color_name} (NFC)",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "tds_url": "https://prusament.com/materials/prusament-pla/",
       "weights": [
         {
@@ -2194,9 +1850,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Prusa Galaxy Black",
@@ -2246,19 +1900,11 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
-      "extruder_temp_range": [
-        200,
-        220
-      ],
+      "extruder_temp_range": [200, 220],
       "bed_temp": 50,
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "Recycled",
@@ -2271,14 +1917,8 @@
       "name": "Blend {color_name} (NFC)",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60],
       "tds_url": "https://prusament.com/materials/prusament-pla/",
       "weights": [
         {
@@ -2287,9 +1927,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lime Green",
@@ -2335,9 +1973,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Risotto Pigment",
@@ -2356,27 +1992,15 @@
           "hex": "B37B46"
         }
       ],
-      "extruder_temp_range": [
-        195,
-        215
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
+      "extruder_temp_range": [195, 215],
+      "bed_temp_range": [40, 60]
     },
     {
       "name": "{color_name} (NFC)",
       "material": "PETG",
       "density": 1.27,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://prusament.com/materials/prusament-petg/",
       "weights": [
         {
@@ -2385,9 +2009,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Matte Black",
@@ -2492,14 +2114,8 @@
       "name": "{color_name} (NFC)",
       "material": "PETG",
       "density": 1.27,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://prusament.com/materials/prusament-petg/",
       "weights": [
         {
@@ -2507,9 +2123,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
@@ -2544,19 +2158,11 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
-      "extruder_temp_range": [
-        240,
-        260
-      ],
+      "extruder_temp_range": [240, 260],
       "bed_temp": 80,
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Recycled",
@@ -2573,14 +2179,8 @@
       "name": "Magnetite {color_name} (NFC)",
       "material": "PETG",
       "density": 1.82,
-      "extruder_temp_range": [
-        265,
-        275
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [265, 275],
+      "bed_temp_range": [90, 110],
       "tds_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2025/01/7cdc9586-technical-data-sheet-2.pdf",
       "weights": [
         {
@@ -2589,9 +2189,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Grey",
@@ -2603,14 +2201,8 @@
       "name": "{color_name} (NFC)",
       "material": "PETG",
       "density": 4.0,
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [250, 270],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
       "weights": [
         {
@@ -2619,9 +2211,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Tungsten 75%",
@@ -2645,9 +2235,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
@@ -2663,14 +2251,8 @@
       "name": "{color_name} (NFC)",
       "material": "PETG-CF",
       "density": 1.27,
-      "extruder_temp_range": [
-        255,
-        275
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [80, 100],
       "fill": "carbon fiber",
       "tds_url": "https://prusament.com/materials/prusament-petg/",
       "weights": [
@@ -2680,9 +2262,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2694,14 +2274,8 @@
       "name": "{color_name} (NFC)",
       "material": "PVB",
       "density": 1.1,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [60, 80],
       "tds_url": "https://prusament.com/materials/prusament-pvb/",
       "weights": [
         {
@@ -2709,9 +2283,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bright Green Transparent",
@@ -2749,14 +2321,8 @@
       "name": "Blend {color_name} (NFC)",
       "material": "PC",
       "density": 1.22,
-      "extruder_temp_range": [
-        265,
-        285
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [265, 285],
+      "bed_temp_range": [100, 120],
       "tds_url": "https://prusament.com/materials/",
       "weights": [
         {
@@ -2765,9 +2331,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
@@ -2799,14 +2363,8 @@
       "name": "Blend {color_name} (NFC)",
       "material": "PC",
       "density": 1.22,
-      "extruder_temp_range": [
-        265,
-        285
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [265, 285],
+      "bed_temp_range": [100, 120],
       "tds_url": "https://prusament.com/materials/",
       "weights": [
         {
@@ -2814,9 +2372,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
@@ -2828,14 +2384,8 @@
       "name": "{color_name} (NFC)",
       "material": "PC",
       "density": 1.22,
-      "extruder_temp_range": [
-        265,
-        285
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [265, 285],
+      "bed_temp_range": [100, 120],
       "tds_url": "https://prusament.com/materials/",
       "weights": [
         {
@@ -2843,9 +2393,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Space Grade Black",
@@ -2857,14 +2405,8 @@
       "name": "{color_name} (NFC)",
       "material": "PA11-CF",
       "density": 1.11,
-      "extruder_temp_range": [
-        275,
-        295
-      ],
-      "bed_temp_range": [
-        95,
-        115
-      ],
+      "extruder_temp_range": [275, 295],
+      "bed_temp_range": [95, 115],
       "fill": "carbon fiber",
       "tds_url": "https://prusament.com/materials/",
       "weights": [
@@ -2873,9 +2415,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2887,14 +2427,8 @@
       "name": "{color_name} (NFC)",
       "material": "PP-CF",
       "density": 0.91,
-      "extruder_temp_range": [
-        260,
-        280
-      ],
-      "bed_temp_range": [
-        75,
-        95
-      ],
+      "extruder_temp_range": [260, 280],
+      "bed_temp_range": [75, 95],
       "fill": "carbon fiber",
       "tds_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2025/01/b4ef2bf6-technical-data-sheet-1.pdf",
       "weights": [
@@ -2903,9 +2437,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2917,14 +2449,8 @@
       "name": "{color_name} (NFC)",
       "material": "PP-GF",
       "density": 1.12,
-      "extruder_temp_range": [
-        235,
-        255
-      ],
-      "bed_temp_range": [
-        85,
-        105
-      ],
+      "extruder_temp_range": [235, 255],
+      "bed_temp_range": [85, 105],
       "fill": "glass fiber",
       "tds_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2025/07/512923fd-tds_pp_glass_fiber_en.pdf",
       "weights": [
@@ -2933,9 +2459,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -2948,14 +2472,8 @@
       "name": "{color_name} (NFC)",
       "material": "TPU-95A",
       "density": 1.25,
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        55,
-        75
-      ],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [55, 75],
       "tds_url": "https://prusament.com/materials/prusament-tpu/",
       "weights": [
         {
@@ -2963,9 +2481,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Jet Black",
@@ -2987,9 +2503,7 @@
           "spool_weight": 277
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Chocolate Brown",
@@ -3018,9 +2532,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",

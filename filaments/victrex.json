@@ -11,13 +11,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        340,
-        450
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [340, 450],
       "colors": [
         {
           "name": "Natural Beige",

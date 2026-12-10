@@ -12,78 +12,46 @@
           "spool_weight": 260
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        265
-      ],
-      "bed_temp_range": [
-        75,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 265],
+      "bed_temp_range": [75, 100],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Grass Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24211"
-          ],
-          "eans": [
-            "5907138401714"
-          ]
+          "sku": ["TF-24211"],
+          "eans": ["5907138401714"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24214"
-          ],
-          "eans": [
-            "5907138401745"
-          ]
+          "sku": ["TF-24214"],
+          "eans": ["5907138401745"]
         },
         {
           "name": "Pure Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24210"
-          ],
-          "eans": [
-            "5907138401707"
-          ]
+          "sku": ["TF-24210"],
+          "eans": ["5907138401707"]
         },
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24212"
-          ],
-          "eans": [
-            "5907138401721"
-          ]
+          "sku": ["TF-24212"],
+          "eans": ["5907138401721"]
         },
         {
           "name": "Slate Grey",
           "hex": "4D5158",
-          "sku": [
-            "TF-24213"
-          ],
-          "eans": [
-            "5907138401738"
-          ]
+          "sku": ["TF-24213"],
+          "eans": ["5907138401738"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24209"
-          ],
-          "eans": [
-            "5907138401684"
-          ]
+          "sku": ["TF-24209"],
+          "eans": ["5907138401684"]
         }
       ],
       "finish": "matte"
@@ -98,38 +66,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        265
-      ],
-      "bed_temp_range": [
-        75,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 265],
+      "bed_temp_range": [75, 100],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24194"
-          ],
-          "eans": [
-            "5907138401943"
-          ]
+          "sku": ["TF-24194"],
+          "eans": ["5907138401943"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24195"
-          ],
-          "eans": [
-            "5907138401950"
-          ]
+          "sku": ["TF-24195"],
+          "eans": ["5907138401950"]
         },
         {
           "name": "Grass Green",
@@ -161,148 +113,88 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Camel Beige",
           "hex": "F5F5DC",
-          "sku": [
-            "TF-24142"
-          ],
-          "eans": [
-            "5907138401820"
-          ]
+          "sku": ["TF-24142"],
+          "eans": ["5907138401820"]
         },
         {
           "name": "Cobalt Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24138"
-          ],
-          "eans": [
-            "5907138401769"
-          ]
+          "sku": ["TF-24138"],
+          "eans": ["5907138401769"]
         },
         {
           "name": "Dark Grey",
           "hex": "717779",
-          "sku": [
-            "TF-24140"
-          ],
-          "eans": [
-            "5907138401783"
-          ]
+          "sku": ["TF-24140"],
+          "eans": ["5907138401783"]
         },
         {
           "name": "Jet Black",
           "hex": "000000",
-          "sku": [
-            "TF-24143"
-          ],
-          "eans": [
-            "5907138401851"
-          ]
+          "sku": ["TF-24143"],
+          "eans": ["5907138401851"]
         },
         {
           "name": "Light Grey",
           "hex": "D3D7D3",
-          "sku": [
-            "TF-24141"
-          ],
-          "eans": [
-            "5907138401790"
-          ]
+          "sku": ["TF-24141"],
+          "eans": ["5907138401790"]
         },
         {
           "name": "Tooling Dark Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24255"
-          ],
-          "eans": [
-            "5904433781701"
-          ]
+          "sku": ["TF-24255"],
+          "eans": ["5904433781701"]
         },
         {
           "name": "Tooling Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24149"
-          ],
-          "eans": [
-            "5907138402605"
-          ]
+          "sku": ["TF-24149"],
+          "eans": ["5907138402605"]
         },
         {
           "name": "Tooling Lime",
           "hex": "E4E01A",
-          "sku": [
-            "TF-24146"
-          ],
-          "eans": [
-            "5907138402568"
-          ]
+          "sku": ["TF-24146"],
+          "eans": ["5907138402568"]
         },
         {
           "name": "Tooling Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24254"
-          ],
-          "eans": [
-            "5904433781695"
-          ]
+          "sku": ["TF-24254"],
+          "eans": ["5904433781695"]
         },
         {
           "name": "Tooling Turquoise",
           "hex": "40E0D0",
-          "sku": [
-            "TF-24148"
-          ],
-          "eans": [
-            "5907138402582"
-          ]
+          "sku": ["TF-24148"],
+          "eans": ["5907138402582"]
         },
         {
           "name": "Tooling Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24144"
-          ],
-          "eans": [
-            "5907138401868"
-          ]
+          "sku": ["TF-24144"],
+          "eans": ["5907138401868"]
         },
         {
           "name": "Vivid Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24139"
-          ],
-          "eans": [
-            "5907138401776"
-          ]
+          "sku": ["TF-24139"],
+          "eans": ["5907138401776"]
         },
         {
           "name": "Warm White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24137"
-          ],
-          "eans": [
-            "5907138401752"
-          ]
+          "sku": ["TF-24137"],
+          "eans": ["5907138401752"]
         }
       ],
       "finish": "matte"
@@ -317,38 +209,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Jet Black",
           "hex": "000000",
-          "sku": [
-            "TF-24196"
-          ],
-          "eans": [
-            "5907138402018"
-          ]
+          "sku": ["TF-24196"],
+          "eans": ["5907138402018"]
         },
         {
           "name": "Warm White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24197"
-          ],
-          "eans": [
-            "5907138402025"
-          ]
+          "sku": ["TF-24197"],
+          "eans": ["5907138402025"]
         },
         {
           "name": "Camel Beige",
@@ -408,98 +284,58 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        255
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 255],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24245"
-          ],
-          "eans": [
-            "5907138404326"
-          ]
+          "sku": ["TF-24245"],
+          "eans": ["5907138404326"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24240"
-          ],
-          "eans": [
-            "5907138404289"
-          ]
+          "sku": ["TF-24240"],
+          "eans": ["5907138404289"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24243"
-          ],
-          "eans": [
-            "5907138404302"
-          ]
+          "sku": ["TF-24243"],
+          "eans": ["5907138404302"]
         },
         {
           "name": "Grey",
           "hex": "585E5C",
-          "sku": [
-            "TF-24244"
-          ],
-          "eans": [
-            "5907138404319"
-          ]
+          "sku": ["TF-24244"],
+          "eans": ["5907138404319"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24239"
-          ],
-          "eans": [
-            "5907138404272"
-          ]
+          "sku": ["TF-24239"],
+          "eans": ["5907138404272"]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "TF-24241"
-          ],
-          "eans": [
-            "5907138404258"
-          ]
+          "sku": ["TF-24241"],
+          "eans": ["5907138404258"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24238"
-          ],
-          "eans": [
-            "5907138404265"
-          ]
+          "sku": ["TF-24238"],
+          "eans": ["5907138404265"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24242"
-          ],
-          "eans": [
-            "5907138404296"
-          ]
+          "sku": ["TF-24242"],
+          "eans": ["5907138404296"]
         }
       ],
       "finish": "glossy"
@@ -515,160 +351,96 @@
           "spool_weight": 260
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 75],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Basalt Grey",
           "hex": "5A6568",
-          "sku": [
-            "TF-24017"
-          ],
-          "eans": [
-            "5905991405214"
-          ]
+          "sku": ["TF-24017"],
+          "eans": ["5905991405214"]
         },
         {
           "name": "Circuit Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24022"
-          ],
-          "eans": [
-            "5905991405269"
-          ]
+          "sku": ["TF-24022"],
+          "eans": ["5905991405269"]
         },
         {
           "name": "Cloud Grey",
           "hex": "BBBEBA",
-          "sku": [
-            "TF-24018"
-          ],
-          "eans": [
-            "5905991405221"
-          ]
+          "sku": ["TF-24018"],
+          "eans": ["5905991405221"]
         },
         {
           "name": "Machinery Orange",
           "hex": "FFA500",
-          "sku": [
-            "TF-24024"
-          ],
-          "eans": [
-            "5905991405283"
-          ]
+          "sku": ["TF-24024"],
+          "eans": ["5905991405283"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24015"
-          ],
-          "eans": [
-            "5905991405191"
-          ]
+          "sku": ["TF-24015"],
+          "eans": ["5905991405191"]
         },
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24019"
-          ],
-          "eans": [
-            "5905991405238"
-          ]
+          "sku": ["TF-24019"],
+          "eans": ["5905991405238"]
         },
         {
           "name": "Plasma Purple",
           "hex": "800080",
-          "sku": [
-            "TF-24026"
-          ],
-          "eans": [
-            "5905991405306"
-          ]
+          "sku": ["TF-24026"],
+          "eans": ["5905991405306"]
         },
         {
           "name": "Silver Aluminium",
           "hex": "C0C0C0",
-          "sku": [
-            "TF-24021"
-          ],
-          "eans": [
-            "5905991405252"
-          ]
+          "sku": ["TF-24021"],
+          "eans": ["5905991405252"]
         },
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24016"
-          ],
-          "eans": [
-            "5905991405207"
-          ]
+          "sku": ["TF-24016"],
+          "eans": ["5905991405207"]
         },
         {
           "name": "Sorbet Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24023"
-          ],
-          "eans": [
-            "5905991405276"
-          ]
+          "sku": ["TF-24023"],
+          "eans": ["5905991405276"]
         },
         {
           "name": "Strawberry Pink",
           "hex": "FFC0CB",
-          "sku": [
-            "TF-24025"
-          ],
-          "eans": [
-            "5905991405290"
-          ]
+          "sku": ["TF-24025"],
+          "eans": ["5905991405290"]
         },
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24020"
-          ],
-          "eans": [
-            "5905991405245"
-          ]
+          "sku": ["TF-24020"],
+          "eans": ["5905991405245"]
         },
         {
           "name": "Transparent Blue",
           "hex": "0000FF",
           "translucent": true,
-          "sku": [
-            "TF-24027"
-          ],
-          "eans": [
-            "5905991405313"
-          ]
+          "sku": ["TF-24027"],
+          "eans": ["5905991405313"]
         },
         {
           "name": "Transparent Red",
           "hex": "FF0000",
           "translucent": true,
-          "sku": [
-            "TF-24028"
-          ],
-          "eans": [
-            "5905991405320"
-          ]
+          "sku": ["TF-24028"],
+          "eans": ["5905991405320"]
         }
       ],
       "finish": "glossy"
@@ -683,38 +455,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 75],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24084"
-          ],
-          "eans": [
-            "5907138400922"
-          ]
+          "sku": ["TF-24084"],
+          "eans": ["5907138400922"]
         },
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24085"
-          ],
-          "eans": [
-            "5907138400939"
-          ]
+          "sku": ["TF-24085"],
+          "eans": ["5907138400939"]
         }
       ],
       "finish": "glossy"
@@ -729,38 +485,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 75],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24090"
-          ],
-          "eans": [
-            "5907138400984"
-          ]
+          "sku": ["TF-24090"],
+          "eans": ["5907138400984"]
         },
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24091"
-          ],
-          "eans": [
-            "5907138400991"
-          ]
+          "sku": ["TF-24091"],
+          "eans": ["5907138400991"]
         },
         {
           "name": "Basalt Grey",
@@ -826,138 +566,82 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 55],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Energy Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24035"
-          ],
-          "eans": [
-            "5905991405399"
-          ]
+          "sku": ["TF-24035"],
+          "eans": ["5905991405399"]
         },
         {
           "name": "Fire Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24034"
-          ],
-          "eans": [
-            "5905991405382"
-          ]
+          "sku": ["TF-24034"],
+          "eans": ["5905991405382"]
         },
         {
           "name": "Grid Beige",
           "hex": "F5F5DC",
-          "sku": [
-            "TF-24038"
-          ],
-          "eans": [
-            "5905991405429"
-          ]
+          "sku": ["TF-24038"],
+          "eans": ["5905991405429"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24029"
-          ],
-          "eans": [
-            "5905991405337"
-          ]
+          "sku": ["TF-24029"],
+          "eans": ["5905991405337"]
         },
         {
           "name": "Mirage Grey",
           "hex": "BDC7C6",
-          "sku": [
-            "TF-24032"
-          ],
-          "eans": [
-            "5905991405368"
-          ]
+          "sku": ["TF-24032"],
+          "eans": ["5905991405368"]
         },
         {
           "name": "Moss Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24039"
-          ],
-          "eans": [
-            "5905991405436"
-          ]
+          "sku": ["TF-24039"],
+          "eans": ["5905991405436"]
         },
         {
           "name": "Moss Grey",
           "hex": "56574F",
-          "sku": [
-            "TF-24031"
-          ],
-          "eans": [
-            "5905991405351"
-          ]
+          "sku": ["TF-24031"],
+          "eans": ["5905991405351"]
         },
         {
           "name": "Pure Orange",
           "hex": "FFA500",
-          "sku": [
-            "TF-24037"
-          ],
-          "eans": [
-            "5905991405412"
-          ]
+          "sku": ["TF-24037"],
+          "eans": ["5905991405412"]
         },
         {
           "name": "Quantum Purple",
           "hex": "800080",
-          "sku": [
-            "TF-24040"
-          ],
-          "eans": [
-            "5905991405443"
-          ]
+          "sku": ["TF-24040"],
+          "eans": ["5905991405443"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24030"
-          ],
-          "eans": [
-            "5905991405344"
-          ]
+          "sku": ["TF-24030"],
+          "eans": ["5905991405344"]
         },
         {
           "name": "Tuscany Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24036"
-          ],
-          "eans": [
-            "5905991405405"
-          ]
+          "sku": ["TF-24036"],
+          "eans": ["5905991405405"]
         },
         {
           "name": "Winter Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24033"
-          ],
-          "eans": [
-            "5905991405375"
-          ]
+          "sku": ["TF-24033"],
+          "eans": ["5905991405375"]
         }
       ],
       "finish": "glossy"
@@ -973,118 +657,70 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24224"
-          ],
-          "eans": [
-            "5907138403732"
-          ]
+          "sku": ["TF-24224"],
+          "eans": ["5907138403732"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24220"
-          ],
-          "eans": [
-            "5907138403695"
-          ]
+          "sku": ["TF-24220"],
+          "eans": ["5907138403695"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24222"
-          ],
-          "eans": [
-            "5907138403718"
-          ]
+          "sku": ["TF-24222"],
+          "eans": ["5907138403718"]
         },
         {
           "name": "Grey",
           "hex": "565B5C",
-          "sku": [
-            "TF-24223"
-          ],
-          "eans": [
-            "5907138403725"
-          ]
+          "sku": ["TF-24223"],
+          "eans": ["5907138403725"]
         },
         {
           "name": "Magenta",
           "hex": "FF00FF",
-          "sku": [
-            "TF-24233"
-          ],
-          "eans": [
-            "5907138413601"
-          ]
+          "sku": ["TF-24233"],
+          "eans": ["5907138413601"]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "sku": [
-            "TF-24232"
-          ],
-          "eans": [
-            "5907138413595"
-          ]
+          "sku": ["TF-24232"],
+          "eans": ["5907138413595"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24219"
-          ],
-          "eans": [
-            "5907138403688"
-          ]
+          "sku": ["TF-24219"],
+          "eans": ["5907138403688"]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "TF-24234"
-          ],
-          "eans": [
-            "5907138413618"
-          ]
+          "sku": ["TF-24234"],
+          "eans": ["5907138413618"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24218"
-          ],
-          "eans": [
-            "5907138403671"
-          ]
+          "sku": ["TF-24218"],
+          "eans": ["5907138403671"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24221"
-          ],
-          "eans": [
-            "5907138403701"
-          ]
+          "sku": ["TF-24221"],
+          "eans": ["5907138403701"]
         }
       ],
       "finish": "glossy"
@@ -1100,128 +736,76 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Army Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24200"
-          ],
-          "eans": [
-            "5907138401592"
-          ]
+          "sku": ["TF-24200"],
+          "eans": ["5907138401592"]
         },
         {
           "name": "Camo Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24201"
-          ],
-          "eans": [
-            "5907138401608"
-          ]
+          "sku": ["TF-24201"],
+          "eans": ["5907138401608"]
         },
         {
           "name": "Desert Beige",
           "hex": "F5F5DC",
-          "sku": [
-            "TF-24202"
-          ],
-          "eans": [
-            "5907138401615"
-          ]
+          "sku": ["TF-24202"],
+          "eans": ["5907138401615"]
         },
         {
           "name": "Jungle Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24203"
-          ],
-          "eans": [
-            "5907138401622"
-          ]
+          "sku": ["TF-24203"],
+          "eans": ["5907138401622"]
         },
         {
           "name": "Military Olive",
           "hex": "474338",
-          "sku": [
-            "TF-24199"
-          ],
-          "eans": [
-            "5907138401585"
-          ]
+          "sku": ["TF-24199"],
+          "eans": ["5907138401585"]
         },
         {
           "name": "Night Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24205"
-          ],
-          "eans": [
-            "5907138401646"
-          ]
+          "sku": ["TF-24205"],
+          "eans": ["5907138401646"]
         },
         {
           "name": "October Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24204"
-          ],
-          "eans": [
-            "5907138401639"
-          ]
+          "sku": ["TF-24204"],
+          "eans": ["5907138401639"]
         },
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24198"
-          ],
-          "eans": [
-            "5907138401158"
-          ]
+          "sku": ["TF-24198"],
+          "eans": ["5907138401158"]
         },
         {
           "name": "Stealth Black",
           "hex": "000000",
-          "sku": [
-            "TF-24208"
-          ],
-          "eans": [
-            "5907138401677"
-          ]
+          "sku": ["TF-24208"],
+          "eans": ["5907138401677"]
         },
         {
           "name": "Trooper Grey",
           "hex": "C3C7C6",
-          "sku": [
-            "TF-24206"
-          ],
-          "eans": [
-            "5907138401653"
-          ]
+          "sku": ["TF-24206"],
+          "eans": ["5907138401653"]
         },
         {
           "name": "Urban Grey",
           "hex": "575955",
-          "sku": [
-            "TF-24207"
-          ],
-          "eans": [
-            "5907138401660"
-          ]
+          "sku": ["TF-24207"],
+          "eans": ["5907138401660"]
         }
       ],
       "finish": "matte"
@@ -1236,38 +820,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24193"
-          ],
-          "eans": [
-            "5907138401905"
-          ]
+          "sku": ["TF-24193"],
+          "eans": ["5907138401905"]
         },
         {
           "name": "Stealth Black",
           "hex": "000000",
-          "sku": [
-            "TF-24192"
-          ],
-          "eans": [
-            "5907138401691"
-          ]
+          "sku": ["TF-24192"],
+          "eans": ["5907138401691"]
         },
         {
           "name": "Army Green",
@@ -1319,168 +887,100 @@
           "spool_weight": 260
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        215
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Basalt Grey",
           "hex": "606A6E",
-          "sku": [
-            "TF-24002"
-          ],
-          "eans": [
-            "5905991405092"
-          ]
+          "sku": ["TF-24002"],
+          "eans": ["5905991405092"]
         },
         {
           "name": "Bison Brown",
           "hex": "8B4513",
-          "sku": [
-            "TF-24010"
-          ],
-          "eans": [
-            "5907138400397"
-          ]
+          "sku": ["TF-24010"],
+          "eans": ["5907138400397"]
         },
         {
           "name": "Circuit Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24007"
-          ],
-          "eans": [
-            "5905991405146"
-          ]
+          "sku": ["TF-24007"],
+          "eans": ["5905991405146"]
         },
         {
           "name": "Cloud Grey",
           "hex": "C7C9C5",
-          "sku": [
-            "TF-24003"
-          ],
-          "eans": [
-            "5905991405108"
-          ]
+          "sku": ["TF-24003"],
+          "eans": ["5905991405108"]
         },
         {
           "name": "Machinery Orange",
           "hex": "FFA500",
-          "sku": [
-            "TF-24012"
-          ],
-          "eans": [
-            "5905991405160"
-          ]
+          "sku": ["TF-24012"],
+          "eans": ["5905991405160"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24000"
-          ],
-          "eans": [
-            "5905991405078"
-          ]
+          "sku": ["TF-24000"],
+          "eans": ["5905991405078"]
         },
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24004"
-          ],
-          "eans": [
-            "5905991405115"
-          ]
+          "sku": ["TF-24004"],
+          "eans": ["5905991405115"]
         },
         {
           "name": "Plasma Purple",
           "hex": "800080",
-          "sku": [
-            "TF-24014"
-          ],
-          "eans": [
-            "5905991405184"
-          ]
+          "sku": ["TF-24014"],
+          "eans": ["5905991405184"]
         },
         {
           "name": "Silver Aluminium",
           "hex": "C0C0C0",
-          "sku": [
-            "TF-24006"
-          ],
-          "eans": [
-            "5905991405139"
-          ]
+          "sku": ["TF-24006"],
+          "eans": ["5905991405139"]
         },
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24008"
-          ],
-          "eans": [
-            "5907138400373"
-          ]
+          "sku": ["TF-24008"],
+          "eans": ["5907138400373"]
         },
         {
           "name": "Sorbet Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24011"
-          ],
-          "eans": [
-            "5905991405153"
-          ]
+          "sku": ["TF-24011"],
+          "eans": ["5905991405153"]
         },
         {
           "name": "Strawberry Pink",
           "hex": "FFC0CB",
-          "sku": [
-            "TF-24013"
-          ],
-          "eans": [
-            "5905991405177"
-          ]
+          "sku": ["TF-24013"],
+          "eans": ["5905991405177"]
         },
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24005"
-          ],
-          "eans": [
-            "5905991405122"
-          ]
+          "sku": ["TF-24005"],
+          "eans": ["5905991405122"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24001"
-          ],
-          "eans": [
-            "5905991405085"
-          ]
+          "sku": ["TF-24001"],
+          "eans": ["5905991405085"]
         },
         {
           "name": "Wood Ash",
           "hex": "E9DEC5",
-          "sku": [
-            "TF-24009"
-          ],
-          "eans": [
-            "5907138400380"
-          ]
+          "sku": ["TF-24009"],
+          "eans": ["5907138400380"]
         }
       ],
       "finish": "glossy"
@@ -1495,38 +995,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        215
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24082"
-          ],
-          "eans": [
-            "5907138400908"
-          ]
+          "sku": ["TF-24082"],
+          "eans": ["5907138400908"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24083"
-          ],
-          "eans": [
-            "5907138400915"
-          ]
+          "sku": ["TF-24083"],
+          "eans": ["5907138400915"]
         }
       ],
       "finish": "glossy"
@@ -1541,38 +1025,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        215
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24088"
-          ],
-          "eans": [
-            "5907138400960"
-          ]
+          "sku": ["TF-24088"],
+          "eans": ["5907138400960"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24089"
-          ],
-          "eans": [
-            "5907138400977"
-          ]
+          "sku": ["TF-24089"],
+          "eans": ["5907138400977"]
         },
         {
           "name": "Basalt Grey",
@@ -1640,68 +1108,40 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        270
-      ],
-      "bed_temp_range": [
-        75,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 270],
+      "bed_temp_range": [75, 100],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24174"
-          ],
-          "eans": [
-            "5907138402896"
-          ]
+          "sku": ["TF-24174"],
+          "eans": ["5907138402896"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24175"
-          ],
-          "eans": [
-            "5907138402902"
-          ]
+          "sku": ["TF-24175"],
+          "eans": ["5907138402902"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24178"
-          ],
-          "eans": [
-            "5907138402940"
-          ]
+          "sku": ["TF-24178"],
+          "eans": ["5907138402940"]
         },
         {
           "name": "Grey",
           "hex": "49535A",
-          "sku": [
-            "TF-24177"
-          ],
-          "eans": [
-            "5907138402933"
-          ]
+          "sku": ["TF-24177"],
+          "eans": ["5907138402933"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24176"
-          ],
-          "eans": [
-            "5907138402919"
-          ]
+          "sku": ["TF-24176"],
+          "eans": ["5907138402919"]
         }
       ],
       "fill": "carbon fiber"
@@ -1717,78 +1157,46 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        265
-      ],
-      "bed_temp_range": [
-        75,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 265],
+      "bed_temp_range": [75, 100],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Grass Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24170"
-          ],
-          "eans": [
-            "5907138402858"
-          ]
+          "sku": ["TF-24170"],
+          "eans": ["5907138402858"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24173"
-          ],
-          "eans": [
-            "5907138402889"
-          ]
+          "sku": ["TF-24173"],
+          "eans": ["5907138402889"]
         },
         {
           "name": "Pure Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24169"
-          ],
-          "eans": [
-            "5907138402841"
-          ]
+          "sku": ["TF-24169"],
+          "eans": ["5907138402841"]
         },
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24171"
-          ],
-          "eans": [
-            "5907138402865"
-          ]
+          "sku": ["TF-24171"],
+          "eans": ["5907138402865"]
         },
         {
           "name": "Slate Grey",
           "hex": "4D5158",
-          "sku": [
-            "TF-24172"
-          ],
-          "eans": [
-            "5907138402872"
-          ]
+          "sku": ["TF-24172"],
+          "eans": ["5907138402872"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24167"
-          ],
-          "eans": [
-            "5907138402827"
-          ]
+          "sku": ["TF-24167"],
+          "eans": ["5907138402827"]
         }
       ],
       "finish": "glossy"
@@ -1804,148 +1212,88 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Camel Beige",
           "hex": "F5F5DC",
-          "sku": [
-            "TF-24184"
-          ],
-          "eans": [
-            "5907138403268"
-          ]
+          "sku": ["TF-24184"],
+          "eans": ["5907138403268"]
         },
         {
           "name": "Cobalt Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24180"
-          ],
-          "eans": [
-            "5907138403206"
-          ]
+          "sku": ["TF-24180"],
+          "eans": ["5907138403206"]
         },
         {
           "name": "Dark Grey",
           "hex": "717779",
-          "sku": [
-            "TF-24182"
-          ],
-          "eans": [
-            "5907138403220"
-          ]
+          "sku": ["TF-24182"],
+          "eans": ["5907138403220"]
         },
         {
           "name": "Jet Black",
           "hex": "000000",
-          "sku": [
-            "TF-24185"
-          ],
-          "eans": [
-            "5907138403299"
-          ]
+          "sku": ["TF-24185"],
+          "eans": ["5907138403299"]
         },
         {
           "name": "Light Grey",
           "hex": "D3D7D3",
-          "sku": [
-            "TF-24183"
-          ],
-          "eans": [
-            "5907138403237"
-          ]
+          "sku": ["TF-24183"],
+          "eans": ["5907138403237"]
         },
         {
           "name": "Tooling Dark Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24257"
-          ],
-          "eans": [
-            "5904433781718"
-          ]
+          "sku": ["TF-24257"],
+          "eans": ["5904433781718"]
         },
         {
           "name": "Tooling Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24191"
-          ],
-          "eans": [
-            "5907138403367"
-          ]
+          "sku": ["TF-24191"],
+          "eans": ["5907138403367"]
         },
         {
           "name": "Tooling Lime",
           "hex": "E4E01A",
-          "sku": [
-            "TF-24188"
-          ],
-          "eans": [
-            "5907138403329"
-          ]
+          "sku": ["TF-24188"],
+          "eans": ["5907138403329"]
         },
         {
           "name": "Tooling Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24256"
-          ],
-          "eans": [
-            "5904433781725"
-          ]
+          "sku": ["TF-24256"],
+          "eans": ["5904433781725"]
         },
         {
           "name": "Tooling Turquoise",
           "hex": "40E0D0",
-          "sku": [
-            "TF-24190"
-          ],
-          "eans": [
-            "5907138403343"
-          ]
+          "sku": ["TF-24190"],
+          "eans": ["5907138403343"]
         },
         {
           "name": "Tooling Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24186"
-          ],
-          "eans": [
-            "5907138403305"
-          ]
+          "sku": ["TF-24186"],
+          "eans": ["5907138403305"]
         },
         {
           "name": "Vivid Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24181"
-          ],
-          "eans": [
-            "5907138403213"
-          ]
+          "sku": ["TF-24181"],
+          "eans": ["5907138403213"]
         },
         {
           "name": "Warm White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24179"
-          ],
-          "eans": [
-            "5907138402643"
-          ]
+          "sku": ["TF-24179"],
+          "eans": ["5907138402643"]
         }
       ],
       "finish": "matte"
@@ -1961,98 +1309,58 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        255
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 255],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24253"
-          ],
-          "eans": [
-            "5907138404401"
-          ]
+          "sku": ["TF-24253"],
+          "eans": ["5907138404401"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24248"
-          ],
-          "eans": [
-            "5907138404364"
-          ]
+          "sku": ["TF-24248"],
+          "eans": ["5907138404364"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24251"
-          ],
-          "eans": [
-            "5907138404388"
-          ]
+          "sku": ["TF-24251"],
+          "eans": ["5907138404388"]
         },
         {
           "name": "Grey",
           "hex": "585E5C",
-          "sku": [
-            "TF-24252"
-          ],
-          "eans": [
-            "5907138404395"
-          ]
+          "sku": ["TF-24252"],
+          "eans": ["5907138404395"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24247"
-          ],
-          "eans": [
-            "5907138404357"
-          ]
+          "sku": ["TF-24247"],
+          "eans": ["5907138404357"]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "TF-24249"
-          ],
-          "eans": [
-            "5907138404333"
-          ]
+          "sku": ["TF-24249"],
+          "eans": ["5907138404333"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24246"
-          ],
-          "eans": [
-            "5907138404340"
-          ]
+          "sku": ["TF-24246"],
+          "eans": ["5907138404340"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24250"
-          ],
-          "eans": [
-            "5907138404371"
-          ]
+          "sku": ["TF-24250"],
+          "eans": ["5907138404371"]
         }
       ],
       "finish": "glossy"
@@ -2068,78 +1376,46 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 75],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Basalt Grey",
           "hex": "5A6568",
-          "sku": [
-            "TF-24058"
-          ],
-          "eans": [
-            "5905991406082"
-          ]
+          "sku": ["TF-24058"],
+          "eans": ["5905991406082"]
         },
         {
           "name": "Cloud Grey",
           "hex": "BBBEBA",
-          "sku": [
-            "TF-24059"
-          ],
-          "eans": [
-            "5905991406099"
-          ]
+          "sku": ["TF-24059"],
+          "eans": ["5905991406099"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24056"
-          ],
-          "eans": [
-            "5905991406068"
-          ]
+          "sku": ["TF-24056"],
+          "eans": ["5905991406068"]
         },
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24060"
-          ],
-          "eans": [
-            "5905991406105"
-          ]
+          "sku": ["TF-24060"],
+          "eans": ["5905991406105"]
         },
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24057"
-          ],
-          "eans": [
-            "5905991406075"
-          ]
+          "sku": ["TF-24057"],
+          "eans": ["5905991406075"]
         },
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24061"
-          ],
-          "eans": [
-            "5905991406112"
-          ]
+          "sku": ["TF-24061"],
+          "eans": ["5905991406112"]
         }
       ],
       "finish": "glossy"
@@ -2155,88 +1431,52 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 55],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24101"
-          ],
-          "eans": [
-            "5907138401264"
-          ]
+          "sku": ["TF-24101"],
+          "eans": ["5907138401264"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24102"
-          ],
-          "eans": [
-            "5907138401271"
-          ]
+          "sku": ["TF-24102"],
+          "eans": ["5907138401271"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24107"
-          ],
-          "eans": [
-            "5907138401325"
-          ]
+          "sku": ["TF-24107"],
+          "eans": ["5907138401325"]
         },
         {
           "name": "Grey",
           "hex": "869497",
-          "sku": [
-            "TF-24106"
-          ],
-          "eans": [
-            "5907138401318"
-          ]
+          "sku": ["TF-24106"],
+          "eans": ["5907138401318"]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "sku": [
-            "TF-24105"
-          ],
-          "eans": [
-            "5907138401301"
-          ]
+          "sku": ["TF-24105"],
+          "eans": ["5907138401301"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24103"
-          ],
-          "eans": [
-            "5907138401288"
-          ]
+          "sku": ["TF-24103"],
+          "eans": ["5907138401288"]
         },
         {
           "name": "Violet",
           "hex": "800080",
-          "sku": [
-            "TF-24104"
-          ],
-          "eans": [
-            "5907138401295"
-          ]
+          "sku": ["TF-24104"],
+          "eans": ["5907138401295"]
         }
       ],
       "fill": "carbon fiber"
@@ -2252,138 +1492,82 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 55],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Energy Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24076"
-          ],
-          "eans": [
-            "5905991406266"
-          ]
+          "sku": ["TF-24076"],
+          "eans": ["5905991406266"]
         },
         {
           "name": "Fire Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24075"
-          ],
-          "eans": [
-            "5905991406259"
-          ]
+          "sku": ["TF-24075"],
+          "eans": ["5905991406259"]
         },
         {
           "name": "Grid Beige",
           "hex": "F5F5DC",
-          "sku": [
-            "TF-24079"
-          ],
-          "eans": [
-            "5905991406297"
-          ]
+          "sku": ["TF-24079"],
+          "eans": ["5905991406297"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24070"
-          ],
-          "eans": [
-            "5905991406204"
-          ]
+          "sku": ["TF-24070"],
+          "eans": ["5905991406204"]
         },
         {
           "name": "Mirage Grey",
           "hex": "BDC7C6",
-          "sku": [
-            "TF-24073"
-          ],
-          "eans": [
-            "5905991406235"
-          ]
+          "sku": ["TF-24073"],
+          "eans": ["5905991406235"]
         },
         {
           "name": "Moss Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24080"
-          ],
-          "eans": [
-            "5905991406303"
-          ]
+          "sku": ["TF-24080"],
+          "eans": ["5905991406303"]
         },
         {
           "name": "Moss Grey",
           "hex": "56574F",
-          "sku": [
-            "TF-24072"
-          ],
-          "eans": [
-            "5905991406228"
-          ]
+          "sku": ["TF-24072"],
+          "eans": ["5905991406228"]
         },
         {
           "name": "Pure Orange",
           "hex": "FFA500",
-          "sku": [
-            "TF-24078"
-          ],
-          "eans": [
-            "5905991406280"
-          ]
+          "sku": ["TF-24078"],
+          "eans": ["5905991406280"]
         },
         {
           "name": "Quantum Purple",
           "hex": "800080",
-          "sku": [
-            "TF-24081"
-          ],
-          "eans": [
-            "5905991406310"
-          ]
+          "sku": ["TF-24081"],
+          "eans": ["5905991406310"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24071"
-          ],
-          "eans": [
-            "5905991406211"
-          ]
+          "sku": ["TF-24071"],
+          "eans": ["5905991406211"]
         },
         {
           "name": "Tuscany Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24077"
-          ],
-          "eans": [
-            "5905991406273"
-          ]
+          "sku": ["TF-24077"],
+          "eans": ["5905991406273"]
         },
         {
           "name": "Winter Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24074"
-          ],
-          "eans": [
-            "5905991406242"
-          ]
+          "sku": ["TF-24074"],
+          "eans": ["5905991406242"]
         }
       ],
       "finish": "glossy"
@@ -2399,118 +1583,70 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24231"
-          ],
-          "eans": [
-            "5907138403800"
-          ]
+          "sku": ["TF-24231"],
+          "eans": ["5907138403800"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24227"
-          ],
-          "eans": [
-            "5907138403763"
-          ]
+          "sku": ["TF-24227"],
+          "eans": ["5907138403763"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24229"
-          ],
-          "eans": [
-            "5907138403787"
-          ]
+          "sku": ["TF-24229"],
+          "eans": ["5907138403787"]
         },
         {
           "name": "Grey",
           "hex": "565B5C",
-          "sku": [
-            "TF-24230"
-          ],
-          "eans": [
-            "5907138403794"
-          ]
+          "sku": ["TF-24230"],
+          "eans": ["5907138403794"]
         },
         {
           "name": "Magenta",
           "hex": "FF00FF",
-          "sku": [
-            "TF-24236"
-          ],
-          "eans": [
-            "5907138413632"
-          ]
+          "sku": ["TF-24236"],
+          "eans": ["5907138413632"]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "sku": [
-            "TF-24235"
-          ],
-          "eans": [
-            "5907138413625"
-          ]
+          "sku": ["TF-24235"],
+          "eans": ["5907138413625"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24226"
-          ],
-          "eans": [
-            "5907138403756"
-          ]
+          "sku": ["TF-24226"],
+          "eans": ["5907138403756"]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "TF-24237"
-          ],
-          "eans": [
-            "5907138413649"
-          ]
+          "sku": ["TF-24237"],
+          "eans": ["5907138413649"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24225"
-          ],
-          "eans": [
-            "5907138403749"
-          ]
+          "sku": ["TF-24225"],
+          "eans": ["5907138403749"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24228"
-          ],
-          "eans": [
-            "5907138403770"
-          ]
+          "sku": ["TF-24228"],
+          "eans": ["5907138403770"]
         }
       ],
       "finish": "glossy"
@@ -2526,128 +1662,76 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Army Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24158"
-          ],
-          "eans": [
-            "5907138402735"
-          ]
+          "sku": ["TF-24158"],
+          "eans": ["5907138402735"]
         },
         {
           "name": "Camo Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24159"
-          ],
-          "eans": [
-            "5907138402742"
-          ]
+          "sku": ["TF-24159"],
+          "eans": ["5907138402742"]
         },
         {
           "name": "Desert Beige",
           "hex": "F5F5DC",
-          "sku": [
-            "TF-24160"
-          ],
-          "eans": [
-            "5907138402759"
-          ]
+          "sku": ["TF-24160"],
+          "eans": ["5907138402759"]
         },
         {
           "name": "Jungle Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24161"
-          ],
-          "eans": [
-            "5907138402766"
-          ]
+          "sku": ["TF-24161"],
+          "eans": ["5907138402766"]
         },
         {
           "name": "Military Olive",
           "hex": "474338",
-          "sku": [
-            "TF-24157"
-          ],
-          "eans": [
-            "5907138402728"
-          ]
+          "sku": ["TF-24157"],
+          "eans": ["5907138402728"]
         },
         {
           "name": "Night Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24163"
-          ],
-          "eans": [
-            "5907138402780"
-          ]
+          "sku": ["TF-24163"],
+          "eans": ["5907138402780"]
         },
         {
           "name": "October Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24162"
-          ],
-          "eans": [
-            "5907138402773"
-          ]
+          "sku": ["TF-24162"],
+          "eans": ["5907138402773"]
         },
         {
           "name": "Snow White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24150"
-          ],
-          "eans": [
-            "5907138402650"
-          ]
+          "sku": ["TF-24150"],
+          "eans": ["5907138402650"]
         },
         {
           "name": "Stealth Black",
           "hex": "000000",
-          "sku": [
-            "TF-24166"
-          ],
-          "eans": [
-            "5907138402810"
-          ]
+          "sku": ["TF-24166"],
+          "eans": ["5907138402810"]
         },
         {
           "name": "Trooper Grey",
           "hex": "C3C7C6",
-          "sku": [
-            "TF-24164"
-          ],
-          "eans": [
-            "5907138402797"
-          ]
+          "sku": ["TF-24164"],
+          "eans": ["5907138402797"]
         },
         {
           "name": "Urban Grey",
           "hex": "575955",
-          "sku": [
-            "TF-24165"
-          ],
-          "eans": [
-            "5907138402803"
-          ]
+          "sku": ["TF-24165"],
+          "eans": ["5907138402803"]
         }
       ],
       "finish": "matte"
@@ -2663,168 +1747,100 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        215
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Basalt Grey",
           "hex": "606A6E",
-          "sku": [
-            "TF-24043"
-          ],
-          "eans": [
-            "5905991405962"
-          ]
+          "sku": ["TF-24043"],
+          "eans": ["5905991405962"]
         },
         {
           "name": "Bison Brown",
           "hex": "8B4513",
-          "sku": [
-            "TF-24051"
-          ],
-          "eans": [
-            "5907138400427"
-          ]
+          "sku": ["TF-24051"],
+          "eans": ["5907138400427"]
         },
         {
           "name": "Circuit Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24048"
-          ],
-          "eans": [
-            "5905991406013"
-          ]
+          "sku": ["TF-24048"],
+          "eans": ["5905991406013"]
         },
         {
           "name": "Cloud Grey",
           "hex": "C7C9C5",
-          "sku": [
-            "TF-24044"
-          ],
-          "eans": [
-            "5905991405979"
-          ]
+          "sku": ["TF-24044"],
+          "eans": ["5905991405979"]
         },
         {
           "name": "Machinery Orange",
           "hex": "FFA500",
-          "sku": [
-            "TF-24053"
-          ],
-          "eans": [
-            "5905991406037"
-          ]
+          "sku": ["TF-24053"],
+          "eans": ["5905991406037"]
         },
         {
           "name": "Midnight Black",
           "hex": "000000",
-          "sku": [
-            "TF-24041"
-          ],
-          "eans": [
-            "5905991405948"
-          ]
+          "sku": ["TF-24041"],
+          "eans": ["5905991405948"]
         },
         {
           "name": "Performance Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24045"
-          ],
-          "eans": [
-            "5905991405986"
-          ]
+          "sku": ["TF-24045"],
+          "eans": ["5905991405986"]
         },
         {
           "name": "Plasma Purple",
           "hex": "800080",
-          "sku": [
-            "TF-24055"
-          ],
-          "eans": [
-            "5905991406051"
-          ]
+          "sku": ["TF-24055"],
+          "eans": ["5905991406051"]
         },
         {
           "name": "Silver Aluminium",
           "hex": "C0C0C0",
-          "sku": [
-            "TF-24047"
-          ],
-          "eans": [
-            "5905991406006"
-          ]
+          "sku": ["TF-24047"],
+          "eans": ["5905991406006"]
         },
         {
           "name": "Sky Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24049"
-          ],
-          "eans": [
-            "5907138400403"
-          ]
+          "sku": ["TF-24049"],
+          "eans": ["5907138400403"]
         },
         {
           "name": "Sorbet Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "TF-24052"
-          ],
-          "eans": [
-            "5905991406020"
-          ]
+          "sku": ["TF-24052"],
+          "eans": ["5905991406020"]
         },
         {
           "name": "Strawberry Pink",
           "hex": "FFC0CB",
-          "sku": [
-            "TF-24054"
-          ],
-          "eans": [
-            "5905991406044"
-          ]
+          "sku": ["TF-24054"],
+          "eans": ["5905991406044"]
         },
         {
           "name": "Technical Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24046"
-          ],
-          "eans": [
-            "5905991405993"
-          ]
+          "sku": ["TF-24046"],
+          "eans": ["5905991405993"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24042"
-          ],
-          "eans": [
-            "5905991405955"
-          ]
+          "sku": ["TF-24042"],
+          "eans": ["5905991405955"]
         },
         {
           "name": "Wood Ash",
           "hex": "E9DEC5",
-          "sku": [
-            "TF-24050"
-          ],
-          "eans": [
-            "5907138400410"
-          ]
+          "sku": ["TF-24050"],
+          "eans": ["5907138400410"]
         }
       ],
       "finish": "glossy"
@@ -2840,68 +1856,40 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [40, 80],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24126"
-          ],
-          "eans": [
-            "5907138401998"
-          ]
+          "sku": ["TF-24126"],
+          "eans": ["5907138401998"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24125"
-          ],
-          "eans": [
-            "5907138401981"
-          ]
+          "sku": ["TF-24125"],
+          "eans": ["5907138401981"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24124"
-          ],
-          "eans": [
-            "5907138401974"
-          ]
+          "sku": ["TF-24124"],
+          "eans": ["5907138401974"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24123"
-          ],
-          "eans": [
-            "5907138401967"
-          ]
+          "sku": ["TF-24123"],
+          "eans": ["5907138401967"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24122"
-          ],
-          "eans": [
-            "5907138401936"
-          ]
+          "sku": ["TF-24122"],
+          "eans": ["5907138401936"]
         }
       ],
       "finish": "glossy"
@@ -2917,68 +1905,40 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [40, 80],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24131"
-          ],
-          "eans": [
-            "5907138402063"
-          ]
+          "sku": ["TF-24131"],
+          "eans": ["5907138402063"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24130"
-          ],
-          "eans": [
-            "5907138402056"
-          ]
+          "sku": ["TF-24130"],
+          "eans": ["5907138402056"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24129"
-          ],
-          "eans": [
-            "5907138402049"
-          ]
+          "sku": ["TF-24129"],
+          "eans": ["5907138402049"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24128"
-          ],
-          "eans": [
-            "5907138402032"
-          ]
+          "sku": ["TF-24128"],
+          "eans": ["5907138402032"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24127"
-          ],
-          "eans": [
-            "5907138402001"
-          ]
+          "sku": ["TF-24127"],
+          "eans": ["5907138402001"]
         }
       ],
       "finish": "glossy"
@@ -2994,68 +1954,40 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [40, 80],
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TF-24136"
-          ],
-          "eans": [
-            "5907138402131"
-          ]
+          "sku": ["TF-24136"],
+          "eans": ["5907138402131"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "TF-24135"
-          ],
-          "eans": [
-            "5907138402124"
-          ]
+          "sku": ["TF-24135"],
+          "eans": ["5907138402124"]
         },
         {
           "name": "Green",
           "hex": "00FF00",
-          "sku": [
-            "TF-24134"
-          ],
-          "eans": [
-            "5907138402117"
-          ]
+          "sku": ["TF-24134"],
+          "eans": ["5907138402117"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "TF-24133"
-          ],
-          "eans": [
-            "5907138402100"
-          ]
+          "sku": ["TF-24133"],
+          "eans": ["5907138402100"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "TF-24132"
-          ],
-          "eans": [
-            "5907138402070"
-          ]
+          "sku": ["TF-24132"],
+          "eans": ["5907138402070"]
         }
       ],
       "finish": "glossy"
@@ -3071,71 +2003,43 @@
           "spool_weight": 260
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "010006",
-          "sku": [
-            "TF-24215"
-          ],
-          "eans": [
-            "5907138401875"
-          ]
+          "sku": ["TF-24215"],
+          "eans": ["5907138401875"]
         },
         {
           "name": "Blue",
           "hex": "6A9DB2",
-          "sku": [
-            "TF-24216"
-          ],
-          "eans": [
-            "5907138401882"
-          ]
+          "sku": ["TF-24216"],
+          "eans": ["5907138401882"]
         },
         {
           "name": "Green",
           "hex": "63765A",
-          "sku": [
-            "TF-24121"
-          ],
-          "eans": [
-            "5907138401929"
-          ]
+          "sku": ["TF-24121"],
+          "eans": ["5907138401929"]
         },
         {
           "name": "Grey",
           "hex": "636268",
-          "sku": [
-            "TF-24120"
-          ],
-          "eans": [
-            "5907138401912"
-          ]
+          "sku": ["TF-24120"],
+          "eans": ["5907138401912"]
         },
         {
           "name": "Red",
           "hex": "934948",
-          "sku": [
-            "TF-24217"
-          ],
-          "eans": [
-            "5907138401899"
-          ]
+          "sku": ["TF-24217"],
+          "eans": ["5907138401899"]
         }
       ],
       "country_of_origin": "PL",
       "fill": "carbon fiber",
-      "extruder_temp_range": [
-        230,
-        270
-      ],
-      "bed_temp_range": [
-        75,
-        100
-      ]
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [75, 100]
     },
     {
       "name": "{color_name}",
@@ -3148,81 +2052,49 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "2D2E30",
-          "sku": [
-            "TF-24108"
-          ],
-          "eans": [
-            "5907138401332"
-          ]
+          "sku": ["TF-24108"],
+          "eans": ["5907138401332"]
         },
         {
           "name": "Blue",
           "hex": "0A748E",
-          "sku": [
-            "TF-24109"
-          ],
-          "eans": [
-            "5907138401349"
-          ]
+          "sku": ["TF-24109"],
+          "eans": ["5907138401349"]
         },
         {
           "name": "Green",
           "hex": "275749",
-          "sku": [
-            "TF-24113"
-          ],
-          "eans": [
-            "5907138401387"
-          ]
+          "sku": ["TF-24113"],
+          "eans": ["5907138401387"]
         },
         {
           "name": "Grey",
           "hex": "5C6E7A",
-          "sku": [
-            "TF-24112"
-          ],
-          "eans": [
-            "5907138401370"
-          ]
+          "sku": ["TF-24112"],
+          "eans": ["5907138401370"]
         },
         {
           "name": "Purple",
           "hex": "5B425F",
-          "sku": [
-            "TF-24111"
-          ],
-          "eans": [
-            "5907138401363"
-          ]
+          "sku": ["TF-24111"],
+          "eans": ["5907138401363"]
         },
         {
           "name": "Red",
           "hex": "71271A",
-          "sku": [
-            "TF-24110"
-          ],
-          "eans": [
-            "5907138401356"
-          ]
+          "sku": ["TF-24110"],
+          "eans": ["5907138401356"]
         }
       ],
       "country_of_origin": "PL",
       "fill": "carbon fiber",
-      "extruder_temp_range": [
-        240,
-        265
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ]
+      "extruder_temp_range": [240, 265],
+      "bed_temp_range": [60, 70]
     },
     {
       "name": "{color_name}",
@@ -3235,91 +2107,55 @@
           "spool_weight": 205
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "141819",
-          "sku": [
-            "TF-24094"
-          ],
-          "eans": [
-            "5907138401196"
-          ]
+          "sku": ["TF-24094"],
+          "eans": ["5907138401196"]
         },
         {
           "name": "Blue",
           "hex": "255981",
-          "sku": [
-            "TF-24095"
-          ],
-          "eans": [
-            "5907138401202"
-          ]
+          "sku": ["TF-24095"],
+          "eans": ["5907138401202"]
         },
         {
           "name": "Green",
           "hex": "307B64",
-          "sku": [
-            "TF-24100"
-          ],
-          "eans": [
-            "5907138401257"
-          ]
+          "sku": ["TF-24100"],
+          "eans": ["5907138401257"]
         },
         {
           "name": "Grey",
           "hex": "C7D5D8",
-          "sku": [
-            "TF-24099"
-          ],
-          "eans": [
-            "5907138401240"
-          ]
+          "sku": ["TF-24099"],
+          "eans": ["5907138401240"]
         },
         {
           "name": "Purple",
           "hex": "9079A5",
-          "sku": [
-            "TF-24098"
-          ],
-          "eans": [
-            "5907138401233"
-          ]
+          "sku": ["TF-24098"],
+          "eans": ["5907138401233"]
         },
         {
           "name": "Red",
           "hex": "895255",
-          "sku": [
-            "TF-24096"
-          ],
-          "eans": [
-            "5907138401219"
-          ]
+          "sku": ["TF-24096"],
+          "eans": ["5907138401219"]
         },
         {
           "name": "Violet",
           "hex": "8E486D",
-          "sku": [
-            "TF-24097"
-          ],
-          "eans": [
-            "5907138401226"
-          ]
+          "sku": ["TF-24097"],
+          "eans": ["5907138401226"]
         }
       ],
       "country_of_origin": "PL",
       "fill": "carbon fiber",
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        35,
-        45
-      ]
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [35, 45]
     }
   ]
 }

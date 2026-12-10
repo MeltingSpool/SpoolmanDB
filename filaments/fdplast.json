@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        20,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [20, 70],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -154,11 +146,7 @@
         },
         {
           "name": "Gradient",
-          "hex": [
-            "FF0000",
-            "008000",
-            "0000FF"
-          ],
+          "hex": ["FF0000", "008000", "0000FF"],
           "multi_color_direction": "longitudinal"
         }
       ]
@@ -173,9 +161,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "glow": true,
       "country_of_origin": "RU",
       "colors": [
@@ -202,17 +188,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        245,
-        260
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [245, 260],
+      "bed_temp_range": [100, 110],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -333,10 +311,7 @@
         },
         {
           "name": "Gradient",
-          "hex": [
-            "FF0000",
-            "000000"
-          ],
+          "hex": ["FF0000", "000000"],
           "multi_color_direction": "longitudinal"
         }
       ]
@@ -351,9 +326,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -430,10 +403,7 @@
         },
         {
           "name": "Gradient",
-          "hex": [
-            "FF0000",
-            "008000"
-          ],
+          "hex": ["FF0000", "008000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -450,9 +420,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -489,9 +457,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -512,9 +478,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -539,9 +503,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -563,9 +525,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "RU",
       "colors": [
         {
@@ -587,9 +547,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "RU",
       "colors": [
         {

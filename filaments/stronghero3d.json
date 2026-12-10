@@ -16,9 +16,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 50,
       "finish": "glossy",
@@ -37,71 +35,37 @@
         },
         {
           "name": "Gold Red",
-          "hex": [
-            "ffd700",
-            "ff0000"
-          ],
+          "hex": ["ffd700", "ff0000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Candy Silk Rainbow S3",
-          "hex": [
-            "ff5e5b",
-            "ffc05e",
-            "5eae9f",
-            "8eff5e",
-            "c05eff"
-          ],
+          "hex": ["ff5e5b", "ffc05e", "5eae9f", "8eff5e", "c05eff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Silk Rainbow Candy",
-          "hex": [
-            "ff6f91",
-            "ff9671",
-            "ffc75f",
-            "f9f871",
-            "4d807a",
-            "2c73d2"
-          ],
+          "hex": ["ff6f91", "ff9671", "ffc75f", "f9f871", "4d807a", "2c73d2"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Silk Rainbow Candy S2",
-          "hex": [
-            "ff6f91",
-            "ff9671",
-            "ffc75f",
-            "d5cabd",
-            "845ec2"
-          ],
+          "hex": ["ff6f91", "ff9671", "ffc75f", "d5cabd", "845ec2"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Silk Silver Forge Black",
-          "hex": [
-            "c0c0c0",
-            "1f1f1f"
-          ],
+          "hex": ["c0c0c0", "1f1f1f"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Rainbow Silk",
-          "hex": [
-            "ff0000",
-            "00ff00",
-            "0000ff",
-            "ffff00",
-            "ff00ff"
-          ],
+          "hex": ["ff0000", "00ff00", "0000ff", "ffff00", "ff00ff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Gold Forge Red",
-          "hex": [
-            "ffd700",
-            "8b0000"
-          ],
+          "hex": ["ffd700", "8b0000"],
           "multi_color_direction": "coaxial"
         }
       ],
@@ -118,42 +82,24 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 205,
       "bed_temp": 50,
       "finish": "matte",
       "colors": [
         {
           "name": "Matte Palette",
-          "hex": [
-            "2f4f4f",
-            "483d8b",
-            "708090",
-            "bc8f8f"
-          ],
+          "hex": ["2f4f4f", "483d8b", "708090", "bc8f8f"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Matte Multicolor",
-          "hex": [
-            "e6a8d7",
-            "a8d8ea",
-            "aaecd7",
-            "ffffd2"
-          ],
+          "hex": ["e6a8d7", "a8d8ea", "aaecd7", "ffffd2"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Matte Rainbow Macaron",
-          "hex": [
-            "ffb7b2",
-            "ffdac1",
-            "e2f0cb",
-            "b5ead7",
-            "c7ceea"
-          ],
+          "hex": ["ffb7b2", "ffdac1", "e2f0cb", "b5ead7", "c7ceea"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -176,9 +122,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 200,
       "bed_temp": 50,
       "colors": [
@@ -209,9 +153,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 205,
       "bed_temp": 50,
       "pattern": "marble",
@@ -235,18 +177,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 50,
       "colors": [
         {
           "name": "Glow Green Blue",
-          "hex": [
-            "e0ffe0",
-            "e0ffff"
-          ],
+          "hex": ["e0ffe0", "e0ffff"],
           "multi_color_direction": "coaxial"
         }
       ],
@@ -272,9 +209,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 50,
       "colors": [
@@ -285,62 +220,38 @@
         },
         {
           "name": "Black Silver",
-          "hex": [
-            "1a1a1a",
-            "c0c0c0"
-          ],
+          "hex": ["1a1a1a", "c0c0c0"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Golden Fire",
-          "hex": [
-            "ffd700",
-            "ff4500"
-          ],
+          "hex": ["ffd700", "ff4500"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Chameleon Mirror Chrome",
-          "hex": [
-            "00ffff",
-            "8a2be2"
-          ],
+          "hex": ["00ffff", "8a2be2"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Chameleon Chrome Blue Purple",
-          "hex": [
-            "0000ff",
-            "800080"
-          ],
+          "hex": ["0000ff", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silver Blue",
-          "hex": [
-            "c0c0c0",
-            "0000ff"
-          ],
+          "hex": ["c0c0c0", "0000ff"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Rainbow Galaxy Starly",
-          "hex": [
-            "ff0000",
-            "ffff00",
-            "0000ff",
-            "ff00ff"
-          ],
+          "hex": ["ff0000", "ffff00", "0000ff", "ff00ff"],
           "multi_color_direction": "longitudinal",
           "pattern": "sparkle"
         },
         {
           "name": "Winter Blue",
-          "hex": [
-            "d4f1f9",
-            "a5ddf0",
-            "ffffff"
-          ],
+          "hex": ["d4f1f9", "a5ddf0", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -353,21 +264,12 @@
         },
         {
           "name": "Summer Colors",
-          "hex": [
-            "ff8c00",
-            "ffd700",
-            "ff1493"
-          ],
+          "hex": ["ff8c00", "ffd700", "ff1493"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Autumn Colors",
-          "hex": [
-            "d2691e",
-            "8b4513",
-            "ff8c00",
-            "b22222"
-          ],
+          "hex": ["d2691e", "8b4513", "ff8c00", "b22222"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -376,236 +278,133 @@
         },
         {
           "name": "Coreshell Shadow Red",
-          "hex": [
-            "ff0000",
-            "300000"
-          ],
+          "hex": ["ff0000", "300000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Co-Gold Red",
-          "hex": [
-            "ffd700",
-            "ff0000"
-          ],
+          "hex": ["ffd700", "ff0000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Quick Rainbow",
-          "hex": [
-            "ff0000",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "ff00ff"
-          ],
+          "hex": ["ff0000", "ffff00", "00ff00", "0000ff", "ff00ff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Fireworks Rainbow",
-          "hex": [
-            "ff0055",
-            "00ff66",
-            "0066ff",
-            "ffff00"
-          ],
+          "hex": ["ff0055", "00ff66", "0066ff", "ffff00"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Ex31",
-          "hex": [
-            "ff7f50",
-            "ffd700",
-            "98fb98",
-            "87cefa"
-          ],
+          "hex": ["ff7f50", "ffd700", "98fb98", "87cefa"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Colds Vibrant Gradient",
-          "hex": [
-            "40e0d0",
-            "48d1cc",
-            "00ced1",
-            "1e90ff"
-          ],
+          "hex": ["40e0d0", "48d1cc", "00ced1", "1e90ff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Ribbon Red Yellow Blue",
-          "hex": [
-            "ff0000",
-            "ffff00",
-            "0000ff"
-          ],
+          "hex": ["ff0000", "ffff00", "0000ff"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Rainbow EX51",
-          "hex": [
-            "ff4500",
-            "ffd700",
-            "00ff7f",
-            "00bfff",
-            "ba55d3"
-          ],
+          "hex": ["ff4500", "ffd700", "00ff7f", "00bfff", "ba55d3"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Red Black Purple Multi Color",
-          "hex": [
-            "ff0000",
-            "000000",
-            "800080"
-          ],
+          "hex": ["ff0000", "000000", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Dark Red Ruby Red",
-          "hex": [
-            "8b0000",
-            "e0115f"
-          ],
+          "hex": ["8b0000", "e0115f"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Sunset Red Orange Yellow",
-          "hex": [
-            "ff0000",
-            "ff8c00",
-            "ffd700"
-          ],
+          "hex": ["ff0000", "ff8c00", "ffd700"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Green Blue Purple Pink",
-          "hex": [
-            "00ff00",
-            "0000ff",
-            "800080",
-            "ffc0cb"
-          ],
+          "hex": ["00ff00", "0000ff", "800080", "ffc0cb"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Multi Color",
-          "hex": [
-            "ff0000",
-            "00ff00",
-            "0000ff",
-            "ffff00"
-          ],
+          "hex": ["ff0000", "00ff00", "0000ff", "ffff00"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Green-Black",
-          "hex": [
-            "00ff00",
-            "000000"
-          ],
+          "hex": ["00ff00", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red-Black",
-          "hex": [
-            "ff0000",
-            "000000"
-          ],
+          "hex": ["ff0000", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Rainbow Chameleon Galaxy",
-          "hex": [
-            "00ffff",
-            "8a2be2",
-            "ff00ff"
-          ],
+          "hex": ["00ffff", "8a2be2", "ff00ff"],
           "multi_color_direction": "longitudinal",
           "pattern": "sparkle"
         },
         {
           "name": "Shadow Red",
-          "hex": [
-            "ff0000",
-            "000000"
-          ],
+          "hex": ["ff0000", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Black Rose",
-          "hex": [
-            "1a1a1a",
-            "c71585"
-          ],
+          "hex": ["1a1a1a", "c71585"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Black-Red-Gold N3",
-          "hex": [
-            "000000",
-            "ff0000",
-            "ffd700"
-          ],
+          "hex": ["000000", "ff0000", "ffd700"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red-Black-Purple",
-          "hex": [
-            "ff0000",
-            "000000",
-            "800080"
-          ],
+          "hex": ["ff0000", "000000", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red-Gold-Green",
-          "hex": [
-            "ff0000",
-            "ffd700",
-            "00ff00"
-          ],
+          "hex": ["ff0000", "ffd700", "00ff00"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red Blue Purple N3",
-          "hex": [
-            "ff0000",
-            "0000ff",
-            "800080"
-          ],
+          "hex": ["ff0000", "0000ff", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Silver-Black",
-          "hex": [
-            "c0c0c0",
-            "000000"
-          ],
+          "hex": ["c0c0c0", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Soft Pinkish Pastel Yellow",
-          "hex": [
-            "ffc0cb",
-            "fffaa0"
-          ],
+          "hex": ["ffc0cb", "fffaa0"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Black Blue Purple",
-          "hex": [
-            "000000",
-            "0000ff",
-            "800080"
-          ],
+          "hex": ["000000", "0000ff", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Blue Green",
-          "hex": [
-            "0000ff",
-            "00ff00"
-          ],
+          "hex": ["0000ff", "00ff00"],
           "multi_color_direction": "coaxial"
         }
       ],
@@ -627,9 +426,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 240,
       "bed_temp": 80,
       "colors": [
@@ -639,13 +436,7 @@
         },
         {
           "name": "High Speed Silk Rainbow",
-          "hex": [
-            "ff0000",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "ff00ff"
-          ],
+          "hex": ["ff0000", "ffff00", "00ff00", "0000ff", "ff00ff"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -659,10 +450,7 @@
         },
         {
           "name": "Chameleon",
-          "hex": [
-            "00ff00",
-            "ff00ff"
-          ],
+          "hex": ["00ff00", "ff00ff"],
           "multi_color_direction": "coaxial"
         },
         {
@@ -672,86 +460,49 @@
         },
         {
           "name": "Crimson Rainbow",
-          "hex": [
-            "dc143c",
-            "ff4500",
-            "ff8c00",
-            "ffff00"
-          ],
+          "hex": ["dc143c", "ff4500", "ff8c00", "ffff00"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Shadowred",
-          "hex": [
-            "ff0000",
-            "000000"
-          ],
+          "hex": ["ff0000", "000000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Purple Gradient",
-          "hex": [
-            "e6e6fa",
-            "da70d6",
-            "ba55d3",
-            "8a2be2"
-          ],
+          "hex": ["e6e6fa", "da70d6", "ba55d3", "8a2be2"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Blue Gradient",
-          "hex": [
-            "e0ffff",
-            "87cefa",
-            "1e90ff",
-            "00008b"
-          ],
+          "hex": ["e0ffff", "87cefa", "1e90ff", "00008b"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Venom Green",
-          "hex": [
-            "00ff00",
-            "006400"
-          ],
+          "hex": ["00ff00", "006400"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "High Speed Green Blue",
-          "hex": [
-            "00ff00",
-            "0000ff"
-          ],
+          "hex": ["00ff00", "0000ff"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Translucent Rainbow",
-          "hex": [
-            "ffc0cb",
-            "ffe4b5",
-            "e0ffff",
-            "d8bfd8"
-          ],
+          "hex": ["ffc0cb", "ffe4b5", "e0ffff", "d8bfd8"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Rainbow Gem",
-          "hex": [
-            "e0b0ff",
-            "98ff98",
-            "ffd700",
-            "ff7f50"
-          ],
+          "hex": ["e0b0ff", "98ff98", "ffd700", "ff7f50"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Blue Purple",
-          "hex": [
-            "0000ff",
-            "800080"
-          ],
+          "hex": ["0000ff", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
@@ -761,27 +512,17 @@
         },
         {
           "name": "Purple Blue Multi Color",
-          "hex": [
-            "800080",
-            "0000ff"
-          ],
+          "hex": ["800080", "0000ff"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "High Speed Purple Blue Green",
-          "hex": [
-            "800080",
-            "0000ff",
-            "00ff00"
-          ],
+          "hex": ["800080", "0000ff", "00ff00"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red Black",
-          "hex": [
-            "ff0000",
-            "000000"
-          ],
+          "hex": ["ff0000", "000000"],
           "multi_color_direction": "coaxial"
         }
       ],
@@ -798,21 +539,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 250,
       "bed_temp": 100,
       "colors": [
         {
           "name": "Rainbow",
-          "hex": [
-            "ff0000",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "ff00ff"
-          ],
+          "hex": ["ff0000", "ffff00", "00ff00", "0000ff", "ff00ff"],
           "multi_color_direction": "longitudinal"
         }
       ],

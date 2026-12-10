@@ -1,11 +1,7 @@
 import assert from "node:assert";
 
 import dname from "../public/display-name.js";
-const {
-    getDisplayName,
-    getSpoolValue,
-    buildFilamentSearchText,
-} = dname;
+const { getDisplayName, getSpoolValue, buildFilamentSearchText } = dname;
 
 function test(name, fn) {
     try {
@@ -20,14 +16,14 @@ function test(name, fn) {
 test("getDisplayName prefixes material when missing from raw name", function () {
     assert.strictEqual(
         getDisplayName({ name: "Plus BLACK", material: "ABS" }),
-        "ABS • Plus BLACK"
+        "ABS • Plus BLACK",
     );
 });
 
 test("getDisplayName does not treat ePLA as standalone PLA", function () {
     assert.strictEqual(
         getDisplayName({ name: "ePLA Matte BLACK", material: "PLA" }),
-        "PLA • ePLA Matte BLACK"
+        "PLA • ePLA Matte BLACK",
     );
 });
 

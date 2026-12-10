@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "White Marble",
@@ -44,17 +36,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Natural",
@@ -94,33 +78,19 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [50, 60],
       "finish": "glossy",
       "colors": [
         {
           "name": "Purple Blue",
-          "hex": [
-            "6f2dbd",
-            "1f77b4"
-          ],
+          "hex": ["6f2dbd", "1f77b4"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red Black",
-          "hex": [
-            "d71920",
-            "111111"
-          ],
+          "hex": ["d71920", "111111"],
           "multi_color_direction": "coaxial"
         }
       ],

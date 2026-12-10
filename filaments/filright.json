@@ -11,18 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [60, 80],
       "colors": [
         {
           "name": "Black",
@@ -39,9 +30,7 @@
         {
           "name": "Light Blue",
           "hex": "6ec6e8",
-          "sku": [
-            "160011"
-          ]
+          "sku": ["160011"]
         },
         {
           "name": "Red",
@@ -76,17 +65,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [50, 70],
       "colors": [
         {
           "name": "Black",
@@ -137,17 +118,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 85],
       "colors": [
         {
           "name": "Black",

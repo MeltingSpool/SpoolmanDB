@@ -11,14 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Dark Teal",
@@ -69,14 +64,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "LDO Blue",
@@ -95,14 +85,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Orange",
@@ -125,17 +110,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
@@ -155,23 +132,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "2D2926"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "CN",
       "fill": "carbon fiber"
     }

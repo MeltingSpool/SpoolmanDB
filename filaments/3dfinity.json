@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 50],
       "country_of_origin": "SK",
       "tds_url": "https://eshop.3dfinity.sk/user/related_files/tds_pla-12.pdf",
       "colors": [
@@ -93,17 +85,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 80],
       "finish": "glossy",
       "country_of_origin": "SK",
       "tds_url": "https://eshop.3dfinity.sk/user/related_files/tds_pla-12.pdf",
@@ -140,17 +124,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 50],
       "glow": true,
       "country_of_origin": "SK",
       "tds_url": "https://eshop.3dfinity.sk/user/related_files/tds_pla-12.pdf",
@@ -175,17 +151,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "fill": "carbon fiber",
       "country_of_origin": "SK",
       "colors": [
@@ -205,17 +173,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "SK",
       "colors": [
         {
@@ -278,17 +238,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "fill": "wood",
       "country_of_origin": "SK",
       "colors": [
@@ -320,17 +272,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        265
-      ],
-      "bed_temp_range": [
-        50,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 265],
+      "bed_temp_range": [50, 80],
       "country_of_origin": "SK",
       "tds_url": "https://eshop.3dfinity.sk/user/related_files/tds_petg-6.pdf",
       "colors": [
@@ -406,17 +350,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        265
-      ],
-      "bed_temp_range": [
-        50,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 265],
+      "bed_temp_range": [50, 80],
       "translucent": true,
       "country_of_origin": "SK",
       "tds_url": "https://eshop.3dfinity.sk/user/related_files/tds_petg-6.pdf",
@@ -457,17 +393,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        265
-      ],
-      "bed_temp_range": [
-        50,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 265],
+      "bed_temp_range": [50, 80],
       "fill": "carbon fiber",
       "country_of_origin": "SK",
       "colors": [
@@ -495,17 +423,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [80, 110],
       "country_of_origin": "SK",
       "colors": [
         {

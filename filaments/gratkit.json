@@ -11,9 +11,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -40,14 +38,8 @@
           "hex": "008000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 60],
       "tds_url": "https://forums.gratkit.com/d/36-filament-tdsgratkit-standard-pla"
     },
     {
@@ -60,9 +52,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -77,14 +67,8 @@
           "hex": "6A6969"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        75,
-        80
-      ],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [75, 80],
       "tds_url": "https://cdn.shopify.com/s/files/1/0549/2650/8112/files/TDS_PETG.pdf?v=1750658694"
     }
   ]

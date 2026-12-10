@@ -12,151 +12,93 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
       "bed_temp": 110,
       "colors": [
         {
           "name": "Natural",
           "hex": "F5F5DC",
-          "sku": [
-            "ASA-NATURAL-175-075"
-          ],
-          "eans": [
-            "5902560991857"
-          ]
+          "sku": ["ASA-NATURAL-175-075"],
+          "eans": ["5902560991857"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "ASA-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560991864"
-          ]
+          "sku": ["ASA-WHITE-175-075"],
+          "eans": ["5902560991864"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "ASA-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560991871"
-          ]
+          "sku": ["ASA-GRAY-175-075"],
+          "eans": ["5902560991871"]
         },
         {
           "name": "Graphite",
           "hex": "474A51",
-          "sku": [
-            "ASA-GRAPHITE-175-075"
-          ],
-          "eans": [
-            "5902560991826"
-          ]
+          "sku": ["ASA-GRAPHITE-175-075"],
+          "eans": ["5902560991826"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "ASA-YELLOW-175-075"
-          ],
-          "eans": [
-            "5902560991895"
-          ]
+          "sku": ["ASA-YELLOW-175-075"],
+          "eans": ["5902560991895"]
         },
         {
           "name": "Orange",
           "hex": "FFB200",
-          "sku": [
-            "ASA-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560991840"
-          ]
+          "sku": ["ASA-ORANGE-175-075"],
+          "eans": ["5902560991840"]
         },
         {
           "name": "Red",
           "hex": "C41E3A",
-          "sku": [
-            "ASA-RED-175-075"
-          ],
-          "eans": [
-            "5902560991758"
-          ]
+          "sku": ["ASA-RED-175-075"],
+          "eans": ["5902560991758"]
         },
         {
           "name": "Blue",
           "hex": "0072BB",
-          "sku": [
-            "ASA-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560991833"
-          ]
+          "sku": ["ASA-BLUE-175-075"],
+          "eans": ["5902560991833"]
         },
         {
           "name": "Light Green",
           "hex": "90EE90",
-          "sku": [
-            "ASA-LGREEN-175-075"
-          ],
-          "eans": [
-            "5902560991888"
-          ]
+          "sku": ["ASA-LGREEN-175-075"],
+          "eans": ["5902560991888"]
         },
         {
           "name": "Olive Green",
           "hex": "808000",
-          "sku": [
-            "ASA-OLIVEGREEN-175-075"
-          ],
-          "eans": [
-            "5902560991741"
-          ]
+          "sku": ["ASA-OLIVEGREEN-175-075"],
+          "eans": ["5902560991741"]
         },
         {
           "name": "Inox",
           "hex": "C0C0C0",
-          "sku": [
-            "ASA-INOX-175-075"
-          ],
-          "eans": [
-            "5902560991765"
-          ]
+          "sku": ["ASA-INOX-175-075"],
+          "eans": ["5902560991765"]
         },
         {
           "name": "Vertigo",
           "hex": "708090",
-          "sku": [
-            "ASA-VERTIGO-175-075"
-          ],
-          "eans": [
-            "5902560991772"
-          ]
+          "sku": ["ASA-VERTIGO-175-075"],
+          "eans": ["5902560991772"]
         },
         {
           "name": "Onyx",
           "hex": "353839",
-          "sku": [
-            "ASA-ONYX-175-075"
-          ],
-          "eans": [
-            "5902560991789"
-          ]
+          "sku": ["ASA-ONYX-175-075"],
+          "eans": ["5902560991789"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ASA-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560991796"
-          ]
+          "sku": ["ASA-BLACK-175-075"],
+          "eans": ["5902560991796"]
         }
       ],
       "country_of_origin": "PL",
@@ -174,89 +116,55 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
           "hex": "EADAC2",
-          "sku": [
-            "ABS-BEIGE-175-085"
-          ],
-          "eans": [
-            "5902560993820"
-          ]
+          "sku": ["ABS-BEIGE-175-085"],
+          "eans": ["5902560993820"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ABS-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560993837"
-          ]
+          "sku": ["ABS-BLACK-175-085"],
+          "eans": ["5902560993837"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "ABS-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560993844"
-          ]
+          "sku": ["ABS-BLUE-175-085"],
+          "eans": ["5902560993844"]
         },
         {
           "name": "Burgundy",
           "hex": "AD0028",
-          "sku": [
-            "ABS-BURGUNDY-175-085"
-          ],
-          "eans": [
-            "5902560993899"
-          ]
+          "sku": ["ABS-BURGUNDY-175-085"],
+          "eans": ["5902560993899"]
         },
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "ABS-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560993882"
-          ]
+          "sku": ["ABS-GRAPHITE-175-085"],
+          "eans": ["5902560993882"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "ABS-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560993813"
-          ]
+          "sku": ["ABS-GRAY-175-085"],
+          "eans": ["5902560993813"]
         },
         {
           "name": "Green",
           "hex": "58C91B",
-          "sku": [
-            "ABS-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560993912"
-          ]
+          "sku": ["ABS-GREEN-175-085"],
+          "eans": ["5902560993912"]
         },
         {
           "name": "Inox",
           "hex": "969AA3",
-          "sku": [
-            "ABS-INOX-175-085"
-          ],
-          "eans": [
-            "5902560993974"
-          ]
+          "sku": ["ABS-INOX-175-085"],
+          "eans": ["5902560993974"]
         },
         {
           "name": "Inox Steel",
@@ -265,92 +173,54 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "ABS-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560993929"
-          ]
+          "sku": ["ABS-LGREEN-175-085"],
+          "eans": ["5902560993929"]
         },
         {
           "name": "Navy Blue",
           "hex": "0E21AE",
-          "sku": [
-            "ABS-NBLUE-175-085"
-          ],
-          "eans": [
-            "5902560993905"
-          ]
+          "sku": ["ABS-NBLUE-175-085"],
+          "eans": ["5902560993905"]
         },
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "ABS-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560993981"
-          ]
+          "sku": ["ABS-ONYX-175-085"],
+          "eans": ["5902560993981"]
         },
         {
           "name": "Orange",
           "hex": "F67405",
-          "sku": [
-            "ABS-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560993936"
-          ]
+          "sku": ["ABS-ORANGE-175-085"],
+          "eans": ["5902560993936"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "ABS-RED-175-085"
-          ],
-          "eans": [
-            "5902560993868"
-          ]
+          "sku": ["ABS-RED-175-085"],
+          "eans": ["5902560993868"]
         },
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "ABS-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560995206"
-          ]
+          "sku": ["ABS-VERTIGO-175-085"],
+          "eans": ["5902560995206"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "ABS-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560993806"
-          ]
+          "sku": ["ABS-WHITE-175-085"],
+          "eans": ["5902560993806"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "ABS-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560993851"
-          ]
+          "sku": ["ABS-YELLOW-175-085"],
+          "eans": ["5902560993851"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
@@ -366,19 +236,13 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ABS-ESD-175-050"
-          ],
-          "eans": [
-            "5902560994193"
-          ]
+          "sku": ["ABS-ESD-175-050"],
+          "eans": ["5902560994193"]
         }
       ],
       "country_of_origin": "PL",
@@ -398,79 +262,49 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ABS-PLUS-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560993998"
-          ]
+          "sku": ["ABS-PLUS-BLACK-175-085"],
+          "eans": ["5902560993998"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "ABS-PLUS-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560995282"
-          ]
+          "sku": ["ABS-PLUS-BLUE-175-085"],
+          "eans": ["5902560995282"]
         },
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "ABS-PLUS-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560995251"
-          ]
+          "sku": ["ABS-PLUS-GRAPHITE-175-085"],
+          "eans": ["5902560995251"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "ABS-PLUS-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560994179"
-          ]
+          "sku": ["ABS-PLUS-GRAY-175-085"],
+          "eans": ["5902560994179"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "ABS-PLUS-RED-175-085"
-          ],
-          "eans": [
-            "5902560995275"
-          ]
+          "sku": ["ABS-PLUS-RED-175-085"],
+          "eans": ["5902560995275"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "ABS-PLUS-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560994186"
-          ]
+          "sku": ["ABS-PLUS-WHITE-175-085"],
+          "eans": ["5902560994186"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "ABS-PLUS-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560995299"
-          ]
+          "sku": ["ABS-PLUS-YELLOW-175-085"],
+          "eans": ["5902560995299"]
         }
       ],
       "country_of_origin": "PL",
@@ -489,9 +323,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Transparent",
@@ -502,56 +334,36 @@
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "sku": [
-            "EABS-BURGUNDYTR-175-075"
-          ],
-          "eans": [
-            "5902560996548"
-          ]
+          "sku": ["EABS-BURGUNDYTR-175-075"],
+          "eans": ["5902560996548"]
         },
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "sku": [
-            "EABS-LGREENTR-175-075"
-          ],
-          "eans": [
-            "5902560996531"
-          ]
+          "sku": ["EABS-LGREENTR-175-075"],
+          "eans": ["5902560996531"]
         },
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "sku": [
-            "EABS-NBLUETR-175-075"
-          ],
-          "eans": [
-            "5902560996524"
-          ]
+          "sku": ["EABS-NBLUETR-175-075"],
+          "eans": ["5902560996524"]
         },
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "sku": [
-            "EABS-ORANGETR-175-075"
-          ],
-          "eans": [
-            "5902560996517"
-          ]
+          "sku": ["EABS-ORANGETR-175-075"],
+          "eans": ["5902560996517"]
         },
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "sku": [
-            "EABS-PURETR-175-075"
-          ],
-          "eans": [
-            "5902560996500"
-          ]
+          "sku": ["EABS-PURETR-175-075"],
+          "eans": ["5902560996500"]
         }
       ],
       "country_of_origin": "PL",
@@ -570,19 +382,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "sku": [
-            "RABS-ANTHRACITE-175-075"
-          ],
-          "eans": [
-            "5902560997200"
-          ]
+          "sku": ["RABS-ANTHRACITE-175-075"],
+          "eans": ["5902560997200"]
         }
       ],
       "country_of_origin": "PL",
@@ -600,29 +406,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ASA-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560991796"
-          ]
+          "sku": ["ASA-BLACK-175-075"],
+          "eans": ["5902560991796"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -638,29 +432,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "ASA-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560991833"
-          ]
+          "sku": ["ASA-BLUE-175-075"],
+          "eans": ["5902560991833"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -676,29 +458,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "ASA-GRAPHITE-175-075"
-          ],
-          "eans": [
-            "5902560991826"
-          ]
+          "sku": ["ASA-GRAPHITE-175-075"],
+          "eans": ["5902560991826"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -714,29 +484,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "ASA-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560991871"
-          ]
+          "sku": ["ASA-GRAY-175-075"],
+          "eans": ["5902560991871"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -752,29 +510,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Inox",
           "hex": "969AA3",
-          "sku": [
-            "ASA-INOX-175-075"
-          ],
-          "eans": [
-            "5902560991765"
-          ]
+          "sku": ["ASA-INOX-175-075"],
+          "eans": ["5902560991765"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -790,29 +536,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "ASA-LGREEN-175-075"
-          ],
-          "eans": [
-            "5902560991888"
-          ]
+          "sku": ["ASA-LGREEN-175-075"],
+          "eans": ["5902560991888"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -828,29 +562,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "sku": [
-            "ASA-NATURAL-175-075"
-          ],
-          "eans": [
-            "5902560991857"
-          ]
+          "sku": ["ASA-NATURAL-175-075"],
+          "eans": ["5902560991857"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -866,29 +588,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Olive Green",
           "hex": "33401C",
-          "sku": [
-            "ASA-OLIVEGREEN-175-075"
-          ],
-          "eans": [
-            "5902560991741"
-          ]
+          "sku": ["ASA-OLIVEGREEN-175-075"],
+          "eans": ["5902560991741"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -904,29 +614,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "ASA-ONYX-175-075"
-          ],
-          "eans": [
-            "5902560991789"
-          ]
+          "sku": ["ASA-ONYX-175-075"],
+          "eans": ["5902560991789"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -942,29 +640,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "ASA-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560991840"
-          ]
+          "sku": ["ASA-ORANGE-175-075"],
+          "eans": ["5902560991840"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -980,29 +666,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "ASA-RED-175-075"
-          ],
-          "eans": [
-            "5902560991758"
-          ]
+          "sku": ["ASA-RED-175-075"],
+          "eans": ["5902560991758"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -1018,29 +692,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "ASA-VERTIGO-175-075"
-          ],
-          "eans": [
-            "5902560991772"
-          ]
+          "sku": ["ASA-VERTIGO-175-075"],
+          "eans": ["5902560991772"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -1056,29 +718,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "ASA-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560991864"
-          ]
+          "sku": ["ASA-WHITE-175-075"],
+          "eans": ["5902560991864"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -1094,29 +744,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "ASA-YELLOW-175-075"
-          ],
-          "eans": [
-            "5902560991895"
-          ]
+          "sku": ["ASA-YELLOW-175-075"],
+          "eans": ["5902560991895"]
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ASA_SDS_EN.pdf"
@@ -1132,9 +770,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1157,14 +793,8 @@
           "hex": "606935"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "finish": "matte",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_MATTEASA_TDS.pdf",
@@ -1181,29 +811,17 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "sku": [
-            "BVOH-175-050"
-          ],
-          "eans": [
-            "5902560991802"
-          ]
+          "sku": ["BVOH-175-050"],
+          "eans": ["5902560991802"]
         }
       ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_BVOH_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_BVOH_SDS_EN.pdf"
@@ -1219,9 +837,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ANTIBAC Natural",
@@ -1232,14 +848,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL"
     },
     {
@@ -1252,20 +862,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "sku": [
-            "CPE-HT-PURETR-175-075"
-          ],
-          "eans": [
-            "5902560996708"
-          ]
+          "sku": ["CPE-HT-PURETR-175-075"],
+          "eans": ["5902560996708"]
         }
       ],
       "country_of_origin": "PL",
@@ -1285,49 +889,31 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "HIPS-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560994230"
-          ]
+          "sku": ["HIPS-BLACK-175-085"],
+          "eans": ["5902560994230"]
         },
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "HIPS-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560994223"
-          ]
+          "sku": ["HIPS-GRAPHITE-175-085"],
+          "eans": ["5902560994223"]
         },
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "sku": [
-            "HIPS-NATUR-175-085"
-          ],
-          "eans": [
-            "5902560994209"
-          ]
+          "sku": ["HIPS-NATUR-175-085"],
+          "eans": ["5902560994209"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "HIPS-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560994216"
-          ]
+          "sku": ["HIPS-WHITE-175-085"],
+          "eans": ["5902560994216"]
         }
       ],
       "country_of_origin": "PL",
@@ -1347,9 +933,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1368,14 +952,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "finish": "matte"
     },
@@ -1390,23 +968,15 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "fill": "carbon fiber"
     },
@@ -1421,9 +991,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1442,14 +1010,8 @@
           "hex": "C01616"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_NYLONPA12GF15_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_NYLONPA12GF15_SDS_EN.pdf",
@@ -1465,99 +1027,61 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PA12-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560992915"
-          ]
+          "sku": ["PA12-BLACK-175-075"],
+          "eans": ["5902560992915"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "PA12-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560993011"
-          ]
+          "sku": ["PA12-BLUE-175-075"],
+          "eans": ["5902560993011"]
         },
         {
           "name": "Inox",
           "hex": "969AA3",
-          "sku": [
-            "PA12-INOX-175-075"
-          ],
-          "eans": [
-            "5902560992960"
-          ]
+          "sku": ["PA12-INOX-175-075"],
+          "eans": ["5902560992960"]
         },
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "PA12-LGREEN-175-075"
-          ],
-          "eans": [
-            "5902560992984"
-          ]
+          "sku": ["PA12-LGREEN-175-075"],
+          "eans": ["5902560992984"]
         },
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "sku": [
-            "PA12-NATURAL-175-075"
-          ],
-          "eans": [
-            "5902560992908"
-          ]
+          "sku": ["PA12-NATURAL-175-075"],
+          "eans": ["5902560992908"]
         },
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "PA12-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560992991"
-          ]
+          "sku": ["PA12-ORANGE-175-075"],
+          "eans": ["5902560992991"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "PA12-RED-175-075"
-          ],
-          "eans": [
-            "5902560993028"
-          ]
+          "sku": ["PA12-RED-175-075"],
+          "eans": ["5902560993028"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PA12-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560992953"
-          ]
+          "sku": ["PA12-WHITE-175-075"],
+          "eans": ["5902560992953"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "PA12-YELLOW-175-075"
-          ],
-          "eans": [
-            "5902560992977"
-          ]
+          "sku": ["PA12-YELLOW-175-075"],
+          "eans": ["5902560992977"]
         }
       ],
       "country_of_origin": "PL",
@@ -1577,19 +1101,13 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PA12-15CF-175-050"
-          ],
-          "eans": [
-            "5902560992946"
-          ]
+          "sku": ["PA12-15CF-175-050"],
+          "eans": ["5902560992946"]
         }
       ],
       "country_of_origin": "PL",
@@ -1610,9 +1128,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1635,19 +1151,13 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PA12-15GF-BLACK-175-050"
-          ],
-          "eans": [
-            "5902560993318"
-          ]
+          "sku": ["PA12-15GF-BLACK-175-050"],
+          "eans": ["5902560993318"]
         },
         {
           "name": "Natural",
@@ -1672,9 +1182,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1717,14 +1225,8 @@
           "hex": "26272B"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL"
     },
     {
@@ -1737,9 +1239,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
@@ -1761,9 +1261,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1774,14 +1272,8 @@
           "hex": "EFE8D8"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "PL"
     },
     {
@@ -1795,9 +1287,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1808,14 +1298,8 @@
           "hex": "EFE8D8"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTGGF_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTGGF_SDS_EN.pdf",
@@ -1831,29 +1315,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PCTG-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560996623"
-          ]
+          "sku": ["PCTG-BLACK-175-075"],
+          "eans": ["5902560996623"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -1868,29 +1340,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "PCTG-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560996647"
-          ]
+          "sku": ["PCTG-BLUE-175-075"],
+          "eans": ["5902560996647"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -1905,30 +1365,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "sku": [
-            "PCTG-BURGUNDYTR-175-075"
-          ],
-          "eans": [
-            "5902560996814"
-          ]
+          "sku": ["PCTG-BURGUNDYTR-175-075"],
+          "eans": ["5902560996814"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -1943,29 +1391,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "PCTG-GRAPHITE-175-075"
-          ],
-          "eans": [
-            "5902560996630"
-          ]
+          "sku": ["PCTG-GRAPHITE-175-075"],
+          "eans": ["5902560996630"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -1980,29 +1416,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "PCTG-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560996678"
-          ]
+          "sku": ["PCTG-GRAY-175-075"],
+          "eans": ["5902560996678"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2017,29 +1441,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Inox",
           "hex": "969AA3",
-          "sku": [
-            "PCTG-INOX-175-075"
-          ],
-          "eans": [
-            "5902560996845"
-          ]
+          "sku": ["PCTG-INOX-175-075"],
+          "eans": ["5902560996845"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2054,30 +1466,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "sku": [
-            "PCTG-LGREENTR-175-075"
-          ],
-          "eans": [
-            "5902560996692"
-          ]
+          "sku": ["PCTG-LGREENTR-175-075"],
+          "eans": ["5902560996692"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2092,30 +1492,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "sku": [
-            "PCTG-NBLUETR-175-075"
-          ],
-          "eans": [
-            "5902560996661"
-          ]
+          "sku": ["PCTG-NBLUETR-175-075"],
+          "eans": ["5902560996661"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2130,29 +1518,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "PCTG-ONYX-175-075"
-          ],
-          "eans": [
-            "5902560996838"
-          ]
+          "sku": ["PCTG-ONYX-175-075"],
+          "eans": ["5902560996838"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2167,29 +1543,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "PCTG-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560996654"
-          ]
+          "sku": ["PCTG-ORANGE-175-075"],
+          "eans": ["5902560996654"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2204,30 +1568,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "sku": [
-            "PCTG-ORANGETR-175-075"
-          ],
-          "eans": [
-            "5902560996807"
-          ]
+          "sku": ["PCTG-ORANGETR-175-075"],
+          "eans": ["5902560996807"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2242,30 +1594,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "sku": [
-            "PCTG-PURETR-175-075"
-          ],
-          "eans": [
-            "5902560996609"
-          ]
+          "sku": ["PCTG-PURETR-175-075"],
+          "eans": ["5902560996609"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2280,29 +1620,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "PCTG-RED-175-075"
-          ],
-          "eans": [
-            "5902560996685"
-          ]
+          "sku": ["PCTG-RED-175-075"],
+          "eans": ["5902560996685"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2317,29 +1645,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "PCTG-VERTIGO-175-075"
-          ],
-          "eans": [
-            "5902560996821"
-          ]
+          "sku": ["PCTG-VERTIGO-175-075"],
+          "eans": ["5902560996821"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2354,29 +1670,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PCTG-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560996616"
-          ]
+          "sku": ["PCTG-WHITE-175-075"],
+          "eans": ["5902560996616"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2392,29 +1696,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PCTG-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560996623"
-          ]
+          "sku": ["PCTG-BLACK-175-075"],
+          "eans": ["5902560996623"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2430,29 +1722,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "PCTG-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560996647"
-          ]
+          "sku": ["PCTG-BLUE-175-075"],
+          "eans": ["5902560996647"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2468,30 +1748,18 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "sku": [
-            "PCTG-BURGUNDYTR-175-075"
-          ],
-          "eans": [
-            "5902560996814"
-          ]
+          "sku": ["PCTG-BURGUNDYTR-175-075"],
+          "eans": ["5902560996814"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2507,29 +1775,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "PCTG-GRAPHITE-175-075"
-          ],
-          "eans": [
-            "5902560996630"
-          ]
+          "sku": ["PCTG-GRAPHITE-175-075"],
+          "eans": ["5902560996630"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2545,29 +1801,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "PCTG-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560996678"
-          ]
+          "sku": ["PCTG-GRAY-175-075"],
+          "eans": ["5902560996678"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2583,29 +1827,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Inox",
           "hex": "969AA3",
-          "sku": [
-            "PCTG-INOX-175-075"
-          ],
-          "eans": [
-            "5902560996845"
-          ]
+          "sku": ["PCTG-INOX-175-075"],
+          "eans": ["5902560996845"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2621,30 +1853,18 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "sku": [
-            "PCTG-LGREENTR-175-075"
-          ],
-          "eans": [
-            "5902560996692"
-          ]
+          "sku": ["PCTG-LGREENTR-175-075"],
+          "eans": ["5902560996692"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2660,30 +1880,18 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "sku": [
-            "PCTG-NBLUETR-175-075"
-          ],
-          "eans": [
-            "5902560996661"
-          ]
+          "sku": ["PCTG-NBLUETR-175-075"],
+          "eans": ["5902560996661"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2699,29 +1907,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "PCTG-ONYX-175-075"
-          ],
-          "eans": [
-            "5902560996838"
-          ]
+          "sku": ["PCTG-ONYX-175-075"],
+          "eans": ["5902560996838"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2737,29 +1933,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "PCTG-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560996654"
-          ]
+          "sku": ["PCTG-ORANGE-175-075"],
+          "eans": ["5902560996654"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2775,30 +1959,18 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "sku": [
-            "PCTG-ORANGETR-175-075"
-          ],
-          "eans": [
-            "5902560996807"
-          ]
+          "sku": ["PCTG-ORANGETR-175-075"],
+          "eans": ["5902560996807"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2814,30 +1986,18 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "sku": [
-            "PCTG-PURETR-175-075"
-          ],
-          "eans": [
-            "5902560996609"
-          ]
+          "sku": ["PCTG-PURETR-175-075"],
+          "eans": ["5902560996609"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2853,29 +2013,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "PCTG-RED-175-075"
-          ],
-          "eans": [
-            "5902560996685"
-          ]
+          "sku": ["PCTG-RED-175-075"],
+          "eans": ["5902560996685"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2891,29 +2039,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "PCTG-VERTIGO-175-075"
-          ],
-          "eans": [
-            "5902560996821"
-          ]
+          "sku": ["PCTG-VERTIGO-175-075"],
+          "eans": ["5902560996821"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2929,29 +2065,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PCTG-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560996616"
-          ]
+          "sku": ["PCTG-WHITE-175-075"],
+          "eans": ["5902560996616"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTG_SDS_EN.pdf"
@@ -2967,23 +2091,15 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTGCF_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PCTGCF_SDS_EN.pdf",
@@ -3000,9 +2116,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3013,14 +2127,8 @@
           "hex": "EADAC2"
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PEI9085_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PEI9085_SDS_EN.pdf"
@@ -3036,23 +2144,15 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PETGCF_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PETGCF_SDS_EN.pdf",
@@ -3069,179 +2169,110 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
       "bed_temp": 80,
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "EPET-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560995503"
-          ]
+          "sku": ["EPET-BLACK-175-085"],
+          "eans": ["5902560995503"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "EPET-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560995565"
-          ]
+          "sku": ["EPET-BLUE-175-085"],
+          "eans": ["5902560995565"]
         },
         {
           "name": "Burgundy Transparent",
           "hex": "971B2F",
           "translucent": true,
-          "sku": [
-            "EPET-BURGUNDYTR-175-085"
-          ],
-          "eans": [
-            "5902560995626"
-          ]
+          "sku": ["EPET-BURGUNDYTR-175-085"],
+          "eans": ["5902560995626"]
         },
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "EPET-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560995510"
-          ]
+          "sku": ["EPET-GRAPHITE-175-085"],
+          "eans": ["5902560995510"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "EPET-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560995527"
-          ]
+          "sku": ["EPET-GRAY-175-085"],
+          "eans": ["5902560995527"]
         },
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "sku": [
-            "EPET-LGREENTR-175-085"
-          ],
-          "eans": [
-            "5902560995602"
-          ]
+          "sku": ["EPET-LGREENTR-175-085"],
+          "eans": ["5902560995602"]
         },
         {
           "name": "Navy Blue Transparent",
           "hex": "10069F",
           "translucent": true,
-          "sku": [
-            "EPET-NBLUETR-175-085"
-          ],
-          "eans": [
-            "5902560995633"
-          ]
+          "sku": ["EPET-NBLUETR-175-085"],
+          "eans": ["5902560995633"]
         },
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "EPET-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560995596"
-          ]
+          "sku": ["EPET-ONYX-175-085"],
+          "eans": ["5902560995596"]
         },
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "EPET-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560995541"
-          ]
+          "sku": ["EPET-ORANGE-175-085"],
+          "eans": ["5902560995541"]
         },
         {
           "name": "Orange Transparent",
           "hex": "FF6900",
           "translucent": true,
-          "sku": [
-            "EPET-ORANGETR-175-085"
-          ],
-          "eans": [
-            "5902560995619"
-          ]
+          "sku": ["EPET-ORANGETR-175-085"],
+          "eans": ["5902560995619"]
         },
         {
           "name": "Pure Transparent",
           "hex": "F2F2F2",
           "translucent": true,
-          "sku": [
-            "EPET-PURETR-175-085"
-          ],
-          "eans": [
-            "5902560995640"
-          ]
+          "sku": ["EPET-PURETR-175-085"],
+          "eans": ["5902560995640"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "EPET-RED-175-085"
-          ],
-          "eans": [
-            "5902560995558"
-          ]
+          "sku": ["EPET-RED-175-085"],
+          "eans": ["5902560995558"]
         },
         {
           "name": "Silver",
           "hex": "BBBCBC",
-          "sku": [
-            "EPET-SILVER-175-085"
-          ],
-          "eans": [
-            "5902560995572"
-          ]
+          "sku": ["EPET-SILVER-175-085"],
+          "eans": ["5902560995572"]
         },
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "EPET-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560995589"
-          ]
+          "sku": ["EPET-VERTIGO-175-085"],
+          "eans": ["5902560995589"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "EPET-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560995534"
-          ]
+          "sku": ["EPET-WHITE-175-085"],
+          "eans": ["5902560995534"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "EPET-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560995664"
-          ]
+          "sku": ["EPET-YELLOW-175-085"],
+          "eans": ["5902560995664"]
         }
       ],
       "country_of_origin": "PL",
@@ -3260,9 +2291,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3363,10 +2392,7 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
+      "extruder_temp_range": [220, 250],
       "bed_temp": 90,
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_EASYPETG_TDS.pdf",
@@ -3383,9 +2409,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3412,14 +2436,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "finish": "matte",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_MATTEPETG_TDS.pdf",
@@ -3436,9 +2454,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3521,19 +2537,13 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PET-ESD-175-050"
-          ],
-          "eans": [
-            "5902560992892"
-          ]
+          "sku": ["PET-ESD-175-050"],
+          "eans": ["5902560992892"]
         }
       ],
       "country_of_origin": "PL",
@@ -3553,9 +2563,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3570,14 +2578,8 @@
           "hex": "EFE8D8"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PETGV0_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PETGV0_SDS_EN.pdf"
@@ -3593,19 +2595,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Alien Green",
           "hex": "1A564B",
-          "sku": [
-            "EASY-ALIENGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997149"
-          ]
+          "sku": ["EASY-ALIENGREEN-175-085"],
+          "eans": ["5902560997149"]
         }
       ],
       "country_of_origin": "PL",
@@ -3625,19 +2621,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aurora",
           "hex": "004149",
-          "sku": [
-            "EASY-AURORA-175-085"
-          ],
-          "eans": [
-            "5902560994780"
-          ]
+          "sku": ["EASY-AURORA-175-085"],
+          "eans": ["5902560994780"]
         }
       ],
       "country_of_origin": "PL",
@@ -3657,19 +2647,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "sku": [
-            "EASY-BEIGE-175-085"
-          ],
-          "eans": [
-            "5902560994650"
-          ]
+          "sku": ["EASY-BEIGE-175-085"],
+          "eans": ["5902560994650"]
         }
       ],
       "country_of_origin": "PL",
@@ -3689,19 +2673,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "EASY-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560994582"
-          ]
+          "sku": ["EASY-BLACK-175-085"],
+          "eans": ["5902560994582"]
         }
       ],
       "country_of_origin": "PL",
@@ -3721,19 +2699,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "EASY-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560994612"
-          ]
+          "sku": ["EASY-BLUE-175-085"],
+          "eans": ["5902560994612"]
         }
       ],
       "country_of_origin": "PL",
@@ -3753,19 +2725,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brick",
           "hex": "BF4427",
-          "sku": [
-            "EASY-BRICK-175-085"
-          ],
-          "eans": [
-            "5902560997286"
-          ]
+          "sku": ["EASY-BRICK-175-085"],
+          "eans": ["5902560997286"]
         }
       ],
       "country_of_origin": "PL",
@@ -3785,19 +2751,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
           "hex": "915905",
-          "sku": [
-            "EASY-BROWN-175-085"
-          ],
-          "eans": [
-            "5902560994537"
-          ]
+          "sku": ["EASY-BROWN-175-085"],
+          "eans": ["5902560994537"]
         }
       ],
       "country_of_origin": "PL",
@@ -3817,19 +2777,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Burgundy",
           "hex": "971B2F",
-          "sku": [
-            "EASY-BURGUNDY-175-085"
-          ],
-          "eans": [
-            "5902560994674"
-          ]
+          "sku": ["EASY-BURGUNDY-175-085"],
+          "eans": ["5902560994674"]
         }
       ],
       "country_of_origin": "PL",
@@ -3849,19 +2803,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Candy",
           "hex": "ED1536",
-          "sku": [
-            "EASY-CANDY-175-085"
-          ],
-          "eans": [
-            "5902560997392"
-          ]
+          "sku": ["EASY-CANDY-175-085"],
+          "eans": ["5902560997392"]
         }
       ],
       "country_of_origin": "PL",
@@ -3881,19 +2829,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "EASY-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560994605"
-          ]
+          "sku": ["EASY-GRAPHITE-175-085"],
+          "eans": ["5902560994605"]
         }
       ],
       "country_of_origin": "PL",
@@ -3913,19 +2855,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "EASY-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560994599"
-          ]
+          "sku": ["EASY-GRAY-175-085"],
+          "eans": ["5902560994599"]
         }
       ],
       "country_of_origin": "PL",
@@ -3945,19 +2881,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "sku": [
-            "EASY-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560994520"
-          ]
+          "sku": ["EASY-GREEN-175-085"],
+          "eans": ["5902560994520"]
         }
       ],
       "country_of_origin": "PL",
@@ -3977,19 +2907,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Inox",
           "hex": "969AA3",
-          "sku": [
-            "EASY-INOX-175-085"
-          ],
-          "eans": [
-            "5902560994711"
-          ]
+          "sku": ["EASY-INOX-175-085"],
+          "eans": ["5902560994711"]
         }
       ],
       "country_of_origin": "PL",
@@ -4009,9 +2933,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Inox Steel",
@@ -4035,19 +2957,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Irish Green",
           "hex": "0B6A2F",
-          "sku": [
-            "EASY-IRISHGREEN-175-085"
-          ],
-          "eans": [
-            "5902560994544"
-          ]
+          "sku": ["EASY-IRISHGREEN-175-085"],
+          "eans": ["5902560994544"]
         }
       ],
       "country_of_origin": "PL",
@@ -4067,19 +2983,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "EASY-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560994667"
-          ]
+          "sku": ["EASY-LGREEN-175-085"],
+          "eans": ["5902560994667"]
         }
       ],
       "country_of_origin": "PL",
@@ -4099,19 +3009,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Midnight Sky",
           "hex": "212C78",
-          "sku": [
-            "EASY-MIDNIGHTSKY-175-085"
-          ],
-          "eans": [
-            "5902560997156"
-          ]
+          "sku": ["EASY-MIDNIGHTSKY-175-085"],
+          "eans": ["5902560997156"]
         }
       ],
       "country_of_origin": "PL",
@@ -4131,19 +3035,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "sku": [
-            "EASY-NBLUE-175-085"
-          ],
-          "eans": [
-            "5902560994629"
-          ]
+          "sku": ["EASY-NBLUE-175-085"],
+          "eans": ["5902560994629"]
         }
       ],
       "country_of_origin": "PL",
@@ -4163,19 +3061,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Green",
           "hex": "7CEF83",
-          "sku": [
-            "EASY-NNGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997255"
-          ]
+          "sku": ["EASY-NNGREEN-175-085"],
+          "eans": ["5902560997255"]
         }
       ],
       "country_of_origin": "PL",
@@ -4195,19 +3087,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Orange",
           "hex": "F67405",
-          "sku": [
-            "EASY-NNORANGE-175-085"
-          ],
-          "eans": [
-            "5902560997248"
-          ]
+          "sku": ["EASY-NNORANGE-175-085"],
+          "eans": ["5902560997248"]
         }
       ],
       "country_of_origin": "PL",
@@ -4227,19 +3113,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Yellow",
           "hex": "EBFF57",
-          "sku": [
-            "EASY-NNYELLOW-175-085"
-          ],
-          "eans": [
-            "5902560997231"
-          ]
+          "sku": ["EASY-NNYELLOW-175-085"],
+          "eans": ["5902560997231"]
         }
       ],
       "country_of_origin": "PL",
@@ -4259,9 +3139,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Old Gold",
@@ -4285,19 +3163,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "EASY-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560994766"
-          ]
+          "sku": ["EASY-ONYX-175-085"],
+          "eans": ["5902560994766"]
         }
       ],
       "country_of_origin": "PL",
@@ -4317,19 +3189,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Onyx Gold",
           "hex": "6E5E2F",
-          "sku": [
-            "EASY-ONYXGOLD-175-085"
-          ],
-          "eans": [
-            "5902560997385"
-          ]
+          "sku": ["EASY-ONYXGOLD-175-085"],
+          "eans": ["5902560997385"]
         }
       ],
       "country_of_origin": "PL",
@@ -4349,19 +3215,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "EASY-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560994636"
-          ]
+          "sku": ["EASY-ORANGE-175-085"],
+          "eans": ["5902560994636"]
         }
       ],
       "country_of_origin": "PL",
@@ -4381,19 +3241,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Blue",
           "hex": "BED9EB",
-          "sku": [
-            "EASY-PLBLUE-175-085"
-          ],
-          "eans": [
-            "5902560997736"
-          ]
+          "sku": ["EASY-PLBLUE-175-085"],
+          "eans": ["5902560997736"]
         }
       ],
       "country_of_origin": "PL",
@@ -4413,19 +3267,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Lilac",
           "hex": "D6ABFF",
-          "sku": [
-            "EASY-PLLILAC-175-085"
-          ],
-          "eans": [
-            "5902560997743"
-          ]
+          "sku": ["EASY-PLLILAC-175-085"],
+          "eans": ["5902560997743"]
         }
       ],
       "country_of_origin": "PL",
@@ -4445,19 +3293,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Mint",
           "hex": "ADEBB3",
-          "sku": [
-            "EASY-PLMINT-175-085"
-          ],
-          "eans": [
-            "5902560997712"
-          ]
+          "sku": ["EASY-PLMINT-175-085"],
+          "eans": ["5902560997712"]
         }
       ],
       "country_of_origin": "PL",
@@ -4477,19 +3319,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Pink",
           "hex": "FFCCCD",
-          "sku": [
-            "EASY-PLPINK-175-085"
-          ],
-          "eans": [
-            "5902560997729"
-          ]
+          "sku": ["EASY-PLPINK-175-085"],
+          "eans": ["5902560997729"]
         }
       ],
       "country_of_origin": "PL",
@@ -4509,19 +3345,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Yellow",
           "hex": "FCE575",
-          "sku": [
-            "EASY-PLYELLOW-175-085"
-          ],
-          "eans": [
-            "5902560997705"
-          ]
+          "sku": ["EASY-PLYELLOW-175-085"],
+          "eans": ["5902560997705"]
         }
       ],
       "country_of_origin": "PL",
@@ -4541,19 +3371,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "sku": [
-            "EASY-PINK-175-085"
-          ],
-          "eans": [
-            "5902560994506"
-          ]
+          "sku": ["EASY-PINK-175-085"],
+          "eans": ["5902560994506"]
         }
       ],
       "country_of_origin": "PL",
@@ -4573,9 +3397,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple",
@@ -4599,19 +3421,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "EASY-RED-175-085"
-          ],
-          "eans": [
-            "5902560994568"
-          ]
+          "sku": ["EASY-RED-175-085"],
+          "eans": ["5902560994568"]
         }
       ],
       "country_of_origin": "PL",
@@ -4631,19 +3447,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red Orange",
           "hex": "F83F28",
-          "sku": [
-            "EASY-REDORANGE-175-085"
-          ],
-          "eans": [
-            "5902560997170"
-          ]
+          "sku": ["EASY-REDORANGE-175-085"],
+          "eans": ["5902560997170"]
         }
       ],
       "country_of_origin": "PL",
@@ -4663,19 +3473,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ruby Red",
           "hex": "950B27",
-          "sku": [
-            "EASY-RUBYRED-175-085"
-          ],
-          "eans": [
-            "5902560997132"
-          ]
+          "sku": ["EASY-RUBYRED-175-085"],
+          "eans": ["5902560997132"]
         }
       ],
       "country_of_origin": "PL",
@@ -4695,19 +3499,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Sandstone",
           "hex": "E2C077",
-          "sku": [
-            "EASY-SANDSTONE-175-085"
-          ],
-          "eans": [
-            "5902560997262"
-          ]
+          "sku": ["EASY-SANDSTONE-175-085"],
+          "eans": ["5902560997262"]
         }
       ],
       "country_of_origin": "PL",
@@ -4727,19 +3525,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Skin",
           "hex": "E5C7BB",
-          "sku": [
-            "EASY-SKIN1-175-085"
-          ],
-          "eans": [
-            "5902560998061"
-          ]
+          "sku": ["EASY-SKIN1-175-085"],
+          "eans": ["5902560998061"]
         }
       ],
       "country_of_origin": "PL",
@@ -4759,19 +3551,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Skin 2",
           "hex": "E6BA83",
-          "sku": [
-            "EASY-SKIN2-175-085"
-          ],
-          "eans": [
-            "5902560998078"
-          ]
+          "sku": ["EASY-SKIN2-175-085"],
+          "eans": ["5902560998078"]
         }
       ],
       "country_of_origin": "PL",
@@ -4791,19 +3577,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Skin 3",
           "hex": "B58971",
-          "sku": [
-            "EASY-SKIN3-175-085"
-          ],
-          "eans": [
-            "5902560998085"
-          ]
+          "sku": ["EASY-SKIN3-175-085"],
+          "eans": ["5902560998085"]
         }
       ],
       "country_of_origin": "PL",
@@ -4823,19 +3603,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Spectra Blue",
           "hex": "2C4F66",
-          "sku": [
-            "EASY-SPECTRABLUE-175-085"
-          ],
-          "eans": [
-            "5902560997163"
-          ]
+          "sku": ["EASY-SPECTRABLUE-175-085"],
+          "eans": ["5902560997163"]
         }
       ],
       "country_of_origin": "PL",
@@ -4855,19 +3629,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "True Blue",
           "hex": "016AAF",
-          "sku": [
-            "EASY-TRUEBLUE-175-085"
-          ],
-          "eans": [
-            "5902560997187"
-          ]
+          "sku": ["EASY-TRUEBLUE-175-085"],
+          "eans": ["5902560997187"]
         }
       ],
       "country_of_origin": "PL",
@@ -4887,19 +3655,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "True Gold",
           "hex": "E5C100",
-          "sku": [
-            "EASY-TRUEGOLD-175-085"
-          ],
-          "eans": [
-            "5902560994797"
-          ]
+          "sku": ["EASY-TRUEGOLD-175-085"],
+          "eans": ["5902560994797"]
         }
       ],
       "country_of_origin": "PL",
@@ -4919,19 +3681,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "EASY-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560994759"
-          ]
+          "sku": ["EASY-VERTIGO-175-085"],
+          "eans": ["5902560994759"]
         }
       ],
       "country_of_origin": "PL",
@@ -4951,19 +3707,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "EASY-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560994575"
-          ]
+          "sku": ["EASY-WHITE-175-085"],
+          "eans": ["5902560994575"]
         }
       ],
       "country_of_origin": "PL",
@@ -4983,19 +3733,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "EASY-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560994643"
-          ]
+          "sku": ["EASY-YELLOW-175-085"],
+          "eans": ["5902560994643"]
         }
       ],
       "country_of_origin": "PL",
@@ -5015,19 +3759,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Alien Green",
           "hex": "1A564B",
-          "sku": [
-            "EASY-ALIENGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997149"
-          ]
+          "sku": ["EASY-ALIENGREEN-175-085"],
+          "eans": ["5902560997149"]
         }
       ],
       "country_of_origin": "PL",
@@ -5047,19 +3785,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aurora",
           "hex": "004149",
-          "sku": [
-            "EASY-AURORA-175-085"
-          ],
-          "eans": [
-            "5902560994780"
-          ]
+          "sku": ["EASY-AURORA-175-085"],
+          "eans": ["5902560994780"]
         }
       ],
       "country_of_origin": "PL",
@@ -5079,19 +3811,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "sku": [
-            "EASY-BEIGE-175-085"
-          ],
-          "eans": [
-            "5902560994650"
-          ]
+          "sku": ["EASY-BEIGE-175-085"],
+          "eans": ["5902560994650"]
         }
       ],
       "country_of_origin": "PL",
@@ -5111,19 +3837,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "EASY-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560994582"
-          ]
+          "sku": ["EASY-BLACK-175-085"],
+          "eans": ["5902560994582"]
         }
       ],
       "country_of_origin": "PL",
@@ -5143,19 +3863,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "EASY-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560994612"
-          ]
+          "sku": ["EASY-BLUE-175-085"],
+          "eans": ["5902560994612"]
         }
       ],
       "country_of_origin": "PL",
@@ -5175,19 +3889,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brick",
           "hex": "BF4427",
-          "sku": [
-            "EASY-BRICK-175-085"
-          ],
-          "eans": [
-            "5902560997286"
-          ]
+          "sku": ["EASY-BRICK-175-085"],
+          "eans": ["5902560997286"]
         }
       ],
       "country_of_origin": "PL",
@@ -5207,19 +3915,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
           "hex": "915905",
-          "sku": [
-            "EASY-BROWN-175-085"
-          ],
-          "eans": [
-            "5902560994537"
-          ]
+          "sku": ["EASY-BROWN-175-085"],
+          "eans": ["5902560994537"]
         }
       ],
       "country_of_origin": "PL",
@@ -5239,19 +3941,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Burgundy",
           "hex": "971B2F",
-          "sku": [
-            "EASY-BURGUNDY-175-085"
-          ],
-          "eans": [
-            "5902560994674"
-          ]
+          "sku": ["EASY-BURGUNDY-175-085"],
+          "eans": ["5902560994674"]
         }
       ],
       "country_of_origin": "PL",
@@ -5271,19 +3967,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Candy",
           "hex": "ED1536",
-          "sku": [
-            "EASY-CANDY-175-085"
-          ],
-          "eans": [
-            "5902560997392"
-          ]
+          "sku": ["EASY-CANDY-175-085"],
+          "eans": ["5902560997392"]
         }
       ],
       "country_of_origin": "PL",
@@ -5303,19 +3993,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "EASY-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560994605"
-          ]
+          "sku": ["EASY-GRAPHITE-175-085"],
+          "eans": ["5902560994605"]
         }
       ],
       "country_of_origin": "PL",
@@ -5335,19 +4019,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "EASY-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560994599"
-          ]
+          "sku": ["EASY-GRAY-175-085"],
+          "eans": ["5902560994599"]
         }
       ],
       "country_of_origin": "PL",
@@ -5367,19 +4045,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "sku": [
-            "EASY-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560994520"
-          ]
+          "sku": ["EASY-GREEN-175-085"],
+          "eans": ["5902560994520"]
         }
       ],
       "country_of_origin": "PL",
@@ -5399,19 +4071,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Inox",
           "hex": "969AA3",
-          "sku": [
-            "EASY-INOX-175-085"
-          ],
-          "eans": [
-            "5902560994711"
-          ]
+          "sku": ["EASY-INOX-175-085"],
+          "eans": ["5902560994711"]
         }
       ],
       "country_of_origin": "PL",
@@ -5431,9 +4097,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Inox Steel",
@@ -5457,19 +4121,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Irish Green",
           "hex": "0B6A2F",
-          "sku": [
-            "EASY-IRISHGREEN-175-085"
-          ],
-          "eans": [
-            "5902560994544"
-          ]
+          "sku": ["EASY-IRISHGREEN-175-085"],
+          "eans": ["5902560994544"]
         }
       ],
       "country_of_origin": "PL",
@@ -5489,19 +4147,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "EASY-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560994667"
-          ]
+          "sku": ["EASY-LGREEN-175-085"],
+          "eans": ["5902560994667"]
         }
       ],
       "country_of_origin": "PL",
@@ -5521,19 +4173,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Midnight Sky",
           "hex": "212C78",
-          "sku": [
-            "EASY-MIDNIGHTSKY-175-085"
-          ],
-          "eans": [
-            "5902560997156"
-          ]
+          "sku": ["EASY-MIDNIGHTSKY-175-085"],
+          "eans": ["5902560997156"]
         }
       ],
       "country_of_origin": "PL",
@@ -5553,19 +4199,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "sku": [
-            "EASY-NBLUE-175-085"
-          ],
-          "eans": [
-            "5902560994629"
-          ]
+          "sku": ["EASY-NBLUE-175-085"],
+          "eans": ["5902560994629"]
         }
       ],
       "country_of_origin": "PL",
@@ -5585,19 +4225,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Green",
           "hex": "7CEF83",
-          "sku": [
-            "EASY-NNGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997255"
-          ]
+          "sku": ["EASY-NNGREEN-175-085"],
+          "eans": ["5902560997255"]
         }
       ],
       "country_of_origin": "PL",
@@ -5617,19 +4251,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Orange",
           "hex": "F67405",
-          "sku": [
-            "EASY-NNORANGE-175-085"
-          ],
-          "eans": [
-            "5902560997248"
-          ]
+          "sku": ["EASY-NNORANGE-175-085"],
+          "eans": ["5902560997248"]
         }
       ],
       "country_of_origin": "PL",
@@ -5649,19 +4277,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Yellow",
           "hex": "EBFF57",
-          "sku": [
-            "EASY-NNYELLOW-175-085"
-          ],
-          "eans": [
-            "5902560997231"
-          ]
+          "sku": ["EASY-NNYELLOW-175-085"],
+          "eans": ["5902560997231"]
         }
       ],
       "country_of_origin": "PL",
@@ -5681,9 +4303,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Old Gold",
@@ -5707,19 +4327,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "EASY-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560994766"
-          ]
+          "sku": ["EASY-ONYX-175-085"],
+          "eans": ["5902560994766"]
         }
       ],
       "country_of_origin": "PL",
@@ -5739,19 +4353,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Onyx Gold",
           "hex": "6E5E2F",
-          "sku": [
-            "EASY-ONYXGOLD-175-085"
-          ],
-          "eans": [
-            "5902560997385"
-          ]
+          "sku": ["EASY-ONYXGOLD-175-085"],
+          "eans": ["5902560997385"]
         }
       ],
       "country_of_origin": "PL",
@@ -5771,19 +4379,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "EASY-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560994636"
-          ]
+          "sku": ["EASY-ORANGE-175-085"],
+          "eans": ["5902560994636"]
         }
       ],
       "country_of_origin": "PL",
@@ -5803,19 +4405,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Blue",
           "hex": "BED9EB",
-          "sku": [
-            "EASY-PLBLUE-175-085"
-          ],
-          "eans": [
-            "5902560997736"
-          ]
+          "sku": ["EASY-PLBLUE-175-085"],
+          "eans": ["5902560997736"]
         }
       ],
       "country_of_origin": "PL",
@@ -5835,19 +4431,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Lilac",
           "hex": "D6ABFF",
-          "sku": [
-            "EASY-PLLILAC-175-085"
-          ],
-          "eans": [
-            "5902560997743"
-          ]
+          "sku": ["EASY-PLLILAC-175-085"],
+          "eans": ["5902560997743"]
         }
       ],
       "country_of_origin": "PL",
@@ -5867,19 +4457,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Mint",
           "hex": "ADEBB3",
-          "sku": [
-            "EASY-PLMINT-175-085"
-          ],
-          "eans": [
-            "5902560997712"
-          ]
+          "sku": ["EASY-PLMINT-175-085"],
+          "eans": ["5902560997712"]
         }
       ],
       "country_of_origin": "PL",
@@ -5899,19 +4483,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Pink",
           "hex": "FFCCCD",
-          "sku": [
-            "EASY-PLPINK-175-085"
-          ],
-          "eans": [
-            "5902560997729"
-          ]
+          "sku": ["EASY-PLPINK-175-085"],
+          "eans": ["5902560997729"]
         }
       ],
       "country_of_origin": "PL",
@@ -5931,19 +4509,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pastel Yellow",
           "hex": "FCE575",
-          "sku": [
-            "EASY-PLYELLOW-175-085"
-          ],
-          "eans": [
-            "5902560997705"
-          ]
+          "sku": ["EASY-PLYELLOW-175-085"],
+          "eans": ["5902560997705"]
         }
       ],
       "country_of_origin": "PL",
@@ -5963,19 +4535,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "sku": [
-            "EASY-PINK-175-085"
-          ],
-          "eans": [
-            "5902560994506"
-          ]
+          "sku": ["EASY-PINK-175-085"],
+          "eans": ["5902560994506"]
         }
       ],
       "country_of_origin": "PL",
@@ -5995,9 +4561,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple",
@@ -6021,19 +4585,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "EASY-RED-175-085"
-          ],
-          "eans": [
-            "5902560994568"
-          ]
+          "sku": ["EASY-RED-175-085"],
+          "eans": ["5902560994568"]
         }
       ],
       "country_of_origin": "PL",
@@ -6053,19 +4611,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red Orange",
           "hex": "F83F28",
-          "sku": [
-            "EASY-REDORANGE-175-085"
-          ],
-          "eans": [
-            "5902560997170"
-          ]
+          "sku": ["EASY-REDORANGE-175-085"],
+          "eans": ["5902560997170"]
         }
       ],
       "country_of_origin": "PL",
@@ -6085,19 +4637,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ruby Red",
           "hex": "950B27",
-          "sku": [
-            "EASY-RUBYRED-175-085"
-          ],
-          "eans": [
-            "5902560997132"
-          ]
+          "sku": ["EASY-RUBYRED-175-085"],
+          "eans": ["5902560997132"]
         }
       ],
       "country_of_origin": "PL",
@@ -6117,19 +4663,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Sandstone",
           "hex": "E2C077",
-          "sku": [
-            "EASY-SANDSTONE-175-085"
-          ],
-          "eans": [
-            "5902560997262"
-          ]
+          "sku": ["EASY-SANDSTONE-175-085"],
+          "eans": ["5902560997262"]
         }
       ],
       "country_of_origin": "PL",
@@ -6149,19 +4689,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Skin",
           "hex": "E5C7BB",
-          "sku": [
-            "EASY-SKIN1-175-085"
-          ],
-          "eans": [
-            "5902560998061"
-          ]
+          "sku": ["EASY-SKIN1-175-085"],
+          "eans": ["5902560998061"]
         }
       ],
       "country_of_origin": "PL",
@@ -6181,19 +4715,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Skin 2",
           "hex": "E6BA83",
-          "sku": [
-            "EASY-SKIN2-175-085"
-          ],
-          "eans": [
-            "5902560998078"
-          ]
+          "sku": ["EASY-SKIN2-175-085"],
+          "eans": ["5902560998078"]
         }
       ],
       "country_of_origin": "PL",
@@ -6213,19 +4741,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Skin 3",
           "hex": "B58971",
-          "sku": [
-            "EASY-SKIN3-175-085"
-          ],
-          "eans": [
-            "5902560998085"
-          ]
+          "sku": ["EASY-SKIN3-175-085"],
+          "eans": ["5902560998085"]
         }
       ],
       "country_of_origin": "PL",
@@ -6245,19 +4767,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Spectra Blue",
           "hex": "2C4F66",
-          "sku": [
-            "EASY-SPECTRABLUE-175-085"
-          ],
-          "eans": [
-            "5902560997163"
-          ]
+          "sku": ["EASY-SPECTRABLUE-175-085"],
+          "eans": ["5902560997163"]
         }
       ],
       "country_of_origin": "PL",
@@ -6277,19 +4793,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "True Blue",
           "hex": "016AAF",
-          "sku": [
-            "EASY-TRUEBLUE-175-085"
-          ],
-          "eans": [
-            "5902560997187"
-          ]
+          "sku": ["EASY-TRUEBLUE-175-085"],
+          "eans": ["5902560997187"]
         }
       ],
       "country_of_origin": "PL",
@@ -6309,19 +4819,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "True Gold",
           "hex": "E5C100",
-          "sku": [
-            "EASY-TRUEGOLD-175-085"
-          ],
-          "eans": [
-            "5902560994797"
-          ]
+          "sku": ["EASY-TRUEGOLD-175-085"],
+          "eans": ["5902560994797"]
         }
       ],
       "country_of_origin": "PL",
@@ -6341,19 +4845,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "EASY-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560994759"
-          ]
+          "sku": ["EASY-VERTIGO-175-085"],
+          "eans": ["5902560994759"]
         }
       ],
       "country_of_origin": "PL",
@@ -6373,19 +4871,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "EASY-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560994575"
-          ]
+          "sku": ["EASY-WHITE-175-085"],
+          "eans": ["5902560994575"]
         }
       ],
       "country_of_origin": "PL",
@@ -6405,19 +4897,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "EASY-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560994643"
-          ]
+          "sku": ["EASY-YELLOW-175-085"],
+          "eans": ["5902560994643"]
         }
       ],
       "country_of_origin": "PL",
@@ -6442,73 +4928,45 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "SATIN-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560996951"
-          ]
+          "sku": ["SATIN-BLACK-175-085"],
+          "eans": ["5902560996951"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "SATIN-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560996944"
-          ]
+          "sku": ["SATIN-BLUE-175-085"],
+          "eans": ["5902560996944"]
         },
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "sku": [
-            "SATIN-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560996937"
-          ]
+          "sku": ["SATIN-GREEN-175-085"],
+          "eans": ["5902560996937"]
         },
         {
           "name": "Pearl",
           "hex": "E6E0CA",
-          "sku": [
-            "SATIN-PEARL-175-085"
-          ],
-          "eans": [
-            "5902560996906"
-          ]
+          "sku": ["SATIN-PEARL-175-085"],
+          "eans": ["5902560996906"]
         },
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "sku": [
-            "SATIN-PINK-175-085"
-          ],
-          "eans": [
-            "5902560996913"
-          ]
+          "sku": ["SATIN-PINK-175-085"],
+          "eans": ["5902560996913"]
         },
         {
           "name": "Red",
           "hex": "FF0000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERSATIN_SDS_EN.pdf"
     },
@@ -6523,49 +4981,31 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "sku": [
-            "MSILK-ANTHRACITE-175-085"
-          ],
-          "eans": [
-            "5902560995978"
-          ]
+          "sku": ["MSILK-ANTHRACITE-175-085"],
+          "eans": ["5902560995978"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "MSILK-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560995800"
-          ]
+          "sku": ["MSILK-BLUE-175-085"],
+          "eans": ["5902560995800"]
         },
         {
           "name": "Brass",
           "hex": "B5A642",
-          "sku": [
-            "MSILK-BRASS-175-085"
-          ],
-          "eans": [
-            "5902560995930"
-          ]
+          "sku": ["MSILK-BRASS-175-085"],
+          "eans": ["5902560995930"]
         },
         {
           "name": "Bronze",
           "hex": "CA7E47",
-          "sku": [
-            "MSILK-BRONZE-175-085"
-          ],
-          "eans": [
-            "5902560995916"
-          ]
+          "sku": ["MSILK-BRONZE-175-085"],
+          "eans": ["5902560995916"]
         },
         {
           "name": "Burgundy",
@@ -6574,32 +5014,20 @@
         {
           "name": "Copper",
           "hex": "8A4730",
-          "sku": [
-            "MSILK-COPPER-175-085"
-          ],
-          "eans": [
-            "5902560995947"
-          ]
+          "sku": ["MSILK-COPPER-175-085"],
+          "eans": ["5902560995947"]
         },
         {
           "name": "Gold",
           "hex": "E5C100",
-          "sku": [
-            "MSILK-GOLD-175-085"
-          ],
-          "eans": [
-            "5902560995954"
-          ]
+          "sku": ["MSILK-GOLD-175-085"],
+          "eans": ["5902560995954"]
         },
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "sku": [
-            "MSILK-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560995824"
-          ]
+          "sku": ["MSILK-GREEN-175-085"],
+          "eans": ["5902560995824"]
         },
         {
           "name": "Inox",
@@ -6608,42 +5036,26 @@
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "MSILK-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560995886"
-          ]
+          "sku": ["MSILK-LGREEN-175-085"],
+          "eans": ["5902560995886"]
         },
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "sku": [
-            "MSILK-NBLUE-175-085"
-          ],
-          "eans": [
-            "5902560995855"
-          ]
+          "sku": ["MSILK-NBLUE-175-085"],
+          "eans": ["5902560995855"]
         },
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "MSILK-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560995831"
-          ]
+          "sku": ["MSILK-ORANGE-175-085"],
+          "eans": ["5902560995831"]
         },
         {
           "name": "Pearl",
           "hex": "E6E0CA",
-          "sku": [
-            "MSILK-PEARL-175-085"
-          ],
-          "eans": [
-            "5902560995961"
-          ]
+          "sku": ["MSILK-PEARL-175-085"],
+          "eans": ["5902560995961"]
         },
         {
           "name": "Pink",
@@ -6652,22 +5064,14 @@
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "MSILK-RED-175-085"
-          ],
-          "eans": [
-            "5902560995817"
-          ]
+          "sku": ["MSILK-RED-175-085"],
+          "eans": ["5902560995817"]
         },
         {
           "name": "Silver",
           "hex": "BBBCBC",
-          "sku": [
-            "MSILK-SILVER-175-085"
-          ],
-          "eans": [
-            "5902560995909"
-          ]
+          "sku": ["MSILK-SILVER-175-085"],
+          "eans": ["5902560995909"]
         },
         {
           "name": "Turquoise",
@@ -6694,9 +5098,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bronze",
@@ -6735,14 +5137,8 @@
           "hex": "C9D0D4"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -6760,69 +5156,41 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "WOOD-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560994339"
-          ]
+          "sku": ["WOOD-BLACK-175-075"],
+          "eans": ["5902560994339"]
         },
         {
           "name": "Brown",
           "hex": "915905",
-          "sku": [
-            "WOOD-BROWN-175-075"
-          ],
-          "eans": [
-            "5902560994315"
-          ]
+          "sku": ["WOOD-BROWN-175-075"],
+          "eans": ["5902560994315"]
         },
         {
           "name": "Carmine",
           "hex": "960018",
-          "sku": [
-            "WOOD-CARMINE-175-075"
-          ],
-          "eans": [
-            "5902560994346"
-          ]
+          "sku": ["WOOD-CARMINE-175-075"],
+          "eans": ["5902560994346"]
         },
         {
           "name": "Natur",
           "hex": "FAF8DF",
-          "sku": [
-            "WOOD-NATUR-175-075"
-          ],
-          "eans": [
-            "5902560994308"
-          ]
+          "sku": ["WOOD-NATUR-175-075"],
+          "eans": ["5902560994308"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "WOOD-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560994322"
-          ]
+          "sku": ["WOOD-WHITE-175-075"],
+          "eans": ["5902560994322"]
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERWOOD_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERWOOD_SDS_EN.pdf"
@@ -6838,9 +5206,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
@@ -6930,9 +5296,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -6980,14 +5344,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_HSPLACLEAR_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_HSPLACLEAR_SDS_EN.pdf"
@@ -7008,149 +5366,91 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Army Green",
           "hex": "404720",
-          "sku": [
-            "PLA-IM-ARMYGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997095"
-          ]
+          "sku": ["PLA-IM-ARMYGREEN-175-085"],
+          "eans": ["5902560997095"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA-IM-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560995138"
-          ]
+          "sku": ["PLA-IM-BLACK-175-085"],
+          "eans": ["5902560995138"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "PLA-IM-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560995183"
-          ]
+          "sku": ["PLA-IM-BLUE-175-085"],
+          "eans": ["5902560995183"]
         },
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "PLA-IM-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560995121"
-          ]
+          "sku": ["PLA-IM-GRAPHITE-175-085"],
+          "eans": ["5902560995121"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "PLA-IM-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560995114"
-          ]
+          "sku": ["PLA-IM-GRAY-175-085"],
+          "eans": ["5902560995114"]
         },
         {
           "name": "Khaki",
           "hex": "6F673A",
-          "sku": [
-            "PLA-IM-KHAKI-175-085"
-          ],
-          "eans": [
-            "5902560997071"
-          ]
+          "sku": ["PLA-IM-KHAKI-175-085"],
+          "eans": ["5902560997071"]
         },
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "PLA-IM-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560995145"
-          ]
+          "sku": ["PLA-IM-LGREEN-175-085"],
+          "eans": ["5902560995145"]
         },
         {
           "name": "Olive Green",
           "hex": "606935",
-          "sku": [
-            "PLA-IM-OLIVEGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997088"
-          ]
+          "sku": ["PLA-IM-OLIVEGREEN-175-085"],
+          "eans": ["5902560997088"]
         },
         {
           "name": "Onyx",
           "hex": "262626",
-          "sku": [
-            "PLA-IM-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560995084"
-          ]
+          "sku": ["PLA-IM-ONYX-175-085"],
+          "eans": ["5902560995084"]
         },
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "PLA-IM-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560995176"
-          ]
+          "sku": ["PLA-IM-ORANGE-175-085"],
+          "eans": ["5902560995176"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "PLA-IM-RED-175-085"
-          ],
-          "eans": [
-            "5902560995152"
-          ]
+          "sku": ["PLA-IM-RED-175-085"],
+          "eans": ["5902560995152"]
         },
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "PLA-IM-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560995091"
-          ]
+          "sku": ["PLA-IM-VERTIGO-175-085"],
+          "eans": ["5902560995091"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PLA-IM-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560995107"
-          ]
+          "sku": ["PLA-IM-WHITE-175-085"],
+          "eans": ["5902560995107"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "PLA-IM-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560995169"
-          ]
+          "sku": ["PLA-IM-YELLOW-175-085"],
+          "eans": ["5902560995169"]
         }
       ],
       "country_of_origin": "PL",
@@ -7170,9 +5470,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "FiberSilk Metallic Blue",
@@ -7183,14 +5481,8 @@
           "hex": "26272B"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -7209,49 +5501,29 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Marble",
           "hex": "E0E0DC",
-          "sku": [
-            "PLA-MIN-MARBLE-175-085"
-          ],
-          "eans": [
-            "5902560990737"
-          ]
+          "sku": ["PLA-MIN-MARBLE-175-085"],
+          "eans": ["5902560990737"]
         },
         {
           "name": "Natur",
           "hex": "FAF8DF",
-          "sku": [
-            "PLA-MIN-NATUR-175-085"
-          ],
-          "eans": [
-            "5902560990768"
-          ]
+          "sku": ["PLA-MIN-NATUR-175-085"],
+          "eans": ["5902560990768"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PLA-MIN-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560990607"
-          ]
+          "sku": ["PLA-MIN-WHITE-175-085"],
+          "eans": ["5902560990607"]
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PLAMINERAL_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PLAMINERAL_SDS_EN.pdf"
@@ -7267,19 +5539,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "sku": [
-            "RPLA-ANTHRACITE-175-085"
-          ],
-          "eans": [
-            "5902560991994"
-          ]
+          "sku": ["RPLA-ANTHRACITE-175-085"],
+          "eans": ["5902560991994"]
         }
       ],
       "country_of_origin": "PL",
@@ -7296,29 +5562,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PP-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560993431"
-          ]
+          "sku": ["PP-BLACK-175-075"],
+          "eans": ["5902560993431"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7333,29 +5587,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "PP-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560993448"
-          ]
+          "sku": ["PP-BLUE-175-075"],
+          "eans": ["5902560993448"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7370,29 +5612,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "PP-GRAPHITE-175-075"
-          ],
-          "eans": [
-            "5902560993417"
-          ]
+          "sku": ["PP-GRAPHITE-175-075"],
+          "eans": ["5902560993417"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7407,29 +5637,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "PP-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560993424"
-          ]
+          "sku": ["PP-GRAY-175-075"],
+          "eans": ["5902560993424"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7444,29 +5662,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "PP-LGREEN-175-075"
-          ],
-          "eans": [
-            "5902560993455"
-          ]
+          "sku": ["PP-LGREEN-175-075"],
+          "eans": ["5902560993455"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7481,29 +5687,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "sku": [
-            "PP-NATURAL-175-075"
-          ],
-          "eans": [
-            "5902560993400"
-          ]
+          "sku": ["PP-NATURAL-175-075"],
+          "eans": ["5902560993400"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7518,29 +5712,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "PP-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560993486"
-          ]
+          "sku": ["PP-ORANGE-175-075"],
+          "eans": ["5902560993486"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7555,23 +5737,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "R Anthracite",
           "hex": "26272B"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7586,29 +5760,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "PP-RED-175-075"
-          ],
-          "eans": [
-            "5902560993462"
-          ]
+          "sku": ["PP-RED-175-075"],
+          "eans": ["5902560993462"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7623,29 +5785,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PP-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560993516"
-          ]
+          "sku": ["PP-WHITE-175-075"],
+          "eans": ["5902560993516"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7660,29 +5810,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "PP-YELLOW-175-075"
-          ],
-          "eans": [
-            "5902560993479"
-          ]
+          "sku": ["PP-YELLOW-175-075"],
+          "eans": ["5902560993479"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7698,29 +5836,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PP-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560993431"
-          ]
+          "sku": ["PP-BLACK-175-075"],
+          "eans": ["5902560993431"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7736,29 +5862,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "PP-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560993448"
-          ]
+          "sku": ["PP-BLUE-175-075"],
+          "eans": ["5902560993448"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7774,29 +5888,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "PP-GRAPHITE-175-075"
-          ],
-          "eans": [
-            "5902560993417"
-          ]
+          "sku": ["PP-GRAPHITE-175-075"],
+          "eans": ["5902560993417"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7812,29 +5914,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "PP-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560993424"
-          ]
+          "sku": ["PP-GRAY-175-075"],
+          "eans": ["5902560993424"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7850,29 +5940,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "PP-LGREEN-175-075"
-          ],
-          "eans": [
-            "5902560993455"
-          ]
+          "sku": ["PP-LGREEN-175-075"],
+          "eans": ["5902560993455"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7888,29 +5966,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "FAF8DF",
-          "sku": [
-            "PP-NATURAL-175-075"
-          ],
-          "eans": [
-            "5902560993400"
-          ]
+          "sku": ["PP-NATURAL-175-075"],
+          "eans": ["5902560993400"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7926,29 +5992,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "PP-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560993486"
-          ]
+          "sku": ["PP-ORANGE-175-075"],
+          "eans": ["5902560993486"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7964,23 +6018,15 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "R Anthracite",
           "hex": "26272B"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -7996,29 +6042,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "PP-RED-175-075"
-          ],
-          "eans": [
-            "5902560993462"
-          ]
+          "sku": ["PP-RED-175-075"],
+          "eans": ["5902560993462"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -8034,29 +6068,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PP-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560993516"
-          ]
+          "sku": ["PP-WHITE-175-075"],
+          "eans": ["5902560993516"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -8072,29 +6094,17 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "PP-YELLOW-175-075"
-          ],
-          "eans": [
-            "5902560993479"
-          ]
+          "sku": ["PP-YELLOW-175-075"],
+          "eans": ["5902560993479"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PP_SDS_EN.pdf"
@@ -8110,9 +6120,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -8135,14 +6143,8 @@
           "hex": "E20010"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        75
-      ],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 75],
       "country_of_origin": "PL",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERSMOOTH_SDS_EN.pdf"
     },
@@ -8157,23 +6159,15 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "FiberFlex Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEXCF_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEXCF_SDS_EN.pdf",
@@ -8195,129 +6189,77 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "sku": [
-            "F30-BEIGE-175-085"
-          ],
-          "eans": [
-            "5902560990829"
-          ]
+          "sku": ["F30-BEIGE-175-085"],
+          "eans": ["5902560990829"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "F30-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560990836"
-          ]
+          "sku": ["F30-BLACK-175-085"],
+          "eans": ["5902560990836"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "F30-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560990843"
-          ]
+          "sku": ["F30-BLUE-175-085"],
+          "eans": ["5902560990843"]
         },
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "F30-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560990881"
-          ]
+          "sku": ["F30-GRAPHITE-175-085"],
+          "eans": ["5902560990881"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "F30-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560990812"
-          ]
+          "sku": ["F30-GRAY-175-085"],
+          "eans": ["5902560990812"]
         },
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "F30-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560990928"
-          ]
+          "sku": ["F30-LGREEN-175-085"],
+          "eans": ["5902560990928"]
         },
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "F30-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560990935"
-          ]
+          "sku": ["F30-ORANGE-175-085"],
+          "eans": ["5902560990935"]
         },
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "sku": [
-            "F30-PINK-175-085"
-          ],
-          "eans": [
-            "5902560990959"
-          ]
+          "sku": ["F30-PINK-175-085"],
+          "eans": ["5902560990959"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "F30-RED-175-085"
-          ],
-          "eans": [
-            "5902560990867"
-          ]
+          "sku": ["F30-RED-175-085"],
+          "eans": ["5902560990867"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "F30-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560990805"
-          ]
+          "sku": ["F30-WHITE-175-085"],
+          "eans": ["5902560990805"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "F30-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560990850"
-          ]
+          "sku": ["F30-YELLOW-175-085"],
+          "eans": ["5902560990850"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX30D_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX30D_SDS_EN.pdf"
@@ -8338,189 +6280,113 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
           "hex": "E0C6AD",
-          "sku": [
-            "F40-BEIGE-175-085"
-          ],
-          "eans": [
-            "5902560991222"
-          ]
+          "sku": ["F40-BEIGE-175-085"],
+          "eans": ["5902560991222"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "F40-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560991239"
-          ]
+          "sku": ["F40-BLACK-175-085"],
+          "eans": ["5902560991239"]
         },
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "F40-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560991246"
-          ]
+          "sku": ["F40-BLUE-175-085"],
+          "eans": ["5902560991246"]
         },
         {
           "name": "Brown",
           "hex": "915905",
-          "sku": [
-            "F40-BROWN-175-085"
-          ],
-          "eans": [
-            "5902560991277"
-          ]
+          "sku": ["F40-BROWN-175-085"],
+          "eans": ["5902560991277"]
         },
         {
           "name": "Burgundy",
           "hex": "971B2F",
-          "sku": [
-            "F40-BURGUNDY-175-085"
-          ],
-          "eans": [
-            "5902560991291"
-          ]
+          "sku": ["F40-BURGUNDY-175-085"],
+          "eans": ["5902560991291"]
         },
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "F40-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560991284"
-          ]
+          "sku": ["F40-GRAPHITE-175-085"],
+          "eans": ["5902560991284"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "F40-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560991215"
-          ]
+          "sku": ["F40-GRAY-175-085"],
+          "eans": ["5902560991215"]
         },
         {
           "name": "Green",
           "hex": "6CBC3A",
-          "sku": [
-            "F40-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560991376"
-          ]
+          "sku": ["F40-GREEN-175-085"],
+          "eans": ["5902560991376"]
         },
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "F40-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560991321"
-          ]
+          "sku": ["F40-LGREEN-175-085"],
+          "eans": ["5902560991321"]
         },
         {
           "name": "Navy Blue",
           "hex": "10069F",
-          "sku": [
-            "F40-NBLUE-175-085"
-          ],
-          "eans": [
-            "5902560991307"
-          ]
+          "sku": ["F40-NBLUE-175-085"],
+          "eans": ["5902560991307"]
         },
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "F40-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560991338"
-          ]
+          "sku": ["F40-ORANGE-175-085"],
+          "eans": ["5902560991338"]
         },
         {
           "name": "Pink",
           "hex": "E80BA2",
-          "sku": [
-            "F40-PINK-175-085"
-          ],
-          "eans": [
-            "5902560991352"
-          ]
+          "sku": ["F40-PINK-175-085"],
+          "eans": ["5902560991352"]
         },
         {
           "name": "Purple",
           "hex": "6F1AAF",
-          "sku": [
-            "F40-PURPLE-175-085"
-          ],
-          "eans": [
-            "5902560991345"
-          ]
+          "sku": ["F40-PURPLE-175-085"],
+          "eans": ["5902560991345"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "F40-RED-175-085"
-          ],
-          "eans": [
-            "5902560991260"
-          ]
+          "sku": ["F40-RED-175-085"],
+          "eans": ["5902560991260"]
         },
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "F40-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560991390"
-          ]
+          "sku": ["F40-VERTIGO-175-085"],
+          "eans": ["5902560991390"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "F40-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560991208"
-          ]
+          "sku": ["F40-WHITE-175-085"],
+          "eans": ["5902560991208"]
         },
         {
           "name": "Yellow",
           "hex": "FFD700",
-          "sku": [
-            "F40-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560991253"
-          ]
+          "sku": ["F40-YELLOW-175-085"],
+          "eans": ["5902560991253"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX40D_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX40D_SDS_EN.pdf"
@@ -8536,19 +6402,13 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "MF40-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560991109"
-          ]
+          "sku": ["MF40-BLACK-175-085"],
+          "eans": ["5902560991109"]
         }
       ],
       "country_of_origin": "PL",
@@ -8568,9 +6428,7 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -8593,14 +6451,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "PL",
       "finish": "matte",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_MATTFLEX40D_TDS.pdf",
@@ -8617,23 +6469,15 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
@@ -8649,40 +6493,26 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "eans": [
-            "5902560993882"
-          ]
+          "eans": ["5902560993882"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "eans": [
-            "5902560993813"
-          ]
+          "eans": ["5902560993813"]
         },
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "eans": [
-            "5902560993929"
-          ]
+          "eans": ["5902560993929"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_TDS.pdf",
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_ABS_SDS_EN.pdf"
@@ -8698,23 +6528,15 @@
           "spool_weight": 245
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL"
     },
     {
@@ -8727,29 +6549,19 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "53565A",
-          "sku": [
-            "REF-ABS-GRAPHITE"
-          ],
-          "eans": [
-            "5902560997828"
-          ]
+          "sku": ["REF-ABS-GRAPHITE"],
+          "eans": ["5902560997828"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "REF-ABS-WHITE"
-          ],
-          "eans": [
-            "5902560997804"
-          ]
+          "sku": ["REF-ABS-WHITE"],
+          "eans": ["5902560997804"]
         }
       ],
       "country_of_origin": "PL",
@@ -8768,20 +6580,14 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Green Transparent",
           "hex": "A7D500",
           "translucent": true,
-          "sku": [
-            "REF-EPET-LGREENTR"
-          ],
-          "eans": [
-            "5902560995459"
-          ]
+          "sku": ["REF-EPET-LGREENTR"],
+          "eans": ["5902560995459"]
         }
       ],
       "country_of_origin": "PL",
@@ -8800,69 +6606,43 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0092BC",
-          "sku": [
-            "REF-EASY-BLUE"
-          ],
-          "eans": [
-            "5902560992243"
-          ]
+          "sku": ["REF-EASY-BLUE"],
+          "eans": ["5902560992243"]
         },
         {
           "name": "Gray",
           "hex": "BBBCBC",
-          "sku": [
-            "REF-EASY-GRAY"
-          ],
-          "eans": [
-            "5902560992229"
-          ]
+          "sku": ["REF-EASY-GRAY"],
+          "eans": ["5902560992229"]
         },
         {
           "name": "Light Green",
           "hex": "A7D500",
-          "sku": [
-            "REF-EASY-LGREEN"
-          ],
-          "eans": [
-            "5902560992250"
-          ]
+          "sku": ["REF-EASY-LGREEN"],
+          "eans": ["5902560992250"]
         },
         {
           "name": "Orange",
           "hex": "FF6900",
-          "sku": [
-            "REF-EASY-ORANGE"
-          ],
-          "eans": [
-            "5902560992267"
-          ]
+          "sku": ["REF-EASY-ORANGE"],
+          "eans": ["5902560992267"]
         },
         {
           "name": "Vertigo",
           "hex": "282828",
-          "sku": [
-            "REF-EASY-VERTIGO"
-          ],
-          "eans": [
-            "5902560992281"
-          ]
+          "sku": ["REF-EASY-VERTIGO"],
+          "eans": ["5902560992281"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "REF-EASY-WHITE"
-          ],
-          "eans": [
-            "5902560992236"
-          ]
+          "sku": ["REF-EASY-WHITE"],
+          "eans": ["5902560992236"]
         }
       ],
       "country_of_origin": "PL",
@@ -8881,19 +6661,13 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "sku": [
-            "REF-RABS-ANTHRACITE"
-          ],
-          "eans": [
-            "5902560998207"
-          ]
+          "sku": ["REF-RABS-ANTHRACITE"],
+          "eans": ["5902560998207"]
         }
       ],
       "country_of_origin": "PL",
@@ -8910,19 +6684,13 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
           "hex": "0E100D",
-          "sku": [
-            "REF-RPLA-ANTHRACITE"
-          ],
-          "eans": [
-            "5902560998214"
-          ]
+          "sku": ["REF-RPLA-ANTHRACITE"],
+          "eans": ["5902560998214"]
         }
       ],
       "country_of_origin": "PL",

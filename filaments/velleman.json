@@ -11,81 +11,55 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA-FIL-1"
-          ]
+          "sku": ["PLA-FIL-1"]
         },
         {
           "name": "Transparent",
           "hex": "FFFFFF",
           "translucent": true,
-          "sku": [
-            "PLA-FIL-2"
-          ]
+          "sku": ["PLA-FIL-2"]
         },
         {
           "name": "Natural",
           "hex": "EEEEEE",
-          "sku": [
-            "PLA-FIL-3"
-          ]
+          "sku": ["PLA-FIL-3"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "PLA-FIL-4"
-          ]
+          "sku": ["PLA-FIL-4"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "PLA-FIL-5"
-          ]
+          "sku": ["PLA-FIL-5"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "PLA-FIL-6"
-          ]
+          "sku": ["PLA-FIL-6"]
         },
         {
           "name": "Green",
           "hex": "008000",
-          "sku": [
-            "PLA-FIL-7"
-          ]
+          "sku": ["PLA-FIL-7"]
         },
         {
           "name": "Orange",
           "hex": "FFA500",
-          "sku": [
-            "PLA-FIL-8"
-          ]
+          "sku": ["PLA-FIL-8"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "PLA-FIL-9"
-          ]
+          "sku": ["PLA-FIL-9"]
         }
       ],
       "country_of_origin": "BE"
@@ -100,52 +74,34 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ABS-FIL-1"
-          ]
+          "sku": ["ABS-FIL-1"]
         },
         {
           "name": "Natural",
           "hex": "EEEEEE",
-          "sku": [
-            "ABS-FIL-2"
-          ]
+          "sku": ["ABS-FIL-2"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "ABS-FIL-3"
-          ]
+          "sku": ["ABS-FIL-3"]
         },
         {
           "name": "Red",
           "hex": "FF0000",
-          "sku": [
-            "ABS-FIL-4"
-          ]
+          "sku": ["ABS-FIL-4"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "ABS-FIL-5"
-          ]
+          "sku": ["ABS-FIL-5"]
         }
       ],
       "country_of_origin": "BE"

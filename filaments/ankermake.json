@@ -12,17 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 65],
       "colors": [
         {
           "name": "Black",
@@ -35,12 +27,8 @@
         {
           "name": "Gray",
           "hex": "AFAFAF",
-          "sku": [
-            "V61103A1"
-          ],
-          "eans": [
-            "194644139124"
-          ]
+          "sku": ["V61103A1"],
+          "eans": ["194644139124"]
         },
         {
           "name": "Red",
@@ -68,17 +56,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 90],
       "colors": [
         {
           "name": "Black",

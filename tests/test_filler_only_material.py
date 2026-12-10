@@ -10,10 +10,23 @@ from scripts.lib.data_semantics import check_source_data_semantics
 def check(tmp_path, material, materials):
     sources = tmp_path / "filaments"
     sources.mkdir()
-    (sources / "brand.json").write_text(json.dumps({"manufacturer": "Brand", "filaments": [{
-        "name": "{color_name}", "material": material, "density": 1.2,
-        "weights": [{"weight": 1000}], "diameters": [1.75], "colors": [{"name": "Black", "hex": "000000"}],
-    }]}))
+    (sources / "brand.json").write_text(
+        json.dumps(
+            {
+                "manufacturer": "Brand",
+                "filaments": [
+                    {
+                        "name": "{color_name}",
+                        "material": material,
+                        "density": 1.2,
+                        "weights": [{"weight": 1000}],
+                        "diameters": [1.75],
+                        "colors": [{"name": "Black", "hex": "000000"}],
+                    }
+                ],
+            }
+        )
+    )
     path = tmp_path / "materials.json"
     path.write_text(json.dumps([{"material": m, "density": 1.2} for m in materials]))
     return check_source_data_semantics(sources, path)[0]

@@ -12,201 +12,141 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 220],
+      "bed_temp_range": [45, 60],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "American Blue",
           "hex": "06368a",
-          "sku": [
-            "PLUS_1KG_BLUE"
-          ]
+          "sku": ["PLUS_1KG_BLUE"]
         },
         {
           "name": "American Red",
           "hex": "ba061e",
-          "sku": [
-            "PLUS_1KG_RED"
-          ]
+          "sku": ["PLUS_1KG_RED"]
         },
         {
           "name": "Amethyst Purple",
           "hex": "4e3696",
-          "sku": [
-            "PLUS_1KG_AMETHYST"
-          ]
+          "sku": ["PLUS_1KG_AMETHYST"]
         },
         {
           "name": "Army Green",
           "hex": "666642",
-          "sku": [
-            "PLUS_1KG_ARMYG"
-          ]
+          "sku": ["PLUS_1KG_ARMYG"]
         },
         {
           "name": "Bone White",
           "hex": "eaded2",
-          "sku": [
-            "PLUS_1KG_BONE"
-          ]
+          "sku": ["PLUS_1KG_BONE"]
         },
         {
           "name": "Burnt Orange",
           "hex": "962a06",
-          "sku": [
-            "PLUS_1KG_BURNTO"
-          ]
+          "sku": ["PLUS_1KG_BURNTO"]
         },
         {
           "name": "Chocolate Brown",
           "hex": "361e12",
-          "sku": [
-            "PLUS_1KG_BROWN"
-          ]
+          "sku": ["PLUS_1KG_BROWN"]
         },
         {
           "name": "Coyote Brown",
           "hex": "ba7e4e",
-          "sku": [
-            "PLUS_1KG_COYBROWN"
-          ]
+          "sku": ["PLUS_1KG_COYBROWN"]
         },
         {
           "name": "Coyote Tan",
           "hex": "d2ae7e",
-          "sku": [
-            "PLUS_1KG_COYTAN"
-          ]
+          "sku": ["PLUS_1KG_COYTAN"]
         },
         {
           "name": "Dandelion Yellow",
           "hex": "fff606",
-          "sku": [
-            "PLUS_1KG_DANDYELLOW"
-          ]
+          "sku": ["PLUS_1KG_DANDYELLOW"]
         },
         {
           "name": "Dark Green",
           "hex": "06361e",
-          "sku": [
-            "PLUS_1KG_DARKG"
-          ]
+          "sku": ["PLUS_1KG_DARKG"]
         },
         {
           "name": "Desert Tan",
           "hex": "968a7e",
-          "sku": [
-            "PLUS_1KG_DESERTT"
-          ]
+          "sku": ["PLUS_1KG_DESERTT"]
         },
         {
           "name": "Forest Green",
           "hex": "067e4e",
-          "sku": [
-            "PLUS_1KG_FORESTG"
-          ]
+          "sku": ["PLUS_1KG_FORESTG"]
         },
         {
           "name": "Gunmetal Gray",
           "hex": "4e5a5a",
-          "sku": [
-            "PLUS_1KG_GUNMETAL"
-          ]
+          "sku": ["PLUS_1KG_GUNMETAL"]
         },
         {
           "name": "Honey Gold",
           "hex": "de962a",
-          "sku": [
-            "PLUS_1KG_HONEYG"
-          ]
+          "sku": ["PLUS_1KG_HONEYG"]
         },
         {
           "name": "Ice White",
           "hex": "c6c6c6",
-          "sku": [
-            "PLUS_1KG_WHITE"
-          ]
+          "sku": ["PLUS_1KG_WHITE"]
         },
         {
           "name": "Icy Blue",
           "hex": "a2bac6",
-          "sku": [
-            "PLUS_1KG_ICYBLUE"
-          ]
+          "sku": ["PLUS_1KG_ICYBLUE"]
         },
         {
           "name": "Ivory White",
           "hex": "f6deba",
-          "sku": [
-            "PLUS_1KG_IVORY"
-          ]
+          "sku": ["PLUS_1KG_IVORY"]
         },
         {
           "name": "Matte Black",
           "hex": "121212",
-          "sku": [
-            "PLUS_1KG_BLACK"
-          ],
+          "sku": ["PLUS_1KG_BLACK"],
           "finish": "matte"
         },
         {
           "name": "Neon Green",
           "hex": "12de72",
-          "sku": [
-            "PLUS_1KG_NGREEN"
-          ]
+          "sku": ["PLUS_1KG_NGREEN"]
         },
         {
           "name": "Neon Orange",
           "hex": "ff7236",
-          "sku": [
-            "PLUS_1KG_NORANGE"
-          ]
+          "sku": ["PLUS_1KG_NORANGE"]
         },
         {
           "name": "Neon Pink",
           "hex": "ea0672",
-          "sku": [
-            "PLUS_1KG_NPINK"
-          ]
+          "sku": ["PLUS_1KG_NPINK"]
         },
         {
           "name": "Primer Gray",
           "hex": "babaae",
-          "sku": [
-            "PLUS_1KG_PRIMER"
-          ]
+          "sku": ["PLUS_1KG_PRIMER"]
         },
         {
           "name": "Purple",
           "hex": "72065a",
-          "sku": [
-            "PLUS_1KG_PURPLE"
-          ]
+          "sku": ["PLUS_1KG_PURPLE"]
         },
         {
           "name": "Sky Blue",
           "hex": "0696ea",
-          "sku": [
-            "PLUS_1KG_SKYBLUE"
-          ]
+          "sku": ["PLUS_1KG_SKYBLUE"]
         },
         {
           "name": "Teal",
           "hex": "06c6c6",
-          "sku": [
-            "PLUS_1KG_TEAL"
-          ]
+          "sku": ["PLUS_1KG_TEAL"]
         }
       ]
     },
@@ -221,61 +161,41 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 220],
+      "bed_temp_range": [45, 60],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_Tough_Pro_PLA_Plus_Technical_DataSheet.pdf",
       "colors": [
         {
           "name": "American Red",
           "hex": "ae061e",
-          "sku": [
-            "TOUGH_1KG_RED"
-          ]
+          "sku": ["TOUGH_1KG_RED"]
         },
         {
           "name": "Army Green",
           "hex": "4e4e2a",
-          "sku": [
-            "TOUGH_1KG_ARMYG"
-          ]
+          "sku": ["TOUGH_1KG_ARMYG"]
         },
         {
           "name": "Coyote Brown",
           "hex": "ba8a4e",
-          "sku": [
-            "TOUGH_1KG_COYBRO"
-          ]
+          "sku": ["TOUGH_1KG_COYBRO"]
         },
         {
           "name": "Gunmetal Gray",
           "hex": "5a5a4e",
-          "sku": [
-            "TOUGH_1KG_GUNMETAL"
-          ]
+          "sku": ["TOUGH_1KG_GUNMETAL"]
         },
         {
           "name": "Onyx Black",
           "hex": "121212",
-          "sku": [
-            "TOUGH_1KG_BLACK"
-          ]
+          "sku": ["TOUGH_1KG_BLACK"]
         },
         {
           "name": "Safety Orange",
           "hex": "e85a00",
-          "sku": [
-            "TOUGH_1KG_SAF-ORAN"
-          ]
+          "sku": ["TOUGH_1KG_SAF-ORAN"]
         }
       ]
     },
@@ -290,89 +210,61 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 220],
+      "bed_temp_range": [45, 60],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "American Blue",
           "hex": "060636",
-          "sku": [
-            "RGEN-PLUS_1KG_BLUE"
-          ]
+          "sku": ["RGEN-PLUS_1KG_BLUE"]
         },
         {
           "name": "American Red",
           "hex": "8a0606",
-          "sku": [
-            "RGEN-PLUS_1KG_RED"
-          ]
+          "sku": ["RGEN-PLUS_1KG_RED"]
         },
         {
           "name": "Army Green",
           "hex": "36361e",
-          "sku": [
-            "RGEN-PLUS_1KG_ARMYG"
-          ]
+          "sku": ["RGEN-PLUS_1KG_ARMYG"]
         },
         {
           "name": "Burnt Orange",
           "hex": "962a06",
-          "sku": [
-            "RGEN-PLUS_1KG_BURNTO"
-          ]
+          "sku": ["RGEN-PLUS_1KG_BURNTO"]
         },
         {
           "name": "Coyote Tan",
           "hex": "967242",
-          "sku": [
-            "RGEN-PLUS_1KG_COYTAN"
-          ]
+          "sku": ["RGEN-PLUS_1KG_COYTAN"]
         },
         {
           "name": "Forest Green",
           "hex": "064212",
-          "sku": [
-            "RGEN-PLUS_1KG_FORESTG"
-          ]
+          "sku": ["RGEN-PLUS_1KG_FORESTG"]
         },
         {
           "name": "Gunmetal Gray",
           "hex": "72727e",
-          "sku": [
-            "RGEN-PLUS_1KG_GUNMETAL"
-          ]
+          "sku": ["RGEN-PLUS_1KG_GUNMETAL"]
         },
         {
           "name": "Ice White",
           "hex": "c6c6c6",
-          "sku": [
-            "RGEN-PLUS_1KG_WHITE"
-          ]
+          "sku": ["RGEN-PLUS_1KG_WHITE"]
         },
         {
           "name": "Matte Black",
           "hex": "1e1e1e",
-          "sku": [
-            "RGEN-PLUS_1KG_BLACK"
-          ],
+          "sku": ["RGEN-PLUS_1KG_BLACK"],
           "finish": "matte"
         },
         {
           "name": "Neon Pink",
           "hex": "ea0672",
-          "sku": [
-            "RGEN-PLUS_1KG_NPINK"
-          ]
+          "sku": ["RGEN-PLUS_1KG_NPINK"]
         }
       ]
     },
@@ -387,17 +279,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -405,9 +289,7 @@
         {
           "name": "Camo Brown",
           "hex": "a25a2a",
-          "sku": [
-            "PCTG_1KG_CAMO-B"
-          ]
+          "sku": ["PCTG_1KG_CAMO-B"]
         }
       ]
     },
@@ -422,17 +304,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -440,9 +314,7 @@
         {
           "name": "Construction Orange",
           "hex": "e85a1e",
-          "sku": [
-            "PCTG_1KG_CONORANGE"
-          ]
+          "sku": ["PCTG_1KG_CONORANGE"]
         }
       ]
     },
@@ -457,17 +329,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -475,9 +339,7 @@
         {
           "name": "Fire Engine Red",
           "hex": "ff422a",
-          "sku": [
-            "PCTG_1KG_FIRERED"
-          ]
+          "sku": ["PCTG_1KG_FIRERED"]
         }
       ]
     },
@@ -492,17 +354,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -510,9 +364,7 @@
         {
           "name": "Hi-Vis Yellow",
           "hex": "deea06",
-          "sku": [
-            "PCTG_1KG_HV-YEL"
-          ]
+          "sku": ["PCTG_1KG_HV-YEL"]
         }
       ]
     },
@@ -527,17 +379,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -545,9 +389,7 @@
         {
           "name": "Police Blue",
           "hex": "1a3a6e",
-          "sku": [
-            "PCTG_1KG_LEOBLUE"
-          ]
+          "sku": ["PCTG_1KG_LEOBLUE"]
         }
       ]
     },
@@ -562,17 +404,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -580,9 +414,7 @@
         {
           "name": "Safety Yellow",
           "hex": "d28a1e",
-          "sku": [
-            "PCTG_1KG_SAF-YEL"
-          ]
+          "sku": ["PCTG_1KG_SAF-YEL"]
         }
       ]
     },
@@ -597,17 +429,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -615,9 +439,7 @@
         {
           "name": "Transparent Jade Green",
           "hex": "066612",
-          "sku": [
-            "PCTG_1KG_TGREEN"
-          ],
+          "sku": ["PCTG_1KG_TGREEN"],
           "translucent": true
         }
       ]
@@ -633,17 +455,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -651,9 +465,7 @@
         {
           "name": "Transparent Royal Purple",
           "hex": "7b2d8e",
-          "sku": [
-            "PCTG_1KG_ROYALPURP"
-          ],
+          "sku": ["PCTG_1KG_ROYALPURP"],
           "translucent": true
         }
       ]
@@ -669,17 +481,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -687,9 +491,7 @@
         {
           "name": "Transparent Ruby Red",
           "hex": "c41e2a",
-          "sku": [
-            "PCTG_1KG_TRED"
-          ],
+          "sku": ["PCTG_1KG_TRED"],
           "translucent": true
         }
       ]
@@ -705,17 +507,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -723,9 +517,7 @@
         {
           "name": "Transparent Sapphire Blue",
           "hex": "1e5a9e",
-          "sku": [
-            "PCTG_1KG_TBLUE"
-          ],
+          "sku": ["PCTG_1KG_TBLUE"],
           "translucent": true
         }
       ]
@@ -741,17 +533,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -759,9 +543,7 @@
         {
           "name": "Transparent Turn Signal Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PCTG_1KG_SIGNALORANGE"
-          ],
+          "sku": ["PCTG_1KG_SIGNALORANGE"],
           "translucent": true
         }
       ]
@@ -777,17 +559,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -795,9 +569,7 @@
         {
           "name": "Turquoise",
           "hex": "1e7e7e",
-          "sku": [
-            "PCTG_1KG_TURQUOISE"
-          ]
+          "sku": ["PCTG_1KG_TURQUOISE"]
         }
       ]
     },
@@ -812,17 +584,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -830,10 +594,7 @@
         {
           "name": "Army Green",
           "hex": "36361e",
-          "sku": [
-            "PCTG_1KG_ARMYG",
-            "PCTG_4KG_ARMYG"
-          ]
+          "sku": ["PCTG_1KG_ARMYG", "PCTG_4KG_ARMYG"]
         }
       ]
     },
@@ -848,17 +609,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -866,10 +619,7 @@
         {
           "name": "Blizzard White",
           "hex": "e8e8e8",
-          "sku": [
-            "PCTG_1KG_WHITE",
-            "PCTG_4KG_WHITE"
-          ]
+          "sku": ["PCTG_1KG_WHITE", "PCTG_4KG_WHITE"]
         }
       ]
     },
@@ -884,17 +634,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -902,9 +644,7 @@
         {
           "name": "Camo Brown",
           "hex": "a25a2a",
-          "sku": [
-            "PCTG_1KG_CAMO-B"
-          ]
+          "sku": ["PCTG_1KG_CAMO-B"]
         }
       ]
     },
@@ -919,17 +659,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -937,9 +669,7 @@
         {
           "name": "Construction Orange",
           "hex": "e85a1e",
-          "sku": [
-            "PCTG_1KG_CONORANGE"
-          ]
+          "sku": ["PCTG_1KG_CONORANGE"]
         }
       ]
     },
@@ -954,17 +684,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -972,9 +694,7 @@
         {
           "name": "Fire Engine Red",
           "hex": "ff422a",
-          "sku": [
-            "PCTG_1KG_FIRERED"
-          ]
+          "sku": ["PCTG_1KG_FIRERED"]
         }
       ]
     },
@@ -989,17 +709,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1007,10 +719,7 @@
         {
           "name": "Gunmetal Gray",
           "hex": "363636",
-          "sku": [
-            "PCTG_1KG_GUNMETAL",
-            "PCTG_4KG_GUNMETAL"
-          ]
+          "sku": ["PCTG_1KG_GUNMETAL", "PCTG_4KG_GUNMETAL"]
         }
       ]
     },
@@ -1025,17 +734,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1043,9 +744,7 @@
         {
           "name": "Hi-Vis Yellow",
           "hex": "deea06",
-          "sku": [
-            "PCTG_1KG_HV-YEL"
-          ]
+          "sku": ["PCTG_1KG_HV-YEL"]
         }
       ]
     },
@@ -1060,17 +759,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1078,10 +769,7 @@
         {
           "name": "Obsidian Black",
           "hex": "2a2a2a",
-          "sku": [
-            "PCTG_1KG_BLACK",
-            "PCTG_4KG_BLACK"
-          ]
+          "sku": ["PCTG_1KG_BLACK", "PCTG_4KG_BLACK"]
         }
       ]
     },
@@ -1096,17 +784,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1114,9 +794,7 @@
         {
           "name": "Police Blue",
           "hex": "1a3a6e",
-          "sku": [
-            "PCTG_1KG_LEOBLUE"
-          ]
+          "sku": ["PCTG_1KG_LEOBLUE"]
         }
       ]
     },
@@ -1131,17 +809,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1149,9 +819,7 @@
         {
           "name": "Safety Yellow",
           "hex": "d28a1e",
-          "sku": [
-            "PCTG_1KG_SAF-YEL"
-          ]
+          "sku": ["PCTG_1KG_SAF-YEL"]
         }
       ]
     },
@@ -1166,17 +834,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1184,9 +844,7 @@
         {
           "name": "Transparent Jade Green",
           "hex": "066612",
-          "sku": [
-            "PCTG_1KG_TGREEN"
-          ],
+          "sku": ["PCTG_1KG_TGREEN"],
           "translucent": true
         }
       ]
@@ -1202,17 +860,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1220,9 +870,7 @@
         {
           "name": "Transparent Royal Purple",
           "hex": "7b2d8e",
-          "sku": [
-            "PCTG_1KG_ROYALPURP"
-          ],
+          "sku": ["PCTG_1KG_ROYALPURP"],
           "translucent": true
         }
       ]
@@ -1238,17 +886,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1256,9 +896,7 @@
         {
           "name": "Transparent Ruby Red",
           "hex": "c41e2a",
-          "sku": [
-            "PCTG_1KG_TRED"
-          ],
+          "sku": ["PCTG_1KG_TRED"],
           "translucent": true
         }
       ]
@@ -1274,17 +912,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1292,9 +922,7 @@
         {
           "name": "Transparent Sapphire Blue",
           "hex": "1e5a9e",
-          "sku": [
-            "PCTG_1KG_TBLUE"
-          ],
+          "sku": ["PCTG_1KG_TBLUE"],
           "translucent": true
         }
       ]
@@ -1310,17 +938,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1328,9 +948,7 @@
         {
           "name": "Transparent Turn Signal Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PCTG_1KG_SIGNALORANGE"
-          ],
+          "sku": ["PCTG_1KG_SIGNALORANGE"],
           "translucent": true
         }
       ]
@@ -1346,17 +964,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "sds_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
@@ -1364,9 +974,7 @@
         {
           "name": "Turquoise",
           "hex": "1e7e7e",
-          "sku": [
-            "PCTG_1KG_TURQUOISE"
-          ]
+          "sku": ["PCTG_1KG_TURQUOISE"]
         }
       ]
     },
@@ -1381,53 +989,35 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Classic Lithophane White",
           "hex": "f5f0e8",
-          "sku": [
-            "LITHO_1KG_CLW"
-          ]
+          "sku": ["LITHO_1KG_CLW"]
         },
         {
           "name": "Cool Lithophane Gray",
           "hex": "9a9a9a",
-          "sku": [
-            "LITHO_1KG_COOLG"
-          ]
+          "sku": ["LITHO_1KG_COOLG"]
         },
         {
           "name": "Crisp Lithophane Gray",
           "hex": "6e6e6e",
-          "sku": [
-            "LITHO_1KG_CLG"
-          ]
+          "sku": ["LITHO_1KG_CLG"]
         },
         {
           "name": "Sepia Lithophane",
           "hex": "8b6914",
-          "sku": [
-            "LITHO_1KG_SEPIA"
-          ]
+          "sku": ["LITHO_1KG_SEPIA"]
         },
         {
           "name": "Warm Lithophane White",
           "hex": "f6dec6",
-          "sku": [
-            "LITHO_1KG_WLW"
-          ]
+          "sku": ["LITHO_1KG_WLW"]
         }
       ]
     },
@@ -1442,39 +1032,25 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 220],
+      "bed_temp_range": [45, 60],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Cyan",
           "hex": "06aede",
-          "sku": [
-            "CMYK_1KG_CYAN"
-          ]
+          "sku": ["CMYK_1KG_CYAN"]
         },
         {
           "name": "Magenta",
           "hex": "ea1296",
-          "sku": [
-            "CMYK_1KG_MAGENTA"
-          ]
+          "sku": ["CMYK_1KG_MAGENTA"]
         },
         {
           "name": "Yellow",
           "hex": "fff65a",
-          "sku": [
-            "CMYK_1KG_YELLOW"
-          ]
+          "sku": ["CMYK_1KG_YELLOW"]
         }
       ]
     },
@@ -1488,26 +1064,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Army Green",
           "hex": "515234",
-          "sku": [
-            "PCTG_1KG_ARMYG"
-          ]
+          "sku": ["PCTG_1KG_ARMYG"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US"
     },
     {
@@ -1520,26 +1086,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blizzard White",
           "hex": "FFFFFF",
-          "sku": [
-            "PCTG_1KG_WHITE"
-          ]
+          "sku": ["PCTG_1KG_WHITE"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US"
     },
     {
@@ -1552,26 +1108,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gunmetal Gray",
           "hex": "6A6C6E",
-          "sku": [
-            "PCTG_1KG_GUNMETAL"
-          ]
+          "sku": ["PCTG_1KG_GUNMETAL"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US"
     },
     {
@@ -1584,26 +1130,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Obsidian Black",
           "hex": "000000",
-          "sku": [
-            "PCTG_1KG_BLACK"
-          ]
+          "sku": ["PCTG_1KG_BLACK"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 100],
       "country_of_origin": "US"
     },
     {
@@ -1616,23 +1152,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "finish": "matte"
     },
@@ -1646,9 +1174,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "American Blue",
@@ -1783,14 +1309,8 @@
           "hex": "EEEA44"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1803,26 +1323,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amethyst Purple",
           "hex": "8D65C7",
-          "sku": [
-            "SILK_1KG_AMETHYST"
-          ]
+          "sku": ["SILK_1KG_AMETHYST"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1835,26 +1345,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic White",
           "hex": "FFFFFF",
-          "sku": [
-            "SILK_1KG_WHITE"
-          ]
+          "sku": ["SILK_1KG_WHITE"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1867,26 +1367,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "0066D9",
-          "sku": [
-            "SILK_1KG_BLUE"
-          ]
+          "sku": ["SILK_1KG_BLUE"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1899,26 +1389,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Emerald Green",
           "hex": "0CCF81",
-          "sku": [
-            "SILK_1KG_EMERALD"
-          ]
+          "sku": ["SILK_1KG_EMERALD"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1931,26 +1411,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite",
           "hex": "000000",
-          "sku": [
-            "SILK_1KG_GRAPHITE"
-          ]
+          "sku": ["SILK_1KG_GRAPHITE"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1963,26 +1433,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Green",
           "hex": "62E480",
-          "sku": [
-            "SILK_1KG_NGREEN"
-          ]
+          "sku": ["SILK_1KG_NGREEN"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1995,26 +1455,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Orange",
           "hex": "F6A25C",
-          "sku": [
-            "SILK_1KG_NORANGE"
-          ]
+          "sku": ["SILK_1KG_NORANGE"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2027,26 +1477,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Neon Pink",
           "hex": "F092B3",
-          "sku": [
-            "SILK_1KG_NPINK"
-          ]
+          "sku": ["SILK_1KG_NPINK"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2059,26 +1499,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple",
           "hex": "CE92CE",
-          "sku": [
-            "SILK_1KG_PURPLE"
-          ]
+          "sku": ["SILK_1KG_PURPLE"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2091,26 +1521,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red",
           "hex": "FC8397",
-          "sku": [
-            "SILK_1KG_RED"
-          ]
+          "sku": ["SILK_1KG_RED"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2123,26 +1543,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Rose Gold",
           "hex": "E69E7A",
-          "sku": [
-            "SILK_1KG_ROSE"
-          ]
+          "sku": ["SILK_1KG_ROSE"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2155,26 +1565,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Teal",
           "hex": "00B4BC",
-          "sku": [
-            "SILK_1KG_TEAL"
-          ]
+          "sku": ["SILK_1KG_TEAL"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2187,26 +1587,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Yellow",
           "hex": "EFDC4C",
-          "sku": [
-            "SILK_1KG_YELLOW"
-          ]
+          "sku": ["SILK_1KG_YELLOW"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     }
   ]

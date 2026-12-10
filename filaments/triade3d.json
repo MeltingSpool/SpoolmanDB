@@ -10,17 +10,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 250],
+      "bed_temp_range": [60, 70],
       "colors": [
         {
           "name": "Azul Claro",
@@ -93,17 +85,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        280
-      ],
-      "bed_temp_range": [
-        85,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 280],
+      "bed_temp_range": [85, 90],
       "colors": [
         {
           "name": "Amarelo",
@@ -172,17 +156,9 @@
           "weight": 300
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        280
-      ],
-      "bed_temp_range": [
-        85,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 280],
+      "bed_temp_range": [85, 90],
       "colors": [
         {
           "name": "Preto",
@@ -199,17 +175,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        260
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 260],
+      "bed_temp_range": [100, 120],
       "colors": [
         {
           "name": "Amarelo",

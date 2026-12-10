@@ -2,10 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "type": "object",
   "additionalProperties": false,
-  "required": [
-    "manufacturer",
-    "filaments"
-  ],
+  "required": ["manufacturer", "filaments"],
   "properties": {
     "manufacturer": {
       "type": "string"
@@ -46,9 +43,7 @@
             "items": {
               "type": "object",
               "additionalProperties": false,
-              "required": [
-                "weight"
-              ],
+              "required": ["weight"],
               "properties": {
                 "weight": {
                   "type": "number",
@@ -60,13 +55,7 @@
                 },
                 "spool_type": {
                   "$comment": "Material of the physical spool, or 'refill'.",
-                  "enum": [
-                    null,
-                    "plastic",
-                    "cardboard",
-                    "metal",
-                    "refill"
-                  ]
+                  "enum": [null, "plastic", "cardboard", "metal", "refill"]
                 }
               }
             }
@@ -106,36 +95,19 @@
           },
           "fill": {
             "$comment": "Type of fill material.",
-            "enum": [
-              null,
-              "glass fiber",
-              "carbon fiber",
-              "wood"
-            ]
+            "enum": [null, "glass fiber", "carbon fiber", "wood"]
           },
           "finish": {
             "$comment": "Surface finish. Don't set if it's not explicitly stated by the manufacturer.",
-            "enum": [
-              null,
-              "matte",
-              "glossy"
-            ]
+            "enum": [null, "matte", "glossy"]
           },
           "multi_color_direction": {
             "$comment": "Coaxial = the color changes depending on print direction, longitudinal = the color changes along the duration of the print.",
-            "enum": [
-              null,
-              "coaxial",
-              "longitudinal"
-            ]
+            "enum": [null, "coaxial", "longitudinal"]
           },
           "pattern": {
             "$comment": "Surface details",
-            "enum": [
-              null,
-              "marble",
-              "sparkle"
-            ]
+            "enum": [null, "marble", "sparkle"]
           },
           "translucent": {
             "$comment": "True if the filament is at least partly see-through",
@@ -152,10 +124,7 @@
             "items": {
               "type": "object",
               "additionalProperties": false,
-              "required": [
-                "name",
-                "hex"
-              ],
+              "required": ["name", "hex"],
               "properties": {
                 "name": {
                   "type": "string"
@@ -167,10 +136,7 @@
                 },
                 "hex": {
                   "$comment": "Single-color swatch or multi-color array of swatches. Document the evidence; do not invent a placeholder HEX.",
-                  "type": [
-                    "string",
-                    "array"
-                  ],
+                  "type": ["string", "array"],
                   "pattern": "^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$",
                   "minItems": 2,
                   "uniqueItems": true,
@@ -186,36 +152,19 @@
                 },
                 "fill": {
                   "$comment": "Type of fill material of this color.",
-                  "enum": [
-                    null,
-                    "glass fiber",
-                    "carbon fiber",
-                    "wood"
-                  ]
+                  "enum": [null, "glass fiber", "carbon fiber", "wood"]
                 },
                 "finish": {
                   "$comment": "Surface finish of this color. Don't set if it's not explicitly stated by the manufacturer.",
-                  "enum": [
-                    null,
-                    "matte",
-                    "glossy"
-                  ]
+                  "enum": [null, "matte", "glossy"]
                 },
                 "multi_color_direction": {
                   "$comment": "Coaxial = the color changes depending on print direction, longitudinal = the color changes along the duration of the print.",
-                  "enum": [
-                    null,
-                    "coaxial",
-                    "longitudinal"
-                  ]
+                  "enum": [null, "coaxial", "longitudinal"]
                 },
                 "pattern": {
                   "$comment": "Surface details of this color",
-                  "enum": [
-                    null,
-                    "marble",
-                    "sparkle"
-                  ]
+                  "enum": [null, "marble", "sparkle"]
                 },
                 "translucent": {
                   "$comment": "True if this color is at least partly see-through",

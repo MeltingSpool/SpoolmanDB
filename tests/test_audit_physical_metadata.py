@@ -115,15 +115,11 @@ def test_audit_density_valid_and_anomalies():
 
 def test_audit_package_weights():
     # Valid spooled
-    valid_fil = {
-        "weights": [{"weight": 1000, "spool_weight": 220, "spool_type": "plastic"}]
-    }
+    valid_fil = {"weights": [{"weight": 1000, "spool_weight": 220, "spool_type": "plastic"}]}
     assert len(audit_package_weights(valid_fil, "test.json", "TestBrand")) == 0
 
     # Valid refill with 0g spool tare
-    valid_refill = {
-        "weights": [{"weight": 1000, "spool_weight": 0, "spool_type": "refill"}]
-    }
+    valid_refill = {"weights": [{"weight": 1000, "spool_weight": 0, "spool_type": "refill"}]}
     assert len(audit_package_weights(valid_refill, "test.json", "TestBrand")) == 0
 
     # Invalid non-positive filament weight
@@ -133,17 +129,13 @@ def test_audit_package_weights():
     assert findings[0].severity == "HIGH"
 
     # Spooled product with 0g tare
-    zero_tare_spooled = {
-        "weights": [{"weight": 1000, "spool_weight": 0, "spool_type": "plastic"}]
-    }
+    zero_tare_spooled = {"weights": [{"weight": 1000, "spool_weight": 0, "spool_type": "plastic"}]}
     findings = audit_package_weights(zero_tare_spooled, "test.json", "TestBrand")
     assert len(findings) == 1
     assert findings[0].severity == "HIGH"
 
     # Implausibly large spool weight (e.g. gross weight entered)
-    gross_tare = {
-        "weights": [{"weight": 1000, "spool_weight": 2500, "spool_type": "plastic"}]
-    }
+    gross_tare = {"weights": [{"weight": 1000, "spool_weight": 2500, "spool_type": "plastic"}]}
     findings = audit_package_weights(gross_tare, "test.json", "TestBrand")
     assert len(findings) == 1
     assert findings[0].severity == "REVIEW"
@@ -157,7 +149,10 @@ def test_audit_identifiers_classification():
             {
                 "name": "PLA Family A",
                 "colors": [
-                    {"name": "Red", "sku": ["SKU-SAME-FAM", "SKU-CROSS-FAM", "SKU-CROSS-MFR"]},
+                    {
+                        "name": "Red",
+                        "sku": ["SKU-SAME-FAM", "SKU-CROSS-FAM", "SKU-CROSS-MFR"],
+                    },
                     {"name": "Blue", "sku": ["SKU-SAME-FAM"]},
                 ],
             },
@@ -206,7 +201,13 @@ def test_run_physical_metadata_audit_synthetic(tmp_path: Path):
                         "name": "PLA {color_name}",
                         "material": "PLA",
                         "density": 1.24,
-                        "weights": [{"weight": 1000, "spool_weight": 200, "spool_type": "plastic"}],
+                        "weights": [
+                            {
+                                "weight": 1000,
+                                "spool_weight": 200,
+                                "spool_type": "plastic",
+                            }
+                        ],
                         "diameters": [1.75],
                         "extruder_temp_range": [200, 220],
                         "bed_temp_range": [50, 60],
@@ -228,7 +229,13 @@ def test_run_physical_metadata_audit_synthetic(tmp_path: Path):
                         "name": "Bad Temp {color_name}",
                         "material": "PLA",
                         "density": 1.24,
-                        "weights": [{"weight": 1000, "spool_weight": 200, "spool_type": "plastic"}],
+                        "weights": [
+                            {
+                                "weight": 1000,
+                                "spool_weight": 200,
+                                "spool_type": "plastic",
+                            }
+                        ],
                         "diameters": [1.75],
                         "extruder_temp_range": [50, 60],
                         "bed_temp_range": [210, 230],
@@ -261,7 +268,13 @@ def test_cli_execution(tmp_path: Path):
                         "name": "Valid PLA {color_name}",
                         "material": "PLA",
                         "density": 1.24,
-                        "weights": [{"weight": 1000, "spool_weight": 200, "spool_type": "plastic"}],
+                        "weights": [
+                            {
+                                "weight": 1000,
+                                "spool_weight": 200,
+                                "spool_type": "plastic",
+                            }
+                        ],
                         "diameters": [1.75],
                         "extruder_temp_range": [200, 220],
                         "bed_temp_range": [50, 60],

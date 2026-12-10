@@ -66,7 +66,14 @@ def test_native_field_projection_and_extension_stripping(sample_community_record
     assert projected["multi_color_direction"] == "coaxial"
 
     # Extension fields stripped
-    extension_keys = {"country_of_origin", "sds_url", "tds_url", "sku", "eans", "extra_community_field"}
+    extension_keys = {
+        "country_of_origin",
+        "sds_url",
+        "tds_url",
+        "sku",
+        "eans",
+        "extra_community_field",
+    }
     for ext_key in extension_keys:
         assert ext_key not in projected, f"Extension key '{ext_key}' was not stripped from projected output"
 

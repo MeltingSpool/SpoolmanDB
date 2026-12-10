@@ -15,17 +15,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "Black",
@@ -38,9 +30,7 @@
         {
           "name": "Gray",
           "hex": "9F9F9F",
-          "sku": [
-            "PLA PLUS-GRAY-US"
-          ]
+          "sku": ["PLA PLUS-GRAY-US"]
         },
         {
           "name": "Red",
@@ -75,17 +65,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 80],
       "colors": [
         {
           "name": "Black",
@@ -98,9 +80,7 @@
         {
           "name": "Gray",
           "hex": "A0A0A0",
-          "sku": [
-            "PETG-GREY-US"
-          ]
+          "sku": ["PETG-GREY-US"]
         },
         {
           "name": "Red",
@@ -126,9 +106,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",

@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Yellow",
@@ -44,17 +36,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        235
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 235],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Pink",
@@ -81,68 +65,38 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        235
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 235],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Red - Blue - Green",
-          "hex": [
-            "ff0000",
-            "0057b8",
-            "00a651"
-          ],
+          "hex": ["ff0000", "0057b8", "00a651"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red - Gold - Purple",
-          "hex": [
-            "ff0000",
-            "d4af37",
-            "800080"
-          ],
+          "hex": ["ff0000", "d4af37", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red - Yellow - Blue",
-          "hex": [
-            "ff0000",
-            "ffd100",
-            "0057b8"
-          ],
+          "hex": ["ff0000", "ffd100", "0057b8"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Orange - Blue - Green",
-          "hex": [
-            "ff8200",
-            "0057b8",
-            "00a651"
-          ],
+          "hex": ["ff8200", "0057b8", "00a651"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Yellow - Green",
-          "hex": [
-            "ffd100",
-            "00a651"
-          ],
+          "hex": ["ffd100", "00a651"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Black - Red",
-          "hex": [
-            "000000",
-            "ff0000"
-          ],
+          "hex": ["000000", "ff0000"],
           "multi_color_direction": "coaxial"
         }
       ],

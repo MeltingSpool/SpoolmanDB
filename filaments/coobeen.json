@@ -10,18 +10,10 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "fill": "carbon fiber",
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        65,
-        90
-      ],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [65, 90],
       "country_of_origin": "CN",
       "colors": [
         {

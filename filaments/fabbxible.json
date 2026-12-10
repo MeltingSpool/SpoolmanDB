@@ -12,14 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "fill": "wood",
-      "extruder_temp_range": [
-        210,
-        230
-      ],
+      "extruder_temp_range": [210, 230],
       "bed_temp": 50,
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_03b6a5e329aa45e5b53dee87989a60c4.pdf",
       "sds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_3240afb3fbfc49bc8f181fdb2856cfd7.pdf",
@@ -41,18 +36,10 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "fill": "carbon fiber",
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        20,
-        50
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [20, 50],
       "finish": "matte",
       "colors": [
         {
@@ -71,17 +58,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "finish": "glossy",
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_b8f80ce0015b41869d2922887f5a8dee.pdf",
       "sds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_df6620cde21948d194bc582968d6eeb5.pdf",
@@ -103,17 +82,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "finish": "glossy",
       "multi_color_direction": "longitudinal",
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_b8f80ce0015b41869d2922887f5a8dee.pdf",
@@ -121,14 +92,7 @@
       "colors": [
         {
           "name": "Rainbow",
-          "hex": [
-            "FF0000",
-            "FFA500",
-            "FFFF00",
-            "008000",
-            "0000FF",
-            "800080"
-          ],
+          "hex": ["FF0000", "FFA500", "FFFF00", "008000", "0000FF", "800080"],
           "multi_color_direction": "longitudinal"
         }
       ]
@@ -143,18 +107,10 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "fill": "wood",
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "colors": [
         {
           "name": "Wood",
@@ -172,17 +128,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 90],
       "glow": true,
       "colors": [
         {
@@ -201,17 +149,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_e8d116783c56470f9b3f590e01075c46.pdf",
       "sds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_0e863e2de9664ef1ba79615e69dc8ce3.pdf",
       "colors": [
@@ -231,17 +171,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 270],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_920a8e29b2ab44d7abd339476d09d4b3.pdf",
       "colors": [
         {
@@ -265,9 +197,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "sds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_32147fb467ad4b4cafaaeff1af549ecd.pdf",
       "colors": [
         {
@@ -290,17 +220,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        270
-      ],
-      "bed_temp_range": [
-        100,
-        115
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [100, 115],
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_f37928c1e2cb4f6781ac8bab506b6686.pdf",
       "colors": [
         {
@@ -323,17 +245,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 120],
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_c2a527ea551b4bdb81e41e9c3f2e0073.pdf",
       "sds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_984afe060dec4c779ff6aafdbf29a460.pdf",
       "colors": [
@@ -353,17 +267,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        270
-      ],
-      "bed_temp_range": [
-        95,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [95, 110],
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_f31bf53c6e2845479322a1a9097dfcbf.pdf",
       "sds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_f37a90ed33a747cbb2a1664a41f73a81.pdf",
       "colors": [
@@ -428,17 +334,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110],
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_03fe8273259d44bd9d980e4707f4332d.pdf",
       "sds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_84fc44ba02fc43f5ba62488f367ce2b0.pdf",
       "colors": [
@@ -458,17 +356,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [100, 120],
       "tds_url": "https://daa5570c-4982-4143-a9aa-fc79f98eb01e.usrfiles.com/ugd/daa557_3ec357068d3a48e8acf9cf773d54be53.pdf",
       "colors": [
         {
@@ -491,17 +381,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        280,
-        320
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [280, 320],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Natural",

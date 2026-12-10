@@ -14,7 +14,6 @@ from scripts.readme_snapshot import (
     snapshot_is_current,
 )
 
-
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -113,10 +112,7 @@ def test_replace_snapshot_block_preserves_crlf(tmp_path):
         {"manufacturer": "Test Brand", "filaments": []},
     )
     snapshot = collect_snapshot(tmp_path)
-    readme = (
-        "# Test\r\n\r\n"
-        f"{SNAPSHOT_START}\r\nstale\r\n{SNAPSHOT_END}\r\n"
-    )
+    readme = "# Test\r\n\r\n" f"{SNAPSHOT_START}\r\nstale\r\n{SNAPSHOT_END}\r\n"
 
     updated = replace_snapshot_block(readme, render_snapshot(snapshot))
 

@@ -12,17 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        35,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [35, 60],
       "country_of_origin": "CN",
       "colors": [
         {
@@ -86,17 +78,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [60, 80],
       "country_of_origin": "CN",
       "tds_url": "https://www.isanmate.com/wp-content/uploads/2025/08/PETG_TDS.pdf",
       "colors": [
@@ -165,13 +149,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
       "bed_temp": 50,
       "country_of_origin": "CN",
       "tds_url": "https://www.isanmate.com/wp-content/uploads/2022/09/ABS_TDS.pdf",
@@ -213,13 +192,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 250],
       "bed_temp": 50,
       "country_of_origin": "CN",
       "colors": [
@@ -275,9 +249,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Army Green",
@@ -324,14 +296,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "CN"
     }
   ]

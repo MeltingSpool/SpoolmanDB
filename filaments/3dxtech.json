@@ -22,10 +22,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 230,
       "bed_temp": 105,
       "colors": [
@@ -53,10 +50,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 245,
       "bed_temp": 100,
       "colors": [
@@ -84,9 +78,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 275,
       "bed_temp": 100,
       "colors": [
@@ -114,9 +106,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 295,
       "bed_temp": 115,
       "colors": [
@@ -144,10 +134,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 245,
       "bed_temp": 80,
       "colors": [
@@ -180,10 +167,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 205,
       "bed_temp": 41,
       "colors": [
@@ -206,9 +190,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 275,
       "bed_temp": 100,
       "colors": [
@@ -231,9 +213,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 275,
       "bed_temp": 100,
       "colors": [
@@ -261,10 +241,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 255,
       "bed_temp": 95,
       "colors": [
@@ -287,9 +264,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
+      "diameters": [2.85],
       "extruder_temp": 255,
       "bed_temp": 95,
       "colors": [
@@ -312,9 +287,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 255,
       "bed_temp": 95,
       "colors": [
@@ -337,9 +310,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
+      "diameters": [2.85],
       "extruder_temp": 230,
       "bed_temp": 105,
       "colors": [
@@ -405,10 +376,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 230,
       "bed_temp": 105,
       "colors": [
@@ -479,10 +447,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 230,
       "bed_temp": 105,
       "colors": [
@@ -516,9 +481,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 230,
       "bed_temp": 105,
       "colors": [
@@ -584,9 +547,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
+      "diameters": [2.85],
       "extruder_temp": 245,
       "bed_temp": 100,
       "colors": [
@@ -645,10 +606,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 245,
       "bed_temp": 100,
       "colors": [
@@ -712,10 +670,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 245,
       "bed_temp": 100,
       "colors": [
@@ -738,9 +693,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 245,
       "bed_temp": 100,
       "colors": [
@@ -799,9 +752,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 265,
       "bed_temp": 100,
       "colors": [
@@ -841,10 +792,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 227,
       "bed_temp": 105,
       "colors": [
@@ -883,9 +831,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
+      "diameters": [2.85],
       "extruder_temp": 227,
       "bed_temp": 105,
       "colors": [
@@ -912,10 +858,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 227,
       "bed_temp": 105,
       "colors": [
@@ -942,9 +885,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 227,
       "bed_temp": 105,
       "colors": [
@@ -976,9 +917,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 295,
       "bed_temp": 115,
       "colors": [
@@ -1014,10 +953,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 280,
       "bed_temp": 115,
       "colors": [
@@ -1049,10 +985,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 270,
       "bed_temp": 90,
       "colors": [
@@ -1075,9 +1008,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 275,
       "bed_temp": 100,
       "colors": [
@@ -1109,9 +1040,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 275,
       "bed_temp": 100,
       "colors": [
@@ -1155,23 +1084,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "PC Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -1185,23 +1106,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -1215,23 +1128,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lightglacier Grey",
           "hex": "C3CCD5"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -1245,23 +1150,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Firewire FR- Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -1275,23 +1172,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
           "hex": "2E56F1"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_HIPS_TDS_v3.pdf"
     },
@@ -1306,23 +1195,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US"
     },
     {
@@ -1336,23 +1217,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -1367,23 +1240,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US",
       "fill": "glass fiber"
     },
@@ -1398,23 +1263,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US"
     },
     {
@@ -1428,9 +1285,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1457,14 +1312,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US",
       "fill": "glass fiber"
     },
@@ -1479,9 +1328,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Metallic Silver",
@@ -1496,14 +1343,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US",
       "fill": "glass fiber"
     },
@@ -1518,9 +1359,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "AmideX Black",
@@ -1531,14 +1370,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US"
     },
     {
@@ -1552,23 +1385,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US"
     },
     {
@@ -1582,9 +1407,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1595,14 +1418,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXMAX_PC_TDS_v3.pdf"
     },
@@ -1617,23 +1434,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US"
     },
     {
@@ -1647,23 +1456,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -1678,9 +1479,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ez Black",
@@ -1699,14 +1498,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US"
     },
     {
@@ -1720,9 +1513,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1737,14 +1528,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US"
     },
     {
@@ -1758,23 +1543,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        360,
-        420
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [360, 420],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -1789,23 +1566,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "F1E6B2"
         }
       ],
-      "extruder_temp_range": [
-        360,
-        420
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [360, 420],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US",
       "fill": "glass fiber"
     },
@@ -1820,23 +1589,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ThermaX Natural",
           "hex": "EADAC2"
         }
       ],
-      "extruder_temp_range": [
-        360,
-        420
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [360, 420],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US"
     },
     {
@@ -1850,23 +1611,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ultem 1010 Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US"
     },
     {
@@ -1880,23 +1633,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "9085 Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -1911,23 +1656,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "FADCA4"
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US",
       "fill": "glass fiber"
     },
@@ -1942,9 +1679,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "1010 Black",
@@ -1967,14 +1702,8 @@
           "hex": "C01616"
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US"
     },
     {
@@ -1988,23 +1717,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "A Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        350,
-        400
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [350, 400],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US"
     },
     {
@@ -2018,23 +1739,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        350,
-        400
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [350, 400],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -2049,9 +1762,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "CeramiX Natural",
@@ -2066,14 +1777,8 @@
           "hex": "EADAC2"
         }
       ],
-      "extruder_temp_range": [
-        350,
-        400
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [350, 400],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "US"
     },
     {
@@ -2087,9 +1792,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ThermaX Natural",
@@ -2111,23 +1814,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US"
     },
     {
@@ -2141,23 +1836,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US"
     },
     {
@@ -2171,23 +1858,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -2202,9 +1881,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ECOMAX® R- Black",
@@ -2217,9 +1894,7 @@
         {
           "name": "ECOMAX® R- Dark Grey",
           "hex": "5B5960",
-          "sku": [
-            "PTG11UN101000GY02"
-          ]
+          "sku": ["PTG11UN101000GY02"]
         },
         {
           "name": "MAX-G Black",
@@ -2254,14 +1929,8 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/maxg_tds_PETG-TDS-v03.pdf"
     },
@@ -2276,23 +1945,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2306,23 +1967,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -2337,9 +1990,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2348,9 +1999,7 @@
         {
           "name": "Dark Grey",
           "hex": "4E4E4E",
-          "sku": [
-            "PLA06UN101000GY02"
-          ]
+          "sku": ["PLA06UN101000GY02"]
         },
         {
           "name": "Natural",
@@ -2381,14 +2030,8 @@
           "hex": "FFC946"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/ECOMAX_PLA_TDS_v3.pdf?v=1723942765"
     },
@@ -2403,9 +2046,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Apple-green",
@@ -2562,14 +2203,8 @@
           "hex": "E3B145"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "tds_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205"
     },
@@ -2584,23 +2219,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Economy green-yellow-glow",
           "hex": "7FE200"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -2614,23 +2241,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US",
       "fill": "carbon fiber"
     },
@@ -2645,23 +2264,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US",
       "fill": "glass fiber"
     },
@@ -2676,23 +2287,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "HYPERLITE™ Natural",
           "hex": "F2EFE9"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "US"
     },
     {
@@ -2706,9 +2309,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2731,9 +2332,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2755,9 +2354,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ThermaX Natural",
@@ -2779,9 +2376,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ThermaX Natural",
@@ -2803,9 +2398,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2817,14 +2410,8 @@
         }
       ],
       "country_of_origin": "US",
-      "extruder_temp_range": [
-        350,
-        380
-      ],
-      "bed_temp_range": [
-        140,
-        160
-      ]
+      "extruder_temp_range": [350, 380],
+      "bed_temp_range": [140, 160]
     },
     {
       "name": "{color_name}",
@@ -2837,23 +2424,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "AquaTek Natural",
           "hex": "F1E6B2"
         }
       ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "US"
     },
     {
@@ -2867,9 +2446,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "FluorX Natural",
@@ -2891,9 +2468,7 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "ThermaX Natural",
@@ -2915,23 +2490,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     },
     {
@@ -2945,23 +2512,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     },
     {
@@ -2975,23 +2534,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US",
       "fill": "glass fiber"
     },
@@ -3006,23 +2557,15 @@
           "spool_weight": 340
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     }
   ]

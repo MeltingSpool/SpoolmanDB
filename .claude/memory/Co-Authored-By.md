@@ -2,7 +2,7 @@
 name: co-authored-by-commits
 description: Commits made by Claude must include Co-Authored-By line
 metadata:
-  type: feedback
+    type: feedback
 ---
 
 Any commits made by Claude must include a Co-Authored-By line at the end of the commit message:

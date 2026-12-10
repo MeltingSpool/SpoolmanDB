@@ -75,34 +75,19 @@
   "local_gates": [
     {
       "gate": "readme-write",
-      "command": [
-        "python",
-        "scripts/readme_snapshot.py",
-        "--write"
-      ],
+      "command": ["python", "scripts/readme_snapshot.py", "--write"],
       "exit_code": 0,
-      "tail": [
-        "✓ README snapshot is current."
-      ]
+      "tail": ["✓ README snapshot is current."]
     },
     {
       "gate": "readme-check",
-      "command": [
-        "python",
-        "scripts/readme_snapshot.py",
-        "--check"
-      ],
+      "command": ["python", "scripts/readme_snapshot.py", "--check"],
       "exit_code": 0,
-      "tail": [
-        "✓ README snapshot is current."
-      ]
+      "tail": ["✓ README snapshot is current."]
     },
     {
       "gate": "compile",
-      "command": [
-        "python",
-        "scripts/compile_filaments.py"
-      ],
+      "command": ["python", "scripts/compile_filaments.py"],
       "exit_code": 0,
       "tail": [
         "Compiling filaments\\zklabs.json",
@@ -114,19 +99,9 @@
     },
     {
       "gate": "whole-audit",
-      "command": [
-        "python",
-        "scripts/audit_duplicates.py",
-        "--all"
-      ],
+      "command": ["python", "scripts/audit_duplicates.py", "--all"],
       "exit_code": 0,
-      "tail": [
-        "        \"fiberlogy.json\"",
-        "      ]",
-        "    }",
-        "  ]",
-        "}"
-      ]
+      "tail": ["        \"fiberlogy.json\"", "      ]", "    }", "  ]", "}"]
     },
     {
       "gate": "strict",
@@ -169,10 +144,7 @@
     },
     {
       "gate": "display-name",
-      "command": [
-        "node",
-        "tests/test_display_name.cjs"
-      ],
+      "command": ["node", "tests/test_display_name.cjs"],
       "exit_code": 0,
       "tail": [
         "ok buildFilamentSearchText keeps names that already include material",
@@ -218,10 +190,7 @@
     },
     {
       "gate": "projection",
-      "command": [
-        "python",
-        "scripts/project_spoolman.py"
-      ],
+      "command": ["python", "scripts/project_spoolman.py"],
       "exit_code": 0,
       "tail": [
         "Loaded Spoolman native contract (18 fields).",
@@ -284,11 +253,7 @@
     },
     {
       "gate": "diff-check",
-      "command": [
-        "git",
-        "diff",
-        "--check"
-      ],
+      "command": ["git", "diff", "--check"],
       "exit_code": 0,
       "tail": [
         "warning: in the working copy of 'docs/audits/2026-10-04-duplicate-campaign-final.md', LF will be replaced by CRLF the next time Git touches it",
@@ -297,11 +262,7 @@
     },
     {
       "gate": "status",
-      "command": [
-        "git",
-        "status",
-        "--short"
-      ],
+      "command": ["git", "status", "--short"],
       "exit_code": 0,
       "tail": [
         " M docs/audits/2026-10-04-duplicate-campaign-final.md",

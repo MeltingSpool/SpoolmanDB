@@ -11,43 +11,26 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        0
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 210],
+      "bed_temp_range": [0, 0],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Autobot Blue",
-          "sku": [
-            "BRL50022118C"
-          ],
+          "sku": ["BRL50022118C"],
           "hex": "005eb8"
         },
         {
           "name": "Aztec Gold",
-          "sku": [
-            "GOCOP2SC"
-          ],
-          "hex": [
-            "b87333",
-            "c5a028"
-          ],
+          "sku": ["GOCOP2SC"],
+          "hex": ["b87333", "c5a028"],
           "multi_color_direction": "longitudinal",
           "finish": "glossy"
         },
         {
           "name": "Battleship Gray",
-          "sku": [
-            "BGRL7031431C"
-          ],
+          "sku": ["BGRL7031431C"],
           "hex": "7f868c"
         },
         {
@@ -56,102 +39,70 @@
         },
         {
           "name": "Black Cherry",
-          "sku": [
-            "WMRL3005490C"
-          ],
+          "sku": ["WMRL3005490C"],
           "hex": "7a263a"
         },
         {
           "name": "British Racing Green",
-          "sku": [
-            "GRL60053435C"
-          ],
+          "sku": ["GRL60053435C"],
           "hex": "004225"
         },
         {
           "name": "Cadet Blue",
-          "sku": [
-            "CBRL50235405C"
-          ],
+          "sku": ["CBRL50235405C"],
           "hex": "003b5c"
         },
         {
           "name": "Caribbean Coral",
-          "sku": [
-            "CPRL30227416C"
-          ],
+          "sku": ["CPRL30227416C"],
           "hex": "e9897e"
         },
         {
           "name": "Castle Limestone Gray",
-          "sku": [
-            "CGRL7023416C"
-          ],
+          "sku": ["CGRL7023416C"],
           "hex": "8e9089"
         },
         {
           "name": "Chameleon",
-          "sku": [
-            "BLUGREN2SC"
-          ],
-          "hex": [
-            "005eb8",
-            "2e8b57"
-          ],
+          "sku": ["BLUGREN2SC"],
+          "hex": ["005eb8", "2e8b57"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Colossus Copper",
-          "sku": [
-            "810031560561CC"
-          ],
+          "sku": ["810031560561CC"],
           "hex": "b87333",
           "finish": "glossy"
         },
         {
           "name": "Decepticon Purple",
-          "sku": [
-            "PRL40077449C"
-          ],
+          "sku": ["PRL40077449C"],
           "hex": "6a6599"
         },
         {
           "name": "Egg Yolk Yellow",
-          "sku": [
-            "SYRL1003137C"
-          ],
+          "sku": ["SYRL1003137C"],
           "hex": "f6a950"
         },
         {
           "name": "Enzo Red",
-          "sku": [
-            "TRRL3020485C"
-          ],
+          "sku": ["TRRL3020485C"],
           "hex": "cc0605"
         },
         {
           "name": "Fighter Jet Blue",
-          "sku": [
-            "FBRL50087546C"
-          ],
+          "sku": ["FBRL50087546C"],
           "hex": "003b49"
         },
         {
           "name": "Game Cartridge Gray",
-          "sku": [
-            "DGRL7042423C"
-          ],
+          "sku": ["DGRL7042423C"],
           "hex": "a7a8aa"
         },
         {
           "name": "Geode Black",
-          "sku": [
-            "GEOBLACK"
-          ],
-          "hex": [
-            "1a1a2e",
-            "4a4a6a"
-          ],
+          "sku": ["GEOBLACK"],
+          "hex": ["1a1a2e", "4a4a6a"],
           "multi_color_direction": "coaxial"
         },
         {
@@ -161,58 +112,42 @@
         },
         {
           "name": "Graphite Gray",
-          "sku": [
-            "BGRL7043425C"
-          ],
+          "sku": ["BGRL7043425C"],
           "hex": "494e53"
         },
         {
           "name": "Great Depression Jadeite",
-          "sku": [
-            "JGRL60217494C"
-          ],
+          "sku": ["JGRL60217494C"],
           "hex": "6b7c3c"
         },
         {
           "name": "Hannibal Red",
-          "sku": [
-            "BHRL3009181C"
-          ],
+          "sku": ["BHRL3009181C"],
           "hex": "7b292c"
         },
         {
           "name": "Harajuku Pink",
-          "sku": [
-            "TMRL4010675C"
-          ],
+          "sku": ["TMRL4010675C"],
           "hex": "e45dbf"
         },
         {
           "name": "Iron Red",
-          "sku": [
-            "IRRL30111815C"
-          ],
+          "sku": ["IRRL30111815C"],
           "hex": "8b2332"
         },
         {
           "name": "Ivory",
-          "sku": [
-            "IRL10147501C"
-          ],
+          "sku": ["IRL10147501C"],
           "hex": "e1cc4f"
         },
         {
           "name": "Karnak Sandstone",
-          "sku": [
-            "GBRL10197530S"
-          ],
+          "sku": ["GBRL10197530S"],
           "hex": "a0957d"
         },
         {
           "name": "Leviathan Blue Green",
-          "sku": [
-            "TBRL5020316C"
-          ],
+          "sku": ["TBRL5020316C"],
           "hex": "00594c"
         },
         {
@@ -222,58 +157,42 @@
         },
         {
           "name": "McLaren Orange",
-          "sku": [
-            "ORL20112019C"
-          ],
+          "sku": ["ORL20112019C"],
           "hex": "ff8000"
         },
         {
           "name": "Medusa Stone Gray",
-          "sku": [
-            "CGRL7023416S"
-          ],
+          "sku": ["CGRL7023416S"],
           "hex": "8e9089"
         },
         {
           "name": "Mid Century Teal",
-          "sku": [
-            "ATRL50217718C"
-          ],
+          "sku": ["ATRL50217718C"],
           "hex": "007377"
         },
         {
           "name": "Military Green",
-          "sku": [
-            "OGRL60037764C"
-          ],
+          "sku": ["OGRL60037764C"],
           "hex": "4b5335"
         },
         {
           "name": "Military Khaki",
-          "sku": [
-            "GBRL10197530C"
-          ],
+          "sku": ["GBRL10197530C"],
           "hex": "b59a6a"
         },
         {
           "name": "Military MBT Brown",
-          "sku": [
-            "MGRL80007560C"
-          ],
+          "sku": ["MGRL80007560C"],
           "hex": "6b3e2e"
         },
         {
           "name": "Primordial Earth",
-          "sku": [
-            "DERL7006G09C"
-          ],
+          "sku": ["DERL7006G09C"],
           "hex": "5c4033"
         },
         {
           "name": "Prototype Gray",
-          "sku": [
-            "LGRL7035421C"
-          ],
+          "sku": ["LGRL7035421C"],
           "hex": "a7a8aa"
         },
         {
@@ -283,98 +202,69 @@
         },
         {
           "name": "Simpson Yellow",
-          "sku": [
-            "YRL1018129C"
-          ],
+          "sku": ["YRL1018129C"],
           "hex": "faca30"
         },
         {
           "name": "Skin - Dark Complexion",
-          "sku": [
-            "BBRL1011729C"
-          ],
+          "sku": ["BBRL1011729C"],
           "hex": "a67c52"
         },
         {
           "name": "Skin - Deep Complexion",
-          "sku": [
-            "EBRL80282322C"
-          ],
+          "sku": ["EBRL80282322C"],
           "hex": "7a4f3b"
         },
         {
           "name": "Skin - Fair Complexion",
-          "sku": [
-            "LIRL1015468C"
-          ],
+          "sku": ["LIRL1015468C"],
           "hex": "d4b59a"
         },
         {
           "name": "Skin - Universal Beige",
-          "sku": [
-            "UBRL10017502C"
-          ],
+          "sku": ["UBRL10017502C"],
           "hex": "d5b59a"
         },
         {
           "name": "St Andrews Green",
-          "sku": [
-            "PGRL60107742C"
-          ],
+          "sku": ["PGRL60107742C"],
           "hex": "4a7729"
         },
         {
           "name": "Stealth Gray",
-          "sku": [
-            "IGRL7021419C"
-          ],
+          "sku": ["IGRL7021419C"],
           "hex": "5c5f63"
         },
         {
           "name": "Steel Gray",
-          "sku": [
-            "SGRL7000430C"
-          ],
+          "sku": ["SGRL7000430C"],
           "hex": "a8a9ad"
         },
         {
           "name": "Terra Copper",
-          "sku": [
-            "CBRL8004484C"
-          ],
+          "sku": ["CBRL8004484C"],
           "hex": "b87333",
           "finish": "glossy"
         },
         {
           "name": "Terra Cotta",
-          "sku": [
-            "BRRL30127591C"
-          ],
+          "sku": ["BRRL30127591C"],
           "hex": "9f4d36"
         },
         {
           "name": "Tuxedo Midnight Blue",
-          "sku": [
-            "NBRL5011296C"
-          ],
+          "sku": ["NBRL5011296C"],
           "hex": "003b5c"
         },
         {
           "name": "Ultraviolet",
-          "sku": [
-            "BLURED2SC"
-          ],
-          "hex": [
-            "6a0dad",
-            "005eb8"
-          ],
+          "sku": ["BLURED2SC"],
+          "hex": ["6a0dad", "005eb8"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Volcano Orange",
-          "sku": [
-            "VORL20027626C"
-          ],
+          "sku": ["VORL20027626C"],
           "hex": "c74700"
         },
         {
@@ -393,20 +283,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Autobot Blue",
-          "sku": [
-            "BRL50022118G"
-          ],
+          "sku": ["BRL50022118G"],
           "hex": "005eb8"
         },
         {
@@ -415,163 +298,117 @@
         },
         {
           "name": "Black Cherry",
-          "sku": [
-            "WMRL3005490G"
-          ],
+          "sku": ["WMRL3005490G"],
           "hex": "7a263a"
         },
         {
           "name": "British Racing Green",
-          "sku": [
-            "GRL6005343G"
-          ],
+          "sku": ["GRL6005343G"],
           "hex": "004225"
         },
         {
           "name": "Castle Limestone Gray",
-          "sku": [
-            "CGRL7023416G"
-          ],
+          "sku": ["CGRL7023416G"],
           "hex": "8e9089"
         },
         {
           "name": "Decepticon Purple",
-          "sku": [
-            "PRL40077449G"
-          ],
+          "sku": ["PRL40077449G"],
           "hex": "6a6599"
         },
         {
           "name": "Egg Yolk Yellow",
-          "sku": [
-            "SYRL1003137G"
-          ],
+          "sku": ["SYRL1003137G"],
           "hex": "f6a950"
         },
         {
           "name": "Enzo Red",
-          "sku": [
-            "TRRL3020485G"
-          ],
+          "sku": ["TRRL3020485G"],
           "hex": "cc0605"
         },
         {
           "name": "Fighter Jet Blue",
-          "sku": [
-            "FBRL50087546G"
-          ],
+          "sku": ["FBRL50087546G"],
           "hex": "003b49"
         },
         {
           "name": "Graphite Gray",
-          "sku": [
-            "BGRL7043425G"
-          ],
+          "sku": ["BGRL7043425G"],
           "hex": "494e53"
         },
         {
           "name": "Hannibal Red",
-          "sku": [
-            "BHRL3009181G"
-          ],
+          "sku": ["BHRL3009181G"],
           "hex": "7b292c"
         },
         {
           "name": "Harajuku Pink",
-          "sku": [
-            "TMRL4010675G"
-          ],
+          "sku": ["TMRL4010675G"],
           "hex": "cf3476"
         },
         {
           "name": "Iron Red",
-          "sku": [
-            "IRRL30111815G"
-          ],
+          "sku": ["IRRL30111815G"],
           "hex": "8b2332"
         },
         {
           "name": "McLaren Orange",
-          "sku": [
-            "ORL20112019G"
-          ],
+          "sku": ["ORL20112019G"],
           "hex": "ff8000"
         },
         {
           "name": "Mid Century Modern Teal",
-          "sku": [
-            "ATRL50217718G"
-          ],
+          "sku": ["ATRL50217718G"],
           "hex": "007377"
         },
         {
           "name": "Military Green",
-          "sku": [
-            "OGRL60037764G"
-          ],
+          "sku": ["OGRL60037764G"],
           "hex": "4b5335"
         },
         {
           "name": "Military Khaki",
-          "sku": [
-            "GBRL10197530G"
-          ],
+          "sku": ["GBRL10197530G"],
           "hex": "b59a6a"
         },
         {
           "name": "Military MBT Brown",
-          "sku": [
-            "MGRL80007560G"
-          ],
+          "sku": ["MGRL80007560G"],
           "hex": "6b3e2e"
         },
         {
           "name": "Primordial Earth",
-          "sku": [
-            "DERL7006G09G"
-          ],
+          "sku": ["DERL7006G09G"],
           "hex": "5c4033"
         },
         {
           "name": "Prototype Gray",
-          "sku": [
-            "LGRL7035421G"
-          ],
+          "sku": ["LGRL7035421G"],
           "hex": "a7a8aa"
         },
         {
           "name": "Simpson Yellow",
-          "sku": [
-            "YRL1018129G"
-          ],
+          "sku": ["YRL1018129G"],
           "hex": "faca30"
         },
         {
           "name": "Skin - Ivory",
-          "sku": [
-            "IRL10147501G"
-          ],
+          "sku": ["IRL10147501G"],
           "hex": "e1cc4f"
         },
         {
           "name": "Skin - Universal Beige",
-          "sku": [
-            "UBRL10017502G"
-          ],
+          "sku": ["UBRL10017502G"],
           "hex": "d5b59a"
         },
         {
           "name": "Stealth Gray",
-          "sku": [
-            "IGRL7021419G"
-          ],
+          "sku": ["IGRL7021419G"],
           "hex": "5c5f63"
         },
         {
           "name": "Terra Copper",
-          "sku": [
-            "CBRL8004484G"
-          ],
+          "sku": ["CBRL8004484G"],
           "hex": "b87333",
           "finish": "glossy"
         },
@@ -580,10 +417,7 @@
           "hex": "ffffff"
         }
       ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "{color_name}",
@@ -595,27 +429,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Autobot Blue",
-          "sku": [
-            "BRL50022118A"
-          ],
+          "sku": ["BRL50022118A"],
           "hex": "20214d"
         },
         {
           "name": "Battleship Gray",
-          "sku": [
-            "BGRL7031431A"
-          ],
+          "sku": ["BGRL7031431A"],
           "hex": "7f868c"
         },
         {
@@ -624,23 +449,17 @@
         },
         {
           "name": "Black Cherry",
-          "sku": [
-            "WMRL3005490A"
-          ],
+          "sku": ["WMRL3005490A"],
           "hex": "6b1c23"
         },
         {
           "name": "British Racing Green",
-          "sku": [
-            "GRL60053435A"
-          ],
+          "sku": ["GRL60053435A"],
           "hex": "0f4336"
         },
         {
           "name": "Castle Limestone Gray",
-          "sku": [
-            "CGRL7023416A"
-          ],
+          "sku": ["CGRL7023416A"],
           "hex": "8e9089"
         },
         {
@@ -649,30 +468,22 @@
         },
         {
           "name": "Decepticon Purple",
-          "sku": [
-            "PRL40077449A"
-          ],
+          "sku": ["PRL40077449A"],
           "hex": "7d55c7"
         },
         {
           "name": "Enzo Red",
-          "sku": [
-            "TRRL3020485A"
-          ],
+          "sku": ["TRRL3020485A"],
           "hex": "cc0605"
         },
         {
           "name": "Fighter Jet Blue",
-          "sku": [
-            "FBRL50087546C"
-          ],
+          "sku": ["FBRL50087546C"],
           "hex": "003b49"
         },
         {
           "name": "Game Cartridge Gray",
-          "sku": [
-            "LGRL7042423A"
-          ],
+          "sku": ["LGRL7042423A"],
           "hex": "a7a8aa"
         },
         {
@@ -682,72 +493,52 @@
         },
         {
           "name": "Graphite Gray",
-          "sku": [
-            "BGRL7043425A"
-          ],
+          "sku": ["BGRL7043425A"],
           "hex": "494e53"
         },
         {
           "name": "Harajuku Pink",
-          "sku": [
-            "TMRL4010675A"
-          ],
+          "sku": ["TMRL4010675A"],
           "hex": "cf3476"
         },
         {
           "name": "Iron Red",
-          "sku": [
-            "IRRL30111815A"
-          ],
+          "sku": ["IRRL30111815A"],
           "hex": "8b2332"
         },
         {
           "name": "McLaren Orange",
-          "sku": [
-            "ORL20112019A"
-          ],
+          "sku": ["ORL20112019A"],
           "hex": "ff8000"
         },
         {
           "name": "Mid Century Modern Teal",
-          "sku": [
-            "ATRL50217718A"
-          ],
+          "sku": ["ATRL50217718A"],
           "hex": "007377"
         },
         {
           "name": "Military Green",
-          "sku": [
-            "OGRL60037764A"
-          ],
+          "sku": ["OGRL60037764A"],
           "hex": "4b5335"
         },
         {
           "name": "Military Khaki",
-          "sku": [
-            "GBRL10197530A"
-          ],
+          "sku": ["GBRL10197530A"],
           "hex": "b59a6a"
         },
         {
           "name": "Military MBT Brown",
-          "sku": [
-            "MGRL80007560A"
-          ],
+          "sku": ["MGRL80007560A"],
           "hex": "6b3e2e"
         },
         {
           "name": "Primordial Earth",
-          "sku": [
-            "DERL7006G09A"
-          ],
+          "sku": ["DERL7006G09A"],
           "hex": "5c4033"
         },
         {
           "name": "Prototype Gray",
-          "sku": [
-            "LGRL7035421A"
-          ],
+          "sku": ["LGRL7035421A"],
           "hex": "c5c7c4"
         },
         {
@@ -757,51 +548,37 @@
         },
         {
           "name": "Simpson Yellow",
-          "sku": [
-            "YRL1018129A"
-          ],
+          "sku": ["YRL1018129A"],
           "hex": "f6d600"
         },
         {
           "name": "Skin - Dark Complexion",
-          "sku": [
-            "BBRL1011729A"
-          ],
+          "sku": ["BBRL1011729A"],
           "hex": "a67c52"
         },
         {
           "name": "Skin - Fair Complexion",
-          "sku": [
-            "LIRL1015468A"
-          ],
+          "sku": ["LIRL1015468A"],
           "hex": "d4b59a"
         },
         {
           "name": "Skin - Ivory",
-          "sku": [
-            "UBRL10147501A"
-          ],
+          "sku": ["UBRL10147501A"],
           "hex": "e1cc4f"
         },
         {
           "name": "Skin - Universal Beige",
-          "sku": [
-            "UBRL10017502A"
-          ],
+          "sku": ["UBRL10017502A"],
           "hex": "d5b59a"
         },
         {
           "name": "Steel Gray",
-          "sku": [
-            "SGRL7000430A"
-          ],
+          "sku": ["SGRL7000430A"],
           "hex": "a8a9ad"
         },
         {
           "name": "Terra Cotta",
-          "sku": [
-            "BRRL30127591A"
-          ],
+          "sku": ["BRRL30127591A"],
           "hex": "9f4d36"
         },
         {
@@ -809,10 +586,7 @@
           "hex": "ffffff"
         }
       ],
-      "bed_temp_range": [
-        100,
-        110
-      ]
+      "bed_temp_range": [100, 110]
     },
     {
       "name": "{color_name}",
@@ -824,104 +598,72 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Black",
-          "sku": [
-            "BLACK"
-          ],
+          "sku": ["BLACK"],
           "hex": "101820"
         },
         {
           "name": "Decepticon Purple",
-          "sku": [
-            "PRL40077449SA"
-          ],
+          "sku": ["PRL40077449SA"],
           "hex": "7d55c7"
         },
         {
           "name": "Enzo Red",
-          "sku": [
-            "TRRL3020485SA"
-          ],
+          "sku": ["TRRL3020485SA"],
           "hex": "da291c"
         },
         {
           "name": "Graphite Gray",
-          "sku": [
-            "BGRL7043_425SA"
-          ],
+          "sku": ["BGRL7043_425SA"],
           "hex": "494e53"
         },
         {
           "name": "Iron Red",
-          "sku": [
-            "IRRL30111815SA"
-          ],
+          "sku": ["IRRL30111815SA"],
           "hex": "8b2332"
         },
         {
           "name": "McLaren Orange",
-          "sku": [
-            "ORL20112019SA"
-          ],
+          "sku": ["ORL20112019SA"],
           "hex": "ff8000"
         },
         {
           "name": "Military Green",
-          "sku": [
-            "OGRL60037764SA"
-          ],
+          "sku": ["OGRL60037764SA"],
           "hex": "4b5335"
         },
         {
           "name": "Military Khaki",
-          "sku": [
-            "GBRL10197530SA"
-          ],
+          "sku": ["GBRL10197530SA"],
           "hex": "b59a6a"
         },
         {
           "name": "Primordial Earth",
-          "sku": [
-            "DERL7006G09SA"
-          ],
+          "sku": ["DERL7006G09SA"],
           "hex": "5c4033"
         },
         {
           "name": "Stealth Gray",
-          "sku": [
-            "IGRL7021_419SA"
-          ],
+          "sku": ["IGRL7021_419SA"],
           "hex": "5c5f63"
         },
         {
           "name": "Vapor Gray",
-          "sku": [
-            "LGRL7035421SA"
-          ],
+          "sku": ["LGRL7035421SA"],
           "hex": "a7a8aa"
         },
         {
           "name": "White",
-          "sku": [
-            "WHITE"
-          ],
+          "sku": ["WHITE"],
           "hex": "f4f4f4"
         }
       ],
-      "bed_temp_range": [
-        100,
-        110
-      ]
+      "bed_temp_range": [100, 110]
     },
     {
       "name": "{color_name}",
@@ -933,34 +675,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Black",
-          "sku": [
-            "CF810031560202"
-          ],
+          "sku": ["CF810031560202"],
           "hex": "101820"
         },
         {
           "name": "Steampunk",
-          "sku": [
-            "BCF810031560561"
-          ],
+          "sku": ["BCF810031560561"],
           "hex": "5C5B59"
         }
       ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "bed_temp_range": [60, 80],
       "fill": "carbon fiber"
     },
     {
@@ -973,13 +703,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
       "country_of_origin": "US",
       "colors": [
         {
@@ -987,10 +712,7 @@
           "hex": "101820"
         }
       ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "bed_temp_range": [100, 110],
       "fill": "carbon fiber"
     },
     {
@@ -1003,9 +725,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Autobot Blue",
@@ -1068,14 +788,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1088,9 +802,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue to White",
@@ -1101,14 +813,8 @@
           "hex": "EAECF5"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1121,9 +827,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aztec Gold",
@@ -1142,14 +846,8 @@
           "hex": "413A7A"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1162,23 +860,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "DFDFD3"
         }
       ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "US"
     },
     {
@@ -1191,9 +881,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1208,14 +896,8 @@
           "hex": "3292B2"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     }
   ]

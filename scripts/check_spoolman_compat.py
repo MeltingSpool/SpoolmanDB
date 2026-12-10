@@ -21,7 +21,6 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
-
 ROOT = Path(__file__).parent.parent
 UPSTREAM_CONFIG_PATH = ROOT / "contracts" / "upstream_status.json"
 ENUM_CLASS_NAMES = {
@@ -58,10 +57,7 @@ class UpstreamConfig:
     canary_ref: str
 
     def raw_url(self, ref: str) -> str:
-        return (
-            f"https://raw.githubusercontent.com/{self.repository}/"
-            f"{ref}/{self.contract_path}"
-        )
+        return f"https://raw.githubusercontent.com/{self.repository}/" f"{ref}/{self.contract_path}"
 
     @property
     def stable_url(self) -> str:
@@ -73,10 +69,7 @@ class UpstreamConfig:
 
     @property
     def stable_blob_url(self) -> str:
-        return (
-            f"https://github.com/{self.repository}/blob/"
-            f"{self.stable_commit}/{self.contract_path}"
-        )
+        return f"https://github.com/{self.repository}/blob/" f"{self.stable_commit}/{self.contract_path}"
 
 
 @dataclass(frozen=True)
@@ -96,9 +89,7 @@ class FieldChange:
         if self.kind == "type_changed":
             return f"~ {self.field}: type {self.stable} -> {self.canary}"
         if self.kind == "required_changed":
-            return (
-                f"~ {self.field}: required {self.stable} -> {self.canary}"
-            )
+            return f"~ {self.field}: required {self.stable} -> {self.canary}"
         return f"? {self.field}: {self.kind} ({self.stable} -> {self.canary})"
 
 
@@ -123,9 +114,7 @@ def load_upstream_config(path: Path = UPSTREAM_CONFIG_PATH) -> UpstreamConfig:
             canary_ref=canary["ref"],
         )
     except (KeyError, TypeError) as exc:
-        raise RuntimeError(
-            f"Invalid Spoolman upstream config in {path}: missing {exc}"
-        ) from exc
+        raise RuntimeError(f"Invalid Spoolman upstream config in {path}: missing {exc}") from exc
 
 
 def fetch_upstream_source(
@@ -154,26 +143,18 @@ def fetch_upstream_source(
             if attempt < attempts:
                 time.sleep(attempt)
 
-    raise RuntimeError(
-        f"Unable to fetch Spoolman contract after {attempts} attempts: {last_error}"
-    )
+    raise RuntimeError(f"Unable to fetch Spoolman contract after {attempts} attempts: {last_error}")
 
 
 def _extract_enum_values(node: ast.ClassDef) -> frozenset[str]:
     if node.decorator_list or not (
-        len(node.bases) == 1
-        and isinstance(node.bases[0], ast.Name)
-        and node.bases[0].id == "Enum"
+        len(node.bases) == 1 and isinstance(node.bases[0], ast.Name) and node.bases[0].id == "Enum"
     ):
         raise RuntimeError(f"Upstream {node.name} enum structure changed")
 
     values: set[str] = set()
     for child in node.body:
-        if (
-            isinstance(child, ast.Expr)
-            and isinstance(child.value, ast.Constant)
-            and isinstance(child.value.value, str)
-        ):
+        if isinstance(child, ast.Expr) and isinstance(child.value, ast.Constant) and isinstance(child.value.value, str):
             continue
         if not isinstance(child, ast.Assign):
             raise RuntimeError(f"Unsupported statement in upstream {node.name}")
@@ -183,9 +164,7 @@ def _extract_enum_values(node: ast.ClassDef) -> frozenset[str]:
             or not isinstance(child.value, ast.Constant)
             or not isinstance(child.value.value, str)
         ):
-            raise RuntimeError(
-                f"Unsupported dynamic enum member in upstream {node.name}"
-            )
+            raise RuntimeError(f"Unsupported dynamic enum member in upstream {node.name}")
         values.add(child.value.value)
 
     if not values:
@@ -208,19 +187,12 @@ def _is_ellipsis(value: ast.expr) -> bool:
 def _is_reviewed_default(value: ast.expr) -> bool:
     if not isinstance(value, ast.Constant):
         return False
-    return (
-        value.value is None
-        or value.value is Ellipsis
-        or value.value is False
-        or value.value is True
-    )
+    return value.value is None or value.value is Ellipsis or value.value is False or value.value is True
 
 
 def _validate_field_definition(value: ast.expr | None, field_name: str) -> None:
     if value is None or not _is_field_call(value):
-        raise RuntimeError(
-            f"Upstream field {field_name} no longer uses the reviewed Field contract"
-        )
+        raise RuntimeError(f"Upstream field {field_name} no longer uses the reviewed Field contract")
 
     assert isinstance(value, ast.Call)
     if len(value.args) > 1:
@@ -228,9 +200,7 @@ def _validate_field_definition(value: ast.expr | None, field_name: str) -> None:
     if value.args and not _is_reviewed_default(value.args[0]):
         raise RuntimeError(f"Upstream field {field_name} has a dynamic default")
     allowed_keywords = {"default", "description", "examples"}
-    unexpected = {
-        keyword.arg for keyword in value.keywords if keyword.arg not in allowed_keywords
-    }
+    unexpected = {keyword.arg for keyword in value.keywords if keyword.arg not in allowed_keywords}
     if unexpected:
         raise RuntimeError(
             f"Upstream field {field_name} added validation options: "
@@ -279,31 +249,22 @@ def _assert_supported_annotation(
         _assert_supported_annotation(annotation.slice, enum_names)
         return
 
-    raise RuntimeError(
-        "Unsupported upstream type annotation: " + ast.unparse(annotation)
-    )
+    raise RuntimeError("Unsupported upstream type annotation: " + ast.unparse(annotation))
 
 
 def load_spoolman_contract(source: str) -> SpoolmanContract:
     """Parse the upstream contract statically without executing downloaded code."""
     parsed = ast.parse(source)
-    classes = {
-        node.name: node for node in parsed.body if isinstance(node, ast.ClassDef)
-    }
+    classes = {node.name: node for node in parsed.body if isinstance(node, ast.ClassDef)}
     required_classes = ENUM_CLASS_NAMES | {
         MODEL_CLASS_NAME,
         ROOT_MODEL_CLASS_NAME,
     }
     missing = required_classes - classes.keys()
     if missing:
-        raise RuntimeError(
-            "Spoolman external DB contract changed; missing classes: "
-            + ", ".join(sorted(missing))
-        )
+        raise RuntimeError("Spoolman external DB contract changed; missing classes: " + ", ".join(sorted(missing)))
 
-    enum_values = {
-        name: _extract_enum_values(classes[name]) for name in ENUM_CLASS_NAMES
-    }
+    enum_values = {name: _extract_enum_values(classes[name]) for name in ENUM_CLASS_NAMES}
     model_class = classes[MODEL_CLASS_NAME]
     if model_class.decorator_list or not (
         len(model_class.bases) == 1
@@ -314,16 +275,10 @@ def load_spoolman_contract(source: str) -> SpoolmanContract:
 
     fields: dict[str, FieldContract] = {}
     for child in model_class.body:
-        if (
-            isinstance(child, ast.Expr)
-            and isinstance(child.value, ast.Constant)
-            and isinstance(child.value.value, str)
-        ):
+        if isinstance(child, ast.Expr) and isinstance(child.value, ast.Constant) and isinstance(child.value.value, str):
             continue
         if not isinstance(child, ast.AnnAssign) or not isinstance(child.target, ast.Name):
-            raise RuntimeError(
-                f"Unsupported statement in upstream {MODEL_CLASS_NAME}; manual review required"
-            )
+            raise RuntimeError(f"Unsupported statement in upstream {MODEL_CLASS_NAME}; manual review required")
         _validate_field_definition(child.value, child.target.id)
         _assert_supported_annotation(child.annotation, set(enum_values))
         fields[child.target.id] = FieldContract(
@@ -344,11 +299,7 @@ def load_spoolman_contract(source: str) -> SpoolmanContract:
 
     root_fields: list[ast.AnnAssign] = []
     for child in root_class.body:
-        if (
-            isinstance(child, ast.AnnAssign)
-            and isinstance(child.target, ast.Name)
-            and child.target.id == "root"
-        ):
+        if isinstance(child, ast.AnnAssign) and isinstance(child.target, ast.Name) and child.target.id == "root":
             root_fields.append(child)
         elif isinstance(child, ast.FunctionDef) and child.name in {
             "__iter__",
@@ -356,16 +307,11 @@ def load_spoolman_contract(source: str) -> SpoolmanContract:
         }:
             continue
         elif (
-            isinstance(child, ast.Expr)
-            and isinstance(child.value, ast.Constant)
-            and isinstance(child.value.value, str)
+            isinstance(child, ast.Expr) and isinstance(child.value, ast.Constant) and isinstance(child.value.value, str)
         ):
             continue
         else:
-            raise RuntimeError(
-                f"Unsupported statement in upstream {ROOT_MODEL_CLASS_NAME}; "
-                "manual review required"
-            )
+            raise RuntimeError(f"Unsupported statement in upstream {ROOT_MODEL_CLASS_NAME}; " "manual review required")
     if len(root_fields) != 1:
         raise RuntimeError("Upstream ExternalFilamentsFile.root contract changed")
     root_annotation = root_fields[0].annotation
@@ -475,15 +421,13 @@ def matches_annotation(
 ) -> bool:
     """Check if a python value satisfies an AST type annotation from SpoolmanContract."""
     if isinstance(annotation, ast.BinOp) and isinstance(annotation.op, ast.BitOr):
-        return matches_annotation(
-            value, annotation.left, contract
-        ) or matches_annotation(value, annotation.right, contract)
+        return matches_annotation(value, annotation.left, contract) or matches_annotation(
+            value, annotation.right, contract
+        )
     if isinstance(annotation, ast.Constant) and annotation.value is None:
         return value is None
     if isinstance(annotation, ast.Subscript):
-        return isinstance(value, list) and all(
-            matches_annotation(item, annotation.slice, contract) for item in value
-        )
+        return isinstance(value, list) and all(matches_annotation(item, annotation.slice, contract) for item in value)
     if not isinstance(annotation, ast.Name):
         return False
 
@@ -512,11 +456,7 @@ def validate_schema_spool_types(
     spool_field = contract.fields.get("spool_type")
     if spool_field is None:
         raise RuntimeError("Upstream ExternalFilament no longer defines spool_type")
-    unsupported = [
-        value
-        for value in schema_enum
-        if not matches_annotation(value, spool_field.annotation, contract)
-    ]
+    unsupported = [value for value in schema_enum if not matches_annotation(value, spool_field.annotation, contract)]
 
     if unsupported:
         raise RuntimeError(
@@ -540,9 +480,7 @@ def validate_compiled_data(
         for name, field in contract.fields.items():
             if name not in record:
                 if field.required:
-                    raise RuntimeError(
-                        f"Record {index} ({record_id}) is missing required field {name}"
-                    )
+                    raise RuntimeError(f"Record {index} ({record_id}) is missing required field {name}")
                 continue
             if not matches_annotation(record[name], field.annotation, contract):
                 raise RuntimeError(
@@ -576,18 +514,12 @@ def resolve_contract_source(
                 f"{config.stable_version} ({config.stable_commit})"
             )
         source = snapshot.read_text(encoding="utf-8")
-        label = (
-            f"{snapshot} [stable {config.stable_version} "
-            f"@ {config.stable_commit}]"
-        )
+        label = f"{snapshot} [stable {config.stable_version} " f"@ {config.stable_commit}]"
         return source, label, None
 
     if mode == "canary":
         source, etag = fetch_upstream_source(config.canary_url)
-        label = (
-            f"{config.canary_url} [canary {config.repository}:"
-            f"{config.canary_ref}]"
-        )
+        label = f"{config.canary_url} [canary {config.repository}:" f"{config.canary_ref}]"
         return source, label, etag
 
     raise RuntimeError(f"Unknown compatibility mode: {mode}")
@@ -675,8 +607,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         "--diff-only",
         action="store_true",
         help=(
-            "In canary mode, only compare ExternalFilament fields/types to "
-            "stable and skip compiled data validation."
+            "In canary mode, only compare ExternalFilament fields/types to " "stable and skip compiled data validation."
         ),
     )
     return parser.parse_args(argv)
@@ -706,16 +637,10 @@ def run_check(args: argparse.Namespace) -> int:
 
         source_version = f" (ETag {etag})" if etag else ""
         print("✓ Mode: VERIFY-PIN")
-        print(
-            f"✓ Config pin: {config.stable_version} "
-            f"({config.stable_commit}) from {args.config}"
-        )
+        print(f"✓ Config pin: {config.stable_version} " f"({config.stable_commit}) from {args.config}")
         print(f"✓ Fetched: {source_label}{source_version}")
         print(f"✓ Local snapshot: {config.local_snapshot}")
-        print(
-            "✓ Compared ExternalFilament fields/enums AST-only; "
-            "remote source was not executed."
-        )
+        print("✓ Compared ExternalFilament fields/enums AST-only; " "remote source was not executed.")
         if changes:
             print(
                 "ERROR: Local stable snapshot does not match the configured "
@@ -725,9 +650,7 @@ def run_check(args: argparse.Namespace) -> int:
             for change in changes:
                 print(f"  {change.format()}", file=sys.stderr)
             return 1
-        print(
-            "✓ PIN INTEGRITY: local snapshot matches configured stable commit."
-        )
+        print("✓ PIN INTEGRITY: local snapshot matches configured stable commit.")
         return 0
 
     if not args.compiled.exists() and not args.diff_only:
@@ -749,9 +672,7 @@ def run_check(args: argparse.Namespace) -> int:
         field_changes: list[FieldChange] = []
         if args.mode == "canary":
             stable_contract = load_stable_contract(config)
-            field_changes = compare_external_filament_fields(
-                stable_contract, contract
-            )
+            field_changes = compare_external_filament_fields(stable_contract, contract)
 
         if not args.diff_only:
             with args.schema.open(encoding="utf-8") as file:
@@ -771,32 +692,20 @@ def run_check(args: argparse.Namespace) -> int:
     source_version = f" (ETag {etag})" if etag else ""
     print(f"✓ Mode: {mode_label}")
     if args.mode == "stable":
-        print(
-            f"✓ Stable pin: {config.stable_version} "
-            f"({config.stable_commit}) from {args.config}"
-        )
+        print(f"✓ Stable pin: {config.stable_version} " f"({config.stable_commit}) from {args.config}")
         print(f"✓ Stable blob: {config.stable_blob_url}")
     else:
-        print(
-            f"✓ Canary ref: {config.repository}:{config.canary_ref}"
-        )
-        print(
-            f"✓ Compared to stable: {config.stable_version} "
-            f"({config.stable_commit}) from {args.config}"
-        )
+        print(f"✓ Canary ref: {config.repository}:{config.canary_ref}")
+        print(f"✓ Compared to stable: {config.stable_version} " f"({config.stable_commit}) from {args.config}")
     print(f"✓ Upstream contract: {source_label}{source_version}")
-    print(
-        f"✓ Statically checked {len(contract.fields)} upstream fields; "
-        "contract source was not executed."
-    )
+    print(f"✓ Statically checked {len(contract.fields)} upstream fields; " "contract source was not executed.")
     if not args.diff_only:
         print(f"✓ {len(compiled_data)} compiled filaments accepted by the contract.")
 
     if args.mode == "canary":
         if field_changes:
             print(
-                "⚠ CANARY DRIFT: ExternalFilament fields/types differ "
-                "between stable pin and master:",
+                "⚠ CANARY DRIFT: ExternalFilament fields/types differ " "between stable pin and master:",
                 file=sys.stderr,
             )
             for change in field_changes:
@@ -808,9 +717,7 @@ def run_check(args: argparse.Namespace) -> int:
                 file=sys.stderr,
             )
             return 2
-        print(
-            "✓ CANARY: no ExternalFilament field/type drift vs stable pin."
-        )
+        print("✓ CANARY: no ExternalFilament field/type drift vs stable pin.")
 
     return 0
 

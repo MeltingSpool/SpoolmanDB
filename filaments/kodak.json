@@ -12,18 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70],
       "colors": [
         {
           "name": "Black",
@@ -55,18 +46,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        225,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [225, 250],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Black",

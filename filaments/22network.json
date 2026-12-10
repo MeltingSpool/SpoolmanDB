@@ -12,388 +12,274 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 65],
       "colors": [
         {
           "name": "Cold White",
           "hex": "F5F5F5",
-          "sku": [
-            "33100"
-          ]
+          "sku": ["33100"]
         },
         {
           "name": "Warm White",
           "hex": "FAF0E6",
-          "sku": [
-            "10100"
-          ]
+          "sku": ["10100"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "10101"
-          ]
+          "sku": ["10101"]
         },
         {
           "name": "Light Grey",
           "hex": "D3D3D3",
-          "sku": [
-            "10104"
-          ]
+          "sku": ["10104"]
         },
         {
           "name": "Grey",
           "hex": "B4B1B0",
-          "sku": [
-            "10103"
-          ]
+          "sku": ["10103"]
         },
         {
           "name": "Grey Blue",
           "hex": "6699CC",
-          "sku": [
-            "10602"
-          ]
+          "sku": ["10602"]
         },
         {
           "name": "Dark Grey",
           "hex": "404040",
-          "sku": [
-            "10105"
-          ]
+          "sku": ["10105"]
         },
         {
           "name": "Red",
           "hex": "E30613",
-          "sku": [
-            "10200"
-          ]
+          "sku": ["10200"]
         },
         {
           "name": "Rouge Red",
           "hex": "A52A2A",
-          "sku": [
-            "10205"
-          ]
+          "sku": ["10205"]
         },
         {
           "name": "Sky Blue",
           "hex": "87CEEB",
-          "sku": [
-            "11601"
-          ]
+          "sku": ["11601"]
         },
         {
           "name": "Turquoise Green",
           "hex": "40E0D0",
-          "sku": [
-            "10605"
-          ]
+          "sku": ["10605"]
         },
         {
           "name": "Cyan",
           "hex": "00FFFF",
-          "sku": [
-            "10603"
-          ]
+          "sku": ["10603"]
         },
         {
           "name": "Cobalt Blue",
           "hex": "0047AB",
-          "sku": [
-            "10604"
-          ]
+          "sku": ["10604"]
         },
         {
           "name": "Blue Grey",
           "hex": "6699AA",
-          "sku": [
-            "2157C"
-          ]
+          "sku": ["2157C"]
         },
         {
           "name": "Dark Blue",
           "hex": "00008B",
-          "sku": [
-            "10601"
-          ]
+          "sku": ["10601"]
         },
         {
           "name": "Army Blue",
           "hex": "002868",
-          "sku": [
-            "2140C"
-          ]
+          "sku": ["2140C"]
         },
         {
           "name": "Dark Night Blue",
           "hex": "191970",
-          "sku": [
-            "11602"
-          ]
+          "sku": ["11602"]
         },
         {
           "name": "Apple Green",
           "hex": "8DB600",
-          "sku": [
-            "10503"
-          ]
+          "sku": ["10503"]
         },
         {
           "name": "Grass Green",
           "hex": "7CFC00",
-          "sku": [
-            "11500"
-          ]
+          "sku": ["11500"]
         },
         {
           "name": "Bambu Green",
           "hex": "228B22",
-          "sku": [
-            "10501"
-          ]
+          "sku": ["10501"]
         },
         {
           "name": "Christmas Green",
           "hex": "008000",
-          "sku": [
-            "10502"
-          ]
+          "sku": ["10502"]
         },
         {
           "name": "Dark Night Green",
           "hex": "013220",
-          "sku": [
-            "11501"
-          ]
+          "sku": ["11501"]
         },
         {
           "name": "Lilac Purple",
           "hex": "C8A2C8",
-          "sku": [
-            "11700"
-          ]
+          "sku": ["11700"]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "sku": [
-            "10700"
-          ]
+          "sku": ["10700"]
         },
         {
           "name": "Violet Purple",
           "hex": "4B0082",
-          "sku": [
-            "10701"
-          ]
+          "sku": ["10701"]
         },
         {
           "name": "Orange",
           "hex": "FF6600",
-          "sku": [
-            "10300"
-          ]
+          "sku": ["10300"]
         },
         {
           "name": "Pumpkin Orange",
           "hex": "FF7518",
-          "sku": [
-            "10301"
-          ]
+          "sku": ["10301"]
         },
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "sku": [
-            "10801"
-          ]
+          "sku": ["10801"]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "sku": [
-            "10800"
-          ]
+          "sku": ["10800"]
         },
         {
           "name": "Dark Night Brown",
           "hex": "3D2B1F",
-          "sku": [
-            "11801"
-          ]
+          "sku": ["11801"]
         },
         {
           "name": "Coco Brown",
           "hex": "6F4E37",
-          "sku": [
-            "10802"
-          ]
+          "sku": ["10802"]
         },
         {
           "name": "Dark Brown",
           "hex": "654321",
-          "sku": [
-            "11802"
-          ]
+          "sku": ["11802"]
         },
         {
           "name": "Pale Apricot",
           "hex": "FBE7B2",
-          "sku": [
-            "10201"
-          ]
+          "sku": ["10201"]
         },
         {
           "name": "Dessert Yellow",
           "hex": "F5DEB3",
-          "sku": [
-            "11401"
-          ]
+          "sku": ["11401"]
         },
         {
           "name": "Latte Brown",
           "hex": "C4A484",
-          "sku": [
-            "11800"
-          ]
+          "sku": ["11800"]
         },
         {
           "name": "Warm Yellow",
           "hex": "F5DEB3",
-          "sku": [
-            "10402"
-          ]
+          "sku": ["10402"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "10400"
-          ]
+          "sku": ["10400"]
         },
         {
           "name": "Cherry Blossom",
           "hex": "FFB7C5",
-          "sku": [
-            "11201"
-          ]
+          "sku": ["11201"]
         },
         {
           "name": "Red Pink",
           "hex": "FF69B4",
-          "sku": [
-            "10204"
-          ]
+          "sku": ["10204"]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "sku": [
-            "10203"
-          ]
+          "sku": ["10203"]
         },
         {
           "name": "Magenta Red",
           "hex": "FF00FF",
-          "sku": [
-            "10202"
-          ]
+          "sku": ["10202"]
         },
         {
           "name": "Gold",
           "hex": "FFD700",
-          "sku": [
-            "10401"
-          ]
+          "sku": ["10401"]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "10102"
-          ]
+          "sku": ["10102"]
         },
         {
           "name": "Butter Yellow",
           "hex": "FFFACD",
-          "sku": [
-            "88101"
-          ]
+          "sku": ["88101"]
         },
         {
           "name": "Dusty Pink",
           "hex": "D8BFD8",
-          "sku": [
-            "88102"
-          ]
+          "sku": ["88102"]
         },
         {
           "name": "Azure Blue",
           "hex": "007FFF",
-          "sku": [
-            "88103"
-          ]
+          "sku": ["88103"]
         },
         {
           "name": "American Yellow",
           "hex": "FFAA1D",
-          "sku": [
-            "88104"
-          ]
+          "sku": ["88104"]
         },
         {
           "name": "Skin",
           "hex": "E8BEAC",
-          "sku": [
-            "88105"
-          ]
+          "sku": ["88105"]
         },
         {
           "name": "Forest Green",
           "hex": "228B22",
-          "sku": [
-            "88106"
-          ]
+          "sku": ["88106"]
         },
         {
           "name": "Fluorescent Green",
           "hex": "39FF14",
-          "sku": [
-            "88107"
-          ]
+          "sku": ["88107"]
         },
         {
           "name": "Fluorescent Orange",
           "hex": "FFBF00",
-          "sku": [
-            "88108"
-          ]
+          "sku": ["88108"]
         },
         {
           "name": "Rose Red",
           "hex": "C21E56",
-          "sku": [
-            "88109"
-          ]
+          "sku": ["88109"]
         },
         {
           "name": "Fluorescent Yellow",
           "hex": "CCFF00",
-          "sku": [
-            "88110"
-          ]
+          "sku": ["88110"]
         }
       ],
       "country_of_origin": "US"
@@ -409,32 +295,20 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 65],
       "glow": true,
       "colors": [
         {
           "name": "Green",
           "hex": "ADFF2F",
-          "sku": [
-            "Luminous Green"
-          ]
+          "sku": ["Luminous Green"]
         },
         {
           "name": "Blue",
           "hex": "00BFFF",
-          "sku": [
-            "Luminous Blue"
-          ]
+          "sku": ["Luminous Blue"]
         }
       ],
       "country_of_origin": "US"
@@ -450,116 +324,80 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 65],
       "finish": "glossy",
       "colors": [
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "silk001"
-          ]
+          "sku": ["silk001"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "silk002"
-          ]
+          "sku": ["silk002"]
         },
         {
           "name": "China Red",
           "hex": "E32636",
-          "sku": [
-            "silk003"
-          ]
+          "sku": ["silk003"]
         },
         {
           "name": "Blue",
           "hex": "0000FF",
-          "sku": [
-            "silk004"
-          ]
+          "sku": ["silk004"]
         },
         {
           "name": "Yellow-Gold",
           "hex": "FFD700",
-          "sku": [
-            "silk005"
-          ]
+          "sku": ["silk005"]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "silk006"
-          ]
+          "sku": ["silk006"]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "sku": [
-            "silk007"
-          ]
+          "sku": ["silk007"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "silk008"
-          ]
+          "sku": ["silk008"]
         },
         {
           "name": "Copper",
           "hex": "B87333",
-          "sku": [
-            "silk009"
-          ]
+          "sku": ["silk009"]
         },
         {
           "name": "Bronze",
           "hex": "CD7F32",
-          "sku": [
-            "silk010"
-          ]
+          "sku": ["silk010"]
         },
         {
           "name": "Christmas Green",
           "hex": "008000",
-          "sku": [
-            "silk011"
-          ]
+          "sku": ["silk011"]
         },
         {
           "name": "Dark Gold",
           "hex": "B8860B",
-          "sku": [
-            "silk012"
-          ]
+          "sku": ["silk012"]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "sku": [
-            "silk013"
-          ]
+          "sku": ["silk013"]
         },
         {
           "name": "Cyan",
           "hex": "00FFFF",
-          "sku": [
-            "silk014"
-          ]
+          "sku": ["silk014"]
         }
       ],
       "country_of_origin": "US"
@@ -575,229 +413,116 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 65],
       "finish": "glossy",
       "multi_color_direction": "coaxial",
       "colors": [
         {
           "name": "Red/Green",
-          "hex": [
-            "E30613",
-            "008000"
-          ],
-          "sku": [
-            "Dual 01"
-          ]
+          "hex": ["E30613", "008000"],
+          "sku": ["Dual 01"]
         },
         {
           "name": "Red/Blue",
-          "hex": [
-            "E30613",
-            "0000FF"
-          ],
-          "sku": [
-            "Dual 02"
-          ]
+          "hex": ["E30613", "0000FF"],
+          "sku": ["Dual 02"]
         },
         {
           "name": "Blue/Green",
-          "hex": [
-            "0000FF",
-            "008000"
-          ],
-          "sku": [
-            "Dual 03"
-          ]
+          "hex": ["0000FF", "008000"],
+          "sku": ["Dual 03"]
         },
         {
           "name": "Red/Gold",
-          "hex": [
-            "E30613",
-            "FFD700"
-          ],
-          "sku": [
-            "Dual 04"
-          ]
+          "hex": ["E30613", "FFD700"],
+          "sku": ["Dual 04"]
         },
         {
           "name": "Gold/Copper",
-          "hex": [
-            "FFD700",
-            "B87333"
-          ],
-          "sku": [
-            "Dual 05"
-          ]
+          "hex": ["FFD700", "B87333"],
+          "sku": ["Dual 05"]
         },
         {
           "name": "Gold/Silver",
-          "hex": [
-            "FFD700",
-            "C0C0C0"
-          ],
-          "sku": [
-            "Dual 06"
-          ]
+          "hex": ["FFD700", "C0C0C0"],
+          "sku": ["Dual 06"]
         },
         {
           "name": "Purple/Gold",
-          "hex": [
-            "800080",
-            "FFD700"
-          ],
-          "sku": [
-            "Dual 07"
-          ]
+          "hex": ["800080", "FFD700"],
+          "sku": ["Dual 07"]
         },
         {
           "name": "Yellow/Green",
-          "hex": [
-            "FFFF00",
-            "008000"
-          ],
-          "sku": [
-            "Dual 08"
-          ]
+          "hex": ["FFFF00", "008000"],
+          "sku": ["Dual 08"]
         },
         {
           "name": "Rose Red/Light Blue",
-          "hex": [
-            "C21E56",
-            "ADD8E6"
-          ],
-          "sku": [
-            "Dual 09"
-          ]
+          "hex": ["C21E56", "ADD8E6"],
+          "sku": ["Dual 09"]
         },
         {
           "name": "Rose Red/Black",
-          "hex": [
-            "C21E56",
-            "000000"
-          ],
-          "sku": [
-            "Dual 10"
-          ]
+          "hex": ["C21E56", "000000"],
+          "sku": ["Dual 10"]
         },
         {
           "name": "Emerald Green/Black",
-          "hex": [
-            "046307",
-            "000000"
-          ],
-          "sku": [
-            "Dual 11"
-          ]
+          "hex": ["046307", "000000"],
+          "sku": ["Dual 11"]
         },
         {
           "name": "Black/Gold",
-          "hex": [
-            "000000",
-            "FFD700"
-          ],
-          "sku": [
-            "Dual 12"
-          ]
+          "hex": ["000000", "FFD700"],
+          "sku": ["Dual 12"]
         },
         {
           "name": "Black/Purple",
-          "hex": [
-            "000000",
-            "800080"
-          ],
-          "sku": [
-            "Dual 13"
-          ]
+          "hex": ["000000", "800080"],
+          "sku": ["Dual 13"]
         },
         {
           "name": "Black/Red",
-          "hex": [
-            "000000",
-            "E30613"
-          ],
-          "sku": [
-            "Dual 14"
-          ]
+          "hex": ["000000", "E30613"],
+          "sku": ["Dual 14"]
         },
         {
           "name": "Purple/Green",
-          "hex": [
-            "800080",
-            "008000"
-          ],
-          "sku": [
-            "Dual 15"
-          ]
+          "hex": ["800080", "008000"],
+          "sku": ["Dual 15"]
         },
         {
           "name": "Teal/Coral",
-          "hex": [
-            "008080",
-            "FF7F50"
-          ],
-          "sku": [
-            "Dual 16"
-          ]
+          "hex": ["008080", "FF7F50"],
+          "sku": ["Dual 16"]
         },
         {
           "name": "Blue/Silver",
-          "hex": [
-            "0000FF",
-            "C0C0C0"
-          ],
-          "sku": [
-            "Dual 17"
-          ]
+          "hex": ["0000FF", "C0C0C0"],
+          "sku": ["Dual 17"]
         },
         {
           "name": "Blue/Gold",
-          "hex": [
-            "0000FF",
-            "FFD700"
-          ],
-          "sku": [
-            "Dual 18"
-          ]
+          "hex": ["0000FF", "FFD700"],
+          "sku": ["Dual 18"]
         },
         {
           "name": "Coral/Purple",
-          "hex": [
-            "FF7F50",
-            "800080"
-          ],
-          "sku": [
-            "Dual 19"
-          ]
+          "hex": ["FF7F50", "800080"],
+          "sku": ["Dual 19"]
         },
         {
           "name": "Blue/Purple",
-          "hex": [
-            "0000FF",
-            "800080"
-          ],
-          "sku": [
-            "Dual 20"
-          ]
+          "hex": ["0000FF", "800080"],
+          "sku": ["Dual 20"]
         },
         {
           "name": "Teal/Dark Violet",
-          "hex": [
-            "008080",
-            "9400D3"
-          ],
-          "sku": [
-            "Dual 21"
-          ]
+          "hex": ["008080", "9400D3"],
+          "sku": ["Dual 21"]
         }
       ],
       "country_of_origin": "US"
@@ -813,60 +538,40 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 65],
       "fill": "wood",
       "colors": [
         {
           "name": "Classic Birch",
           "hex": "F5F5DC",
-          "sku": [
-            "13505"
-          ]
+          "sku": ["13505"]
         },
         {
           "name": "Clay Brown",
           "hex": "D2691E",
-          "sku": [
-            "13801"
-          ]
+          "sku": ["13801"]
         },
         {
           "name": "Black Walnut",
           "hex": "3D2B1F",
-          "sku": [
-            "13107"
-          ]
+          "sku": ["13107"]
         },
         {
           "name": "Rosewood",
           "hex": "65000B",
-          "sku": [
-            "13204"
-          ]
+          "sku": ["13204"]
         },
         {
           "name": "White Oak",
           "hex": "E8DCC8",
-          "sku": [
-            "13106"
-          ]
+          "sku": ["13106"]
         },
         {
           "name": "Ochre Yellow",
           "hex": "CC7722",
-          "sku": [
-            "13403"
-          ]
+          "sku": ["13403"]
         }
       ],
       "country_of_origin": "US"
@@ -882,211 +587,149 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        230
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 230],
+      "bed_temp_range": [70, 90],
       "colors": [
         {
           "name": "Green",
           "hex": "008000",
-          "sku": [
-            "33500"
-          ]
+          "sku": ["33500"]
         },
         {
           "name": "Red",
           "hex": "E30613",
-          "sku": [
-            "33200"
-          ]
+          "sku": ["33200"]
         },
         {
           "name": "Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "33400"
-          ]
+          "sku": ["33400"]
         },
         {
           "name": "Warm Yellow",
           "hex": "F5DEB3",
-          "sku": [
-            "10402"
-          ]
+          "sku": ["10402"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "33102"
-          ]
+          "sku": ["33102"]
         },
         {
           "name": "Grey",
           "hex": "B9BAB5",
-          "sku": [
-            "33101"
-          ]
+          "sku": ["33101"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "33100"
-          ]
+          "sku": ["33100"]
         },
         {
           "name": "Orange",
           "hex": "FF6600",
-          "sku": [
-            "33300"
-          ]
+          "sku": ["33300"]
         },
         {
           "name": "Dark Blue",
           "hex": "00008B",
-          "sku": [
-            "33600"
-          ]
+          "sku": ["33600"]
         },
         {
           "name": "Dark Grey",
           "hex": "404040",
-          "sku": [
-            "33103"
-          ]
+          "sku": ["33103"]
         },
         {
           "name": "Lake Blue",
           "hex": "0066CC",
-          "sku": [
-            "33601"
-          ]
+          "sku": ["33601"]
         },
         {
           "name": "Forest Green",
           "hex": "228B22",
-          "sku": [
-            "33502"
-          ]
+          "sku": ["33502"]
         },
         {
           "name": "Lemon Green",
           "hex": "ADFF2F",
-          "sku": [
-            "33501"
-          ]
+          "sku": ["33501"]
         },
         {
           "name": "Cream White",
           "hex": "FFFDD0",
-          "sku": [
-            "33401"
-          ]
+          "sku": ["33401"]
         },
         {
           "name": "Peanut Brown",
           "hex": "D2B48C",
-          "sku": [
-            "33801"
-          ]
+          "sku": ["33801"]
         },
         {
           "name": "Transparent",
           "hex": "FFFFFF",
           "translucent": true,
-          "sku": [
-            "99100"
-          ]
+          "sku": ["99100"]
         },
         {
           "name": "Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "10102"
-          ]
+          "sku": ["10102"]
         },
         {
           "name": "Transparent Blue",
           "hex": "ADD8E6",
           "translucent": true,
-          "sku": [
-            "99101"
-          ]
+          "sku": ["99101"]
         },
         {
           "name": "Transparent Yellow",
           "hex": "FFFFE0",
           "translucent": true,
-          "sku": [
-            "99102"
-          ]
+          "sku": ["99102"]
         },
         {
           "name": "Transparent Orange",
           "hex": "FFDAB9",
           "translucent": true,
-          "sku": [
-            "99103"
-          ]
+          "sku": ["99103"]
         },
         {
           "name": "Transparent Green",
           "hex": "90EE90",
           "translucent": true,
-          "sku": [
-            "99104"
-          ]
+          "sku": ["99104"]
         },
         {
           "name": "Purple",
           "hex": "800080",
-          "sku": [
-            "10700"
-          ]
+          "sku": ["10700"]
         },
         {
           "name": "Cherry Blossom",
           "hex": "FFB7C5",
-          "sku": [
-            "11201"
-          ]
+          "sku": ["11201"]
         },
         {
           "name": "Pink",
           "hex": "FFC0CB",
-          "sku": [
-            "10203"
-          ]
+          "sku": ["10203"]
         },
         {
           "name": "Magenta",
           "hex": "FF00FF",
-          "sku": [
-            "10202"
-          ]
+          "sku": ["10202"]
         },
         {
           "name": "Brown",
           "hex": "8B4513",
-          "sku": [
-            "10800"
-          ]
+          "sku": ["10800"]
         },
         {
           "name": "Sky Blue",
           "hex": "87CEEB",
-          "sku": [
-            "11601"
-          ]
+          "sku": ["11601"]
         }
       ],
       "country_of_origin": "US"
@@ -1101,9 +744,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Luminous Blue",
@@ -1116,14 +757,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        22,
-        60
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [22, 60],
       "country_of_origin": "US"
     },
     {
@@ -1136,9 +771,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1165,14 +798,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        22,
-        60
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [22, 60],
       "country_of_origin": "US"
     },
     {
@@ -1185,9 +812,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gold",
@@ -1210,14 +835,8 @@
           "hex": "4B0082"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        22,
-        60
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [22, 60],
       "country_of_origin": "US"
     }
   ]

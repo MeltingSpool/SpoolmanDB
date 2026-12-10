@@ -12,9 +12,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Alpha Particle Orange",
@@ -141,9 +139,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Alpha Particle Orange",
@@ -258,9 +254,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Alpha Particle Orange",
@@ -391,9 +385,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Carbon Rod Black",
@@ -488,14 +480,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 260,
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "bed_temp_range": [100, 110],
       "colors": [
         {
           "name": "Carbon Rod Black",
@@ -587,9 +574,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Carbon Rod Black",
@@ -689,10 +674,7 @@
         }
       ],
       "country_of_origin": "US",
-      "extruder_temp_range": [
-        275,
-        285
-      ],
+      "extruder_temp_range": [275, 285],
       "bed_temp": 80,
       "finish": "glossy"
     },
@@ -707,9 +689,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",

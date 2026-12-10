@@ -10,10 +10,7 @@
           "weight": 700.0
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",

@@ -47,10 +47,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -59,14 +56,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PA_NYLON_CARBON_FIBER_Polymer_DataSheet.pdf",
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [60, 70],
       "fill": "carbon fiber"
     },
     {
@@ -115,10 +106,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -132,14 +120,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PA_NYLON_GLASS_FIBER_Polymer_DataSheet.pdf",
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [60, 70],
       "fill": "glass fiber"
     },
     {
@@ -188,9 +170,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -203,14 +183,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Eco {color_name}",
@@ -223,9 +197,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Recycled Spool Pair",
@@ -234,14 +206,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ]
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60]
     },
     {
       "name": "Fast Prints {color_name}",
@@ -289,9 +255,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -304,15 +268,9 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_FAST_PRINTS_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        145,
-        160
-      ],
+      "extruder_temp_range": [145, 160],
       "bed_temp": 60,
-      "bed_temp_range": [
-        60,
-        60
-      ]
+      "bed_temp_range": [60, 60]
     },
     {
       "name": "Fluorescent {color_name}",
@@ -360,9 +318,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -387,14 +343,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Glitter {color_name}",
@@ -442,9 +392,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
@@ -474,14 +422,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 70],
       "pattern": "sparkle"
     },
     {
@@ -530,9 +472,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -567,14 +507,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 60],
       "finish": "glossy"
     },
     {
@@ -623,9 +557,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -638,14 +570,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_HIGH_IMPACT_PLA_Polymer_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Iridescent {color_name}",
@@ -693,9 +619,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amber",
@@ -716,14 +640,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Matte {color_name}",
@@ -771,9 +689,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
@@ -818,14 +734,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "matte"
     },
     {
@@ -874,9 +784,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aluminium",
@@ -925,14 +833,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Multicolor {color_name}",
@@ -945,71 +847,38 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Multicolor Basic",
-          "hex": [
-            "F6EB61",
-            "EF3340",
-            "0085CA",
-            "00B51A"
-          ],
+          "hex": ["F6EB61", "EF3340", "0085CA", "00B51A"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Multicolor Fluorescent",
-          "hex": [
-            "E71280",
-            "FAE900",
-            "FDC600",
-            "6EB52C"
-          ],
+          "hex": ["E71280", "FAE900", "FDC600", "6EB52C"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Multicolor Modern",
-          "hex": [
-            "00BFB3",
-            "FFBF3F",
-            "CE0058",
-            "80276C"
-          ],
+          "hex": ["00BFB3", "FFBF3F", "CE0058", "80276C"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Multicolor Neutral",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "888B8D",
-            "D3BC8D"
-          ],
+          "hex": ["FFFFFF", "000000", "888B8D", "D3BC8D"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Multicolor Pastel",
-          "hex": [
-            "F1EB9C",
-            "FCAFC0",
-            "BBDDE6",
-            "C2E189"
-          ],
+          "hex": ["F1EB9C", "FCAFC0", "BBDDE6", "C2E189"],
           "multi_color_direction": "coaxial"
         }
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 60],
       "multi_color_direction": "coaxial"
     },
     {
@@ -1058,9 +927,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1081,14 +948,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Stone {color_name}",
@@ -1136,9 +997,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ceramic",
@@ -1164,14 +1023,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        225
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 225],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Transparent {color_name}",
@@ -1219,9 +1072,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Transparent",
@@ -1231,14 +1082,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "UV Reactive {color_name}",
@@ -1286,9 +1131,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Transparent",
@@ -1303,14 +1146,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 60],
       "glow": true
     },
     {
@@ -1359,10 +1196,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Fir Wood",
@@ -1372,10 +1206,7 @@
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_MSDS_WOOD.pdf",
       "extruder_temp": 200,
-      "bed_temp_range": [
-        30,
-        50
-      ],
+      "bed_temp_range": [30, 50],
       "fill": "wood"
     },
     {
@@ -1424,9 +1255,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Acid Green",
@@ -1716,14 +1545,8 @@
       ],
       "country_of_origin": "IT",
       "tds_url": "https://www.eumakers.com/pub/media/technical_sheets/EUMAKERS_TDS_PLA_Filament_DataSheet.pdf",
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Fluorescent {color_name}",
@@ -1735,9 +1558,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1760,14 +1581,8 @@
           "hex": "E4FF33"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT"
     },
     {
@@ -1780,9 +1595,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amber",
@@ -1801,14 +1614,8 @@
           "hex": "142B4B"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT"
     },
     {
@@ -1821,9 +1628,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
@@ -1858,14 +1663,8 @@
           "hex": "F2EFE9"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT",
       "finish": "matte"
     },
@@ -1879,9 +1678,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1900,14 +1697,8 @@
           "hex": "FFFFBC"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT"
     },
     {
@@ -1920,9 +1711,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1941,14 +1730,8 @@
           "hex": "F2EFE9"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT"
     },
     {
@@ -1961,9 +1744,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1990,14 +1771,8 @@
           "hex": "713F88"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT"
     },
     {
@@ -2010,9 +1785,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite",
@@ -2036,14 +1809,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT"
     },
     {
@@ -2056,9 +1823,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Transparent",
@@ -2072,14 +1837,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "IT"
     }
   ]

@@ -11,26 +11,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203250001",
-            "3203250002"
-          ]
+          "sku": ["3203250001", "3203250002"]
         }
       ]
     },
@@ -44,25 +33,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203220015"
-          ]
+          "sku": ["3203220015"]
         }
       ]
     },
@@ -76,26 +55,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203020003",
-            "3203020011"
-          ]
+          "sku": ["3203020003", "3203020011"]
         }
       ]
     },
@@ -109,25 +77,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203210002"
-          ]
+          "sku": ["3203210002"]
         }
       ]
     },
@@ -141,25 +99,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 270],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203310004"
-          ]
+          "sku": ["3203310004"]
         }
       ]
     },
@@ -173,25 +121,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        280,
-        310
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [280, 310],
+      "bed_temp_range": [100, 110],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203060003"
-          ]
+          "sku": ["3203060003"]
         }
       ]
     },
@@ -205,25 +143,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203130005"
-          ]
+          "sku": ["3203130005"]
         },
         {
           "name": "S White",
@@ -245,17 +173,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "FR",
       "colors": [
         {
@@ -285,17 +205,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "FR",
       "colors": [
         {
@@ -321,25 +233,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203010052"
-          ]
+          "sku": ["3203010052"]
         }
       ]
     },
@@ -353,25 +255,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        360,
-        400
-      ],
-      "bed_temp_range": [
-        120,
-        150
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [360, 400],
+      "bed_temp_range": [120, 150],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203260001"
-          ]
+          "sku": ["3203260001"]
         }
       ]
     },
@@ -385,17 +277,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "FR",
       "colors": [
         {
@@ -421,25 +305,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203220005"
-          ]
+          "sku": ["3203220005"]
         }
       ]
     },
@@ -453,25 +327,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203050015"
-          ]
+          "sku": ["3203050015"]
         }
       ]
     },
@@ -485,25 +349,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "FR",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "3203010022"
-          ]
+          "sku": ["3203010022"]
         }
       ]
     }

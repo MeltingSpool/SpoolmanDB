@@ -17,8 +17,8 @@
 
 <!-- Provide official manufacturer links or package/label evidence. PRs without verifiable sources may be delayed or closed. -->
 
-- **Manufacturer Specs URL**: 
-- **Other Evidence (optional)**: 
+- **Manufacturer Specs URL**:
+- **Other Evidence (optional)**:
 
 ---
 
@@ -35,4 +35,5 @@
 ---
 
 ## 📌 Additional Notes
+
 <!-- Add any other context, compatibility concerns, or details here. -->

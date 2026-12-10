@@ -27,18 +27,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        210,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [210, 225],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_aefee5e14646421fae814df4121cee8f.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -66,26 +57,16 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_37f4bf34f4e04df08554868e55c45eca.pdf",
       "country_of_origin": "GB",
       "colors": [
         {
           "name": "Deep Black",
           "hex": "000000",
-          "sku": [
-            "PLA-Plus-009"
-          ]
+          "sku": ["PLA-Plus-009"]
         }
       ]
     },
@@ -111,29 +92,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [70, 100],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_6afdd09576324f95ab415eb0771c7ce8.pdf",
       "country_of_origin": "GB",
       "colors": [
         {
           "name": "Shadow Black",
           "hex": "000000",
-          "sku": [
-            "PETG-009",
-            "PETG-009-R",
-            "PETG-009-2.6",
-            "PETG-009-4.6"
-          ]
+          "sku": ["PETG-009", "PETG-009-R", "PETG-009-2.6", "PETG-009-4.6"]
         }
       ]
     },
@@ -151,35 +119,21 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [70, 100],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_6afdd09576324f95ab415eb0771c7ce8.pdf",
       "country_of_origin": "GB",
       "colors": [
         {
           "name": "Stirling Silver",
           "hex": "C0C0C0",
-          "sku": [
-            "PETG-051",
-            "PETG-051-R"
-          ]
+          "sku": ["PETG-051", "PETG-051-R"]
         },
         {
           "name": "Nikita Power Tool Blue",
           "hex": "0000FF",
-          "sku": [
-            "PETG-050",
-            "PETG-050-R"
-          ]
+          "sku": ["PETG-050", "PETG-050-R"]
         }
       ]
     },
@@ -201,28 +155,16 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [70, 100],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_6afdd09576324f95ab415eb0771c7ce8.pdf",
       "country_of_origin": "GB",
       "colors": [
         {
           "name": "DeFAULT Power Tool Yellow",
           "hex": "FFFF00",
-          "sku": [
-            "PETG-049",
-            "PETG-049-R",
-            "PETG-049-2.6"
-          ]
+          "sku": ["PETG-049", "PETG-049-R", "PETG-049-2.6"]
         }
       ]
     },
@@ -239,13 +181,8 @@
           "weight": 4100
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 300],
       "bed_temp": 110,
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_0f6ec01a77c84a4c8a64c5d30cb54143.pdf",
       "country_of_origin": "GB",
@@ -253,10 +190,7 @@
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ABS-009",
-            "ABS-009-41"
-          ]
+          "sku": ["ABS-009", "ABS-009-41"]
         }
       ]
     },
@@ -270,17 +204,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 225],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_aefee5e14646421fae814df4121cee8f.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -304,17 +230,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 225],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_aefee5e14646421fae814df4121cee8f.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -493,17 +411,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 225],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_aefee5e14646421fae814df4121cee8f.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -523,17 +433,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 225],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_aefee5e14646421fae814df4121cee8f.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -553,18 +455,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        210,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [210, 225],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_aefee5e14646421fae814df4121cee8f.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -596,17 +489,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [40, 50],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_37f4bf34f4e04df08554868e55c45eca.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -675,17 +560,9 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [70, 100],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_6afdd09576324f95ab415eb0771c7ce8.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -729,17 +606,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [70, 100],
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_6afdd09576324f95ab415eb0771c7ce8.pdf",
       "country_of_origin": "GB",
       "colors": [
@@ -763,13 +632,8 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 300],
       "bed_temp": 110,
       "tds_url": "https://www.3dqf.co.uk/_files/ugd/33dbdc_0f6ec01a77c84a4c8a64c5d30cb54143.pdf",
       "country_of_origin": "GB",

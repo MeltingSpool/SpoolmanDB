@@ -22,9 +22,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
@@ -35,21 +33,13 @@
             "ABS-PRM-1.75M-BLK-2.2KG",
             "ABS-PRM-1.75M-BLK-4.5KG"
           ],
-          "eans": [
-            "8436583684979",
-            "8436583684986",
-            "8436583685143"
-          ]
+          "eans": ["8436583684979", "8436583684986", "8436583685143"]
         },
         {
           "name": "Cyan",
           "hex": "00bcd4",
-          "sku": [
-            "ABS-PRM-1.75M-CYN-900G"
-          ],
-          "eans": [
-            "8436583685051"
-          ]
+          "sku": ["ABS-PRM-1.75M-CYN-900G"],
+          "eans": ["8436583685051"]
         },
         {
           "name": "Grey",
@@ -59,21 +49,13 @@
             "ABS-PRM-1.75M-GRY-2.2KG",
             "ABS-PRM-1.75M-GRY-4.5KG"
           ],
-          "eans": [
-            "8436583685037",
-            "8436583685044",
-            "8436583685150"
-          ]
+          "eans": ["8436583685037", "8436583685044", "8436583685150"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "ABS-PRM-1.75M-RED-900G"
-          ],
-          "eans": [
-            "8436583684993"
-          ]
+          "sku": ["ABS-PRM-1.75M-RED-900G"],
+          "eans": ["8436583684993"]
         },
         {
           "name": "White",
@@ -83,21 +65,11 @@
             "ABS-PRM-1.75M-WHT-2.2KG",
             "ABS-PRM-1.75M-WHT-4.5KG"
           ],
-          "eans": [
-            "8436583685006",
-            "8436583685020",
-            "8436583685013"
-          ]
+          "eans": ["8436583685006", "8436583685020", "8436583685013"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ]
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [80, 110]
     },
     {
       "name": "{color_name}",
@@ -120,9 +92,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
@@ -133,21 +103,13 @@
             "ASA-PRM-1.75M-BLK-2.2KG",
             "ASA-PRM-1.75M-BLK-4.5KG"
           ],
-          "eans": [
-            "8436583685464",
-            "8436583685518",
-            "8436583685549"
-          ]
+          "eans": ["8436583685464", "8436583685518", "8436583685549"]
         },
         {
           "name": "Cyan",
           "hex": "00bcd4",
-          "sku": [
-            "ASA-PRM-1.75M-CYN-900G"
-          ],
-          "eans": [
-            "8436583685495"
-          ]
+          "sku": ["ASA-PRM-1.75M-CYN-900G"],
+          "eans": ["8436583685495"]
         },
         {
           "name": "Grey",
@@ -157,21 +119,13 @@
             "ASA-PRM-1.75M-GRY-2.2KG",
             "ASA-PRM-1.75M-GRY-4.5KG"
           ],
-          "eans": [
-            "8436583685471",
-            "8436583685525",
-            "8436583685556"
-          ]
+          "eans": ["8436583685471", "8436583685525", "8436583685556"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "ASA-PRM-1.75M-ORG-900G"
-          ],
-          "eans": [
-            "8436583685488"
-          ]
+          "sku": ["ASA-PRM-1.75M-ORG-900G"],
+          "eans": ["8436583685488"]
         },
         {
           "name": "White",
@@ -181,21 +135,11 @@
             "ASA-PRM-1.75M-WHT-2.2KG",
             "ASA-PRM-1.75M-WHT-4.5KG"
           ],
-          "eans": [
-            "8436583685457",
-            "8436583685501",
-            "8436583685532"
-          ]
+          "eans": ["8436583685457", "8436583685501", "8436583685532"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "Transition {color_name}",
@@ -213,40 +157,19 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Transition",
-          "hex": [
-            "ff0000",
-            "ff8800",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "8b00ff"
-          ],
+          "hex": ["ff0000", "ff8800", "ffff00", "00ff00", "0000ff", "8b00ff"],
           "multi_color_direction": "longitudinal",
-          "sku": [
-            "PTG-TRN-1.75M-250G",
-            "PTG-TRN-1.75M-1KG"
-          ],
-          "eans": [
-            "8436583683521",
-            "8436583683538"
-          ]
+          "sku": ["PTG-TRN-1.75M-250G", "PTG-TRN-1.75M-1KG"],
+          "eans": ["8436583683521", "8436583683538"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        245
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ]
+      "extruder_temp_range": [230, 245],
+      "bed_temp_range": [60, 90]
     },
     {
       "name": "UV Resistant {color_name}",
@@ -259,40 +182,24 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PTG-UV-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583684931"
-          ]
+          "sku": ["PTG-UV-1.75M-BLK-1KG"],
+          "eans": ["8436583684931"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PTG-UV-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583684955"
-          ]
+          "sku": ["PTG-UV-1.75M-WHT-1KG"],
+          "eans": ["8436583684955"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        245
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [230, 245],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -315,9 +222,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
@@ -328,31 +233,19 @@
             "PTG-PRM-1.75M-BLK-2.5KG",
             "PTG-PRM-1.75M-BLK-5KG"
           ],
-          "eans": [
-            "8436583683293",
-            "8436583684689",
-            "8436583684764"
-          ]
+          "eans": ["8436583683293", "8436583684689", "8436583684764"]
         },
         {
           "name": "Cyan",
           "hex": "00bcd4",
-          "sku": [
-            "PTG-PRM-1.75M-CYN-1KG"
-          ],
-          "eans": [
-            "8436583683408"
-          ]
+          "sku": ["PTG-PRM-1.75M-CYN-1KG"],
+          "eans": ["8436583683408"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "PTG-PRM-1.75M-GRN-1KG"
-          ],
-          "eans": [
-            "8436583685372"
-          ]
+          "sku": ["PTG-PRM-1.75M-GRN-1KG"],
+          "eans": ["8436583685372"]
         },
         {
           "name": "Grey",
@@ -362,11 +255,7 @@
             "PTG-PRM-1.75M-GRY-2.5KG",
             "PTG-PRM-1.75M-GRY-5KG"
           ],
-          "eans": [
-            "8436583683361",
-            "8436583684702",
-            "8436583684771"
-          ]
+          "eans": ["8436583683361", "8436583684702", "8436583684771"]
         },
         {
           "name": "Natural",
@@ -377,21 +266,13 @@
             "PTG-PRM-1.75M-NTR-2.5KG",
             "PTG-PRM-1.75M-NTR-5KG"
           ],
-          "eans": [
-            "8436583683385",
-            "8436583684719",
-            "8436583684788"
-          ]
+          "eans": ["8436583683385", "8436583684719", "8436583684788"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "PTG-PRM-1.75M-RED-1KG"
-          ],
-          "eans": [
-            "8436583683316"
-          ]
+          "sku": ["PTG-PRM-1.75M-RED-1KG"],
+          "eans": ["8436583683316"]
         },
         {
           "name": "White",
@@ -401,11 +282,7 @@
             "PTG-PRM-2.85M-WHT-2.5KG",
             "PTG-PRM-1.75M-WHT-5KG"
           ],
-          "eans": [
-            "8436583683330",
-            "8436583684696",
-            "8436583683347"
-          ]
+          "eans": ["8436583683330", "8436583684696", "8436583683347"]
         },
         {
           "name": "Certified UV Resistant Black",
@@ -420,14 +297,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        245
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ]
+      "extruder_temp_range": [230, 245],
+      "bed_temp_range": [60, 90]
     },
     {
       "name": "High Speed {color_name}",
@@ -440,70 +311,42 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA-HSD-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583685396"
-          ]
+          "sku": ["PLA-HSD-1.75M-BLK-1KG"],
+          "eans": ["8436583685396"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "PLA-HSD-1.75M-BLU-1KG"
-          ],
-          "eans": [
-            "8436583685402"
-          ]
+          "sku": ["PLA-HSD-1.75M-BLU-1KG"],
+          "eans": ["8436583685402"]
         },
         {
           "name": "Grey",
           "hex": "9D98AE",
-          "sku": [
-            "PLA-HSD-1.75M-GRY-1KG"
-          ],
-          "eans": [
-            "8436583685426"
-          ]
+          "sku": ["PLA-HSD-1.75M-GRY-1KG"],
+          "eans": ["8436583685426"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "PLA-HSD-1.75M-RED-1KG"
-          ],
-          "eans": [
-            "8436583685389"
-          ]
+          "sku": ["PLA-HSD-1.75M-RED-1KG"],
+          "eans": ["8436583685389"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA-HSD-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583685419"
-          ]
+          "sku": ["PLA-HSD-1.75M-WHT-1KG"],
+          "eans": ["8436583685419"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Antibacterial {color_name}",
@@ -516,40 +359,24 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA-ABL-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583685709"
-          ]
+          "sku": ["PLA-ABL-1.75M-BLK-1KG"],
+          "eans": ["8436583685709"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA-ABL-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583685716"
-          ]
+          "sku": ["PLA-ABL-1.75M-WHT-1KG"],
+          "eans": ["8436583685716"]
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Ingeo 850 {color_name}",
@@ -562,50 +389,30 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA-850-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583680001"
-          ]
+          "sku": ["PLA-850-1.75M-BLK-1KG"],
+          "eans": ["8436583680001"]
         },
         {
           "name": "Grey",
           "hex": "9D95AC",
-          "sku": [
-            "PLA-850-1.75M-GRY-1KG"
-          ],
-          "eans": [
-            "8436583680186"
-          ]
+          "sku": ["PLA-850-1.75M-GRY-1KG"],
+          "eans": ["8436583680186"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA-850-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583680179"
-          ]
+          "sku": ["PLA-850-1.75M-WHT-1KG"],
+          "eans": ["8436583680179"]
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ]
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 50]
     },
     {
       "name": "Ingeo 870 {color_name}",
@@ -618,50 +425,30 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA-870-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583680360"
-          ]
+          "sku": ["PLA-870-1.75M-BLK-1KG"],
+          "eans": ["8436583680360"]
         },
         {
           "name": "Grey",
           "hex": "9D95AC",
-          "sku": [
-            "PLA-870-1.75M-GRY-1KG"
-          ],
-          "eans": [
-            "8436583680384"
-          ]
+          "sku": ["PLA-870-1.75M-GRY-1KG"],
+          "eans": ["8436583680384"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "PLA-870-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583680377"
-          ]
+          "sku": ["PLA-870-1.75M-WHT-1KG"],
+          "eans": ["8436583680377"]
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ]
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 50]
     },
     {
       "name": "Matte {color_name}",
@@ -674,75 +461,47 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
           "finish": "matte",
-          "sku": [
-            "PLA-PRM-1.75M-BLK-M-1KG"
-          ],
-          "eans": [
-            "8436583684832"
-          ]
+          "sku": ["PLA-PRM-1.75M-BLK-M-1KG"],
+          "eans": ["8436583684832"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
           "finish": "matte",
-          "sku": [
-            "PLA-PRM-1.75M-BLU-M-1KG"
-          ],
-          "eans": [
-            "8436583684849"
-          ]
+          "sku": ["PLA-PRM-1.75M-BLU-M-1KG"],
+          "eans": ["8436583684849"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
           "finish": "matte",
-          "sku": [
-            "PLA-PRM-1.75M-RED-M-1KG"
-          ],
-          "eans": [
-            "8436583684870"
-          ]
+          "sku": ["PLA-PRM-1.75M-RED-M-1KG"],
+          "eans": ["8436583684870"]
         },
         {
           "name": "White",
           "hex": "ffffff",
           "finish": "matte",
-          "sku": [
-            "PLA-PRM-1.75M-WHT-M-1KG"
-          ],
-          "eans": [
-            "8436583684856"
-          ]
+          "sku": ["PLA-PRM-1.75M-WHT-M-1KG"],
+          "eans": ["8436583684856"]
         },
         {
           "name": "Yellow",
           "hex": "ffdd00",
           "finish": "matte",
-          "sku": [
-            "PLA-PRM-1.75M-YLW-M-1KG"
-          ],
-          "eans": [
-            "8436583684863"
-          ]
+          "sku": ["PLA-PRM-1.75M-YLW-M-1KG"],
+          "eans": ["8436583684863"]
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 60],
       "finish": "matte"
     },
     {
@@ -756,60 +515,36 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "PLA-NEO-1.75M-GRN-1KG"
-          ],
-          "eans": [
-            "8436583685822"
-          ]
+          "sku": ["PLA-NEO-1.75M-GRN-1KG"],
+          "eans": ["8436583685822"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PLA-NEO-1.75M-ORG-1KG"
-          ],
-          "eans": [
-            "8436583685815"
-          ]
+          "sku": ["PLA-NEO-1.75M-ORG-1KG"],
+          "eans": ["8436583685815"]
         },
         {
           "name": "Pink",
           "hex": "ff69b4",
-          "sku": [
-            "PLA-NEO-1.75M-PNK-1KG"
-          ],
-          "eans": [
-            "8436583685839"
-          ]
+          "sku": ["PLA-NEO-1.75M-PNK-1KG"],
+          "eans": ["8436583685839"]
         },
         {
           "name": "Yellow",
           "hex": "ffdd00",
-          "sku": [
-            "PLA-NEO-1.75M-YLW-1KG"
-          ],
-          "eans": [
-            "8436583685808"
-          ]
+          "sku": ["PLA-NEO-1.75M-YLW-1KG"],
+          "eans": ["8436583685808"]
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Silk {color_name}",
@@ -822,64 +557,40 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Bronze",
           "hex": "cd7f32",
           "finish": "glossy",
-          "sku": [
-            "PLA-SLK-1.75M-BRZ-1KG"
-          ],
-          "eans": [
-            "8436583685310"
-          ]
+          "sku": ["PLA-SLK-1.75M-BRZ-1KG"],
+          "eans": ["8436583685310"]
         },
         {
           "name": "Copper",
           "hex": "b87333",
           "finish": "glossy",
-          "sku": [
-            "PLA-SLK-1.75M-COP-1KG"
-          ],
-          "eans": [
-            "8436583685327"
-          ]
+          "sku": ["PLA-SLK-1.75M-COP-1KG"],
+          "eans": ["8436583685327"]
         },
         {
           "name": "Gold",
           "hex": "ffd700",
           "finish": "glossy",
-          "sku": [
-            "PLA-SLK-1.75M-GLD-1KG"
-          ],
-          "eans": [
-            "8436583685297"
-          ]
+          "sku": ["PLA-SLK-1.75M-GLD-1KG"],
+          "eans": ["8436583685297"]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
           "finish": "glossy",
-          "sku": [
-            "PLA-SLK-1.75M-SLV-1KG"
-          ],
-          "eans": [
-            "8436583685303"
-          ]
+          "sku": ["PLA-SLK-1.75M-SLV-1KG"],
+          "eans": ["8436583685303"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [0, 60],
       "finish": "glossy"
     },
     {
@@ -893,38 +604,19 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Transition",
-          "hex": [
-            "ff0000",
-            "ff8800",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "8b00ff"
-          ],
+          "hex": ["ff0000", "ff8800", "ffff00", "00ff00", "0000ff", "8b00ff"],
           "multi_color_direction": "longitudinal",
-          "sku": [
-            "PLA-TRN-1.75M-1KG"
-          ],
-          "eans": [
-            "8436583683262"
-          ]
+          "sku": ["PLA-TRN-1.75M-1KG"],
+          "eans": ["8436583683262"]
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ]
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 50]
     },
     {
       "name": "{color_name}",
@@ -947,30 +639,20 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Baby Blue",
           "hex": "89cff0",
-          "sku": [
-            "PLA-PRM-1.75M-BBL-1KG"
-          ],
-          "eans": [
-            "8436583684290"
-          ]
+          "sku": ["PLA-PRM-1.75M-BBL-1KG"],
+          "eans": ["8436583684290"]
         },
         {
           "name": "Beige",
           "hex": "f5f5dc",
-          "sku": [
-            "PLA-PRM-1.75M-BEG-1KG"
-          ],
-          "eans": [
-            "8436583680223"
-          ]
+          "sku": ["PLA-PRM-1.75M-BEG-1KG"],
+          "eans": ["8436583680223"]
         },
         {
           "name": "Black",
@@ -980,75 +662,47 @@
             "PLA-PRM-1.75M-BLK-2.5KG",
             "PLA-PRM-1.75M-BLK-5KG"
           ],
-          "eans": [
-            "8436583683217",
-            "8436583683934",
-            "8436583683941"
-          ]
+          "eans": ["8436583683217", "8436583683934", "8436583683941"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "PLA-PRM-1.75M-BLU-1KG"
-          ],
-          "eans": [
-            "8436583683231"
-          ]
+          "sku": ["PLA-PRM-1.75M-BLU-1KG"],
+          "eans": ["8436583683231"]
         },
         {
           "name": "Brown",
           "hex": "8b4513",
-          "eans": [
-            "8436583685853"
-          ]
+          "eans": ["8436583685853"]
         },
         {
           "name": "Cyan",
           "hex": "00bcd4",
-          "sku": [
-            "PLA-PRM-1.75M-CYN-1KG"
-          ],
-          "eans": [
-            "8436583683989"
-          ]
+          "sku": ["PLA-PRM-1.75M-CYN-1KG"],
+          "eans": ["8436583683989"]
         },
         {
           "name": "Dark Brown",
           "hex": "5c4033",
-          "eans": [
-            "8436583685846"
-          ]
+          "eans": ["8436583685846"]
         },
         {
           "name": "Dark Green",
           "hex": "006400",
-          "sku": [
-            "PLA-PRM-1.75M-DGN-1KG"
-          ],
-          "eans": [
-            "8436583684191"
-          ]
+          "sku": ["PLA-PRM-1.75M-DGN-1KG"],
+          "eans": ["8436583684191"]
         },
         {
           "name": "Dark Grey",
           "hex": "4a4a4a",
-          "sku": [
-            "PLA-PRM-1.75M-DGR-1KG"
-          ],
-          "eans": [
-            "8436583684092"
-          ]
+          "sku": ["PLA-PRM-1.75M-DGR-1KG"],
+          "eans": ["8436583684092"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "PLA-PRM-1.75M-GRN-1KG"
-          ],
-          "eans": [
-            "8436583684177"
-          ]
+          "sku": ["PLA-PRM-1.75M-GRN-1KG"],
+          "eans": ["8436583684177"]
         },
         {
           "name": "Grey",
@@ -1058,31 +712,19 @@
             "PLA-PRM-1.75M-GRY-2.5KG",
             "PLA-PRM-1.75M-GRY-5KG"
           ],
-          "eans": [
-            "8436583684115",
-            "8436583684122",
-            "8436583684139"
-          ]
+          "eans": ["8436583684115", "8436583684122", "8436583684139"]
         },
         {
           "name": "Light Orange",
           "hex": "ffb347",
-          "sku": [
-            "PLA-PRM-1.75M-LOG-1KG"
-          ],
-          "eans": [
-            "8436583684238"
-          ]
+          "sku": ["PLA-PRM-1.75M-LOG-1KG"],
+          "eans": ["8436583684238"]
         },
         {
           "name": "Mint",
           "hex": "98ff98",
-          "sku": [
-            "PLA-PRM-1.75M-MNT-1KG"
-          ],
-          "eans": [
-            "8436583684023"
-          ]
+          "sku": ["PLA-PRM-1.75M-MNT-1KG"],
+          "eans": ["8436583684023"]
         },
         {
           "name": "Natural",
@@ -1093,81 +735,49 @@
             "PLA-PRM-1.75M-NTR-2.5KG",
             "PLA-PRM-1.75M-NTR-5KG"
           ],
-          "eans": [
-            "8436583684313",
-            "8436583684320",
-            "8436583684337"
-          ]
+          "eans": ["8436583684313", "8436583684320", "8436583684337"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "PLA-PRM-1.75M-ORG-1KG"
-          ],
-          "eans": [
-            "8436583683965"
-          ]
+          "sku": ["PLA-PRM-1.75M-ORG-1KG"],
+          "eans": ["8436583683965"]
         },
         {
           "name": "Pink",
           "hex": "ff69b4",
-          "sku": [
-            "PLA-PRM-1.75M-PNK-1KG"
-          ],
-          "eans": [
-            "8436583684009"
-          ]
+          "sku": ["PLA-PRM-1.75M-PNK-1KG"],
+          "eans": ["8436583684009"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "PLA-PRM-1.75M-RED-1KG"
-          ],
-          "eans": [
-            "8436583684351"
-          ]
+          "sku": ["PLA-PRM-1.75M-RED-1KG"],
+          "eans": ["8436583684351"]
         },
         {
           "name": "Skin",
           "hex": "e8beac",
-          "sku": [
-            "PLA-PRM-1.75M-SKN-1KG"
-          ],
-          "eans": [
-            "8436583685204"
-          ]
+          "sku": ["PLA-PRM-1.75M-SKN-1KG"],
+          "eans": ["8436583685204"]
         },
         {
           "name": "Straw",
           "hex": "e4d96f",
-          "sku": [
-            "PLA-PRM-1.75M-STW-1KG"
-          ],
-          "eans": [
-            "8436583684214"
-          ]
+          "sku": ["PLA-PRM-1.75M-STW-1KG"],
+          "eans": ["8436583684214"]
         },
         {
           "name": "Turquoise",
           "hex": "40e0d0",
-          "sku": [
-            "PLA-PRM-1.75M-TQS-1KG"
-          ],
-          "eans": [
-            "8436583684252"
-          ]
+          "sku": ["PLA-PRM-1.75M-TQS-1KG"],
+          "eans": ["8436583684252"]
         },
         {
           "name": "Violet",
           "hex": "8a2be2",
-          "sku": [
-            "PLA-PRM-1.75M-VLT-1KG"
-          ],
-          "eans": [
-            "8436583684276"
-          ]
+          "sku": ["PLA-PRM-1.75M-VLT-1KG"],
+          "eans": ["8436583684276"]
         },
         {
           "name": "White",
@@ -1177,35 +787,21 @@
             "PLA-PRM-1.75M-WHT-2.5KG",
             "PLA-PRM-1.75M-WHT-5KG"
           ],
-          "eans": [
-            "8436583684054",
-            "8436583684061",
-            "8436583684078"
-          ]
+          "eans": ["8436583684054", "8436583684061", "8436583684078"]
         },
         {
           "name": "Yellow",
           "hex": "ffdd00",
-          "sku": [
-            "PLA-PRM-1.75M-YLW-1KG"
-          ],
-          "eans": [
-            "8436583684153"
-          ]
+          "sku": ["PLA-PRM-1.75M-YLW-1KG"],
+          "eans": ["8436583684153"]
         },
         {
           "name": "Transition",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "{color_name}",
@@ -1218,221 +814,133 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Baby Blue",
           "hex": "89cff0",
-          "sku": [
-            "TPU-FLX-1.75M-BBL-1KG"
-          ],
-          "eans": [
-            "8436583683712"
-          ]
+          "sku": ["TPU-FLX-1.75M-BBL-1KG"],
+          "eans": ["8436583683712"]
         },
         {
           "name": "Beige",
           "hex": "f5f5dc",
-          "sku": [
-            "TPU-FLX-1.75M-BEG-1KG"
-          ],
-          "eans": [
-            "8436583683606"
-          ]
+          "sku": ["TPU-FLX-1.75M-BEG-1KG"],
+          "eans": ["8436583683606"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TPU-FLX-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583683477"
-          ]
+          "sku": ["TPU-FLX-1.75M-BLK-1KG"],
+          "eans": ["8436583683477"]
         },
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "TPU-FLX-1.75M-BLU-1KG"
-          ],
-          "eans": [
-            "8436583683552"
-          ]
+          "sku": ["TPU-FLX-1.75M-BLU-1KG"],
+          "eans": ["8436583683552"]
         },
         {
           "name": "Cyan",
           "hex": "00bcd4",
-          "sku": [
-            "TPU-FLX-1.75M-CYN-1KG"
-          ],
-          "eans": [
-            "8436583683576"
-          ]
+          "sku": ["TPU-FLX-1.75M-CYN-1KG"],
+          "eans": ["8436583683576"]
         },
         {
           "name": "Dark Green",
           "hex": "006400",
-          "sku": [
-            "TPU-FLX-1.75M-DGN-1KG"
-          ],
-          "eans": [
-            "8436583683668"
-          ]
+          "sku": ["TPU-FLX-1.75M-DGN-1KG"],
+          "eans": ["8436583683668"]
         },
         {
           "name": "Dark Grey",
           "hex": "4a4a4a",
-          "sku": [
-            "TPU-FLX-1.75M-DGR-1KG"
-          ],
-          "eans": [
-            "8436583683620"
-          ]
+          "sku": ["TPU-FLX-1.75M-DGR-1KG"],
+          "eans": ["8436583683620"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "TPU-FLX-1.75M-GRN-1KG"
-          ],
-          "eans": [
-            "8436583683651"
-          ]
+          "sku": ["TPU-FLX-1.75M-GRN-1KG"],
+          "eans": ["8436583683651"]
         },
         {
           "name": "Grey",
           "hex": "7C778C",
-          "sku": [
-            "TPU-FLX-1.75M-GRY-1KG"
-          ],
-          "eans": [
-            "8436583683637"
-          ]
+          "sku": ["TPU-FLX-1.75M-GRY-1KG"],
+          "eans": ["8436583683637"]
         },
         {
           "name": "Light Orange",
           "hex": "ffb347",
-          "sku": [
-            "TPU-FLX-1.75M-LOG-1KG"
-          ],
-          "eans": [
-            "8436583683682"
-          ]
+          "sku": ["TPU-FLX-1.75M-LOG-1KG"],
+          "eans": ["8436583683682"]
         },
         {
           "name": "Mint",
           "hex": "98ff98",
-          "sku": [
-            "TPU-FLX-1.75M-MNT-1KG"
-          ],
-          "eans": [
-            "8436583683590"
-          ]
+          "sku": ["TPU-FLX-1.75M-MNT-1KG"],
+          "eans": ["8436583683590"]
         },
         {
           "name": "Natural",
           "hex": "e8dcc8",
           "translucent": true,
-          "sku": [
-            "TPU-FLX-1.75M-NTR-1KG"
-          ],
-          "eans": [
-            "8436583683729"
-          ]
+          "sku": ["TPU-FLX-1.75M-NTR-1KG"],
+          "eans": ["8436583683729"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "TPU-FLX-1.75M-ORG-1KG"
-          ],
-          "eans": [
-            "8436583683569"
-          ]
+          "sku": ["TPU-FLX-1.75M-ORG-1KG"],
+          "eans": ["8436583683569"]
         },
         {
           "name": "Pink",
           "hex": "ff69b4",
-          "sku": [
-            "TPU-FLX-1.75M-PNK-1KG"
-          ],
-          "eans": [
-            "8436583683583"
-          ]
+          "sku": ["TPU-FLX-1.75M-PNK-1KG"],
+          "eans": ["8436583683583"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "TPU-FLX-1.75M-RED-1KG"
-          ],
-          "eans": [
-            "8436583683736"
-          ]
+          "sku": ["TPU-FLX-1.75M-RED-1KG"],
+          "eans": ["8436583683736"]
         },
         {
           "name": "Straw",
           "hex": "e4d96f",
-          "sku": [
-            "TPU-FLX-1.75M-STW-1KG"
-          ],
-          "eans": [
-            "8436583683675"
-          ]
+          "sku": ["TPU-FLX-1.75M-STW-1KG"],
+          "eans": ["8436583683675"]
         },
         {
           "name": "Turquoise",
           "hex": "40e0d0",
-          "sku": [
-            "TPU-FLX-1.75M-TQS-1KG"
-          ],
-          "eans": [
-            "8436583683699"
-          ]
+          "sku": ["TPU-FLX-1.75M-TQS-1KG"],
+          "eans": ["8436583683699"]
         },
         {
           "name": "Violet",
           "hex": "8a2be2",
-          "sku": [
-            "TPU-FLX-1.75M-VLT-1KG"
-          ],
-          "eans": [
-            "8436583683705"
-          ]
+          "sku": ["TPU-FLX-1.75M-VLT-1KG"],
+          "eans": ["8436583683705"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "TPU-FLX-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583683613"
-          ]
+          "sku": ["TPU-FLX-1.75M-WHT-1KG"],
+          "eans": ["8436583683613"]
         },
         {
           "name": "Yellow",
           "hex": "ffdd00",
-          "sku": [
-            "TPU-FLX-1.75M-YLW-1KG"
-          ],
-          "eans": [
-            "8436583683644"
-          ]
+          "sku": ["TPU-FLX-1.75M-YLW-1KG"],
+          "eans": ["8436583683644"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ]
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [50, 60]
     },
     {
       "name": "{color_name}",
@@ -1445,50 +953,30 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TPU-D53-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583685679"
-          ]
+          "sku": ["TPU-D53-1.75M-BLK-1KG"],
+          "eans": ["8436583685679"]
         },
         {
           "name": "Grey",
           "hex": "7C778C",
-          "sku": [
-            "TPU-D53-1.75M-GRY-1KG"
-          ],
-          "eans": [
-            "8436583685693"
-          ]
+          "sku": ["TPU-D53-1.75M-GRY-1KG"],
+          "eans": ["8436583685693"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "TPU-D53-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583685747"
-          ]
+          "sku": ["TPU-D53-1.75M-WHT-1KG"],
+          "eans": ["8436583685747"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ]
+      "extruder_temp_range": [220, 230],
+      "bed_temp_range": [50, 60]
     },
     {
       "name": "UV Resistant {color_name}",
@@ -1501,40 +989,24 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TPU-D60-1.75M-BLK-1KG"
-          ],
-          "eans": [
-            "8436583685433"
-          ]
+          "sku": ["TPU-D60-1.75M-BLK-1KG"],
+          "eans": ["8436583685433"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "TPU-D60-1.75M-WHT-1KG"
-          ],
-          "eans": [
-            "8436583685754"
-          ]
+          "sku": ["TPU-D60-1.75M-WHT-1KG"],
+          "eans": ["8436583685754"]
         }
       ],
-      "extruder_temp_range": [
-        225,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ]
+      "extruder_temp_range": [225, 240],
+      "bed_temp_range": [50, 60]
     },
     {
       "name": "Transition {color_name}",
@@ -1552,40 +1024,19 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "ES",
       "colors": [
         {
           "name": "Transition",
-          "hex": [
-            "ff0000",
-            "ff8800",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "8b00ff"
-          ],
+          "hex": ["ff0000", "ff8800", "ffff00", "00ff00", "0000ff", "8b00ff"],
           "multi_color_direction": "longitudinal",
-          "sku": [
-            "TPU-TRN-1.75M-250G",
-            "TPU-TRN-1.75M-1KG"
-          ],
-          "eans": [
-            "8436583683491",
-            "8436583683507"
-          ]
+          "sku": ["TPU-TRN-1.75M-250G", "TPU-TRN-1.75M-1KG"],
+          "eans": ["8436583683491", "8436583683507"]
         }
       ],
-      "extruder_temp_range": [
-        195,
-        235
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ]
+      "extruder_temp_range": [195, 235],
+      "bed_temp_range": [0, 50]
     },
     {
       "name": "Ingeo 850 {color_name}",
@@ -1597,9 +1048,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1614,14 +1063,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1634,9 +1077,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1651,14 +1092,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1671,9 +1106,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1692,14 +1125,8 @@
           "hex": "E2FF4D"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES",
       "finish": "matte"
     },
@@ -1713,9 +1140,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bronze",
@@ -1734,14 +1159,8 @@
           "hex": "AEB8C1"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "ES"
     },
     {
@@ -1754,9 +1173,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Baby Blue",
@@ -1839,14 +1256,8 @@
           "hex": "FBF942"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "ES"
     },
     {
@@ -1859,9 +1270,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1876,14 +1285,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "ES"
     },
     {
@@ -1896,9 +1299,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1909,14 +1310,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "ES"
     },
     {
@@ -1929,23 +1324,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Transition",
           "hex": "FFCCCD"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "ES"
     }
   ]

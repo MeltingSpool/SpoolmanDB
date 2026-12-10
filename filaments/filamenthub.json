@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Glitter Forest Rainbow",
@@ -40,17 +32,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Blue",
@@ -69,40 +53,23 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Blue / Red",
-          "hex": [
-            "0000ff",
-            "ff0000"
-          ],
+          "hex": ["0000ff", "ff0000"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Dark Blue / Yellow",
-          "hex": [
-            "000080",
-            "ffff00"
-          ],
+          "hex": ["000080", "ffff00"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Dark Purple / Yellow",
-          "hex": [
-            "7841c1",
-            "ffff00"
-          ],
+          "hex": ["7841c1", "ffff00"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -119,17 +86,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Golden Harvest",
@@ -149,17 +108,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Brass",
@@ -178,24 +129,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 85],
       "colors": [
         {
           "name": "Black",
           "hex": "0D0E0F",
-          "sku": [
-            "STPETGM02B"
-          ]
+          "sku": ["STPETGM02B"]
         }
       ],
       "finish": "matte",
@@ -211,17 +152,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Dark Blue",
@@ -244,17 +177,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Black",
@@ -271,9 +196,7 @@
         {
           "name": "Dark Galaxy Purple",
           "hex": "2E1A47",
-          "sku": [
-            "FH-Pantone-2627C"
-          ]
+          "sku": ["FH-Pantone-2627C"]
         },
         {
           "name": "Grey",
@@ -329,17 +252,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Black",
@@ -370,17 +285,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Copper",
@@ -399,42 +306,23 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Tri - Blue / Red / Green",
-          "hex": [
-            "0000ff",
-            "ff0000",
-            "008000"
-          ],
+          "hex": ["0000ff", "ff0000", "008000"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Tri - Dark Red / Blue / Green",
-          "hex": [
-            "8b0000",
-            "0000ff",
-            "008000"
-          ],
+          "hex": ["8b0000", "0000ff", "008000"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Tri - Gold / Copper / Purple",
-          "hex": [
-            "ffd700",
-            "800080"
-          ],
+          "hex": ["ffd700", "800080"],
           "multi_color_direction": "longitudinal"
         }
       ],

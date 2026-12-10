@@ -13,17 +13,9 @@
           "weight": 2500
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Natural",
@@ -87,17 +79,9 @@
           "weight": 2500
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        280
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 280],
+      "bed_temp_range": [100, 110],
       "colors": [
         {
           "name": "Natural",

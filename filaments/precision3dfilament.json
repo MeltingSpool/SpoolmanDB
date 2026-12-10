@@ -11,26 +11,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Clear",
           "hex": "e8f4f8",
           "translucent": true,
-          "sku": [
-            "PLA-CLEAR-1KG"
-          ]
+          "sku": ["PLA-CLEAR-1KG"]
         },
         {
           "name": "Amethyst Purple",
@@ -173,26 +163,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US",
       "colors": [
         {
           "name": "Glow Green",
           "hex": "adff2f",
           "glow": true,
-          "sku": [
-            "GLOW-PLA-1KG"
-          ]
+          "sku": ["GLOW-PLA-1KG"]
         },
         {
           "name": "In The Dark [Translucent]",

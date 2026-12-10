@@ -11,34 +11,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Silk Rainbow",
-          "hex": [
-            "FF0000",
-            "00FF00",
-            "0000FF",
-            "FFFF00"
-          ],
+          "hex": ["FF0000", "00FF00", "0000FF", "FFFF00"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Silk Dual-Color Blue Green",
-          "hex": [
-            "0000FF",
-            "00FF00"
-          ],
+          "hex": ["0000FF", "00FF00"],
           "multi_color_direction": "coaxial"
         },
         {

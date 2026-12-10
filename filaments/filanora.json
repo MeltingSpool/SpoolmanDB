@@ -25,197 +25,116 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Sand",
           "hex": "AB8D65",
-          "sku": [
-            "Ri04BC175SU0020-1"
-          ],
-          "eans": [
-            "5999137702473"
-          ]
+          "sku": ["Ri04BC175SU0020-1"],
+          "eans": ["5999137702473"]
         },
         {
           "name": "Ice blue",
           "hex": "9EB9D7",
-          "sku": [
-            "Ri04BC175SU0112-1"
-          ],
-          "eans": [
-            "5999137702497"
-          ]
+          "sku": ["Ri04BC175SU0112-1"],
+          "eans": ["5999137702497"]
         },
         {
           "name": "Gold",
           "hex": "AF8516",
-          "sku": [
-            "Ri04GC1755417-1"
-          ],
-          "eans": [
-            "5999137702275"
-          ]
+          "sku": ["Ri04GC1755417-1"],
+          "eans": ["5999137702275"]
         },
         {
           "name": "Aluminium",
           "hex": "9D9E9C",
-          "sku": [
-            "Ri04GC1755557-1"
-          ],
-          "eans": [
-            "5999137702244"
-          ]
+          "sku": ["Ri04GC1755557-1"],
+          "eans": ["5999137702244"]
         },
         {
           "name": "Amethyst",
           "hex": "090356",
-          "sku": [
-            "Ri04BC175SU0120-1"
-          ],
-          "eans": [
-            "5999137702251"
-          ]
+          "sku": ["Ri04BC175SU0120-1"],
+          "eans": ["5999137702251"]
         },
         {
           "name": "Pearl",
           "hex": "C6BC9C",
-          "sku": [
-            "Ri04BC175SU0010-1"
-          ],
-          "eans": [
-            "5999137702466"
-          ]
+          "sku": ["Ri04BC175SU0010-1"],
+          "eans": ["5999137702466"]
         },
         {
           "name": "Fluorescent green",
           "hex": "ABDF5C",
-          "sku": [
-            "Ri04BC175SU0136-1"
-          ],
-          "eans": [
-            "5999137702374"
-          ]
+          "sku": ["Ri04BC175SU0136-1"],
+          "eans": ["5999137702374"]
         },
         {
           "name": "Bright yellow",
           "hex": "D8C101",
-          "sku": [
-            "Ri04BC175SU0027-1"
-          ],
-          "eans": [
-            "5999137702336"
-          ]
+          "sku": ["Ri04BC175SU0027-1"],
+          "eans": ["5999137702336"]
         },
         {
           "name": "Lime",
           "hex": "34A21A",
-          "sku": [
-            "Ri04BC175SU0049-1"
-          ],
-          "eans": [
-            "5999137702510"
-          ]
+          "sku": ["Ri04BC175SU0049-1"],
+          "eans": ["5999137702510"]
         },
         {
           "name": "Natural",
           "hex": "EEEEEE",
-          "sku": [
-            "Ri121750000-1"
-          ],
-          "eans": [
-            "5999137702534"
-          ]
+          "sku": ["Ri121750000-1"],
+          "eans": ["5999137702534"]
         },
         {
           "name": "Fluorescent pink",
           "hex": "F63457",
-          "sku": [
-            "Ri04BC175SU0067-1"
-          ],
-          "eans": [
-            "5999137702367"
-          ]
+          "sku": ["Ri04BC175SU0067-1"],
+          "eans": ["5999137702367"]
         },
         {
           "name": "Stone",
           "hex": "B8B497",
-          "sku": [
-            "Ri04BC175SU0008-1"
-          ],
-          "eans": [
-            "5999137702503"
-          ]
+          "sku": ["Ri04BC175SU0008-1"],
+          "eans": ["5999137702503"]
         },
         {
           "name": "Bronze",
           "hex": "8D6756",
-          "sku": [
-            "Ri04BC175SU0018-1"
-          ],
-          "eans": [
-            "5999137702305"
-          ]
+          "sku": ["Ri04BC175SU0018-1"],
+          "eans": ["5999137702305"]
         },
         {
           "name": "Slate grey",
           "hex": "606572",
-          "sku": [
-            "RI04BC175SU0175-1"
-          ],
-          "eans": [
-            "5999137702565"
-          ]
+          "sku": ["RI04BC175SU0175-1"],
+          "eans": ["5999137702565"]
         },
         {
           "name": "Neon yellow",
           "hex": "FAFF70",
-          "sku": [
-            "Ri04BC175SU0053-1"
-          ],
-          "eans": [
-            "5999137702541"
-          ]
+          "sku": ["Ri04BC175SU0053-1"],
+          "eans": ["5999137702541"]
         },
         {
           "name": "Antique gold",
           "hex": "C7B377",
-          "sku": [
-            "Ri04BC175SU0016-1"
-          ],
-          "eans": [
-            "5999137702558"
-          ]
+          "sku": ["Ri04BC175SU0016-1"],
+          "eans": ["5999137702558"]
         },
         {
           "name": "Medium orange",
           "hex": "FFE05F",
-          "sku": [
-            "Ri04BC175SU0060-1"
-          ],
-          "eans": [
-            "5999137702343"
-          ]
+          "sku": ["Ri04BC175SU0060-1"],
+          "eans": ["5999137702343"]
         },
         {
           "name": "Mixed colors",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "000000", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ]
@@ -231,90 +150,56 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Yellow",
           "hex": "FFE20E",
-          "sku": [
-            "Ri04G1751023-1"
-          ],
-          "eans": [
-            "5999137700448"
-          ]
+          "sku": ["Ri04G1751023-1"],
+          "eans": ["5999137700448"]
         },
         {
           "name": "Red",
           "hex": "FD4736",
-          "sku": [
-            "Ri04G1753020-1"
-          ],
-          "eans": [
-            "5999137700424"
-          ]
+          "sku": ["Ri04G1753020-1"],
+          "eans": ["5999137700424"]
         },
         {
           "name": "Blue",
           "hex": "4479EA",
-          "sku": [
-            "Ri04G1755017-1"
-          ],
-          "eans": [
-            "5999137700400"
-          ]
+          "sku": ["Ri04G1755017-1"],
+          "eans": ["5999137700400"]
         },
         {
           "name": "Green",
           "hex": "6AB248",
-          "sku": [
-            "Ri04G1756010-1"
-          ],
-          "eans": [
-            "5999137700479"
-          ]
+          "sku": ["Ri04G1756010-1"],
+          "eans": ["5999137700479"]
         },
         {
           "name": "Grey",
           "hex": "D7D1D3",
-          "sku": [
-            "Ri04G1757042-1"
-          ],
-          "eans": [
-            "5999137700455"
-          ]
+          "sku": ["Ri04G1757042-1"],
+          "eans": ["5999137700455"]
         },
         {
           "name": "Black",
           "hex": "21201E",
-          "sku": [
-            "Ri04G1759017-1"
-          ],
-          "eans": [
-            "5999137700387"
-          ]
+          "sku": ["Ri04G1759017-1"],
+          "eans": ["5999137700387"]
         },
         {
           "name": "Chocolate brown",
           "hex": "2A1D17",
-          "sku": [
-            "Ri04GC1754787-1"
-          ],
-          "eans": [
-            "5999137700363"
-          ]
+          "sku": ["Ri04GC1754787-1"],
+          "eans": ["5999137700363"]
         },
         {
           "name": "Cool white",
           "hex": "CFEFE2",
-          "sku": [
-            "Ri12G1751223-1"
-          ],
-          "eans": [
-            "5999137700394"
-          ]
+          "sku": ["Ri12G1751223-1"],
+          "eans": ["5999137700394"]
         }
       ],
       "extruder_temp": 210,
@@ -331,18 +216,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "000000", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -369,18 +248,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "000000", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -398,18 +271,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "000000", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -427,18 +294,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "000000", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -465,123 +326,76 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Black",
           "hex": "1A171A",
-          "sku": [
-            "Ri31G1759017-1"
-          ],
-          "eans": [
-            "5999137704606"
-          ]
+          "sku": ["Ri31G1759017-1"],
+          "eans": ["5999137704606"]
         },
         {
           "name": "White",
           "hex": "FCFCFA",
-          "sku": [
-            "Ri31G1759010-1"
-          ],
-          "eans": [
-            "5999137704590"
-          ]
+          "sku": ["Ri31G1759010-1"],
+          "eans": ["5999137704590"]
         },
         {
           "name": "Green",
           "hex": "3C802F",
-          "sku": [
-            "Ri31G1756010-1"
-          ],
-          "eans": [
-            "5999137704675"
-          ]
+          "sku": ["Ri31G1756010-1"],
+          "eans": ["5999137704675"]
         },
         {
           "name": "Grey",
           "hex": "B7B9BC",
-          "sku": [
-            "Ri31G1757042-1"
-          ],
-          "eans": [
-            "5999137704668"
-          ]
+          "sku": ["Ri31G1757042-1"],
+          "eans": ["5999137704668"]
         },
         {
           "name": "Red",
           "hex": "CD211C",
-          "sku": [
-            "Ri31G1753020-1"
-          ],
-          "eans": [
-            "5999137704644"
-          ]
+          "sku": ["Ri31G1753020-1"],
+          "eans": ["5999137704644"]
         },
         {
           "name": "Blue",
           "hex": "1F5EC3",
-          "sku": [
-            "Ri31G1755017-1"
-          ],
-          "eans": [
-            "5999137704613"
-          ]
+          "sku": ["Ri31G1755017-1"],
+          "eans": ["5999137704613"]
         },
         {
           "name": "Yellow",
           "hex": "FCD924",
-          "sku": [
-            "Ri31G1751023-1"
-          ],
-          "eans": [
-            "5999137704651"
-          ]
+          "sku": ["Ri31G1751023-1"],
+          "eans": ["5999137704651"]
         },
         {
           "name": "Brown",
           "hex": "2F2019",
-          "sku": [
-            "Ri31GC1754787-1"
-          ],
-          "eans": [
-            "5999137706716"
-          ]
+          "sku": ["Ri31GC1754787-1"],
+          "eans": ["5999137706716"]
         },
         {
           "name": "Natural",
           "hex": "EEEEEE",
-          "sku": [
-            "Ri311750000-1"
-          ],
-          "eans": [
-            "5999137704620"
-          ]
+          "sku": ["Ri311750000-1"],
+          "eans": ["5999137704620"]
         },
         {
           "name": "Marble blue",
-          "hex": [
-            "0000FF",
-            "FFFFFF"
-          ],
+          "hex": ["0000FF", "FFFFFF"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Marble red",
-          "hex": [
-            "FF0000",
-            "FFFFFF"
-          ],
+          "hex": ["FF0000", "FFFFFF"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Marble black",
-          "hex": [
-            "000000",
-            "FFFFFF"
-          ],
+          "hex": ["000000", "FFFFFF"],
           "multi_color_direction": "coaxial"
         }
       ],
@@ -599,18 +413,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "EEEEEE",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "EEEEEE", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -641,88 +449,52 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [100, 110],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "White",
           "hex": "D0C7B5",
-          "sku": [
-            "Ri61BC175SU0001-1"
-          ],
-          "eans": [
-            "5999137705696"
-          ]
+          "sku": ["Ri61BC175SU0001-1"],
+          "eans": ["5999137705696"]
         },
         {
           "name": "Black",
           "hex": "21211F",
-          "eans": [
-            "5999137705702"
-          ],
-          "sku": [
-            "Ri61BC175SU0002-1"
-          ]
+          "eans": ["5999137705702"],
+          "sku": ["Ri61BC175SU0002-1"]
         },
         {
           "name": "Yellow",
           "hex": "D4A303",
-          "sku": [
-            "Ri61G1751023-1"
-          ],
-          "eans": [
-            "5999137705740"
-          ]
+          "sku": ["Ri61G1751023-1"],
+          "eans": ["5999137705740"]
         },
         {
           "name": "Green",
           "hex": "356027",
-          "sku": [
-            "Ri61G1756010-1"
-          ],
-          "eans": [
-            "5999137705733"
-          ]
+          "sku": ["Ri61G1756010-1"],
+          "eans": ["5999137705733"]
         },
         {
           "name": "Grey",
           "hex": "827C71",
-          "sku": [
-            "Ri61G1757042-1"
-          ],
-          "eans": [
-            "5999137705757"
-          ]
+          "sku": ["Ri61G1757042-1"],
+          "eans": ["5999137705757"]
         },
         {
           "name": "Red",
           "hex": "C3362A",
-          "sku": [
-            "Ri61G1753020-1"
-          ],
-          "eans": [
-            "5999137705726"
-          ]
+          "sku": ["Ri61G1753020-1"],
+          "eans": ["5999137705726"]
         },
         {
           "name": "Blue",
           "hex": "183571",
-          "sku": [
-            "Ri61G1755017-1"
-          ],
-          "eans": [
-            "5999137705719"
-          ]
+          "sku": ["Ri61G1755017-1"],
+          "eans": ["5999137705719"]
         }
       ]
     },
@@ -742,18 +514,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "000000", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -776,17 +542,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "EEEEEE",
-            "000000"
-          ],
+          "hex": ["EEEEEE", "000000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -809,17 +570,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "EEEEEE",
-            "000000"
-          ],
+          "hex": ["EEEEEE", "000000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -837,17 +593,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000"
-          ],
+          "hex": ["FFFFFF", "000000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -870,18 +621,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000",
-            "FF0000"
-          ],
+          "hex": ["FFFFFF", "000000", "FF0000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -899,17 +644,12 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {
           "name": "Assorted",
-          "hex": [
-            "FFFFFF",
-            "000000"
-          ],
+          "hex": ["FFFFFF", "000000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -927,9 +667,7 @@
           "spool_weight": 225
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "HU",
       "colors": [
         {

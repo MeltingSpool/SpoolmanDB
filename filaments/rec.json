@@ -13,18 +13,9 @@
           "weight": 2000
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Natural",
@@ -41,17 +32,9 @@
           "weight": 750
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Red (RAL 3028)",
@@ -136,17 +119,9 @@
           "weight": 750
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        245
-      ],
-      "bed_temp_range": [
-        20,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 245],
+      "bed_temp_range": [20, 60],
       "colors": [
         {
           "name": "Transparent",
@@ -204,17 +179,9 @@
           "weight": 750
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Natural (RAL 9010)",
@@ -283,17 +250,9 @@
           "weight": 750
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 240],
+      "bed_temp_range": [80, 110],
       "colors": [
         {
           "name": "Natural",

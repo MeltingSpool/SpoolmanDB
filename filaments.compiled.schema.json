@@ -39,23 +39,12 @@
         "minimum": 0
       },
       "spool_weight": {
-        "type": [
-          "number",
-          "null"
-        ],
+        "type": ["number", "null"],
         "minimum": 0
       },
       "spool_type": {
-        "type": [
-          "string",
-          "null"
-        ],
-        "enum": [
-          "plastic",
-          "cardboard",
-          "metal",
-          null
-        ]
+        "type": ["string", "null"],
+        "enum": ["plastic", "cardboard", "metal", null]
       },
       "is_refill": {
         "type": "boolean"
@@ -65,40 +54,25 @@
         "minimum": 0
       },
       "transmission_distance": {
-        "type": [
-          "number",
-          "null"
-        ],
+        "type": ["number", "null"],
         "exclusiveMinimum": 0
       },
       "color_hex": {
-        "type": [
-          "string",
-          "null"
-        ],
+        "type": ["string", "null"],
         "pattern": "^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
       },
       "color_hexes": {
-        "type": [
-          "array",
-          "null"
-        ],
+        "type": ["array", "null"],
         "items": {
           "type": "string",
           "pattern": "^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"
         }
       },
       "extruder_temp": {
-        "type": [
-          "integer",
-          "null"
-        ]
+        "type": ["integer", "null"]
       },
       "extruder_temp_range": {
-        "type": [
-          "array",
-          "null"
-        ],
+        "type": ["array", "null"],
         "minItems": 2,
         "maxItems": 2,
         "items": {
@@ -106,16 +80,10 @@
         }
       },
       "bed_temp": {
-        "type": [
-          "integer",
-          "null"
-        ]
+        "type": ["integer", "null"]
       },
       "bed_temp_range": {
-        "type": [
-          "array",
-          "null"
-        ],
+        "type": ["array", "null"],
         "minItems": 2,
         "maxItems": 2,
         "items": {
@@ -123,49 +91,20 @@
         }
       },
       "fill": {
-        "type": [
-          "string",
-          "null"
-        ],
-        "enum": [
-          "glass fiber",
-          "carbon fiber",
-          "wood",
-          null
-        ]
+        "type": ["string", "null"],
+        "enum": ["glass fiber", "carbon fiber", "wood", null]
       },
       "finish": {
-        "type": [
-          "string",
-          "null"
-        ],
-        "enum": [
-          "matte",
-          "glossy",
-          null
-        ]
+        "type": ["string", "null"],
+        "enum": ["matte", "glossy", null]
       },
       "multi_color_direction": {
-        "type": [
-          "string",
-          "null"
-        ],
-        "enum": [
-          "coaxial",
-          "longitudinal",
-          null
-        ]
+        "type": ["string", "null"],
+        "enum": ["coaxial", "longitudinal", null]
       },
       "pattern": {
-        "type": [
-          "string",
-          "null"
-        ],
-        "enum": [
-          "marble",
-          "sparkle",
-          null
-        ]
+        "type": ["string", "null"],
+        "enum": ["marble", "sparkle", null]
       },
       "translucent": {
         "type": "boolean"
@@ -174,42 +113,27 @@
         "type": "boolean"
       },
       "sku": {
-        "type": [
-          "array",
-          "null"
-        ],
+        "type": ["array", "null"],
         "items": {
           "type": "string"
         }
       },
       "eans": {
-        "type": [
-          "array",
-          "null"
-        ],
+        "type": ["array", "null"],
         "items": {
           "type": "string"
         }
       },
       "country_of_origin": {
         "$comment": "ISO 3166-1 alpha-2 manufacturing country code, or null when unset.",
-        "type": [
-          "string",
-          "null"
-        ],
+        "type": ["string", "null"],
         "pattern": "^[A-Z]{2}$"
       },
       "sds_url": {
-        "type": [
-          "string",
-          "null"
-        ]
+        "type": ["string", "null"]
       },
       "tds_url": {
-        "type": [
-          "string",
-          "null"
-        ]
+        "type": ["string", "null"]
       }
     },
     "allOf": [
@@ -220,9 +144,7 @@
               "const": true
             }
           },
-          "required": [
-            "is_refill"
-          ]
+          "required": ["is_refill"]
         },
         "then": {
           "properties": {
@@ -242,9 +164,7 @@
               "pattern": "_r$"
             }
           },
-          "required": [
-            "id"
-          ]
+          "required": ["id"]
         },
         "then": {
           "properties": {

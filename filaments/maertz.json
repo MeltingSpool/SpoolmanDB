@@ -11,17 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [45, 60],
       "colors": [
         {
           "name": "Black",
@@ -33,12 +25,7 @@
         },
         {
           "name": "Multicolor",
-          "hex": [
-            "ff0000",
-            "ffd100",
-            "00a651",
-            "0057b8"
-          ],
+          "hex": ["ff0000", "ffd100", "00a651", "0057b8"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -54,17 +41,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [45, 60],
       "finish": "matte",
       "colors": [
         {
@@ -85,34 +64,18 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [45, 60],
       "colors": [
         {
           "name": "Gold - Silver - Copper",
-          "hex": [
-            "d4af37",
-            "c0c0c0",
-            "b87333"
-          ],
+          "hex": ["d4af37", "c0c0c0", "b87333"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Blue - Yellow - Pink",
-          "hex": [
-            "0057b8",
-            "ffd100",
-            "ff69b4"
-          ],
+          "hex": ["0057b8", "ffd100", "ff69b4"],
           "multi_color_direction": "coaxial"
         }
       ],
@@ -128,17 +91,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [45, 60],
       "glow": true,
       "colors": [
         {
@@ -165,18 +120,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [45, 60],
       "fill": "carbon fiber",
       "colors": [
         {
@@ -196,18 +142,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Orange",

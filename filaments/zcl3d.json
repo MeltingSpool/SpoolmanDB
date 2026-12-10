@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 220],
+      "bed_temp_range": [50, 70],
       "tds_url": "https://www.zcl3dfilament.com.my/products/pla-filament-1kg-solid-color",
       "country_of_origin": "MY",
       "colors": [
@@ -56,9 +48,7 @@
         {
           "name": "Grey",
           "hex": "464A57",
-          "sku": [
-            "ZCL-PLA-1KG-GREY"
-          ]
+          "sku": ["ZCL-PLA-1KG-GREY"]
         },
         {
           "name": "Pink",
@@ -129,17 +119,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [90, 110],
       "tds_url": "https://shopee.com.my/ZCL-3D-Filament-ABS-1.75mm-No-Clog-Heat-Resistant-Made-in-Malaysia-0.7-1KG-Spool-i.224169137.52204759655",
       "country_of_origin": "MY",
       "colors": [

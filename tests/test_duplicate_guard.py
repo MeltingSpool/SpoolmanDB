@@ -4,13 +4,22 @@ import subprocess
 
 import pytest
 
+
 @pytest.fixture
 def git_catalog(tmp_path):
     def git(*args):
         return subprocess.run(["git", *args], cwd=tmp_path, check=True, capture_output=True, text=True).stdout.strip()
+
     (tmp_path / "filaments").mkdir()
     (tmp_path / "contracts").mkdir()
-    definition = {"name": "PETG {color_name}", "material": "PETG", "density": 1.27, "weights": [{"weight": 1000, "spool_type": "plastic"}], "diameters": [1.75], "colors": [{"name": "Gray", "hex": "888888"}]}
+    definition = {
+        "name": "PETG {color_name}",
+        "material": "PETG",
+        "density": 1.27,
+        "weights": [{"weight": 1000, "spool_type": "plastic"}],
+        "diameters": [1.75],
+        "colors": [{"name": "Gray", "hex": "888888"}],
+    }
     source = tmp_path / "filaments/acme.json"
     source.write_text(json.dumps({"manufacturer": "Acme", "filaments": [definition]}))
     (tmp_path / "contracts/not_duplicates.json").write_text(json.dumps({"version": 1, "groups": {}}))
@@ -70,7 +79,21 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
     groups = catalog.candidate_groups(catalog.catalog_records(root))
     gid, rows = next(iter(groups.items()))
     path = root / "contracts/not_duplicates.json"
-    path.write_text(json.dumps({"version": 1, "groups": {gid: {"ids": [row["record"]["id"] for row in rows], "reason": "different confirmed products", "ref": "owner review", "source": "a" * 40}}}))
+    path.write_text(
+        json.dumps(
+            {
+                "version": 1,
+                "groups": {
+                    gid: {
+                        "ids": [row["record"]["id"] for row in rows],
+                        "reason": "different confirmed products",
+                        "ref": "owner review",
+                        "source": "a" * 40,
+                    }
+                },
+            }
+        )
+    )
     assert guard(root) == ([], [])
     add_duplicate(root, "PETG ({color_name})")
     assert len(guard(root)[0]) == 1
@@ -87,7 +110,21 @@ def test_auditor_skips_only_reviewed_exact_group(git_catalog):
     add_duplicate(root)
     audit = importlib.import_module("scripts.audit_duplicates").audit_brand
     group = audit(root, "acme")["groups"][0]
-    (root / "contracts/not_duplicates.json").write_text(json.dumps({"version": 1, "groups": {group["group_id"]: {"ids": group["ids"], "reason": "different confirmed products", "ref": "owner review", "source": "a" * 40}}}))
+    (root / "contracts/not_duplicates.json").write_text(
+        json.dumps(
+            {
+                "version": 1,
+                "groups": {
+                    group["group_id"]: {
+                        "ids": group["ids"],
+                        "reason": "different confirmed products",
+                        "ref": "owner review",
+                        "source": "a" * 40,
+                    }
+                },
+            }
+        )
+    )
     assert audit(root, "acme")["groups"] == []
     add_duplicate(root, "PETG ({color_name})")
     assert len(audit(root, "acme")["groups"]) == 1

@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 70],
       "country_of_origin": "AU",
       "colors": [
         {
@@ -44,17 +36,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        240
-      ],
-      "bed_temp_range": [
-        20,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 240],
+      "bed_temp_range": [20, 60],
       "country_of_origin": "AU",
       "colors": [
         {
@@ -97,17 +81,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        220
-      ],
-      "bed_temp_range": [
-        20,
-        20
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 220],
+      "bed_temp_range": [20, 20],
       "country_of_origin": "AU",
       "colors": [
         {

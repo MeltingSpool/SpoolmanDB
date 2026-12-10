@@ -15,25 +15,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PLA17BK1"
-          ]
+          "sku": ["PLA17BK1"]
         },
         {
           "name": "White",
@@ -52,41 +41,24 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        115
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [230, 240],
+      "bed_temp_range": [80, 115],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "ABS17BK1",
-            "ABS30BK1"
-          ]
+          "sku": ["ABS17BK1", "ABS30BK1"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "ABS17WH1",
-            "ABS17WH5"
-          ]
+          "sku": ["ABS17WH1", "ABS17WH5"]
         },
         {
           "name": "Brown",
           "hex": "8b4513",
-          "sku": [
-            "ABS17BR1"
-          ]
+          "sku": ["ABS17BR1"]
         },
         {
           "name": "Blue",
@@ -105,17 +77,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        22,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [22, 50],
       "colors": [
         {
           "name": "Transparent",
@@ -139,18 +103,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        22,
-        50
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [22, 50],
       "fill": "wood",
       "colors": [
         {
@@ -170,20 +125,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 235,
       "bed_temp": 115,
       "colors": [
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "HIPS17WH5",
-            "HIPS30WH5"
-          ]
+          "sku": ["HIPS17WH5", "HIPS30WH5"]
         }
       ],
       "country_of_origin": "CA"
@@ -198,38 +147,24 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 230],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Green",
           "hex": "39ff14",
-          "sku": [
-            "PLA17FLGR1"
-          ]
+          "sku": ["PLA17FLGR1"]
         },
         {
           "name": "Red",
           "hex": "ff073a",
-          "sku": [
-            "PLA17FLRE1"
-          ]
+          "sku": ["PLA17FLRE1"]
         },
         {
           "name": "Yellow",
           "hex": "ffff00",
-          "sku": [
-            "PLA17FLYE1"
-          ]
+          "sku": ["PLA17FLYE1"]
         }
       ],
       "country_of_origin": "CA"
@@ -244,24 +179,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 230],
+      "bed_temp_range": [0, 50],
       "colors": [
         {
           "name": "Red to Natural",
           "hex": "ff0000",
-          "sku": [
-            "PLA17THRE1"
-          ]
+          "sku": ["PLA17THRE1"]
         }
       ],
       "country_of_origin": "CA"
@@ -280,17 +205,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 230],
+      "bed_temp_range": [0, 50],
       "glow": true,
       "colors": [
         {
@@ -311,24 +228,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        115
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 240],
+      "bed_temp_range": [80, 115],
       "colors": [
         {
           "name": "Green to Yellow",
           "hex": "00a651",
-          "sku": [
-            "ABS17THGR1"
-          ]
+          "sku": ["ABS17THGR1"]
         },
         {
           "name": "Purple to Red",

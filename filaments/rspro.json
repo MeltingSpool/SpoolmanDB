@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [0, 60],
       "country_of_origin": "ES",
       "colors": [
         {
@@ -48,17 +40,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        270
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 270],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "ES",
       "tds_url": "https://docs.rs-online.com/8391/A700000007511257.pdf",
       "colors": [
@@ -73,9 +57,7 @@
         {
           "name": "Grey",
           "hex": "57595D",
-          "sku": [
-            "832-0343"
-          ]
+          "sku": ["832-0343"]
         },
         {
           "name": "Blue",
@@ -113,18 +95,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        35,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [35, 60],
       "colors": [
         {
           "name": "Clear",
@@ -150,17 +123,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [0, 60],
       "tds_url": "https://docs.rs-online.com/4bc1/A700000013460850.pdf",
       "colors": [
         {

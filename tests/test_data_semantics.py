@@ -4,7 +4,10 @@ import json
 from pathlib import Path
 import pytest
 
-from scripts.lib.data_semantics import check_source_data_semantics, validate_gtin_checksum
+from scripts.lib.data_semantics import (
+    check_source_data_semantics,
+    validate_gtin_checksum,
+)
 
 ROOT = Path(__file__).parent.parent
 
@@ -38,9 +41,7 @@ def test_eans_validation(tmp_path):
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
 
-    materials_file.write_text(
-        json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8"
-    )
+    materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
 
     data = {
         "manufacturer": "BrandA",
@@ -74,9 +75,7 @@ def test_material_referential_integrity(tmp_path):
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
 
-    materials_file.write_text(
-        json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8"
-    )
+    materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
 
     # 7. Material in materials.json passes
     valid_data = {
@@ -120,9 +119,7 @@ def test_temperature_range_ordering(tmp_path):
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
 
-    materials_file.write_text(
-        json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8"
-    )
+    materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
 
     # 9. Temperature range ordered correctly passes
     ordered_data = {
@@ -163,9 +160,7 @@ def test_duplicate_manufacturer_casing(tmp_path):
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
 
-    materials_file.write_text(
-        json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8"
-    )
+    materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
 
     # 11. Duplicate manufacturer with different casing fails
     (filaments_dir / "file1.json").write_text(
@@ -184,9 +179,7 @@ def test_duplicate_ean_reporting(tmp_path):
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
 
-    materials_file.write_text(
-        json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8"
-    )
+    materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
 
     # 12. Duplicate EAN reporting as warning
     fil1 = {
@@ -222,9 +215,7 @@ def test_country_of_origin_requires_iso_alpha2(tmp_path):
     filaments_dir = tmp_path / "filaments"
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
-    materials_file.write_text(
-        json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8"
-    )
+    materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
 
     valid = {
         "manufacturer": "BrandA",

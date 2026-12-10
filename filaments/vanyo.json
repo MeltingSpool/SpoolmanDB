@@ -10,9 +10,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Avodado Green",
@@ -143,14 +141,8 @@
           "hex": "BA8C63"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "Matte Pro {color_name}",
@@ -161,9 +153,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -255,14 +245,8 @@
         }
       ],
       "finish": "matte",
-      "extruder_temp_range": [
-        205,
-        235
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
+      "extruder_temp_range": [205, 235],
+      "bed_temp_range": [40, 60]
     },
     {
       "name": "Silk {color_name}",
@@ -273,9 +257,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Light Blue",
@@ -323,14 +305,8 @@
         }
       ],
       "finish": "glossy",
-      "extruder_temp_range": [
-        220,
-        230
-      ],
-      "bed_temp_range": [
-        30,
-        70
-      ]
+      "extruder_temp_range": [220, 230],
+      "bed_temp_range": [30, 70]
     },
     {
       "name": "Metallic {color_name}",
@@ -341,9 +317,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Metallic Blue",
@@ -367,14 +341,8 @@
         }
       ],
       "finish": "glossy",
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60]
     },
     {
       "name": "Glow-in-the-Dark {color_name}",
@@ -385,9 +353,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Luminous Green",
@@ -399,14 +365,8 @@
         }
       ],
       "glow": true,
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60]
     },
     {
       "name": "Fluorescent {color_name}",
@@ -417,9 +377,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Fluorescent Orange",
@@ -434,14 +392,8 @@
           "hex": "E8FF2A"
         }
       ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ]
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [40, 60]
     },
     {
       "name": "Dual-Color Silk {color_name}",
@@ -452,56 +404,33 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Red/Green",
-          "hex": [
-            "D32F2F",
-            "2E7D32"
-          ]
+          "hex": ["D32F2F", "2E7D32"]
         },
         {
           "name": "Red/Blue",
-          "hex": [
-            "D32F2F",
-            "1565C0"
-          ]
+          "hex": ["D32F2F", "1565C0"]
         },
         {
           "name": "Red/Gold",
-          "hex": [
-            "D32F2F",
-            "D4AF37"
-          ]
+          "hex": ["D32F2F", "D4AF37"]
         },
         {
           "name": "Red/Black",
-          "hex": [
-            "D32F2F",
-            "1A1A1A"
-          ]
+          "hex": ["D32F2F", "1A1A1A"]
         },
         {
           "name": "Blue/Green",
-          "hex": [
-            "1565C0",
-            "2E7D32"
-          ]
+          "hex": ["1565C0", "2E7D32"]
         }
       ],
       "finish": "glossy",
       "multi_color_direction": "coaxial",
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        30,
-        70
-      ]
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [30, 70]
     },
     {
       "name": "{color_name}",
@@ -512,9 +441,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Olive Green",
@@ -555,9 +482,7 @@
         {
           "name": "Gray",
           "hex": "8F8F91",
-          "sku": [
-            "VANYO-PETG-DEEP-GRAY"
-          ]
+          "sku": ["VANYO-PETG-DEEP-GRAY"]
         },
         {
           "name": "Yellow",
@@ -568,14 +493,8 @@
           "hex": "1A1A1A"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        240
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ]
+      "extruder_temp_range": [230, 240],
+      "bed_temp_range": [70, 80]
     },
     {
       "name": "{color_name}",
@@ -586,9 +505,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
@@ -611,14 +528,8 @@
           "hex": "646972"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        100
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [60, 100],
       "fill": "carbon fiber"
     },
     {
@@ -630,9 +541,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
@@ -659,14 +568,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        100
-      ]
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 100]
     },
     {
       "name": "{color_name}",
@@ -677,9 +580,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
@@ -746,14 +647,8 @@
           "hex": "FDD835"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        100
-      ]
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 100]
     }
   ]
 }

@@ -10,9 +10,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Grey",
@@ -27,14 +25,8 @@
           "hex": "0000FF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "{color_name}",
@@ -45,9 +37,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -60,9 +50,7 @@
         {
           "name": "Gray",
           "hex": "93978A",
-          "sku": [
-            "B0979"
-          ]
+          "sku": ["B0979"]
         },
         {
           "name": "Green",
@@ -93,14 +81,8 @@
           "hex": "E2FF4D"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "{color_name}",
@@ -111,23 +93,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "292824"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "fill": "carbon fiber"
     },
     {
@@ -140,9 +114,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -171,23 +143,15 @@
         {
           "name": "Silver",
           "hex": "8C8B8C",
-          "sku": [
-            "HCGS022"
-          ]
+          "sku": ["HCGS022"]
         },
         {
           "name": "Yellow",
           "hex": "FFE15B"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        65,
-        75
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [65, 75],
       "finish": "matte",
       "tds_url": "https://wiki.kingroon.com/kingroon_petg_hs_technical_data_sheet_v1.0.pdf"
     },
@@ -201,44 +165,32 @@
           "spool_weight": 142
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "NPETG087"
-          ]
+          "sku": ["NPETG087"]
         },
         {
           "name": "Blue",
           "hex": "0353BA",
-          "sku": [
-            "NPETG019"
-          ]
+          "sku": ["NPETG019"]
         },
         {
           "name": "Gray",
           "hex": "636668",
-          "sku": [
-            "NPETG006"
-          ]
+          "sku": ["NPETG006"]
         },
         {
           "name": "Green",
           "hex": "62E480",
-          "sku": [
-            "NPETG018"
-          ]
+          "sku": ["NPETG018"]
         },
         {
           "name": "Orange",
           "hex": "FFB031",
-          "sku": [
-            "NPETG017"
-          ]
+          "sku": ["NPETG017"]
         },
         {
           "name": "Pure Green",
@@ -251,38 +203,28 @@
         {
           "name": "Red",
           "hex": "EC0000",
-          "sku": [
-            "NPETG001"
-          ]
+          "sku": ["NPETG001"]
         },
         {
           "name": "Silver",
           "hex": "949597",
-          "sku": [
-            "NPETG016"
-          ]
+          "sku": ["NPETG016"]
         },
         {
           "name": "Transparent",
           "hex": "D9D8DE",
           "translucent": true,
-          "sku": [
-            "NPETG007"
-          ]
+          "sku": ["NPETG007"]
         },
         {
           "name": "White",
           "hex": "F5F5F5",
-          "sku": [
-            "NPETG088"
-          ]
+          "sku": ["NPETG088"]
         },
         {
           "name": "Yellow",
           "hex": "F8CC00",
-          "sku": [
-            "NPETG003"
-          ]
+          "sku": ["NPETG003"]
         },
         {
           "name": "Sky Blue",
@@ -370,14 +312,8 @@
           "hex": "670C79"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "Basic {color_name}",
@@ -388,9 +324,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -502,14 +436,8 @@
           "hex": "766950"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "{color_name}",
@@ -520,23 +448,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Basic",
           "hex": "292824"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "fill": "carbon fiber"
     },
     {
@@ -548,9 +468,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "In Dark",
@@ -558,14 +476,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "High Speed {color_name}",
@@ -576,9 +488,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -593,14 +503,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Matte {color_name}",
@@ -611,9 +515,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -664,14 +566,8 @@
           "hex": "F5E457"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "matte"
     },
     {
@@ -687,9 +583,7 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Plus (+) Black",
@@ -728,14 +622,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Silk {color_name}",
@@ -746,9 +634,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Green Orange tri-color",
@@ -831,14 +717,8 @@
           "hex": "0353BA"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "{color_name}",
@@ -849,9 +729,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -878,14 +756,8 @@
           "hex": "FBF942"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ]
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60]
     }
   ]
 }

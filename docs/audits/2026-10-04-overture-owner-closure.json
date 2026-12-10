@@ -35,15 +35,9 @@
           "color_hex": "9F9F9F",
           "color_hexes": null,
           "extruder_temp": null,
-          "extruder_temp_range": [
-            210,
-            240
-          ],
+          "extruder_temp_range": [210, 240],
           "bed_temp": null,
-          "bed_temp_range": [
-            30,
-            60
-          ],
+          "bed_temp_range": [30, 60],
           "fill": null,
           "finish": null,
           "multi_color_direction": null,
@@ -84,15 +78,9 @@
           "color_hex": "E2E7E9",
           "color_hexes": null,
           "extruder_temp": null,
-          "extruder_temp_range": [
-            210,
-            240
-          ],
+          "extruder_temp_range": [210, 240],
           "bed_temp": null,
-          "bed_temp_range": [
-            30,
-            60
-          ],
+          "bed_temp_range": [30, 60],
           "fill": null,
           "finish": null,
           "multi_color_direction": null,

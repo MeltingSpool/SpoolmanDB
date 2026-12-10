@@ -12,9 +12,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 50,
       "colors": [
@@ -65,11 +63,7 @@
         },
         {
           "name": "Matte Fluorite",
-          "hex": [
-            "69F793",
-            "6DC1FD",
-            "E290F9"
-          ],
+          "hex": ["69F793", "6DC1FD", "E290F9"],
           "finish": "matte",
           "multi_color_direction": "coaxial"
         },
@@ -85,21 +79,13 @@
         },
         {
           "name": "Matte Moonstone",
-          "hex": [
-            "DC8ADD",
-            "99C1F1",
-            "F9F06B"
-          ],
+          "hex": ["DC8ADD", "99C1F1", "F9F06B"],
           "finish": "matte",
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Matte Rose Stone",
-          "hex": [
-            "67B9F4",
-            "F1A6F7",
-            "B861FF"
-          ],
+          "hex": ["67B9F4", "F1A6F7", "B861FF"],
           "finish": "matte",
           "multi_color_direction": "coaxial"
         },

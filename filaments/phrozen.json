@@ -11,74 +11,50 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [60, 60],
       "country_of_origin": "TW",
       "colors": [
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "64020108006074"
-          ]
+          "sku": ["64020108006074"]
         },
         {
           "name": "Red",
           "hex": "cc0000",
-          "sku": [
-            "64020108037074"
-          ]
+          "sku": ["64020108037074"]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "sku": [
-            "64020108046074"
-          ]
+          "sku": ["64020108046074"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "64020108004074"
-          ]
+          "sku": ["64020108004074"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "64020108016074"
-          ]
+          "sku": ["64020108016074"]
         },
         {
           "name": "Gray",
           "hex": "6B7884",
-          "sku": [
-            "64020108014074"
-          ]
+          "sku": ["64020108014074"]
         },
         {
           "name": "Yellow",
           "hex": "ffff00",
-          "sku": [
-            "64020108047074"
-          ]
+          "sku": ["64020108047074"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "64020108027074"
-          ]
+          "sku": ["64020108027074"]
         }
       ]
     },
@@ -92,74 +68,50 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [60, 60],
       "country_of_origin": "TW",
       "colors": [
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "46954030530747"
-          ]
+          "sku": ["46954030530747"]
         },
         {
           "name": "Red",
           "hex": "cc0000",
-          "sku": [
-            "46954030563515"
-          ]
+          "sku": ["46954030563515"]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "sku": [
-            "46954030596283"
-          ]
+          "sku": ["46954030596283"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "46954030629051"
-          ]
+          "sku": ["46954030629051"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "46954030661819"
-          ]
+          "sku": ["46954030661819"]
         },
         {
           "name": "Gray",
           "hex": "6B7884",
-          "sku": [
-            "46954030694587"
-          ]
+          "sku": ["46954030694587"]
         },
         {
           "name": "Yellow",
           "hex": "ffff00",
-          "sku": [
-            "46954030727355"
-          ]
+          "sku": ["46954030727355"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "46954030760123"
-          ]
+          "sku": ["46954030760123"]
         }
       ]
     },
@@ -173,74 +125,50 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "TW",
       "colors": [
         {
           "name": "Blue",
           "hex": "0066cc",
-          "sku": [
-            "64020105106074"
-          ]
+          "sku": ["64020105106074"]
         },
         {
           "name": "Red",
           "hex": "cc0000",
-          "sku": [
-            "64020105137074"
-          ]
+          "sku": ["64020105137074"]
         },
         {
           "name": "White",
           "hex": "f5f5f5",
-          "sku": [
-            "64020105146074"
-          ]
+          "sku": ["64020105146074"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "64020105104074"
-          ]
+          "sku": ["64020105104074"]
         },
         {
           "name": "Green",
           "hex": "228b22",
-          "sku": [
-            "64020105116074"
-          ]
+          "sku": ["64020105116074"]
         },
         {
           "name": "Gray",
           "hex": "7F878B",
-          "sku": [
-            "64020105114074"
-          ]
+          "sku": ["64020105114074"]
         },
         {
           "name": "Yellow",
           "hex": "ffff00",
-          "sku": [
-            "64020105147074"
-          ]
+          "sku": ["64020105147074"]
         },
         {
           "name": "Orange",
           "hex": "ff8c00",
-          "sku": [
-            "64020105127074"
-          ]
+          "sku": ["64020105127074"]
         }
       ]
     },
@@ -254,9 +182,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -291,14 +217,8 @@
           "hex": "EFD00B"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "TW"
     }
   ]

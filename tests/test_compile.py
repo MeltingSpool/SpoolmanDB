@@ -8,6 +8,7 @@ from scripts.compile_filaments import (
     normalize_spool_type,
 )
 
+
 def test_generate_id_normalization():
     # Test lowercase, ascii-stripping, and space removal
     result = generate_id(
@@ -16,11 +17,12 @@ def test_generate_id_normalization():
         material="PLA",
         weight=1000.0,
         diameter=1.75,
-        spool_type=SpoolType.PLASTIC
+        spool_type=SpoolType.PLASTIC,
     )
     # "🔵" is non-ascii, so encoded to ascii with ignore becomes ""
     # Spaces are stripped. everything becomes lowercase.
     assert result == "bambulab_pla_plabasicblue_1000_175_p"
+
 
 def test_generate_id_no_spool_type():
     result = generate_id(
@@ -29,9 +31,10 @@ def test_generate_id_no_spool_type():
         material="PETG",
         weight=750.0,
         diameter=2.85,
-        spool_type=None
+        spool_type=None,
     )
     assert result == "generic_petg_standard_750_285_n"
+
 
 def test_expand_filament_data_invalid_hex():
     # No hex specified
@@ -41,10 +44,11 @@ def test_expand_filament_data_invalid_hex():
         "density": 1.24,
         "weights": [{"weight": 1000}],
         "diameters": [1.75],
-        "colors": [{"name": "Red"}] # missing hex
+        "colors": [{"name": "Red"}],  # missing hex
     }
     with pytest.raises(ValueError, match="has no hex specified"):
         list(expand_filament_data("Test Brand", filament_data))
+
 
 def test_expand_filament_data_invalid_multicolor():
     # multi-color hex array but no direction
@@ -54,22 +58,26 @@ def test_expand_filament_data_invalid_multicolor():
         "density": 1.24,
         "weights": [{"weight": 1000}],
         "diameters": [1.75],
-        "colors": [{
-            "name": "Multi",
-            "hex": ["FF0000", "00FF00"]
-        }]
+        "colors": [{"name": "Multi", "hex": ["FF0000", "00FF00"]}],
     }
-    with pytest.raises(ValueError, match="has a multi-color hex array but no multi_color_direction is set"):
+    with pytest.raises(
+        ValueError,
+        match="has a multi-color hex array but no multi_color_direction is set",
+    ):
         list(expand_filament_data("Test Brand", filament_data))
 
     # direction specified but hex is a single swatch
     filament_data["colors"][0] = {
         "name": "Single",
         "hex": "FF0000",
-        "multi_color_direction": MultiColorDirection.COAXIAL
+        "multi_color_direction": MultiColorDirection.COAXIAL,
     }
-    with pytest.raises(ValueError, match="has multi_color_direction set but hex is not a multi-color array"):
+    with pytest.raises(
+        ValueError,
+        match="has multi_color_direction set but hex is not a multi-color array",
+    ):
         list(expand_filament_data("Test Brand", filament_data))
+
 
 def test_expand_filament_data_multicolor_hex():
     # A multi-color hex array compiles to color_hexes, with color_hex unset.
@@ -79,16 +87,19 @@ def test_expand_filament_data_multicolor_hex():
         "density": 1.24,
         "weights": [{"weight": 1000, "spool_type": SpoolType.PLASTIC}],
         "diameters": [1.75],
-        "colors": [{
-            "name": "Red/Blue",
-            "hex": ["FF0000", "0000FF"],
-            "multi_color_direction": MultiColorDirection.COAXIAL,
-        }],
+        "colors": [
+            {
+                "name": "Red/Blue",
+                "hex": ["FF0000", "0000FF"],
+                "multi_color_direction": MultiColorDirection.COAXIAL,
+            }
+        ],
     }
     result = list(expand_filament_data("TestBrand", filament_data))[0]
     assert result["color_hex"] is None
     assert result["color_hexes"] == ["FF0000", "0000FF"]
     assert result["multi_color_direction"] == MultiColorDirection.COAXIAL
+
 
 def test_expand_filament_data_valid():
     filament_data = {
@@ -97,13 +108,13 @@ def test_expand_filament_data_valid():
         "density": 1.24,
         "weights": [
             {"weight": 1000.0, "spool_weight": 250.0, "spool_type": SpoolType.PLASTIC},
-            {"weight": 500.0}
+            {"weight": 500.0},
         ],
         "diameters": [1.75, 2.85],
         "colors": [
             {"name": "Fire Red", "hex": "FF0000", "finish": Finish.GLOSSY},
-            {"name": "Matte Black", "hex": "000000", "finish": Finish.MATTE}
-        ]
+            {"name": "Matte Black", "hex": "000000", "finish": Finish.MATTE},
+        ],
     }
     results = list(expand_filament_data("BrandX", filament_data))
 
@@ -167,12 +178,10 @@ def test_spool_type_normalization_and_id_stability():
             {"weight": 900.0},
             {"weight": 1000.0, "spool_type": SpoolType.METAL},
             {"weight": 1000.0, "spool_type": SpoolType.PLASTIC},
-            {"weight": 1000.0, "spool_type": SpoolType.CARDBOARD}
+            {"weight": 1000.0, "spool_type": SpoolType.CARDBOARD},
         ],
         "diameters": [1.75],
-        "colors": [
-            {"name": "Red", "hex": "FF0000"}
-        ]
+        "colors": [{"name": "Red", "hex": "FF0000"}],
     }
 
     results = list(expand_filament_data("TestBrand", filament_data))
@@ -212,7 +221,7 @@ def test_spool_type_normalization_and_id_stability():
             material="PLA",
             weight=1000.0,
             diameter=1.75,
-            spool_type="invalid_value"
+            spool_type="invalid_value",
         )
 
 
@@ -308,4 +317,3 @@ def test_color_display_name_preserves_public_id_input():
     assert result["name"] == "PLA Pure White"
     assert result["id"] == "bambulab_pla_plapurepurewhite_1000_175_p"
     assert "display_name" not in result
-

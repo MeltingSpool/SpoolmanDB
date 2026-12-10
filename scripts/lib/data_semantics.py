@@ -6,8 +6,7 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 
 # ISO 3166-1 alpha-2 country codes. country_of_origin must be one of these when set.
-ISO_3166_1_ALPHA_2 = frozenset(
-    """
+ISO_3166_1_ALPHA_2 = frozenset("""
     AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ
     BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR
     CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR
@@ -18,8 +17,7 @@ ISO_3166_1_ALPHA_2 = frozenset(
     PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI
     SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR
     TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW
-    """.split()
-)
+    """.split())
 
 # A filler is not a polymer, with or without a loading (CF, GF15, 15% Carbon Fiber).
 FILLER_ONLY = re.compile(
@@ -74,7 +72,9 @@ def check_source_data_semantics(
 
     for mat in sorted(valid_materials):
         if FILLER_ONLY.fullmatch(mat.strip()):
-            errors.append(f"{materials_path.name}: '{mat}' is a filler, not a material; use a polymer such as PETG-{mat}")
+            errors.append(
+                f"{materials_path.name}: '{mat}' is a filler, not a material; use a polymer such as PETG-{mat}"
+            )
 
     mfr_to_file: Dict[str, str] = {}
     gtin_locations: Dict[str, List[Tuple[str, str, str, str, str]]] = {}
@@ -100,9 +100,7 @@ def check_source_data_semantics(
         mfr_lower = mfr.lower()
         if mfr_lower in mfr_to_file:
             other_file = mfr_to_file[mfr_lower]
-            errors.append(
-                f"Duplicate manufacturer '{mfr}' (case-insensitive) found in '{other_file}' and '{fname}'"
-            )
+            errors.append(f"Duplicate manufacturer '{mfr}' (case-insensitive) found in '{other_file}' and '{fname}'")
         else:
             mfr_to_file[mfr_lower] = fname
 
@@ -157,8 +155,6 @@ def check_source_data_semantics(
     for gtin, locs in sorted(gtin_locations.items()):
         if len(locs) > 1:
             loc_descs = [f"'{l[0]}' ({l[1]} / {l[2]} / {l[3]} / {l[4]})" for l in locs]
-            warnings.append(
-                f"Duplicate GTIN '{gtin}' found in {len(locs)} places: {', '.join(loc_descs)}"
-            )
+            warnings.append(f"Duplicate GTIN '{gtin}' found in {len(locs)} places: {', '.join(loc_descs)}")
 
     return errors, warnings

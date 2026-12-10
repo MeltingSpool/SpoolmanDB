@@ -10,17 +10,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [80, 100],
       "tds_url": "https://cdn.b2n.bg/files/TDS/B2N%20ASA%20TDS.pdf",
       "colors": [
         {
@@ -50,17 +42,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 50],
       "tds_url": "https://cdn.b2n.bg/files/TDS/B2N%20PLA%20MATTE%20TDS.pdf",
       "colors": [
         {
@@ -86,17 +70,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [0, 50],
       "tds_url": "https://cdn.b2n.bg/files/TDS/B2N%20PLA%20MATTE%20TDS.pdf",
       "colors": [
         {

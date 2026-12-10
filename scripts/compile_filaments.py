@@ -208,9 +208,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                 output_name = color_display_name or formatted_name
 
                 if "hex" not in color_obj:
-                    raise ValueError(
-                        f"Filament {formatted_name} by {manufacturer} has no hex specified."
-                    )
+                    raise ValueError(f"Filament {formatted_name} by {manufacturer} has no hex specified.")
 
                 if isinstance(color_hex_source, list):
                     color_hexes = color_hex_source

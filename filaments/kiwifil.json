@@ -15,10 +15,7 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -195,14 +192,8 @@
           "hex": "FFD700"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [50, 60],
       "density": 1.24,
       "country_of_origin": "NZ"
     },
@@ -220,9 +211,7 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Recycled Black",
@@ -253,14 +242,8 @@
           "hex": "E8E4DC"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [50, 60],
       "density": 1.24,
       "country_of_origin": "NZ"
     },
@@ -274,9 +257,7 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -285,9 +266,7 @@
         {
           "name": "Grey",
           "hex": "969C9D",
-          "sku": [
-            "743966679780"
-          ]
+          "sku": ["743966679780"]
         },
         {
           "name": "Matte Black",
@@ -295,14 +274,8 @@
           "finish": "matte"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [50, 60],
       "density": 1.24,
       "country_of_origin": "NZ"
     },
@@ -320,9 +293,7 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -360,14 +331,8 @@
           "finish": "glossy"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [50, 60],
       "density": 1.24,
       "finish": "glossy",
       "country_of_origin": "NZ"
@@ -381,9 +346,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Sparkly Green Ocean",
@@ -396,14 +359,8 @@
           "pattern": "sparkle"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [50, 60],
       "density": 1.24,
       "pattern": "sparkle",
       "country_of_origin": "NZ"
@@ -422,69 +379,39 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bubblegum Clouds",
-          "hex": [
-            "FFB6C1",
-            "FF85C0",
-            "E8F4FF"
-          ],
+          "hex": ["FFB6C1", "FF85C0", "E8F4FF"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rustic Rainbow",
-          "hex": [
-            "C06040",
-            "8B4513",
-            "D4AF37",
-            "556B2F",
-            "4A2C2A"
-          ],
+          "hex": ["C06040", "8B4513", "D4AF37", "556B2F", "4A2C2A"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Sparkly Green Ocean",
-          "hex": [
-            "1E6B5C",
-            "2E8B57",
-            "4DA6FF"
-          ],
+          "hex": ["1E6B5C", "2E8B57", "4DA6FF"],
           "pattern": "sparkle",
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Sparkly Jungle",
-          "hex": [
-            "2D5A27",
-            "3D7C3F",
-            "556B2F"
-          ],
+          "hex": ["2D5A27", "3D7C3F", "556B2F"],
           "pattern": "sparkle",
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Sparkly Purple Galaxy",
-          "hex": [
-            "4A2C6A",
-            "800080",
-            "1A1A2E"
-          ],
+          "hex": ["4A2C6A", "800080", "1A1A2E"],
           "pattern": "sparkle",
           "multi_color_direction": "longitudinal"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [50, 60],
       "density": 1.24,
       "multi_color_direction": "longitudinal",
       "pattern": "sparkle",
@@ -504,9 +431,7 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green Marble",
@@ -518,14 +443,8 @@
           "hex": "8B8680"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [50, 60],
       "density": 1.24,
       "pattern": "marble",
       "country_of_origin": "NZ"
@@ -544,9 +463,7 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -674,14 +591,8 @@
           "hex": "FFD700"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "extruder_temp_range": [240, 250],
+      "bed_temp_range": [70, 85],
       "density": 1.27,
       "country_of_origin": "NZ"
     },
@@ -695,39 +606,23 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Green Ocean",
-          "hex": [
-            "0F4C3A",
-            "1E6B5C",
-            "2060C0"
-          ],
+          "hex": ["0F4C3A", "1E6B5C", "2060C0"],
           "multi_color_direction": "longitudinal",
           "pattern": "sparkle"
         },
         {
           "name": "Dark Purple Galaxy",
-          "hex": [
-            "2E1A47",
-            "4A2C6A",
-            "101010"
-          ],
+          "hex": ["2E1A47", "4A2C6A", "101010"],
           "multi_color_direction": "longitudinal",
           "pattern": "sparkle"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "extruder_temp_range": [240, 250],
+      "bed_temp_range": [70, 85],
       "density": 1.27,
       "multi_color_direction": "longitudinal",
       "pattern": "sparkle",
@@ -747,23 +642,15 @@
           "spool_weight": 170
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "101010"
         }
       ],
-      "extruder_temp_range": [
-        280,
-        300
-      ],
-      "bed_temp_range": [
-        75,
-        95
-      ],
+      "extruder_temp_range": [280, 300],
+      "bed_temp_range": [75, 95],
       "density": 1.27,
       "country_of_origin": "NZ"
     },
@@ -777,9 +664,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black r",
@@ -862,14 +747,8 @@
           "hex": "EEEA44"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NZ"
     },
     {
@@ -882,9 +761,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Green Ocean",
@@ -895,14 +772,8 @@
           "hex": "B645A9"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NZ"
     },
     {
@@ -915,9 +786,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Army Green",
@@ -1037,14 +906,8 @@
           "hex": "EEEA44"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NZ"
     },
     {
@@ -1057,23 +920,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "rPLA pro",
           "hex": "61C680"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NZ"
     },
     {
@@ -1086,9 +941,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Clear",
@@ -1138,14 +991,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NZ"
     }
   ]

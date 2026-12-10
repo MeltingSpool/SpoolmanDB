@@ -42,28 +42,15 @@
           "spool_weight": 1040.0
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Black",
           "hex": "0f0f0f",
-          "sku": [
-            "EPLA-175BLCK-00750"
-          ],
-          "eans": [
-            "8718924471067"
-          ]
+          "sku": ["EPLA-175BLCK-00750"],
+          "eans": ["8718924471067"]
         },
         {
           "name": "White",
@@ -211,28 +198,15 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Traffic Black",
           "hex": "0f0f0f",
-          "sku": [
-            "PLAE-175TBLK-01000"
-          ],
-          "eans": [
-            "8720847051073"
-          ]
+          "sku": ["PLAE-175TBLK-01000"],
+          "eans": ["8720847051073"]
         },
         {
           "name": "Matt Black",
@@ -439,18 +413,9 @@
           "spool_weight": 600.0
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        65,
-        75
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [65, 75],
       "colors": [
         {
           "name": "White",
@@ -516,34 +481,21 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "APRO-175BLCK-00500"
-          ],
-          "eans": [
-            "8718924471401"
-          ]
+          "sku": ["APRO-175BLCK-00500"],
+          "eans": ["8718924471401"]
         },
         {
           "name": "White",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [100, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/254657?download=true",
       "sds_url": "https://www.formfutura.com/web/content/254658?download=true"
@@ -559,20 +511,13 @@
           "spool_weight": 160
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "EABS-175BLCK-00750"
-          ],
-          "eans": [
-            "8718924471340"
-          ]
+          "sku": ["EABS-175BLCK-00750"],
+          "eans": ["8718924471340"]
         },
         {
           "name": "Bronze",
@@ -627,14 +572,8 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256508?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256507?download=true"
@@ -658,34 +597,21 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "APFR-175BLCK-00500"
-          ],
-          "eans": [
-            "8718924475539"
-          ]
+          "sku": ["APFR-175BLCK-00500"],
+          "eans": ["8718924475539"]
         },
         {
           "name": "White",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        265
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "extruder_temp_range": [240, 265],
+      "bed_temp_range": [100, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/254655?download=true",
       "sds_url": "https://www.formfutura.com/web/content/254656?download=true"
@@ -713,10 +639,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Anthracite Grey",
@@ -725,26 +648,16 @@
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "RTIT-175BLCK-01000"
-          ],
-          "eans": [
-            "8718924478622"
-          ]
+          "sku": ["RTIT-175BLCK-01000"],
+          "eans": ["8718924478622"]
         },
         {
           "name": "White",
           "hex": "F5F5F4"
         }
       ],
-      "extruder_temp_range": [
-        245,
-        265
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ],
+      "extruder_temp_range": [245, 265],
+      "bed_temp_range": [80, 90],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256633?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256634?download=true"
@@ -772,20 +685,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "TITX-175BLCK-00750"
-          ],
-          "eans": [
-            "8718924476130"
-          ]
+          "sku": ["TITX-175BLCK-00750"],
+          "eans": ["8718924476130"]
         },
         {
           "name": "Dark Blue",
@@ -812,14 +718,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        245,
-        270
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "extruder_temp_range": [245, 270],
+      "bed_temp_range": [100, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256648?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256647?download=true"
@@ -840,9 +740,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Traffic Black",
@@ -853,14 +751,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 280],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256472?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256471?download=true"
@@ -885,33 +777,21 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "AXFO-175BLCK-B0500"
-          ],
-          "eans": [
-            "8720847069955"
-          ]
+          "sku": ["AXFO-175BLCK-B0500"],
+          "eans": ["8720847069955"]
         },
         {
           "name": "White",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        285
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "extruder_temp_range": [220, 285],
+      "bed_temp_range": [60, 90],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/266229?download=true",
       "sds_url": "https://www.formfutura.com/web/content/266235?download=true"
@@ -939,33 +819,21 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "AXKV-175BLCK-00500"
-          ],
-          "eans": [
-            "8720629065663"
-          ]
+          "sku": ["AXKV-175BLCK-00500"],
+          "eans": ["8720629065663"]
         },
         {
           "name": "Natural",
           "hex": "EBEFCC"
         }
       ],
-      "extruder_temp_range": [
-        255,
-        265
-      ],
-      "bed_temp_range": [
-        85,
-        95
-      ],
+      "extruder_temp_range": [255, 265],
+      "bed_temp_range": [85, 95],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256474?download=true"
     },
@@ -997,20 +865,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "APOX-175BLCK-00750"
-          ],
-          "eans": [
-            "8718924476277"
-          ]
+          "sku": ["APOX-175BLCK-00750"],
+          "eans": ["8718924476277"]
         },
         {
           "name": "Dark Blue",
@@ -1061,14 +922,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 280],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256142?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256141?download=true"
@@ -1101,29 +956,17 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "AXCF-175BLCK-00500"
-          ],
-          "eans": [
-            "8720629065465"
-          ]
+          "sku": ["AXCF-175BLCK-00500"],
+          "eans": ["8720629065465"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        265
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [240, 265],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256467?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256465?download=true",
@@ -1152,20 +995,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "RAPO-175BLCK-01000"
-          ],
-          "eans": [
-            "8720629060422"
-          ]
+          "sku": ["RAPO-175BLCK-01000"],
+          "eans": ["8720629060422"]
         },
         {
           "name": "Charcoal Grey",
@@ -1176,14 +1012,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        270
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [60, 80],
       "country_of_origin": "NL"
     },
     {
@@ -1206,30 +1036,17 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Natural",
           "hex": "EADAC2",
-          "sku": [
-            "BVOH-175NTRL-00300"
-          ],
-          "eans": [
-            "8719956555299"
-          ]
+          "sku": ["BVOH-175NTRL-00300"],
+          "eans": ["8719956555299"]
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        65,
-        75
-      ],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [65, 75],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256487?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256488?download=true"
@@ -1249,20 +1066,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "EHPS-175BLCK-00750"
-          ],
-          "eans": [
-            "8718924471685"
-          ]
+          "sku": ["EHPS-175BLCK-00750"],
+          "eans": ["8718924471685"]
         },
         {
           "name": "Dark Blue",
@@ -1285,14 +1095,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        245
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [230, 245],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256512?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256511?download=true"
@@ -1308,23 +1112,15 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "LUVOCOM 3F PAHT CF 9891 Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "NL",
       "fill": "carbon fiber"
     },
@@ -1339,30 +1135,17 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Natural",
           "hex": "FFFBE5",
-          "sku": [
-            "PH98-175NTRL-00500"
-          ],
-          "eans": [
-            "8720574297669"
-          ]
+          "sku": ["PH98-175NTRL-00500"],
+          "eans": ["8720574297669"]
         }
       ],
-      "extruder_temp_range": [
-        255,
-        275
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [60, 70],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256549?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256550?download=true"
@@ -1383,30 +1166,17 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PH99-175BLCK-00500"
-          ],
-          "eans": [
-            "8720574297621"
-          ]
+          "sku": ["PH99-175BLCK-00500"],
+          "eans": ["8720574297621"]
         }
       ],
-      "extruder_temp_range": [
-        255,
-        275
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [60, 70],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256551?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256552?download=true"
@@ -1426,29 +1196,17 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PHC9-175BLCK-00500"
-          ],
-          "eans": [
-            "8720629068206"
-          ]
+          "sku": ["PHC9-175BLCK-00500"],
+          "eans": ["8720629068206"]
         }
       ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [60, 80],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256553?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256554?download=true",
@@ -1479,30 +1237,17 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PHCF-175BLCK-00500"
-          ],
-          "eans": [
-            "8720574297706"
-          ]
+          "sku": ["PHCF-175BLCK-00500"],
+          "eans": ["8720574297706"]
         }
       ],
-      "extruder_temp_range": [
-        260,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "extruder_temp_range": [260, 270],
+      "bed_temp_range": [70, 80],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256555?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256556?download=true",
@@ -1523,29 +1268,17 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PHKK-175BLCK-00500"
-          ],
-          "eans": [
-            "8720629068213"
-          ]
+          "sku": ["PHKK-175BLCK-00500"],
+          "eans": ["8720629068213"]
         }
       ],
-      "extruder_temp_range": [
-        270,
-        300
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [270, 300],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256575?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256576?download=true"
@@ -1574,9 +1307,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "LUVOCOM 3F PAHT 9825 Natural",
@@ -1601,22 +1332,12 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "SX06-175TBLK-00500"
-          ],
-          "eans": [
-            "8720574294231"
-          ]
+          "sku": ["SX06-175TBLK-00500"],
+          "eans": ["8720574294231"]
         }
       ],
-      "extruder_temp_range": [
-        255,
-        285
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [255, 285],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/281451?download=true",
       "sds_url": "https://www.formfutura.com/web/content/281453?download=true"
@@ -1649,23 +1370,15 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "LUVOCOM 3F PAHT CF 9891 Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        255,
-        295
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [255, 295],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256638?download=true",
       "sds_url": "https://www.formfutura.com/web/content/290165?download=true",
@@ -1699,29 +1412,17 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "SX65-175BLCK-00500"
-          ],
-          "eans": [
-            "8720574293944"
-          ]
+          "sku": ["SX65-175BLCK-00500"],
+          "eans": ["8720574293944"]
         }
       ],
-      "extruder_temp_range": [
-        255,
-        295
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [255, 295],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256638?download=true",
       "sds_url": "https://www.formfutura.com/web/content/290165?download=true",
@@ -1750,33 +1451,21 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "SX63-175BLCK-00500"
-          ],
-          "eans": [
-            "8720629064161"
-          ]
+          "sku": ["SX63-175BLCK-00500"],
+          "eans": ["8720629064161"]
         },
         {
           "name": "Natural",
           "hex": "DFDFD3"
         }
       ],
-      "extruder_temp_range": [
-        255,
-        295
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [255, 295],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256639?download=true",
       "sds_url": "https://www.formfutura.com/web/content/290166?download=true",
@@ -1793,23 +1482,15 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Kratos CF10 Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "NL",
       "fill": "carbon fiber"
     },
@@ -1828,19 +1509,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "KTPC-175TBLK-00750"
-          ],
-          "eans": [
-            "8720629067643"
-          ]
+          "sku": ["KTPC-175TBLK-00750"],
+          "eans": ["8720629067643"]
         },
         {
           "name": "Clear",
@@ -1855,14 +1530,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        290,
-        320
-      ],
-      "bed_temp_range": [
-        100,
-        130
-      ],
+      "extruder_temp_range": [290, 320],
+      "bed_temp_range": [100, 130],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256573?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256574?download=true"
@@ -1895,29 +1564,17 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "KPC1-175BLCK-00500"
-          ],
-          "eans": [
-            "8720629068077"
-          ]
+          "sku": ["KPC1-175BLCK-00500"],
+          "eans": ["8720629068077"]
         }
       ],
-      "extruder_temp_range": [
-        270,
-        310
-      ],
-      "bed_temp_range": [
-        100,
-        130
-      ],
+      "extruder_temp_range": [270, 310],
+      "bed_temp_range": [100, 130],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256547?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256548?download=true",
@@ -1943,19 +1600,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black Washed",
           "hex": "404040",
-          "sku": [
-            "BFWD-175BLKW-00500"
-          ],
-          "eans": [
-            "8720629065816"
-          ]
+          "sku": ["BFWD-175BLKW-00500"],
+          "eans": ["8720629065816"]
         },
         {
           "name": "Brown Washed",
@@ -1974,14 +1625,8 @@
           "hex": "FFFFE5"
         }
       ],
-      "extruder_temp_range": [
-        180,
-        200
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "extruder_temp_range": [180, 200],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256491?download=true"
     },
@@ -1996,29 +1641,17 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "D9D8DE",
-          "sku": [
-            "BPCL-175NTRL-00500"
-          ],
-          "eans": [
-            "8720629067278"
-          ]
+          "sku": ["BPCL-175NTRL-00500"],
+          "eans": ["8720629067278"]
         }
       ],
-      "extruder_temp_range": [
-        95,
-        130
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "extruder_temp_range": [95, 130],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256489?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256490?download=true"
@@ -2043,9 +1676,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2056,14 +1687,8 @@
           "hex": "F2EFE9"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        85,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [85, 100],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256483?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256484?download=true",
@@ -2096,19 +1721,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "ATAX-175TBLK-01000"
-          ],
-          "eans": [
-            "8720629067742"
-          ]
+          "sku": ["ATAX-175TBLK-01000"],
+          "eans": ["8720629067742"]
         },
         {
           "name": "Clear",
@@ -2119,14 +1738,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        85,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [85, 100],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256479?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256480?download=true"
@@ -2142,23 +1755,15 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "AthenaX CF10 Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NL",
       "fill": "carbon fiber"
     },
@@ -2182,23 +1787,15 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        85,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [85, 100],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256481?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256482?download=true",
@@ -2215,29 +1812,17 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "PKCF-175CRBK-00500"
-          ],
-          "eans": [
-            "8719956556418"
-          ]
+          "sku": ["PKCF-175CRBK-00500"],
+          "eans": ["8719956556418"]
         }
       ],
-      "extruder_temp_range": [
-        400,
-        450
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [400, 450],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256579?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256580?download=true",
@@ -2254,29 +1839,17 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "DFDFD3",
-          "sku": [
-            "PEEK-175NTRL-00500"
-          ],
-          "eans": [
-            "8719956556357"
-          ]
+          "sku": ["PEEK-175NTRL-00500"],
+          "eans": ["8719956556357"]
         }
       ],
-      "extruder_temp_range": [
-        370,
-        420
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [370, 420],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256577?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256578?download=true"
@@ -2292,29 +1865,17 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Grey",
           "hex": "5E5E5E",
-          "sku": [
-            "PI50-175GREY-00500"
-          ],
-          "eans": [
-            "8720629068237"
-          ]
+          "sku": ["PI50-175GREY-00500"],
+          "eans": ["8720629068237"]
         }
       ],
-      "extruder_temp_range": [
-        400,
-        450
-      ],
-      "bed_temp_range": [
-        130,
-        150
-      ],
+      "extruder_temp_range": [400, 450],
+      "bed_temp_range": [130, 150],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256581?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256582?download=true"
@@ -2330,25 +1891,16 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "DBDABD",
-          "sku": [
-            "PEI9-175NTRL-00500"
-          ],
-          "eans": [
-            "8719956556531"
-          ]
+          "sku": ["PEI9-175NTRL-00500"],
+          "eans": ["8719956556531"]
         }
       ],
-      "extruder_temp_range": [
-        350,
-        390
-      ],
+      "extruder_temp_range": [350, 390],
       "bed_temp": 120,
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256601?download=true"
@@ -2369,33 +1921,21 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "EA9E3F",
-          "sku": [
-            "PEI1-175NTRL-00500"
-          ],
-          "eans": [
-            "8719956556470"
-          ]
+          "sku": ["PEI1-175NTRL-00500"],
+          "eans": ["8719956556470"]
         },
         {
           "name": "9085 Natural",
           "hex": "EADAC2"
         }
       ],
-      "extruder_temp_range": [
-        360,
-        400
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [360, 400],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "NL"
     },
     {
@@ -2414,29 +1954,17 @@
           "spool_weight": 155
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "5D4A2D",
-          "sku": [
-            "PEKK-175NTRL-00200"
-          ],
-          "eans": [
-            "8719956556586"
-          ]
+          "sku": ["PEKK-175NTRL-00200"],
+          "eans": ["8719956556586"]
         }
       ],
-      "extruder_temp_range": [
-        320,
-        360
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ],
+      "extruder_temp_range": [320, 360],
+      "bed_temp_range": [120, 160],
       "country_of_origin": "NL",
       "sds_url": "https://www.formfutura.com/web/content/256583?download=true"
     },
@@ -2451,9 +1979,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bright Red Orange",
@@ -2478,12 +2004,8 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "HPPE-175TBLK-00250"
-          ],
-          "eans": [
-            "8720629061436"
-          ]
+          "sku": ["HPPE-175TBLK-00250"],
+          "eans": ["8720629061436"]
         },
         {
           "name": "Traffic Red",
@@ -2510,14 +2032,8 @@
           "hex": "06B100"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256571?download=true"
     },
@@ -2549,10 +2065,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -2607,14 +2120,8 @@
           "hex": "F3C102"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 80],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256630?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256629?download=true"
@@ -2642,19 +2149,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "BPTG-175BLCK-01000"
-          ],
-          "eans": [
-            "8720847069016"
-          ]
+          "sku": ["BPTG-175BLCK-01000"],
+          "eans": ["8720847069016"]
         },
         {
           "name": "Blue",
@@ -2694,14 +2195,8 @@
           "hex": "FFF700"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [80, 90],
       "country_of_origin": "NL"
     },
     {
@@ -2724,19 +2219,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "2B2B2B",
-          "sku": [
-            "CFC3-175BLCK-00500"
-          ],
-          "eans": [
-            "8720847060747"
-          ]
+          "sku": ["CFC3-175BLCK-00500"],
+          "eans": ["8720847060747"]
         }
       ],
       "country_of_origin": "NL",
@@ -2769,20 +2258,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "CRBF-175BLCK-00250"
-          ],
-          "eans": [
-            "8720574298017"
-          ]
+          "sku": ["CRBF-175BLCK-00250"],
+          "eans": ["8720574298017"]
         },
         {
           "name": "Green",
@@ -2793,14 +2275,8 @@
           "hex": "727376"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        275
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 275],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256493?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256492?download=true"
@@ -2828,20 +2304,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "PTGE-175TBLK-01000"
-          ],
-          "eans": [
-            "8720847053312"
-          ]
+          "sku": ["PTGE-175TBLK-01000"],
+          "eans": ["8720847053312"]
         },
         {
           "name": "Blue Lilac",
@@ -2921,14 +2390,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/281456?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256516?download=true"
@@ -2956,20 +2419,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Blinded Black",
           "hex": "000000",
-          "sku": [
-            "HDGL-175BBLK-00750"
-          ],
-          "eans": [
-            "8718924473238"
-          ]
+          "sku": ["HDGL-175BBLK-00750"],
+          "eans": ["8718924473238"]
         },
         {
           "name": "Blinded Bronze",
@@ -3079,14 +2535,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [80, 90],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256561?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256562?download=true"
@@ -3107,33 +2557,21 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "PGFR-175TBLK-B0500"
-          ],
-          "eans": [
-            "8720629068299"
-          ]
+          "sku": ["PGFR-175TBLK-B0500"],
+          "eans": ["8720629068299"]
         },
         {
           "name": "Traffic White",
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        225,
-        270
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [225, 270],
+      "bed_temp_range": [60, 80],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/263077?download=true",
       "sds_url": "https://www.formfutura.com/web/content/263073?download=true"
@@ -3153,9 +2591,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Clear",
@@ -3184,12 +2620,8 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "RFPE-175TBLK-00750"
-          ],
-          "eans": [
-            "8720629063355"
-          ]
+          "sku": ["RFPE-175TBLK-00750"],
+          "eans": ["8720629063355"]
         },
         {
           "name": "Traffic Green",
@@ -3208,14 +2640,8 @@
           "hex": "FFF700"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        75,
-        80
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [75, 80],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256624?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256623?download=true"
@@ -3243,19 +2669,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "BPLA-175BLCK-01000"
-          ],
-          "eans": [
-            "8720847069351"
-          ]
+          "sku": ["BPLA-175BLCK-01000"],
+          "eans": ["8720847069351"]
         },
         {
           "name": "Dark Blue",
@@ -3294,14 +2714,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 240],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL"
     },
     {
@@ -3315,9 +2729,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Apricot",
@@ -3356,14 +2768,8 @@
           "hex": "E6EAEF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "finish": "matte"
     },
@@ -3382,30 +2788,18 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "00C26B",
           "glow": true,
-          "sku": [
-            "EPLG-175GREN-00750"
-          ],
-          "eans": [
-            "8718924471005"
-          ]
+          "sku": ["EPLG-175GREN-00750"],
+          "eans": ["8718924471005"]
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL"
     },
     {
@@ -3431,20 +2825,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Birch",
           "hex": "C9C6A7",
-          "sku": [
-            "EWOD-175BRCH-00500"
-          ],
-          "eans": [
-            "8718924475805"
-          ]
+          "sku": ["EWOD-175BRCH-00500"],
+          "eans": ["8718924475805"]
         },
         {
           "name": "Cedar",
@@ -3471,14 +2858,8 @@
           "hex": "AB9925"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [190, 240],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256523?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256522?download=true"
@@ -3498,20 +2879,13 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Andromeda Purple",
           "hex": "9F6979",
-          "sku": [
-            "GPLA-175APUR-00750"
-          ],
-          "eans": [
-            "8719956552243"
-          ]
+          "sku": ["GPLA-175APUR-00750"],
+          "eans": ["8719956552243"]
         },
         {
           "name": "Callisto Yellow",
@@ -3558,14 +2932,8 @@
           "hex": "ABACB0"
         }
       ],
-      "extruder_temp_range": [
-        185,
-        215
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256560?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256559?download=true"
@@ -3590,10 +2958,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Blue",
@@ -3610,12 +2975,8 @@
         {
           "name": "ColorMorph Blue & Green",
           "hex": "0000FF",
-          "sku": [
-            "HPLC-175BUGN-00750"
-          ],
-          "eans": [
-            "8720629060231"
-          ]
+          "sku": ["HPLC-175BUGN-00750"],
+          "eans": ["8720629060231"]
         },
         {
           "name": "ColorMorph Gold & Silver",
@@ -3680,26 +3041,16 @@
         {
           "name": "White",
           "hex": "FFFFFF",
-          "sku": [
-            "HPLA-175WHTE-00750"
-          ],
-          "eans": [
-            "8720574292701"
-          ]
+          "sku": ["HPLA-175WHTE-00750"],
+          "eans": ["8720574292701"]
         },
         {
           "name": "Yellow",
           "hex": "E4FF33"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "NL",
       "finish": "glossy",
       "tds_url": "https://www.formfutura.com/web/content/256566?download=true",
@@ -3716,9 +3067,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bright Red Orange",
@@ -3743,12 +3092,8 @@
         {
           "name": "Traffic Black",
           "hex": "000000",
-          "sku": [
-            "HPPL-175TBLK-00750"
-          ],
-          "eans": [
-            "8720629061689"
-          ]
+          "sku": ["HPPL-175TBLK-00750"],
+          "eans": ["8720629061689"]
         },
         {
           "name": "Traffic Red",
@@ -3775,14 +3120,8 @@
           "hex": "67B357"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256572?download=true"
     },
@@ -3797,9 +3136,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "EasyFil e",
@@ -3844,12 +3181,8 @@
         {
           "name": "Matt Stealth Black",
           "hex": "000000",
-          "sku": [
-            "MPLA-175SHBK-00250"
-          ],
-          "eans": [
-            "8720574298512"
-          ]
+          "sku": ["MPLA-175SHBK-00250"],
+          "eans": ["8720574298512"]
         },
         {
           "name": "Matt Stealth White",
@@ -3864,14 +3197,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "finish": "matte"
     },
@@ -3886,43 +3213,27 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ancient Bronze",
           "hex": "8C7354",
-          "sku": [
-            "MFBZ-175NTRL-00250"
-          ],
-          "eans": [
-            "8720574299809"
-          ]
+          "sku": ["MFBZ-175NTRL-00250"],
+          "eans": ["8720574299809"]
         },
         {
           "name": "Brass",
           "hex": "998D58",
-          "sku": [
-            "MFBS-175NTRL-00250"
-          ],
-          "eans": [
-            "8720629067841"
-          ]
+          "sku": ["MFBS-175NTRL-00250"],
+          "eans": ["8720629067841"]
         },
         {
           "name": "Classic Copper Natural",
           "hex": "8D5D4F"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL"
     },
     {
@@ -3940,9 +3251,7 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3981,14 +3290,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL"
     },
     {
@@ -4002,9 +3305,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Atomic Green",
@@ -4042,26 +3343,16 @@
         {
           "name": "Strong Black",
           "hex": "000000",
-          "sku": [
-            "PPLA-175SBLK-01000"
-          ],
-          "eans": [
-            "8718924471814"
-          ]
+          "sku": ["PPLA-175SBLK-01000"],
+          "eans": ["8718924471814"]
         },
         {
           "name": "Sweet Purple",
           "hex": "963877"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256613?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256614?download=true"
@@ -4077,19 +3368,13 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "RPLA-175BLCK-01000"
-          ],
-          "eans": [
-            "8718924478585"
-          ]
+          "sku": ["RPLA-175BLCK-01000"],
+          "eans": ["8718924478585"]
         },
         {
           "name": "Caramel",
@@ -4120,14 +3405,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256632?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256631?download=true"
@@ -4143,19 +3422,13 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Concrete",
           "hex": "B6B9BD",
-          "sku": [
-            "STNF-175CNCT-00500"
-          ],
-          "eans": [
-            "8718924478370"
-          ]
+          "sku": ["STNF-175CNCT-00500"],
+          "eans": ["8718924478370"]
         },
         {
           "name": "Granite",
@@ -4170,14 +3443,8 @@
           "hex": "CD5A2E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL"
     },
     {
@@ -4191,9 +3458,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Blue",
@@ -4224,14 +3489,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "NL",
       "finish": "matte"
     },
@@ -4246,9 +3505,7 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Centaur Black",
@@ -4265,22 +3522,12 @@
         {
           "name": "LUVOCOM 3F CF 9928 Black",
           "hex": "000000",
-          "sku": [
-            "PPCF-175BLCK-00500"
-          ],
-          "eans": [
-            "8720574297744"
-          ]
+          "sku": ["PPCF-175BLCK-00500"],
+          "eans": ["8720574297744"]
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "NL",
       "fill": "carbon fiber"
     },
@@ -4295,19 +3542,13 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "LUVOCOM 3F CF 9938 Black",
           "hex": "373737",
-          "sku": [
-            "PSCF-175BLCK-00500"
-          ],
-          "eans": [
-            "8720629067285"
-          ]
+          "sku": ["PSCF-175BLCK-00500"],
+          "eans": ["8720629067285"]
         }
       ],
       "country_of_origin": "NL",
@@ -4328,19 +3569,13 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "EADAC2",
-          "sku": [
-            "PPSU-175NTRL-00500"
-          ],
-          "eans": [
-            "8719956556654"
-          ]
+          "sku": ["PPSU-175NTRL-00500"],
+          "eans": ["8719956556654"]
         }
       ],
       "country_of_origin": "NL",
@@ -4359,33 +3594,21 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "AquaSolve – Natural",
           "hex": "F2EFE9",
-          "sku": [
-            "AQSV-175NTRL-00300"
-          ],
-          "eans": [
-            "8718924471388"
-          ]
+          "sku": ["AQSV-175NTRL-00300"],
+          "eans": ["8718924471388"]
         },
         {
           "name": "Atlas Support Red",
           "hex": "EC0000"
         }
       ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256478?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256477?download=true"
@@ -4401,19 +3624,13 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "30D Black",
           "hex": "000000",
-          "sku": [
-            "FX30-175BLCK-00500"
-          ],
-          "eans": [
-            "8720847061003"
-          ]
+          "sku": ["FX30-175BLCK-00500"],
+          "eans": ["8720847061003"]
         },
         {
           "name": "30D White",
@@ -4426,12 +3643,8 @@
         {
           "name": "40D Black",
           "hex": "000000",
-          "sku": [
-            "FX40-175BLCK-00500"
-          ],
-          "eans": [
-            "8720847061027"
-          ]
+          "sku": ["FX40-175BLCK-00500"],
+          "eans": ["8720847061027"]
         },
         {
           "name": "40D White",
@@ -4453,19 +3666,13 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "90A Black",
           "hex": "000000",
-          "sku": [
-            "PF90-175BLCK-00500"
-          ],
-          "eans": [
-            "8720574291315"
-          ]
+          "sku": ["PF90-175BLCK-00500"],
+          "eans": ["8720574291315"]
         },
         {
           "name": "90A Clear",
@@ -4498,12 +3705,8 @@
         {
           "name": "98A Black",
           "hex": "000000",
-          "sku": [
-            "PF98-175BLCK-00500"
-          ],
-          "eans": [
-            "8719956552052"
-          ]
+          "sku": ["PF98-175BLCK-00500"],
+          "eans": ["8719956552052"]
         },
         {
           "name": "98A Clear",
@@ -4534,14 +3737,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "NL"
     },
     {
@@ -4555,30 +3752,18 @@
           "spool_weight": 160
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
           "hex": "A8C9A6",
           "glow": true,
-          "sku": [
-            "EABG-175GREN-00750"
-          ],
-          "eans": [
-            "8718924471326"
-          ]
+          "sku": ["EABG-175GREN-00750"],
+          "eans": ["8718924471326"]
         }
       ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [100, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/256509?download=true",
       "sds_url": "https://www.formfutura.com/web/content/256510?download=true"
@@ -4594,23 +3779,15 @@
           "spool_weight": 185
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
           "hex": "E5DCA4"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "NL",
       "tds_url": "https://www.formfutura.com/web/content/306558?download=true",
       "sds_url": "https://www.formfutura.com/web/content/306588?download=true"

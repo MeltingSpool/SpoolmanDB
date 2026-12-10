@@ -12,9 +12,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 200,
       "bed_temp": 55,
       "colors": [
@@ -29,9 +27,7 @@
         {
           "name": "Grey",
           "hex": "B4B9C4",
-          "sku": [
-            "Z00003D-GR"
-          ]
+          "sku": ["Z00003D-GR"]
         }
       ],
       "country_of_origin": "CN"
@@ -47,9 +43,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 205,
       "bed_temp": 55,
       "finish": "matte",
@@ -75,17 +69,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Fluo Blue",
@@ -128,17 +114,9 @@
           "spool_weight": 162
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 70],
       "finish": "matte",
       "colors": [
         {

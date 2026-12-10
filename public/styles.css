@@ -731,10 +731,9 @@ main {
 
 .filter-rail {
     display: grid;
-    grid-template-columns: minmax(210px, 1.35fr) repeat(
-            4,
-            minmax(130px, 1fr)
-        ) 54px;
+    grid-template-columns:
+        minmax(210px, 1.35fr) repeat(4, minmax(130px, 1fr))
+        54px;
     gap: 12px;
     align-items: end;
     padding: 14px;

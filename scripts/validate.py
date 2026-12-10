@@ -39,6 +39,7 @@ TEMP_BANDS = {
     "bed_temp": (0, 160),
 }
 
+
 @FORMAT_CHECKER.checks("uri")
 def _check_uri(val):
     if not isinstance(val, str):
@@ -70,46 +71,58 @@ def check_filament_name(
     warnings: list[tuple[str, str | None]] = []
 
     if color_count > 1 and PLACEHOLDER not in name:
-        errors.append((
-            f"name {name!r} is missing the {PLACEHOLDER} placeholder",
-            f'Use "name": "{PLACEHOLDER}"',
-        ))
+        errors.append(
+            (
+                f"name {name!r} is missing the {PLACEHOLDER} placeholder",
+                f'Use "name": "{PLACEHOLDER}"',
+            )
+        )
         return errors, warnings
 
     if not name or name != name.strip() or "  " in name:
-        errors.append((
-            f"name {name!r} is empty or has leading, trailing or doubled whitespace",
-            None,
-        ))
+        errors.append(
+            (
+                f"name {name!r} is empty or has leading, trailing or doubled whitespace",
+                None,
+            )
+        )
 
     remainder = squash(name.replace(PLACEHOLDER, ""))
     _material = squash(material)
     _manufacturer = squash(manufacturer)
 
     if remainder in {_material, base_material(_material)}:
-        errors.append((
-            f"name {name!r} is just the material, which is already in the material field",
-            f'use "name": "{PLACEHOLDER}"',
-        ))
+        errors.append(
+            (
+                f"name {name!r} is just the material, which is already in the material field",
+                f'use "name": "{PLACEHOLDER}"',
+            )
+        )
     elif _material in remainder or base_material(_material) in remainder:
         if not (_material == "pp" and " pp " not in remainder):
-            warnings.append((
-                f"name {name!r} repeats the material name",
-                "the material is already a field, drop it from the name unless "
-                "it is genuinely part of the product name",
-            ))
+            warnings.append(
+                (
+                    f"name {name!r} repeats the material name",
+                    "the material is already a field, drop it from the name unless "
+                    "it is genuinely part of the product name",
+                )
+            )
 
     if remainder in {_manufacturer, _manufacturer + _material}:
-        errors.append((
-            f"name {name!r} is just the manufacturer, which is already in the manufacturer field",
-            f'use "name": "{PLACEHOLDER}"',
-        ))
+        errors.append(
+            (
+                f"name {name!r} is just the manufacturer, which is already in the manufacturer field",
+                f'use "name": "{PLACEHOLDER}"',
+            )
+        )
     elif _manufacturer and _manufacturer in remainder:
-        warnings.append((
-            f"name {name!r} repeats the manufacturer name",
-            "the manufacturer is already a field, drop it from the name unless "
-            "it is genuinely part of the product name",
-        ))
+        warnings.append(
+            (
+                f"name {name!r} repeats the manufacturer name",
+                "the manufacturer is already a field, drop it from the name unless "
+                "it is genuinely part of the product name",
+            )
+        )
 
     return errors, warnings
 
@@ -126,36 +139,41 @@ def check_colors(
         name = color.get("name", "")
 
         if PLACEHOLDER in name:
-            errors.append((
-                f"color name {name!r} contains {PLACEHOLDER}",
-                "the placeholder belongs in the filament name field; this field "
-                "takes the literal color name",
-            ))
+            errors.append(
+                (
+                    f"color name {name!r} contains {PLACEHOLDER}",
+                    "the placeholder belongs in the filament name field; this field " "takes the literal color name",
+                )
+            )
         if name != name.strip() or "  " in name:
-            errors.append((
-                f"color name {name!r} has leading, trailing or doubled whitespace",
-                None,
-            ))
+            errors.append(
+                (
+                    f"color name {name!r} has leading, trailing or doubled whitespace",
+                    None,
+                )
+            )
 
         key = squash(name)
         if key in seen:
-            errors.append((
-                f"duplicate color name {name!r} (also at color[{seen[key]}])",
-                None,
-            ))
+            errors.append(
+                (
+                    f"duplicate color name {name!r} (also at color[{seen[key]}])",
+                    None,
+                )
+            )
         else:
             seen[key] = i
 
         # The hex shape (swatch or multi-color array) is enforced by the
         # schema; tie multi-color arrays to multi_color_direction here.
         hex_value = color.get("hex")
-        if isinstance(hex_value, list) != (
-            "multi_color_direction" in color or "multi_color_direction" in filament
-        ):
-            errors.append((
-                f"color {name!r}: multi-color hex and multi_color_direction must be set together",
-                None,
-            ))
+        if isinstance(hex_value, list) != ("multi_color_direction" in color or "multi_color_direction" in filament):
+            errors.append(
+                (
+                    f"color {name!r}: multi-color hex and multi_color_direction must be set together",
+                    None,
+                )
+            )
 
         if isinstance(hex_value, list):
             hex_values = hex_value
@@ -166,11 +184,12 @@ def check_colors(
         for value in hex_values:
             v = value.lower()[:6]
             if v not in PURE_HEX_OK and re.fullmatch(r"(00|ff|80|c0|40){3}", v):
-                warnings.append((
-                    f"color {name!r} uses the pure CSS value {value!r}",
-                    "real filament rarely lands exactly on a web colour; take it "
-                    "from a product photo",
-                ))
+                warnings.append(
+                    (
+                        f"color {name!r} uses the pure CSS value {value!r}",
+                        "real filament rarely lands exactly on a web colour; take it " "from a product photo",
+                    )
+                )
 
     return errors, warnings
 
@@ -186,37 +205,41 @@ def check_numbers(
     band = DENSITY_BANDS.get(base_material(material))
     density = filament["density"]
     if band and not (band[0] <= density <= band[1]):
-        warnings.append((
-            f"density {density} is outside the usual {band[0]}-{band[1]} for {material}",
-            "fine if the manufacturer publishes it (filled and foaming filaments "
-            "differ a lot); link the source in the PR",
-        ))
+        warnings.append(
+            (
+                f"density {density} is outside the usual {band[0]}-{band[1]} for {material}",
+                "fine if the manufacturer publishes it (filled and foaming filaments "
+                "differ a lot); link the source in the PR",
+            )
+        )
 
     for field, (lo, hi) in TEMP_BANDS.items():
         if field in filament and not (lo <= filament[field] <= hi):
-            errors.append((
-                f"{field} {filament[field]} is outside {lo}-{hi}",
-                None,
-            ))
+            errors.append(
+                (
+                    f"{field} {filament[field]} is outside {lo}-{hi}",
+                    None,
+                )
+            )
         # Reversed ranges (min > max) are reported by check_source_data_semantics.
         rng = filament.get(f"{field}_range")
         if rng and field in filament and not (rng[0] <= filament[field] <= rng[1]):
-            errors.append((
-                f"{field} {filament[field]} lies outside its own {field}_range {rng}",
-                None,
-            ))
+            errors.append(
+                (
+                    f"{field} {filament[field]} lies outside its own {field}_range {rng}",
+                    None,
+                )
+            )
 
-    combos = (
-        len(filament.get("weights", []))
-        * len(filament.get("diameters", []))
-        * len(filament.get("colors", []))
-    )
+    combos = len(filament.get("weights", [])) * len(filament.get("diameters", [])) * len(filament.get("colors", []))
     if combos > 60:
-        warnings.append((
-            f"expands to {combos} database entries",
-            "every weight x diameter x colour combination is generated; split the "
-            "object up if some of those combinations are not actually sold",
-        ))
+        warnings.append(
+            (
+                f"expands to {combos} database entries",
+                "every weight x diameter x colour combination is generated; split the "
+                "object up if some of those combinations are not actually sold",
+            )
+        )
 
     return errors, warnings
 
@@ -252,14 +275,13 @@ def validate_against(
 ) -> bool:
     """Validate already-loaded JSON data against a schema; print and fail on error."""
     try:
-        jsonschema.validate(
-            instance=data, schema=schema, format_checker=FORMAT_CHECKER
-        )
+        jsonschema.validate(instance=data, schema=schema, format_checker=FORMAT_CHECKER)
         return True
     except Exception as e:
         print(f"Validation failed for {data_name} with schema {schema_path.name}:")
         print(e)
         return False
+
 
 def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> bool:
     """Run schema and name/color/number checks over already-loaded source files."""
@@ -267,9 +289,7 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
 
     for fname, data in sources.items():
         try:
-            jsonschema.validate(
-                instance=data, schema=schema, format_checker=FORMAT_CHECKER
-            )
+            jsonschema.validate(instance=data, schema=schema, format_checker=FORMAT_CHECKER)
             manufacturer = data.get("manufacturer", "")
 
             expected_stem = re.sub(r"[^a-z0-9]", "", unidecode(manufacturer.lower()))
@@ -314,6 +334,7 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
 
     return all_valid
 
+
 def main():
     parser = argparse.ArgumentParser(description="Validate SpoolmanDB data files.")
     args = parser.parse_args()
@@ -335,7 +356,9 @@ def main():
 
     print("\nValidating materials.json...")
     if validate_against(
-        materials_schema_path, load_json(materials_schema_path), materials,
+        materials_schema_path,
+        load_json(materials_schema_path),
+        materials,
         materials_data_path.name,
     ):
         print("✓ materials.json is valid.")
@@ -363,8 +386,10 @@ def main():
 
     print("\nChecking semantic data integrity...")
     sem_errors, sem_warnings = check_source_data_semantics(
-        filaments_dir, materials_data_path,
-        source_data=sources, materials_data=materials,
+        filaments_dir,
+        materials_data_path,
+        source_data=sources,
+        materials_data=materials,
     )
     for warn in sem_warnings:
         print(f"WARN semantics: {warn}")
@@ -393,8 +418,10 @@ def main():
     if compiled_data.exists():
         print("\nValidating compiled filaments.json...")
         if validate_against(
-            compiled_schema, load_json(compiled_schema),
-            load_json(compiled_data), compiled_data.name,
+            compiled_schema,
+            load_json(compiled_schema),
+            load_json(compiled_data),
+            compiled_data.name,
         ):
             print("✓ Compiled filaments.json is valid.")
         else:
@@ -402,6 +429,7 @@ def main():
 
     if not success:
         sys.exit(1)
+
 
 if __name__ == "__main__":
     main()

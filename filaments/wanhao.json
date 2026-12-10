@@ -12,17 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 220],
+      "bed_temp_range": [0, 70],
       "colors": [
         {
           "name": "Black",
@@ -87,17 +79,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        40,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [40, 70],
       "colors": [
         {
           "name": "Black",
@@ -123,9 +107,7 @@
         {
           "name": "Grey",
           "hex": "818382",
-          "sku": [
-            "W3DPETGGREY1000"
-          ]
+          "sku": ["W3DPETGGREY1000"]
         },
         {
           "name": "Yellow",
@@ -153,17 +135,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        250
-      ],
-      "bed_temp_range": [
-        80,
-        120
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 250],
+      "bed_temp_range": [80, 120],
       "colors": [
         {
           "name": "Black",

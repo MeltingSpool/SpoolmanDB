@@ -11,69 +11,36 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "glossy",
       "multi_color_direction": "coaxial",
       "colors": [
         {
           "name": "Black & Green",
-          "hex": [
-            "000000",
-            "228b22"
-          ],
-          "sku": [
-            "B0BR91CMR6"
-          ]
+          "hex": ["000000", "228b22"],
+          "sku": ["B0BR91CMR6"]
         },
         {
           "name": "Black & Purple",
-          "hex": [
-            "000000",
-            "800080"
-          ],
-          "sku": [
-            "B0BKKXVHDY"
-          ]
+          "hex": ["000000", "800080"],
+          "sku": ["B0BKKXVHDY"]
         },
         {
           "name": "Black & Red",
-          "hex": [
-            "000000",
-            "cc0000"
-          ],
-          "sku": [
-            "B0BR8YPXV8"
-          ]
+          "hex": ["000000", "cc0000"],
+          "sku": ["B0BR8YPXV8"]
         },
         {
           "name": "Green & Blue",
-          "hex": [
-            "228b22",
-            "0066cc"
-          ],
-          "sku": [
-            "B09P16NPXC"
-          ]
+          "hex": ["228b22", "0066cc"],
+          "sku": ["B09P16NPXC"]
         },
         {
           "name": "Silver & Blue",
-          "hex": [
-            "c0c0c0",
-            "0066cc"
-          ],
-          "sku": [
-            "B09P16HBS9"
-          ]
+          "hex": ["c0c0c0", "0066cc"],
+          "sku": ["B09P16HBS9"]
         }
       ],
       "country_of_origin": "CN"
@@ -88,41 +55,21 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "glossy",
       "multi_color_direction": "coaxial",
       "colors": [
         {
           "name": "Black-Purple-Blue",
-          "hex": [
-            "000000",
-            "800080",
-            "0066cc"
-          ],
-          "sku": [
-            "B0BRD94DMK"
-          ]
+          "hex": ["000000", "800080", "0066cc"],
+          "sku": ["B0BRD94DMK"]
         },
         {
           "name": "Gold-Red-Black",
-          "hex": [
-            "daa520",
-            "cc0000",
-            "000000"
-          ],
-          "sku": [
-            "B09P15RM22"
-          ]
+          "hex": ["daa520", "cc0000", "000000"],
+          "sku": ["B09P15RM22"]
         }
       ],
       "country_of_origin": "CN"
@@ -137,17 +84,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "glossy",
       "multi_color_direction": "longitudinal",
       "colors": [
@@ -162,9 +101,7 @@
             "4b0082",
             "8b00ff"
           ],
-          "sku": [
-            "B09P17LT2P"
-          ]
+          "sku": ["B09P17LT2P"]
         },
         {
           "name": "Rainbow Shiny",
@@ -177,9 +114,7 @@
             "4b0082",
             "8b00ff"
           ],
-          "sku": [
-            "B09TTMCYHF"
-          ]
+          "sku": ["B09TTMCYHF"]
         },
         {
           "name": "Silk Rainbow",
@@ -192,22 +127,12 @@
             "4b0082",
             "8b00ff"
           ],
-          "sku": [
-            "B09P16QB32"
-          ]
+          "sku": ["B09P16QB32"]
         },
         {
           "name": "Vintage Metal Rainbow",
-          "hex": [
-            "b87333",
-            "c0c0c0",
-            "daa520",
-            "cd7f32",
-            "8b4513"
-          ],
-          "sku": [
-            "B09TTP1F4P"
-          ]
+          "hex": ["b87333", "c0c0c0", "daa520", "cd7f32", "8b4513"],
+          "sku": ["B09TTP1F4P"]
         }
       ],
       "country_of_origin": "CN"
@@ -222,30 +147,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "glossy",
       "multi_color_direction": "coaxial",
       "colors": [
         {
           "name": "Tri-Color Rainbow 4-Pack",
-          "hex": [
-            "ff0000",
-            "00ff00",
-            "0000ff"
-          ],
-          "sku": [
-            "B0BKKW518Z"
-          ]
+          "hex": ["ff0000", "00ff00", "0000ff"],
+          "sku": ["B0BKKW518Z"]
         }
       ],
       "country_of_origin": "CN"
@@ -260,32 +171,16 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 90],
       "multi_color_direction": "longitudinal",
       "colors": [
         {
           "name": "Red Green Blue Purple Orange",
-          "hex": [
-            "cc0000",
-            "228b22",
-            "0066cc",
-            "800080",
-            "ff8c00"
-          ],
+          "hex": ["cc0000", "228b22", "0066cc", "800080", "ff8c00"],
           "translucent": true,
-          "sku": [
-            "B0B5YDRXXG"
-          ]
+          "sku": ["B0B5YDRXXG"]
         }
       ],
       "country_of_origin": "CN"
@@ -300,9 +195,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dual Color Black Green",
@@ -373,14 +266,8 @@
           "hex": "CE8D00"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "CN"
     }
   ]

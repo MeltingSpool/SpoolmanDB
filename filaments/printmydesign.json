@@ -10,14 +10,8 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [190, 220],
       "bed_temp": 0,
       "tds_url": "https://septillion.co.th/product/pmd-pla/",
       "colors": [
@@ -40,18 +34,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        50,
-        100
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [50, 100],
       "tds_url": "https://septillion.co.th/en/product/printmydesign-abs-pro-filament/",
       "colors": [
         {

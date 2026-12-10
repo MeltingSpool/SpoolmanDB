@@ -12,13 +12,8 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        240
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 240],
       "bed_temp": 80,
       "colors": [
         {
@@ -36,9 +31,7 @@
         {
           "name": "Gray",
           "hex": "BABFC7",
-          "sku": [
-            "3DP-ABS1.75-01-GR"
-          ]
+          "sku": ["3DP-ABS1.75-01-GR"]
         },
         {
           "name": "Red",

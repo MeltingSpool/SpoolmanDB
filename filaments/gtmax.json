@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        100,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [100, 100],
       "colors": [
         {
           "name": "Grey",
@@ -40,17 +32,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Azul Ciano",
@@ -81,17 +65,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 100],
       "colors": [
         {
           "name": "Branco",
@@ -110,17 +86,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "COBRE/COOPER",
@@ -140,18 +108,12 @@
         },
         {
           "name": "ROXO/PURPLE",
-          "hex": [
-            "6f027e",
-            "800080"
-          ],
+          "hex": ["6f027e", "800080"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "VERDE/GREEN",
-          "hex": [
-            "0f620e",
-            "008000"
-          ],
+          "hex": ["0f620e", "008000"],
           "multi_color_direction": "longitudinal"
         }
       ],

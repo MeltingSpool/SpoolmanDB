@@ -12,14 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 245,
-      "extruder_temp_range": [
-        220,
-        260
-      ],
+      "extruder_temp_range": [220, 260],
       "bed_temp": 85,
       "colors": [
         {

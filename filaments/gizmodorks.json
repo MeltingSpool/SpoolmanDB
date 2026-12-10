@@ -12,13 +12,8 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        225
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 225],
       "bed_temp": 60,
       "colors": [
         {
@@ -28,46 +23,27 @@
         },
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hex": [
-            "0066cc",
-            "ffffff"
-          ],
+          "hex": ["0066cc", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hex": [
-            "228b22",
-            "ffd700"
-          ],
+          "hex": ["228b22", "ffd700"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hex": [
-            "3D4E58",
-            "ffffff"
-          ],
+          "hex": ["3D4E58", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hex": [
-            "800080",
-            "ffc0cb"
-          ],
+          "hex": ["800080", "ffc0cb"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Gradient Rainbow",
-          "hex": [
-            "ff0000",
-            "ff7f00",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "8b00ff"
-          ],
+          "hex": ["ff0000", "ff7f00", "ffff00", "00ff00", "0000ff", "8b00ff"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -93,13 +69,8 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        190,
-        225
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [190, 225],
       "bed_temp": 60,
       "colors": [
         {
@@ -133,34 +104,22 @@
         },
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hex": [
-            "0066cc",
-            "ffffff"
-          ],
+          "hex": ["0066cc", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hex": [
-            "228b22",
-            "ffd700"
-          ],
+          "hex": ["228b22", "ffd700"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hex": [
-            "3D4E58",
-            "ffffff"
-          ],
+          "hex": ["3D4E58", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hex": [
-            "800080",
-            "ffc0cb"
-          ],
+          "hex": ["800080", "ffc0cb"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -194,14 +153,7 @@
         },
         {
           "name": "Gradient Rainbow",
-          "hex": [
-            "ff0000",
-            "ff7f00",
-            "ffff00",
-            "00ff00",
-            "0000ff",
-            "8b00ff"
-          ],
+          "hex": ["ff0000", "ff7f00", "ffff00", "00ff00", "0000ff", "8b00ff"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -220,9 +172,7 @@
         {
           "name": "Grey",
           "hex": "979C98",
-          "sku": [
-            "887503123937"
-          ]
+          "sku": ["887503123937"]
         },
         {
           "name": "Orange",
@@ -316,13 +266,8 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 260],
       "bed_temp": 80,
       "colors": [
         {
@@ -367,45 +312,28 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 110,
       "colors": [
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hex": [
-            "0066cc",
-            "ffffff"
-          ],
+          "hex": ["0066cc", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hex": [
-            "228b22",
-            "ffd700"
-          ],
+          "hex": ["228b22", "ffd700"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hex": [
-            "3D4E58",
-            "ffffff"
-          ],
+          "hex": ["3D4E58", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hex": [
-            "800080",
-            "ffc0cb"
-          ],
+          "hex": ["800080", "ffc0cb"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -434,13 +362,8 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [230, 250],
       "bed_temp": 110,
       "colors": [
         {
@@ -461,34 +384,22 @@
         },
         {
           "name": "Color Change Blue to White (Heat Activated)",
-          "hex": [
-            "0066cc",
-            "ffffff"
-          ],
+          "hex": ["0066cc", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Green to Yellow (Heat Activated)",
-          "hex": [
-            "228b22",
-            "ffd700"
-          ],
+          "hex": ["228b22", "ffd700"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Grey to White (Heat Activated)",
-          "hex": [
-            "3D4E58",
-            "ffffff"
-          ],
+          "hex": ["3D4E58", "ffffff"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Color Change Purple to Pink (Heat Activated)",
-          "hex": [
-            "800080",
-            "ffc0cb"
-          ],
+          "hex": ["800080", "ffc0cb"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -539,9 +450,7 @@
         {
           "name": "Grey",
           "hex": "979C98",
-          "sku": [
-            "887503123685"
-          ]
+          "sku": ["887503123685"]
         },
         {
           "name": "Grass Green",
@@ -610,9 +519,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
@@ -704,10 +611,7 @@
           "hex": "FFD342"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
+      "extruder_temp_range": [230, 250],
       "country_of_origin": "US",
       "bed_temp": 110
     },
@@ -722,9 +626,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue to White",
@@ -743,14 +645,8 @@
           "hex": "C80181"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -764,9 +660,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green (Black Light Reactive)",
@@ -785,14 +679,8 @@
           "hex": "FFFB00"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -806,9 +694,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "In the Dark",
@@ -821,14 +707,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -842,9 +722,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -853,9 +731,7 @@
         {
           "name": "Gray",
           "hex": "7A7A7A",
-          "sku": [
-            "887503182163"
-          ]
+          "sku": ["887503182163"]
         },
         {
           "name": "Orange",
@@ -886,14 +762,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -907,9 +777,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue to White",
@@ -928,14 +796,8 @@
           "hex": "8846AE"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -949,9 +811,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "In the Dark",
@@ -959,14 +819,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -980,9 +834,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1029,14 +881,8 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "US"
     },
     {
@@ -1050,9 +896,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1069,14 +913,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "US"
     },
     {
@@ -1090,9 +928,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1123,10 +959,7 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
+      "extruder_temp_range": [230, 260],
       "country_of_origin": "US",
       "bed_temp": 80
     },
@@ -1141,9 +974,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue to White",
@@ -1162,14 +993,8 @@
           "hex": "6C47B2"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1183,9 +1008,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue (Black Light Reactive)",
@@ -1208,14 +1031,8 @@
           "hex": "FFFB00"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1229,9 +1046,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1258,14 +1073,8 @@
           "hex": "BF4427"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1279,9 +1088,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "In the Dark",
@@ -1289,14 +1096,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1310,9 +1111,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Beige",
@@ -1459,10 +1258,7 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        225
-      ],
+      "extruder_temp_range": [190, 225],
       "country_of_origin": "US",
       "bed_temp": 60
     },
@@ -1477,9 +1273,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Metal Filled Copper",
@@ -1502,14 +1296,8 @@
           "hex": "F6C500"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1523,9 +1311,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue to White",
@@ -1544,14 +1330,8 @@
           "hex": "6C47B2"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "US"
     },
     {
@@ -1565,9 +1345,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1593,23 +1371,15 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Filament",
           "hex": "F1E6B2"
         }
       ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "US"
     },
     {
@@ -1623,9 +1393,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1648,14 +1416,8 @@
           "hex": "FBE200"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     }
   ]

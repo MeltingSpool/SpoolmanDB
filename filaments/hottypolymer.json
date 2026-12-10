@@ -11,13 +11,8 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        215
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 215],
       "bed_temp": 60,
       "country_of_origin": "TH",
       "tds_url": "https://fact-link.com/home/hotty/00002843-00057737.pdf",
@@ -38,13 +33,8 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        245,
-        255
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [245, 255],
       "bed_temp": 95,
       "country_of_origin": "TH",
       "tds_url": "https://fact-link.com/home/hotty/00002843-00057737.pdf",
@@ -65,13 +55,8 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        238,
-        240
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [238, 240],
       "bed_temp": 85,
       "country_of_origin": "TH",
       "tds_url": "https://fact-link.com/home/hotty/00002843-00057737.pdf",

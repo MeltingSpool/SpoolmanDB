@@ -10,9 +10,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lithophane White",
@@ -84,14 +82,8 @@
           "hex": "57A639"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        65
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 65]
     },
     {
       "name": "Pro {color_name}",
@@ -102,9 +94,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Crystal Clear",
@@ -152,14 +142,8 @@
           "hex": "57A639"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ]
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [80, 90]
     }
   ]
 }

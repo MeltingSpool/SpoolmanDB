@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 230],
+      "bed_temp_range": [25, 60],
       "colors": [
         {
           "name": "Blue",
@@ -48,17 +40,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Biege",
@@ -79,17 +63,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        245
-      ],
-      "bed_temp_range": [
-        55,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 245],
+      "bed_temp_range": [55, 55],
       "colors": [
         {
           "name": "White",
@@ -108,17 +84,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        180,
-        220
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 220],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "black",
@@ -177,17 +145,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        215
-      ],
-      "bed_temp_range": [
-        60,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 215],
+      "bed_temp_range": [60, 65],
       "colors": [
         {
           "name": "Burgund",
@@ -222,17 +182,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        255
-      ],
-      "bed_temp_range": [
-        70,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 255],
+      "bed_temp_range": [70, 70],
       "colors": [
         {
           "name": "No-color",

@@ -6,13 +6,11 @@ from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.compile_filaments import get_filaments_from_data
-
 
 SNAPSHOT_START = "<!-- readme-snapshot:start -->"
 SNAPSHOT_END = "<!-- readme-snapshot:end -->"
@@ -125,19 +123,10 @@ def render_snapshot(snapshot: Snapshot) -> str:
         f"| Source filament objects | {format_count(snapshot.source_filaments)} |",
         f"| Color entries | {format_count(snapshot.color_entries)} |",
         f"| Compiled filament variants | {format_count(snapshot.compiled_variants)} |",
-        (
-            "| Source filaments with country of origin | "
-            f"{format_count(snapshot.country_of_origin)} |"
-        ),
-        (
-            "| Source filaments with TDS/product links | "
-            f"{format_count(snapshot.tds_links)} |"
-        ),
+        ("| Source filaments with country of origin | " f"{format_count(snapshot.country_of_origin)} |"),
+        ("| Source filaments with TDS/product links | " f"{format_count(snapshot.tds_links)} |"),
         f"| Source filaments with SDS links | {format_count(snapshot.sds_links)} |",
-        (
-            "| Manufacturer SKU/identifier entries | "
-            f"{format_count(snapshot.sku_entries)} |"
-        ),
+        ("| Manufacturer SKU/identifier entries | " f"{format_count(snapshot.sku_entries)} |"),
         f"| EAN/GTIN entries | {format_count(snapshot.ean_gtins)} |",
         "",
         (
@@ -157,17 +146,13 @@ def render_snapshot(snapshot: Snapshot) -> str:
             label = "`spool_type` undefined"
         else:
             label = f"`spool_type: {spool_type}`"
-        lines.append(
-            f"| {label} | {format_count(snapshot.spool_counts[spool_type])} |"
-        )
+        lines.append(f"| {label} | {format_count(snapshot.spool_counts[spool_type])} |")
     return "\n".join(lines)
 
 
 def replace_snapshot_block(readme: str, rendered_snapshot: str) -> str:
     if readme.count(SNAPSHOT_START) != 1 or readme.count(SNAPSHOT_END) != 1:
-        raise SnapshotError(
-            "README must contain exactly one readme-snapshot start/end marker pair."
-        )
+        raise SnapshotError("README must contain exactly one readme-snapshot start/end marker pair.")
 
     start = readme.index(SNAPSHOT_START) + len(SNAPSHOT_START)
     end = readme.index(SNAPSHOT_END, start)
@@ -210,9 +195,7 @@ def expected_readme(root: Path = ROOT) -> tuple[str, str]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(
-        description="Check or refresh generated README repository metrics."
-    )
+    parser = argparse.ArgumentParser(description="Check or refresh generated README repository metrics.")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument(
         "--check",

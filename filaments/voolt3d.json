@@ -12,9 +12,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 215,
       "bed_temp": 70,
       "colors": [
@@ -50,13 +48,8 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
       "colors": [
         {
           "name": "Branco Dental",
@@ -139,10 +132,7 @@
           "hex": "db6f9e"
         }
       ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "V-Silk High Speed Premium {color_name}",
@@ -153,13 +143,8 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
       "colors": [
         {
           "name": "Dourado",
@@ -258,10 +243,7 @@
           "hex": "db6f9e"
         }
       ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Velvet High Speed Premium {color_name}",
@@ -272,13 +254,8 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
       "colors": [
         {
           "name": "Preto",
@@ -361,10 +338,7 @@
           "hex": "b83232"
         }
       ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "HF Premium {color_name}",
@@ -375,13 +349,8 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
       "colors": [
         {
           "name": "Preto",

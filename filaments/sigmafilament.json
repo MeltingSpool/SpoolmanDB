@@ -10,9 +10,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -37,9 +35,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
@@ -101,13 +97,7 @@
         },
         {
           "name": "Pastel Rainbow",
-          "hex": [
-            "EBA7B5",
-            "F0D58C",
-            "A8D6C5",
-            "A9CBE8",
-            "C3A6D8"
-          ],
+          "hex": ["EBA7B5", "F0D58C", "A8D6C5", "A9CBE8", "C3A6D8"],
           "multi_color_direction": "longitudinal"
         }
       ]
@@ -124,9 +114,7 @@
           "weight": 5000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -147,9 +135,7 @@
           "weight": 5000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gray",
@@ -167,9 +153,7 @@
           "weight": 5000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "White",
@@ -186,9 +170,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -221,9 +203,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brown",
@@ -256,9 +236,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bronze",
@@ -296,35 +274,23 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Silver Black",
-          "hex": [
-            "A9ADB2",
-            "1A1A1A"
-          ],
+          "hex": ["A9ADB2", "1A1A1A"],
           "finish": "glossy",
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Gradient Blue",
-          "hex": [
-            "173A65",
-            "5FA8D3"
-          ],
+          "hex": ["173A65", "5FA8D3"],
           "finish": "glossy",
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Lunar Bloom",
-          "hex": [
-            "6F4BA6",
-            "D98CC2",
-            "7DB7D8"
-          ],
+          "hex": ["6F4BA6", "D98CC2", "7DB7D8"],
           "finish": "glossy",
           "multi_color_direction": "longitudinal"
         }
@@ -339,37 +305,23 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple Gold Magenta",
-          "hex": [
-            "754C9E",
-            "C6A54A",
-            "B63B7A"
-          ],
+          "hex": ["754C9E", "C6A54A", "B63B7A"],
           "finish": "matte",
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Rainbow Mist",
-          "hex": [
-            "A9CBE8",
-            "F2B9C8",
-            "C3A6D8"
-          ],
+          "hex": ["A9CBE8", "F2B9C8", "C3A6D8"],
           "finish": "matte",
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Sunbeam Forest",
-          "hex": [
-            "E1C630",
-            "2E8048",
-            "B8753C"
-          ],
+          "hex": ["E1C630", "2E8048", "B8753C"],
           "finish": "matte",
           "multi_color_direction": "coaxial"
         }
@@ -384,9 +336,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Abyss Blue",
@@ -408,9 +358,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Glowing Green",
@@ -424,12 +372,7 @@
         },
         {
           "name": "Glowing Macarons",
-          "hex": [
-            "EFAFC2",
-            "F3D58A",
-            "A8D8CE",
-            "B8A9DB"
-          ],
+          "hex": ["EFAFC2", "F3D58A", "A8D8CE", "B8A9DB"],
           "glow": true,
           "multi_color_direction": "longitudinal"
         }
@@ -444,9 +387,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bamboo",
@@ -466,9 +407,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Birch",
@@ -487,9 +426,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ebony",
@@ -508,9 +445,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Marble",
@@ -529,9 +464,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -580,9 +513,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -599,9 +530,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Clear",
@@ -624,9 +553,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -655,99 +582,63 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Transparent Gradient",
-          "hex": [
-            "DCECEF",
-            "A8D8CE",
-            "A9CBE8"
-          ],
+          "hex": ["DCECEF", "A8D8CE", "A9CBE8"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Dark Black Green Gradient",
-          "hex": [
-            "101510",
-            "455C38",
-            "1A1A1A"
-          ],
+          "hex": ["101510", "455C38", "1A1A1A"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Summer Coolness",
-          "hex": [
-            "A8D8CE",
-            "F2B9C8",
-            "A9CBE8"
-          ],
+          "hex": ["A8D8CE", "F2B9C8", "A9CBE8"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Translucent Mint Green White",
-          "hex": [
-            "9BD7C5",
-            "F2F2F2"
-          ],
+          "hex": ["9BD7C5", "F2F2F2"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Pink White",
-          "hex": [
-            "EFAFC2",
-            "F2F2F2"
-          ],
+          "hex": ["EFAFC2", "F2F2F2"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Green",
-          "hex": [
-            "4FAD79",
-            "A8D8CE"
-          ],
+          "hex": ["4FAD79", "A8D8CE"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Orange Yellow",
-          "hex": [
-            "ED702D",
-            "E1C630"
-          ],
+          "hex": ["ED702D", "E1C630"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Pink",
-          "hex": [
-            "E88EAD",
-            "F2B9C8"
-          ],
+          "hex": ["E88EAD", "F2B9C8"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Purple Blue Pink",
-          "hex": [
-            "754C9E",
-            "2457A6",
-            "E88EAD"
-          ],
+          "hex": ["754C9E", "2457A6", "E88EAD"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Yellow Green",
-          "hex": [
-            "E1C630",
-            "2E8048"
-          ],
+          "hex": ["E1C630", "2E8048"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         }
@@ -762,30 +653,17 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aurora Rainbow",
-          "hex": [
-            "A9CBE8",
-            "C3A6D8",
-            "F2B9C8",
-            "A8D8CE"
-          ],
+          "hex": ["A9CBE8", "C3A6D8", "F2B9C8", "A8D8CE"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         },
         {
           "name": "Translucent Pastel Rainbow",
-          "hex": [
-            "F2B9C8",
-            "F3D58A",
-            "A8D8CE",
-            "A9CBE8",
-            "C3A6D8"
-          ],
+          "hex": ["F2B9C8", "F3D58A", "A8D8CE", "A9CBE8", "C3A6D8"],
           "multi_color_direction": "longitudinal",
           "translucent": true
         }
@@ -800,9 +678,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -831,9 +707,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Gold",
@@ -858,9 +732,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Marble",
@@ -879,9 +751,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -907,9 +777,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -940,10 +808,7 @@
           "weight": 5000.0
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -968,9 +833,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Blue",
@@ -986,10 +849,7 @@
         },
         {
           "name": "Gradient Red Black",
-          "hex": [
-            "C43B3B",
-            "1A1A1A"
-          ],
+          "hex": ["C43B3B", "1A1A1A"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -1011,9 +871,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1047,9 +905,7 @@
           "weight": 800.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Olive Green",
@@ -1068,9 +924,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Graphite Gray",
@@ -1094,9 +948,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1115,9 +967,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1136,9 +986,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1157,9 +1005,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1178,9 +1024,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1199,9 +1043,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1220,9 +1062,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1241,9 +1081,7 @@
           "weight": 1000.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1251,11 +1089,7 @@
         },
         {
           "name": "Purple Gradient",
-          "hex": [
-            "4D286D",
-            "8E5BB0",
-            "D184C2"
-          ],
+          "hex": ["4D286D", "8E5BB0", "D184C2"],
           "multi_color_direction": "longitudinal"
         }
       ]
@@ -1269,9 +1103,7 @@
           "weight": 500.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1288,9 +1120,7 @@
           "weight": 500.0
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",

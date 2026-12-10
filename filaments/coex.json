@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "US",
       "colors": [
         {
@@ -72,17 +64,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [70, 85],
       "country_of_origin": "US",
       "colors": [
         {
@@ -118,17 +102,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        95,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [95, 110],
       "country_of_origin": "US",
       "colors": [
         {
@@ -165,17 +141,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        245,
-        265
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [245, 265],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
@@ -236,17 +204,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        2.85
-      ],
-      "extruder_temp_range": [
-        245,
-        265
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [2.85],
+      "extruder_temp_range": [245, 265],
+      "bed_temp_range": [80, 100],
       "colors": [
         {
           "name": "Black",
@@ -307,18 +267,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        245,
-        295
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [245, 295],
+      "bed_temp_range": [80, 110],
       "colors": [
         {
           "name": "Natural",

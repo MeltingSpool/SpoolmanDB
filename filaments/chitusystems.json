@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Blue-Putplr",
@@ -42,17 +34,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [45, 45],
       "colors": [
         {
           "name": "Conjure Matte Rainbow",
@@ -72,17 +56,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        260
-      ],
-      "bed_temp_range": [
-        75,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 260],
+      "bed_temp_range": [75, 75],
       "colors": [
         {
           "name": "Yellow",
@@ -101,17 +77,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [45, 45],
       "colors": [
         {
           "name": "Black Dark Green",
@@ -146,17 +114,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [45, 45],
       "colors": [
         {
           "name": "Black Blue Purple",
@@ -164,11 +124,7 @@
         },
         {
           "name": "Green/Gold/Orange",
-          "hex": [
-            "008000",
-            "ffd700",
-            "32feb5"
-          ],
+          "hex": ["008000", "ffd700", "32feb5"],
           "multi_color_direction": "longitudinal"
         },
         {

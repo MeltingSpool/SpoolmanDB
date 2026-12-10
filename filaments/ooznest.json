@@ -11,17 +11,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        215
-      ],
-      "bed_temp_range": [
-        35,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 215],
+      "bed_temp_range": [35, 60],
       "colors": [
         {
           "name": "Black",
@@ -61,18 +53,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        35,
-        60
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [35, 60],
       "colors": [
         {
           "name": "Penny Copper",
@@ -97,17 +80,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        35,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [35, 60],
       "colors": [
         {
           "name": "Black",

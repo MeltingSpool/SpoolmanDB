@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        225
-      ],
-      "bed_temp_range": [
-        90,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 225],
+      "bed_temp_range": [90, 90],
       "colors": [
         {
           "name": "Ash",
@@ -84,17 +76,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        200
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 200],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Sunflower (Yellow)",
@@ -114,17 +98,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        200
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 200],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Black",
@@ -144,17 +120,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        250
-      ],
-      "bed_temp_range": [
-        65,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 250],
+      "bed_temp_range": [65, 65],
       "colors": [
         {
           "name": "Lilac",
@@ -185,17 +153,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Arabica",

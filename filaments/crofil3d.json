@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 55],
       "country_of_origin": "HR",
       "colors": [
         {
@@ -105,17 +97,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 80],
       "country_of_origin": "HR",
       "colors": [
         {
@@ -149,9 +133,7 @@
         {
           "name": "Grey",
           "hex": "777879",
-          "sku": [
-            "CROFIL-PETG-1KG-GRY"
-          ]
+          "sku": ["CROFIL-PETG-1KG-GRY"]
         },
         {
           "name": "Orange",
@@ -198,17 +180,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "HR",
       "colors": [
         {
@@ -259,17 +233,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [0, 60],
       "country_of_origin": "HR",
       "colors": [
         {
@@ -292,17 +258,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 55],
       "country_of_origin": "HR",
       "colors": [
         {
@@ -321,17 +279,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
       "country_of_origin": "HR",
       "colors": [
         {
@@ -352,17 +302,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        270,
-        290
-      ],
-      "bed_temp_range": [
-        90,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [270, 290],
+      "bed_temp_range": [90, 100],
       "country_of_origin": "HR",
       "colors": [
         {

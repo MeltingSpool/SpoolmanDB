@@ -11,29 +11,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        265
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 265],
+      "bed_temp_range": [60, 70],
       "finish": "glossy",
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Jet Black",
           "hex": "000000",
-          "sku": [
-            "PG_5007"
-          ],
-          "eans": [
-            "5904433780155"
-          ]
+          "sku": ["PG_5007"],
+          "eans": ["5904433780155"]
         }
       ]
     },
@@ -47,29 +35,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        265
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 265],
+      "bed_temp_range": [60, 70],
       "finish": "glossy",
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Jet Black",
           "hex": "000000",
-          "sku": [
-            "PG_5003"
-          ],
-          "eans": [
-            "5904433780117"
-          ]
+          "sku": ["PG_5003"],
+          "eans": ["5904433780117"]
         }
       ]
     },
@@ -83,29 +59,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        265
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 265],
+      "bed_temp_range": [60, 70],
       "finish": "glossy",
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Jet Black",
           "hex": "000000",
-          "sku": [
-            "PG_5008"
-          ],
-          "eans": [
-            "5904433780179"
-          ]
+          "sku": ["PG_5008"],
+          "eans": ["5904433780179"]
         }
       ]
     },
@@ -119,29 +83,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        265
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 265],
+      "bed_temp_range": [60, 80],
       "finish": "glossy",
       "country_of_origin": "PL",
       "colors": [
         {
           "name": "Jet Black",
           "hex": "000000",
-          "sku": [
-            "PG_5004"
-          ],
-          "eans": [
-            "5904433781350"
-          ]
+          "sku": ["PG_5004"],
+          "eans": ["5904433781350"]
         }
       ]
     }

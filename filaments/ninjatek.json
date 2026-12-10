@@ -21,14 +21,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        225,
-        250
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [225, 250],
       "colors": [
         {
           "name": "Midnight Black",
@@ -99,14 +93,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        225,
-        250
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [225, 250],
       "colors": [
         {
           "name": "Midnight Black",
@@ -173,14 +161,8 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [210, 230],
       "colors": [
         {
           "name": "Midnight Black",
@@ -234,9 +216,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Midnight Black",
@@ -255,10 +235,7 @@
           "hex": "AFAEAB"
         }
       ],
-      "extruder_temp_range": [
-        225,
-        235
-      ],
+      "extruder_temp_range": [225, 235],
       "country_of_origin": "US"
     },
     {
@@ -271,9 +248,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Midnight Black",
@@ -284,14 +259,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     },
     {
@@ -304,9 +273,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Cheetah - Neon Glow",
@@ -317,14 +284,8 @@
           "hex": "F0EBE5"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     },
     {
@@ -337,23 +298,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "NinjaTek Eel - Midnight Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "US"
     }
   ]

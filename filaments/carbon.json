@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        260
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 260],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "White",
@@ -41,17 +33,9 @@
           "spool_weight": 246
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        271
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 271],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Food Grade - Blue",
@@ -92,17 +76,9 @@
           "spool_weight": 246
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Food Grade - White",
@@ -131,17 +107,9 @@
           "spool_weight": 246
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        260
-      ],
-      "bed_temp_range": [
-        40,
-        40
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 260],
+      "bed_temp_range": [40, 40],
       "colors": [
         {
           "name": "Food Grade - Black",
@@ -150,9 +118,7 @@
         {
           "name": "Food Grade - Blue",
           "hex": "3897F3",
-          "sku": [
-            "A7-V2LZ-PP8D"
-          ]
+          "sku": ["A7-V2LZ-PP8D"]
         },
         {
           "name": "Green",
@@ -172,17 +138,9 @@
           "spool_weight": 246
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        85,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [85, 85],
       "colors": [
         {
           "name": "Black",
@@ -202,17 +160,9 @@
           "spool_weight": 246
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        36,
-        36
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [36, 36],
       "colors": [
         {
           "name": "Natural",

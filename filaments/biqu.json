@@ -12,17 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        215
-      ],
-      "bed_temp_range": [
-        55,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 215],
+      "bed_temp_range": [55, 65],
       "finish": "matte",
       "colors": [
         {
@@ -70,17 +62,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        55,
-        65
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [55, 65],
       "finish": "glossy",
       "colors": [
         {
@@ -124,17 +108,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        0,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [0, 80],
       "colors": [
         {
           "name": "White",
@@ -162,17 +138,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        65,
-        75
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [65, 75],
       "colors": [
         {
           "name": "White",
@@ -200,29 +168,17 @@
         },
         {
           "name": "Blue+Orange+White",
-          "hex": [
-            "1399F3",
-            "F43613",
-            "F0F0F0"
-          ],
+          "hex": ["1399F3", "F43613", "F0F0F0"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Yellow+Orange+White",
-          "hex": [
-            "F5B613",
-            "F43613",
-            "F0F0F0"
-          ],
+          "hex": ["F5B613", "F43613", "F0F0F0"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Red+Purple+White",
-          "hex": [
-            "E05050",
-            "B060B0",
-            "F0F0F0"
-          ],
+          "hex": ["E05050", "B060B0", "F0F0F0"],
           "multi_color_direction": "coaxial"
         }
       ],

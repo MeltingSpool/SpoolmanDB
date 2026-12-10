@@ -17,9 +17,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 60,
       "colors": [
@@ -170,9 +168,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 60,
       "colors": [
@@ -195,9 +191,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "extruder_temp": 210,
       "bed_temp": 60,
       "colors": [
@@ -311,9 +305,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -332,14 +324,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/ABS_TDS_EN.pdf"
     },
     {
@@ -352,23 +338,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Orange",
           "hex": "FF5F2E"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "{color_name}",
@@ -380,9 +358,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -445,14 +421,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/ASA_TDS_EN.pdf"
     },
     {
@@ -465,9 +435,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -496,9 +464,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Burnt Titanium",
@@ -509,14 +475,8 @@
           "hex": "7142A3"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "Metallic Rapid Silk {color_name}",
@@ -528,9 +488,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Green",
@@ -541,14 +499,8 @@
           "hex": "835476"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "{color_name}",
@@ -560,9 +512,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -601,14 +551,8 @@
           "hex": "FFC946"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PETG_TDS_EN.pdf"
     },
     {
@@ -621,9 +565,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -634,14 +576,8 @@
           "hex": "4E7642"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PETG_CF_TDS_EN.pdf",
       "fill": "carbon fiber"
     },
@@ -655,9 +591,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -684,14 +618,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PETG_HS_TDS_EN.pdf"
     },
     {
@@ -704,9 +632,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Pink",
@@ -721,14 +647,8 @@
           "hex": "FB6066"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "High Speed {color_name}",
@@ -740,23 +660,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_HS_TDS_EN.pdf"
     },
     {
@@ -769,9 +681,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -798,14 +708,8 @@
           "hex": "F3C102"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "matte",
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_Matte_TDS_EN.pdf"
     },
@@ -819,9 +723,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -852,14 +754,8 @@
           "hex": "26272B"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_CF_TDS_EN.pdf",
       "fill": "carbon fiber"
     },
@@ -873,9 +769,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Abyssal Purple",
@@ -902,14 +796,8 @@
           "hex": "663D7E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_Multicolor_TDS_EN.pdf"
     },
     {
@@ -922,9 +810,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Green",
@@ -982,14 +868,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Rapid {color_name}",
@@ -1001,9 +881,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Abyssal Red",
@@ -1142,14 +1020,8 @@
           "hex": "E6B535"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_HS_TDS_EN.pdf"
     },
     {
@@ -1162,9 +1034,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1307,14 +1177,8 @@
           "hex": "FFFFFF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "tds_url": "https://after-support.flashforge.jp/uploads/datasheet/tds/PLA_Silk_TDS_EN.pdf"
     }
   ]

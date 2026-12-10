@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 230],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Cosmic Blue",
@@ -60,17 +52,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        55
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [50, 55],
       "colors": [
         {
           "name": "Black",
@@ -89,17 +73,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        215,
-        225
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [215, 225],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "Black",
@@ -118,17 +94,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        20,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [20, 80],
       "colors": [
         {
           "name": "Black Silver Matte",
@@ -149,17 +117,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        220
-      ],
-      "bed_temp_range": [
-        20,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 220],
+      "bed_temp_range": [20, 50],
       "colors": [
         {
           "name": "Black",

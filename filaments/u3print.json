@@ -10,59 +10,39 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        235,
-        245
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [235, 245],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Green",
           "hex": "2e7d32",
-          "sku": [
-            "2148-03"
-          ]
+          "sku": ["2148-03"]
         },
         {
           "name": "Yellow",
           "hex": "f2c037",
-          "sku": [
-            "2160-03"
-          ]
+          "sku": ["2160-03"]
         },
         {
           "name": "Gold",
           "hex": "d5a82e",
-          "sku": [
-            "2159-03"
-          ]
+          "sku": ["2159-03"]
         },
         {
           "name": "Red",
           "hex": "c62828",
-          "sku": [
-            "2161-03"
-          ]
+          "sku": ["2161-03"]
         },
         {
           "name": "Natural",
           "hex": "e6dfcf",
-          "sku": [
-            "2162-03"
-          ]
+          "sku": ["2162-03"]
         },
         {
           "name": "Dark Green",
           "hex": "1f5d32",
-          "sku": [
-            "2158-03"
-          ]
+          "sku": ["2158-03"]
         }
       ],
       "country_of_origin": "RU"

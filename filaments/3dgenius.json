@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Matte Gradient",
@@ -41,17 +33,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        45,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 50],
       "colors": [
         {
           "name": "Rainbow",
@@ -59,10 +43,7 @@
         },
         {
           "name": "Rose Red + Sky Blue + Green",
-          "hex": [
-            "c15add",
-            "008000"
-          ],
+          "hex": ["c15add", "008000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -78,17 +59,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        35,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [35, 50],
       "colors": [
         {
           "name": "Blue",
@@ -115,17 +88,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Candy Series",
@@ -133,10 +98,7 @@
         },
         {
           "name": "Rose Red / Sky Blue",
-          "hex": [
-            "EE2CC1",
-            "00D4F9"
-          ],
+          "hex": ["EE2CC1", "00D4F9"],
           "multi_color_direction": "coaxial"
         }
       ],
@@ -152,24 +114,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        235
-      ],
-      "bed_temp_range": [
-        45,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 235],
+      "bed_temp_range": [45, 50],
       "colors": [
         {
           "name": "Dark Blue + Green",
-          "hex": [
-            "000080",
-            "008000"
-          ],
+          "hex": ["000080", "008000"],
           "multi_color_direction": "longitudinal"
         },
         {
@@ -178,26 +129,17 @@
         },
         {
           "name": "Red + Black",
-          "hex": [
-            "ff0000",
-            "000000"
-          ],
+          "hex": ["ff0000", "000000"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rose Red + Yellow + Sky Blue",
-          "hex": [
-            "aa5046",
-            "ffff00"
-          ],
+          "hex": ["aa5046", "ffff00"],
           "multi_color_direction": "longitudinal"
         },
         {
           "name": "Skyblue/Green",
-          "hex": [
-            "107ae5",
-            "008000"
-          ],
+          "hex": ["107ae5", "008000"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -213,17 +155,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Orange - Red",
@@ -242,17 +176,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Gradient Candy",
@@ -275,17 +201,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        235
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 235],
+      "bed_temp_range": [50, 50],
       "colors": [
         {
           "name": "Red Gold Purple",
@@ -297,10 +215,7 @@
         },
         {
           "name": "Rose Red/Sky Blue/Green",
-          "hex": [
-            "3a88fe",
-            "008000"
-          ],
+          "hex": ["3a88fe", "008000"],
           "multi_color_direction": "longitudinal"
         }
       ],

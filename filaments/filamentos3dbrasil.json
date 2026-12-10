@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        250
-      ],
-      "bed_temp_range": [
-        25,
-        35
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 250],
+      "bed_temp_range": [25, 35],
       "colors": [
         {
           "name": "Azul Bebê",
@@ -68,17 +60,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        230
-      ],
-      "bed_temp_range": [
-        25,
-        25
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 230],
+      "bed_temp_range": [25, 25],
       "colors": [
         {
           "name": "Granito",
@@ -99,17 +83,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [60, 60],
       "colors": [
         {
           "name": "Cinza",

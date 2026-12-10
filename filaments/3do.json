@@ -12,73 +12,49 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        20,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [20, 60],
       "colors": [
         {
           "name": "Anthracite",
           "hex": "383e42",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Army Green",
           "hex": "4b5320",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Blue",
           "hex": "0000ff",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Brown",
           "hex": "964b00",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Grass Green",
           "hex": "00ff00",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Makita Blue",
           "hex": "016c78",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Orange",
@@ -91,16 +67,12 @@
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Sand White",
           "hex": "fae4d5",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Silver",
@@ -109,16 +81,12 @@
         {
           "name": "Steel Blue",
           "hex": "32527b",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Yellow",
@@ -139,24 +107,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        20,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [20, 60],
       "colors": [
         {
           "name": "Gold",
           "hex": "cfb53b",
-          "sku": [
-            "50509"
-          ]
+          "sku": ["50509"]
         },
         {
           "name": "Anthracite",
@@ -212,31 +170,19 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        60,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [60, 90],
       "colors": [
         {
           "name": "Army Green",
           "hex": "4b5320",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Blue",
@@ -245,23 +191,17 @@
         {
           "name": "Grass Green",
           "hex": "00ff00",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Makita Blue",
           "hex": "016c78",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Orange",
@@ -274,9 +214,7 @@
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "50497"
-          ]
+          "sku": ["50497"]
         },
         {
           "name": "Steel Blue",
@@ -301,32 +239,20 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        225,
-        245
-      ],
-      "bed_temp_range": [
-        60,
-        70
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [225, 245],
+      "bed_temp_range": [60, 70],
       "colors": [
         {
           "name": "Glow In Dark",
           "hex": "befdb7",
-          "sku": [
-            "51650"
-          ],
+          "sku": ["51650"],
           "glow": true
         },
         {
           "name": "Transparent",
           "hex": "ffffff80",
-          "sku": [
-            "51505"
-          ],
+          "sku": ["51505"],
           "translucent": true
         },
         {
@@ -347,24 +273,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [100, 110],
       "colors": [
         {
           "name": "Anthracite",
           "hex": "383e42",
-          "sku": [
-            "52581"
-          ]
+          "sku": ["52581"]
         },
         {
           "name": "Army Green",
@@ -373,93 +289,67 @@
         {
           "name": "Black",
           "hex": "000000",
-          "sku": [
-            "52502"
-          ]
+          "sku": ["52502"]
         },
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "sku": [
-            "52580"
-          ]
+          "sku": ["52580"]
         },
         {
           "name": "Light Blue",
           "hex": "7389f7",
-          "sku": [
-            "52688"
-          ]
+          "sku": ["52688"]
         },
         {
           "name": "Makita Blue",
           "hex": "016c78",
-          "sku": [
-            "52627"
-          ]
+          "sku": ["52627"]
         },
         {
           "name": "Neon Pink",
           "hex": "fb48c4",
-          "sku": [
-            "52688"
-          ]
+          "sku": ["52688"]
         },
         {
           "name": "Neon Yellow",
           "hex": "fff01f",
-          "sku": [
-            "52649"
-          ]
+          "sku": ["52649"]
         },
         {
           "name": "Orange",
           "hex": "ffa500",
-          "sku": [
-            "52648"
-          ]
+          "sku": ["52648"]
         },
         {
           "name": "Purple",
           "hex": "ff00ff",
-          "sku": [
-            "52647"
-          ]
+          "sku": ["52647"]
         },
         {
           "name": "RatRig Green",
           "hex": "7ec620",
-          "sku": [
-            "52599"
-          ]
+          "sku": ["52599"]
         },
         {
           "name": "Red",
           "hex": "ff0000",
-          "sku": [
-            "52501"
-          ]
+          "sku": ["52501"]
         },
         {
           "name": "Silver",
           "hex": "c0c0c0",
-          "sku": [
-            "52580"
-          ]
+          "sku": ["52580"]
         },
         {
           "name": "Steel Blue",
           "hex": "32527b",
-          "sku": [
-            "52628"
-          ]
+          "sku": ["52628"]
         },
         {
           "name": "White",
           "hex": "ffffff",
-          "sku": [
-            "52500"
-          ]
+          "sku": ["52500"]
         }
       ],
       "finish": "matte",
@@ -476,17 +366,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        110,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [110, 110],
       "colors": [
         {
           "name": "Blue",
@@ -495,9 +377,7 @@
         {
           "name": "Carbon Black",
           "hex": "232323",
-          "sku": [
-            "52631"
-          ]
+          "sku": ["52631"]
         },
         {
           "name": "Gold",
@@ -506,9 +386,7 @@
         {
           "name": "Grey",
           "hex": "d3d3d3",
-          "sku": [
-            "52666"
-          ]
+          "sku": ["52666"]
         },
         {
           "name": "Purple",
@@ -530,24 +408,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        270
-      ],
-      "bed_temp_range": [
-        110,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [110, 110],
       "colors": [
         {
           "name": "Magenta",
           "hex": "ff0090",
-          "sku": [
-            "52631"
-          ]
+          "sku": ["52631"]
         },
         {
           "name": "Makita Blue",
@@ -556,9 +424,7 @@
         {
           "name": "RatRig Green",
           "hex": "7ec620",
-          "sku": [
-            "52631"
-          ]
+          "sku": ["52631"]
         }
       ],
       "finish": "matte",
@@ -576,17 +442,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        110,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [110, 110],
       "colors": [
         {
           "name": "Black",
@@ -606,17 +464,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        110,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [110, 110],
       "colors": [
         {
           "name": "Black",
@@ -637,17 +487,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        50,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [50, 90],
       "colors": [
         {
           "name": "Black",
@@ -668,17 +510,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        110,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [110, 110],
       "colors": [
         {
           "name": "Black",
@@ -698,17 +532,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        110,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [110, 110],
       "colors": [
         {
           "name": "Black",

@@ -35,19 +35,14 @@
       "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
       "community_status": "Supported",
-      "upstream_references": [
-        "Donkie/SpoolmanDB#26"
-      ]
+      "upstream_references": ["Donkie/SpoolmanDB#26"]
     },
     "sds_tds_urls": {
       "feature": "Safety Data Sheet (SDS) and Technical Data Sheet (TDS) URLs",
       "status": "extension",
       "spoolman_support": "Absent from ExternalFilament contract (upstream data/app proposals pending)",
       "community_status": "Supported with strict URI format validation",
-      "upstream_references": [
-        "Donkie/SpoolmanDB#282",
-        "Donkie/Spoolman#395"
-      ]
+      "upstream_references": ["Donkie/SpoolmanDB#282", "Donkie/Spoolman#395"]
     },
     "sku": {
       "feature": "Manufacturer SKUs and product identifiers",

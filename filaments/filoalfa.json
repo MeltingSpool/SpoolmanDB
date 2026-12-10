@@ -16,10 +16,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -27,14 +24,8 @@
           "hex": "f9f7e8"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        110
-      ]
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 110]
     },
     {
       "name": "{color_name}",
@@ -61,10 +52,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -80,14 +68,8 @@
           "hex": "ffffff"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        70,
-        110
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [70, 110],
       "tds_url": "https://www.filoalfa3d.com/img/cms/TDS%20ABS%20Mar,%202019.pdf"
     },
     {
@@ -114,10 +96,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -125,14 +104,8 @@
           "hex": "f9f7e8"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [80, 110],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20ABS%203D%20FC%20by%20ELIX%20ENG.pdf"
     },
     {
@@ -146,9 +119,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -156,14 +127,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [80, 110],
       "fill": "glass fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/N-ASA%20GF%20msds.pdf"
     },
@@ -182,10 +147,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -205,14 +167,8 @@
           "hex": "f47c00"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        70,
-        110
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [70, 110],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/ABS%20HIGH%20SPEED%20msds.pdf"
     },
     {
@@ -235,10 +191,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -250,14 +203,8 @@
           "hex": "f9f7e8"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        70,
-        110
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [70, 110],
       "tds_url": "https://www.filoalfa3d.com/upload/scheda/tds-av0-october-2017.pdf"
     },
     {
@@ -285,10 +232,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -324,14 +268,8 @@
           "hex": "f9e526"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://www.filoalfa3d.com/upload/scheda/tds-abspeciale-nov-2016.pdf"
     },
     {
@@ -354,10 +292,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -373,14 +308,8 @@
           "hex": "ffffff"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [0, 50],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/TDS%20FILOFlex%20Medium%20-%20Oct%202020.pdf"
     },
     {
@@ -394,10 +323,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -417,14 +343,8 @@
           "hex": "f47c00"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [60, 80],
       "fill": "glass fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/ALFATPU%20GF%20msds.pdf"
     },
@@ -443,9 +363,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -453,14 +371,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ],
+      "extruder_temp_range": [240, 290],
+      "bed_temp_range": [80, 90],
       "tds_url": "https://www.filoalfa3d.com/img/cms/ALFALOY%2031%20tds%20(E-%20021122).pdf"
     },
     {
@@ -473,10 +385,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -484,14 +393,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [80, 90],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/ALFALOY%2032%20msds.pdf"
     },
     {
@@ -504,10 +407,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -515,14 +415,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ],
+      "extruder_temp_range": [240, 290],
+      "bed_temp_range": [80, 90],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/ALFALOY%2035%20msds%20eng.pdf"
     },
     {
@@ -544,10 +438,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -555,14 +446,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        110
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 110],
       "fill": "carbon fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/TDS%20ALFANYLON%20CF-2020.pdf"
     },
@@ -577,10 +462,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -588,14 +470,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [0, 70],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/TDS%20ALFAOHM%20Sept,%202019.pdf"
     },
     {
@@ -621,10 +497,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -632,14 +505,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [0, 70],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20ALFAOMNIA_15-09-2018_rev1-1.pdf"
     },
     {
@@ -653,10 +520,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -668,14 +532,8 @@
           "hex": "467600"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        110
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 110],
       "tds_url": "https://www.filoalfa3d.com/img/cms/ALFAPAK%20tds%20(E-%20040423).pdf"
     },
     {
@@ -697,10 +555,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -740,14 +595,8 @@
           "hex": "f4edaf"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ]
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [0, 70]
     },
     {
       "name": "ALFAPRO {color_name}",
@@ -773,10 +622,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -824,14 +670,8 @@
           "hex": "f9e526"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [0, 70],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20ALFAPRO_07-10-2019_rev%202.pdf"
     },
     {
@@ -858,10 +698,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -869,14 +706,8 @@
           "hex": "f1dfb9"
         }
       ],
-      "extruder_temp_range": [
-        300,
-        330
-      ],
-      "bed_temp_range": [
-        70,
-        110
-      ],
+      "extruder_temp_range": [300, 330],
+      "bed_temp_range": [70, 110],
       "tds_url": "https://www.filoalfa3d.com/upload/scheda/tds-thermec-zed-may-2018.pdf"
     },
     {
@@ -894,9 +725,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -904,14 +733,8 @@
           "hex": "adafaa"
         }
       ],
-      "extruder_temp_range": [
-        300,
-        330
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "extruder_temp_range": [300, 330],
+      "bed_temp_range": [80, 110],
       "fill": "carbon fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/ALFATEIKO%20CF%20msds%20eng.pdf"
     },
@@ -934,10 +757,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -945,14 +765,8 @@
           "hex": "f9f7e8"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [0, 70],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20-%20GESSO.pdf"
     },
     {
@@ -974,10 +788,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -985,14 +796,8 @@
           "hex": "60605b"
         }
       ],
-      "extruder_temp_range": [
-        170,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ]
+      "extruder_temp_range": [170, 210],
+      "bed_temp_range": [0, 50]
     },
     {
       "name": "{color_name}",
@@ -1014,10 +819,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1049,14 +851,8 @@
           "hex": "ffffff"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20HIPS_%20Ita_26-06-2019_rev2.pdf"
     },
     {
@@ -1084,10 +880,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1107,14 +900,8 @@
           "hex": "f9e526"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 90],
       "tds_url": "https://www.filoalfa3d.com/upload/scheda/tds-n-asa-maggio-2017.pdf"
     },
     {
@@ -1128,9 +915,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1146,14 +931,8 @@
           "hex": "f9f7e8"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [80, 110],
       "fill": "glass fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/N-ASA%20GF%20msds.pdf"
     },
@@ -1176,10 +955,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1191,14 +967,8 @@
           "hex": "f9f7e8"
         }
       ],
-      "extruder_temp_range": [
-        200,
-        240
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [60, 80],
       "tds_url": "https://www.filoalfa3d.com/upload/scheda/tds-nylon-aprile-2017.pdf"
     },
     {
@@ -1226,10 +996,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1245,14 +1012,8 @@
           "hex": "60605b"
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        80,
-        110
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [80, 110],
       "tds_url": "https://www.filoalfa3d.com/upload/scheda/tds-pc-abs-april-2017.pdf"
     },
     {
@@ -1279,10 +1040,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1334,14 +1092,8 @@
           "hex": "f9e526"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [0, 70],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/TDS%20PET-G%20-%20Oct%202020.pdf"
     },
     {
@@ -1364,10 +1116,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1530,14 +1279,8 @@
           "hex": "dde00f"
         }
       ],
-      "extruder_temp_range": [
-        170,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "extruder_temp_range": [170, 210],
+      "bed_temp_range": [0, 50],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20EN%20-%20PLA%20English%2019-09-2018_rev02.pdf"
     },
     {
@@ -1551,9 +1294,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1569,14 +1310,8 @@
           "hex": "ed1c24"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [0, 70],
       "fill": "carbon fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20EN%20-%20PLA%20English%2019-09-2018_rev02.pdf"
     },
@@ -1595,10 +1330,7 @@
           "spool_weight": 175
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1606,14 +1338,8 @@
           "hex": "282821"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        40,
-        80
-      ],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [40, 80],
       "fill": "carbon fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/PP%20CF%20msds.pdf"
     },
@@ -1628,10 +1354,7 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1651,14 +1374,8 @@
           "hex": "a8a490"
         }
       ],
-      "extruder_temp_range": [
-        225,
-        255
-      ],
-      "bed_temp_range": [
-        40,
-        80
-      ],
+      "extruder_temp_range": [225, 255],
+      "bed_temp_range": [40, 80],
       "fill": "glass fiber",
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/HIPRO%20H%20FV30H%20msds.pdf"
     },
@@ -1672,9 +1389,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1686,14 +1401,8 @@
           "hex": "ffffff"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        50
-      ],
+      "extruder_temp_range": [190, 210],
+      "bed_temp_range": [0, 50],
       "tds_url": "https://www.filoalfa3d.com/img/cms/MSDS%20&%20TDS/MSDS%20EN%20-%20PLA%20English%2019-09-2018_rev02.pdf"
     },
     {
@@ -1715,10 +1424,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "country_of_origin": "IT",
       "colors": [
         {
@@ -1727,14 +1433,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        210,
-        230
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [70, 90],
       "fill": "glass fiber",
       "tds_url": "https://www.filoalfa3d.com/upload/scheda/tds-vetroalfa-dec-2017.pdf"
     }

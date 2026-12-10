@@ -15,52 +15,28 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [0, 60],
       "colors": [
         {
           "name": "90's Child",
-          "hex": [
-            "0000a0",
-            "39ff14",
-            "800080"
-          ],
+          "hex": ["0000a0", "39ff14", "800080"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Crayon Box",
-          "hex": [
-            "0000ff",
-            "ffff00",
-            "ff0000"
-          ],
+          "hex": ["0000ff", "ffff00", "ff0000"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Full Moon",
-          "hex": [
-            "000000",
-            "ffffff",
-            "0000ff"
-          ],
+          "hex": ["000000", "ffffff", "0000ff"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Psychedelic Penguin",
-          "hex": [
-            "000000",
-            "ffffff",
-            "800080"
-          ],
+          "hex": ["000000", "ffffff", "800080"],
           "multi_color_direction": "coaxial"
         }
       ],

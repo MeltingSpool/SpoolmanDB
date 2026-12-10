@@ -1,19 +1,17 @@
 {
   "json.schemas": [
     {
-      "fileMatch": [
-        "filaments/*.json"
-      ],
+      "fileMatch": ["filaments/*.json"],
       "url": "./filaments.schema.json"
     },
     {
-      "fileMatch": [
-        "materials.json"
-      ],
+      "fileMatch": ["materials.json"],
       "url": "./materials.schema.json"
     }
   ],
-  "githubPullRequests.ignoredPullRequestBranches": [
-    "main"
-  ]
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true
+  },
+  "githubPullRequests.ignoredPullRequestBranches": ["main"]
 }

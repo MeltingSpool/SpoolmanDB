@@ -12,80 +12,48 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Blue (RAL 5002)",
           "hex": "1e3a8a",
-          "sku": [
-            "ABSXX-5002-175-750-3D4M"
-          ],
-          "eans": [
-            "8721632470086"
-          ]
+          "sku": ["ABSXX-5002-175-750-3D4M"],
+          "eans": ["8721632470086"]
         },
         {
           "name": "Green (RAL 6029)",
           "hex": "2e7d32",
-          "sku": [
-            "ABSXX-6029-175-750-3D4M"
-          ],
-          "eans": [
-            "8721632470123"
-          ]
+          "sku": ["ABSXX-6029-175-750-3D4M"],
+          "eans": ["8721632470123"]
         },
         {
           "name": "Black (RAL 9011)",
           "hex": "1a1a1a",
-          "sku": [
-            "ABSXX-9011-175-750-3D4M"
-          ],
-          "eans": [
-            "8721632470161"
-          ]
+          "sku": ["ABSXX-9011-175-750-3D4M"],
+          "eans": ["8721632470161"]
         },
         {
           "name": "White (RAL 9016)",
           "hex": "f5f5f5",
-          "sku": [
-            "ABSXX-9016-175-750-3D4M"
-          ],
-          "eans": [
-            "8721632470208"
-          ]
+          "sku": ["ABSXX-9016-175-750-3D4M"],
+          "eans": ["8721632470208"]
         },
         {
           "name": "Red (RAL 3020)",
           "hex": "c41e2a",
-          "sku": [
-            "ABSXX-3020-175-750-3D4M"
-          ],
-          "eans": [
-            "8721632470246"
-          ]
+          "sku": ["ABSXX-3020-175-750-3D4M"],
+          "eans": ["8721632470246"]
         },
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "ABSXX-0000-175-750-3D4M"
-          ],
-          "eans": [
-            "8721632470284"
-          ]
+          "sku": ["ABSXX-0000-175-750-3D4M"],
+          "eans": ["8721632470284"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "extruder_temp_range": [240, 280],
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "{color_name}",
@@ -97,80 +65,48 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Blue (RAL 5002)",
           "hex": "1e3a8a",
-          "sku": [
-            "ABSXX-5002-175-2300-3D4M"
-          ],
-          "eans": [
-            "8721632470093"
-          ]
+          "sku": ["ABSXX-5002-175-2300-3D4M"],
+          "eans": ["8721632470093"]
         },
         {
           "name": "Green (RAL 6029)",
           "hex": "2e7d32",
-          "sku": [
-            "ABSXX-6029-175-2300-3D4M"
-          ],
-          "eans": [
-            "8721632470130"
-          ]
+          "sku": ["ABSXX-6029-175-2300-3D4M"],
+          "eans": ["8721632470130"]
         },
         {
           "name": "Black (RAL 9011)",
           "hex": "1a1a1a",
-          "sku": [
-            "ABSXX-9011-175-2300-3D4M"
-          ],
-          "eans": [
-            "8721632470178"
-          ]
+          "sku": ["ABSXX-9011-175-2300-3D4M"],
+          "eans": ["8721632470178"]
         },
         {
           "name": "White (RAL 9016)",
           "hex": "f5f5f5",
-          "sku": [
-            "ABSXX-9016-175-2300-3D4M"
-          ],
-          "eans": [
-            "8721632470215"
-          ]
+          "sku": ["ABSXX-9016-175-2300-3D4M"],
+          "eans": ["8721632470215"]
         },
         {
           "name": "Red (RAL 3020)",
           "hex": "c41e2a",
-          "sku": [
-            "ABSXX-3020-175-2300-3D4M"
-          ],
-          "eans": [
-            "8721632470253"
-          ]
+          "sku": ["ABSXX-3020-175-2300-3D4M"],
+          "eans": ["8721632470253"]
         },
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "ABSXX-0000-175-2300-3D4M"
-          ],
-          "eans": [
-            "8721632470291"
-          ]
+          "sku": ["ABSXX-0000-175-2300-3D4M"],
+          "eans": ["8721632470291"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "extruder_temp_range": [240, 280],
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "Kevlar {color_name}",
@@ -183,27 +119,17 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "ABSKF-0000-175-500-3D4M"
-          ]
+          "sku": ["ABSKF-0000-175-500-3D4M"]
         }
       ],
-      "extruder_temp_range": [
-        260,
-        260
-      ],
-      "bed_temp_range": [
-        100,
-        100
-      ],
+      "extruder_temp_range": [260, 260],
+      "bed_temp_range": [100, 100],
       "finish": "matte"
     },
     {
@@ -217,30 +143,21 @@
           "spool_weight": 200
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "ABSES-BK-175-500-3D4M"
-          ]
+          "sku": ["ABSES-BK-175-500-3D4M"]
         },
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "ABSES-0000-175-500-3D4M"
-          ]
+          "sku": ["ABSES-0000-175-500-3D4M"]
         }
       ],
-      "extruder_temp_range": [
-        260,
-        260
-      ],
+      "extruder_temp_range": [260, 260],
       "bed_temp": 100
     },
     {
@@ -254,27 +171,17 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "HEMP-0000-175-750-3D4M"
-          ]
+          "sku": ["HEMP-0000-175-750-3D4M"]
         }
       ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        50
-      ]
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 50]
     },
     {
       "name": "{color_name}",
@@ -291,36 +198,22 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "ASAXX-0000-175-750-3D4M",
-            "ASAXX-0000-175-2300-3D4M"
-          ]
+          "sku": ["ASAXX-0000-175-750-3D4M", "ASAXX-0000-175-2300-3D4M"]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
-          "sku": [
-            "ASAXX-9011-175-750-3D4M",
-            "ASAXX-9011-175-2300-3D4M"
-          ]
+          "sku": ["ASAXX-9011-175-750-3D4M", "ASAXX-9011-175-2300-3D4M"]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        280
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ]
+      "extruder_temp_range": [240, 280],
+      "bed_temp_range": [90, 110]
     },
     {
       "name": "Luvocom® 3F 9825 NT {color_name}",
@@ -347,9 +240,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -363,14 +254,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        260,
-        285
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [260, 285],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "Luvocom® 3F 9936 BK {color_name}",
@@ -393,9 +278,7 @@
           "spool_weight": 260
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -408,14 +291,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        250,
-        280
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ]
+      "extruder_temp_range": [250, 280],
+      "bed_temp_range": [70, 80]
     },
     {
       "name": "Luvocom® 3F KK 50056 BK FR {color_name}",
@@ -437,9 +314,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -452,14 +327,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        265,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        90
-      ]
+      "extruder_temp_range": [265, 290],
+      "bed_temp_range": [80, 90]
     },
     {
       "name": "Luvocom® 3F 9742 BK {color_name}",
@@ -481,9 +350,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -496,14 +363,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [60, 80],
       "fill": "carbon fiber",
       "finish": "matte"
     },
@@ -527,9 +388,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -542,14 +401,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        260,
-        290
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ],
+      "extruder_temp_range": [260, 290],
+      "bed_temp_range": [60, 80],
       "fill": "carbon fiber",
       "finish": "matte"
     },
@@ -572,9 +425,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -632,14 +483,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ]
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60]
     },
     {
       "name": "Facilan™ HT {color_name}",
@@ -652,27 +497,17 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "FCHT-0000-175-750-3D4M"
-          ]
+          "sku": ["FCHT-0000-175-750-3D4M"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "Facilan™ Ortho {color_name}",
@@ -694,9 +529,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -709,14 +542,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        130,
-        170
-      ],
-      "bed_temp_range": [
-        30,
-        45
-      ]
+      "extruder_temp_range": [130, 170],
+      "bed_temp_range": [30, 45]
     },
     {
       "name": "Facilan™ 100 {color_name}",
@@ -733,28 +560,17 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "FPCL1-0000-175-750-3D4M",
-            "FPCL1-0000-175-2300-3D4M"
-          ]
+          "sku": ["FPCL1-0000-175-750-3D4M", "FPCL1-0000-175-2300-3D4M"]
         }
       ],
-      "extruder_temp_range": [
-        130,
-        170
-      ],
-      "bed_temp_range": [
-        30,
-        45
-      ]
+      "extruder_temp_range": [130, 170],
+      "bed_temp_range": [30, 45]
     },
     {
       "name": "Luvocom® 3F 9581 NT {color_name}",
@@ -786,9 +602,7 @@
           "spool_weight": 480
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -803,14 +617,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        390,
-        440
-      ],
-      "bed_temp_range": [
-        120,
-        120
-      ]
+      "extruder_temp_range": [390, 440],
+      "bed_temp_range": [120, 120]
     },
     {
       "name": "Luvocom® 3F 50082 NT {color_name}",
@@ -842,9 +650,7 @@
           "spool_weight": 480
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -859,14 +665,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        150
-      ]
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 150]
     },
     {
       "name": "{color_name}",
@@ -893,9 +693,7 @@
           "spool_weight": 260
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -909,14 +707,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        370,
-        420
-      ],
-      "bed_temp_range": [
-        120,
-        150
-      ]
+      "extruder_temp_range": [370, 420],
+      "bed_temp_range": [120, 150]
     },
     {
       "name": "R {color_name}",
@@ -938,9 +730,7 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -953,14 +743,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        400,
-        450
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ]
+      "extruder_temp_range": [400, 450],
+      "bed_temp_range": [120, 160]
     },
     {
       "name": "Luvocom® 3F 9676 BK {color_name}",
@@ -987,9 +771,7 @@
           "spool_weight": 480
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1003,14 +785,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        400,
-        450
-      ],
-      "bed_temp_range": [
-        110,
-        150
-      ],
+      "extruder_temp_range": [400, 450],
+      "bed_temp_range": [110, 150],
       "fill": "carbon fiber",
       "finish": "matte"
     },
@@ -1034,9 +810,7 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1049,14 +823,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        400,
-        450
-      ],
-      "bed_temp_range": [
-        130,
-        150
-      ]
+      "extruder_temp_range": [400, 450],
+      "bed_temp_range": [130, 150]
     },
     {
       "name": "Ultem 1000 {color_name}",
@@ -1078,9 +846,7 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1093,14 +859,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        355,
-        390
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ]
+      "extruder_temp_range": [355, 390],
+      "bed_temp_range": [120, 160]
     },
     {
       "name": "Ultem 1010 {color_name}",
@@ -1132,9 +892,7 @@
           "spool_weight": 480
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1149,14 +907,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        360,
-        400
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ]
+      "extruder_temp_range": [360, 400],
+      "bed_temp_range": [120, 160]
     },
     {
       "name": "Ultem 9085 {color_name}",
@@ -1188,9 +940,7 @@
           "spool_weight": 480
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1227,14 +977,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        350,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ]
+      "extruder_temp_range": [350, 380],
+      "bed_temp_range": [120, 160]
     },
     {
       "name": "{color_name}",
@@ -1266,9 +1010,7 @@
           "spool_weight": 480
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1283,14 +1025,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        340,
-        380
-      ],
-      "bed_temp_range": [
-        120,
-        150
-      ]
+      "extruder_temp_range": [340, 380],
+      "bed_temp_range": [120, 150]
     },
     {
       "name": "{color_name}",
@@ -1316,48 +1052,34 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Titanium",
           "hex": "58544C",
-          "sku": [
-            "PETGX-TITA-175-750-3D4M",
-            "PETGX-TITA-175-4500-3D4M"
-          ]
+          "sku": ["PETGX-TITA-175-750-3D4M", "PETGX-TITA-175-4500-3D4M"]
         },
         {
           "name": "Orange (RAL2008)",
           "hex": "D66C21",
-          "sku": [
-            "PETGX-2008-175-750-3D4M"
-          ]
+          "sku": ["PETGX-2008-175-750-3D4M"]
         },
         {
           "name": "Transparent",
           "hex": "ffffff",
           "translucent": true,
-          "sku": [
-            "PETGX-0000-175-750-3D4M"
-          ]
+          "sku": ["PETGX-0000-175-750-3D4M"]
         },
         {
           "name": "Green (RAL6029)",
           "hex": "2e7d32",
-          "sku": [
-            "PETGX-6029-175-750-3D4M",
-            "PETGX-6029-175-4500-3D4M"
-          ]
+          "sku": ["PETGX-6029-175-750-3D4M", "PETGX-6029-175-4500-3D4M"]
         },
         {
           "name": "Blue (RAL5002)",
           "hex": "1e3a8a",
-          "sku": [
-            "PETGX-5002-175-750-3D4M"
-          ]
+          "sku": ["PETGX-5002-175-750-3D4M"]
         },
         {
           "name": "Red (RAL3020)",
@@ -1388,14 +1110,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "{color_name}",
@@ -1434,9 +1150,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1453,14 +1167,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        240,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [70, 90],
       "fill": "carbon fiber",
       "finish": "matte"
     },
@@ -1484,9 +1192,7 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1508,14 +1214,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        390,
-        410
-      ],
-      "bed_temp_range": [
-        120,
-        160
-      ]
+      "extruder_temp_range": [390, 410],
+      "bed_temp_range": [120, 160]
     },
     {
       "name": "Luvocom® 3F PPS CF 9938 BK {color_name}",
@@ -1542,9 +1242,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1558,14 +1256,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        310,
-        340
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [310, 340],
+      "bed_temp_range": [80, 100],
       "fill": "carbon fiber"
     },
     {
@@ -1596,26 +1288,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Orange (RAL 2008)",
           "hex": "D66C21",
-          "sku": [
-            "PLAXX-2008-175-750-3D4M",
-            "PLAXX-2008-175-2300-3D4M"
-          ]
+          "sku": ["PLAXX-2008-175-750-3D4M", "PLAXX-2008-175-2300-3D4M"]
         },
         {
           "name": "Blue (RAL 5002)",
           "hex": "1e3a8a",
-          "sku": [
-            "PLAXX-5002-175-750-3D4M",
-            "PLAXX-5002-175-2300-3D4M"
-          ]
+          "sku": ["PLAXX-5002-175-750-3D4M", "PLAXX-5002-175-2300-3D4M"]
         },
         {
           "name": "Red (RAL 3020)",
@@ -1648,10 +1332,7 @@
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "PLAXX-0000-175-750-3D4M",
-            "PLAXX-0000-175-2300-3D4M"
-          ]
+          "sku": ["PLAXX-0000-175-750-3D4M", "PLAXX-0000-175-2300-3D4M"]
         },
         {
           "name": "White (RAL 9003)",
@@ -1666,10 +1347,7 @@
         {
           "name": "Yellow (RAL 1023)",
           "hex": "E6BE05",
-          "sku": [
-            "PLAXX-1023-175-750-3D4M",
-            "PLAXX-1023-175-2300-3D4M"
-          ]
+          "sku": ["PLAXX-1023-175-750-3D4M", "PLAXX-1023-175-2300-3D4M"]
         },
         {
           "name": "Apple Green (RAL 6018)",
@@ -1683,10 +1361,7 @@
         {
           "name": "Sky Blue (RAL 5015)",
           "hex": "1e3a8a",
-          "sku": [
-            "PLAXX-5015-175-750-3D4M",
-            "PLAXX-5015-175-2300-3D4M"
-          ]
+          "sku": ["PLAXX-5015-175-750-3D4M", "PLAXX-5015-175-2300-3D4M"]
         },
         {
           "name": "Light Grey (RAL 7035)",
@@ -1709,10 +1384,7 @@
         {
           "name": "Gold (RAL 1036)",
           "hex": "746341",
-          "sku": [
-            "PLAXX-1036-175-750-3D4M",
-            "PLAXX-1036-175-2300-3D4M"
-          ]
+          "sku": ["PLAXX-1036-175-750-3D4M", "PLAXX-1036-175-2300-3D4M"]
         },
         {
           "name": "Iron Grey (RAL 7011)",
@@ -1724,14 +1396,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        180,
-        220
-      ],
-      "bed_temp_range": [
-        20,
-        60
-      ]
+      "extruder_temp_range": [180, 220],
+      "bed_temp_range": [20, 60]
     },
     {
       "name": "PLLA {color_name}",
@@ -1744,27 +1410,17 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
           "name": "Natural",
           "hex": "d4c4a8",
-          "sku": [
-            "PLLAX-0000-175-750-3D4M"
-          ]
+          "sku": ["PLLAX-0000-175-750-3D4M"]
         }
       ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        0,
-        60
-      ]
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [0, 60]
     },
     {
       "name": "r-UltraMarathon {color_name}",
@@ -1785,9 +1441,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1800,14 +1454,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        240
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [40, 60],
       "fill": "glass fiber",
       "finish": "matte"
     },
@@ -1831,9 +1479,7 @@
           "spool_weight": 220
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "NL",
       "colors": [
         {
@@ -1846,14 +1492,8 @@
           ]
         }
       ],
-      "extruder_temp_range": [
-        390,
-        410
-      ],
-      "bed_temp_range": [
-        120,
-        220
-      ]
+      "extruder_temp_range": [390, 410],
+      "bed_temp_range": [120, 220]
     }
   ]
 }

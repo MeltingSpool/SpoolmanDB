@@ -12,17 +12,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        250,
-        270
-      ],
-      "bed_temp_range": [
-        60,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 270],
+      "bed_temp_range": [60, 100],
       "colors": [
         {
           "name": "Traffic Black",
@@ -100,118 +92,70 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        215
-      ],
-      "bed_temp_range": [
-        0,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [0, 45],
       "colors": [
         {
           "name": "Translucent",
           "hex": "d8dfbb",
           "translucent": true,
-          "sku": [
-            "80335"
-          ],
-          "eans": [
-            "5903175652133"
-          ]
+          "sku": ["80335"],
+          "eans": ["5903175652133"]
         },
         {
           "name": "Natural",
           "hex": "f1dfb9",
-          "sku": [
-            "80010"
-          ],
-          "eans": [
-            "5903175657091"
-          ]
+          "sku": ["80010"],
+          "eans": ["5903175657091"]
         },
         {
           "name": "Polar White",
           "hex": "F4F4F4",
-          "sku": [
-            "80012"
-          ],
-          "eans": [
-            "5903175657114"
-          ]
+          "sku": ["80012"],
+          "eans": ["5903175657114"]
         },
         {
           "name": "Arctic White",
           "hex": "F6F6F6",
-          "sku": [
-            "80042"
-          ],
-          "eans": [
-            "5903175657954"
-          ]
+          "sku": ["80042"],
+          "eans": ["5903175657954"]
         },
         {
           "name": "Light Grey",
           "hex": "D7D7D7",
-          "sku": [
-            "80115"
-          ],
-          "eans": [
-            "5903175651006"
-          ]
+          "sku": ["80115"],
+          "eans": ["5903175651006"]
         },
         {
           "name": "Ivory Beige",
           "hex": "E6D2B5",
-          "sku": [
-            "80006"
-          ],
-          "eans": [
-            "5903175657053"
-          ]
+          "sku": ["80006"],
+          "eans": ["5903175657053"]
         },
         {
           "name": "Bahama Yellow",
           "hex": "F6D32D",
-          "sku": [
-            "80020"
-          ],
-          "eans": [
-            "5903175657190"
-          ]
+          "sku": ["80020"],
+          "eans": ["5903175657190"]
         },
         {
           "name": "Dahlia Yellow",
           "hex": "F39C12",
-          "sku": [
-            "80841"
-          ],
-          "eans": [
-            "5905669045704"
-          ]
+          "sku": ["80841"],
+          "eans": ["5905669045704"]
         },
         {
           "name": "Lion Orange",
           "hex": "FFF610",
-          "sku": [
-            "80008"
-          ],
-          "eans": [
-            "5903175657077"
-          ]
+          "sku": ["80008"],
+          "eans": ["5903175657077"]
         },
         {
           "name": "Carrot Orange",
           "hex": "E35B0E",
-          "sku": [
-            "80040"
-          ],
-          "eans": [
-            "5903175657961"
-          ]
+          "sku": ["80040"],
+          "eans": ["5903175657961"]
         },
         {
           "name": "Fluorescent Orange",
@@ -220,82 +164,50 @@
         {
           "name": "Fox Orange",
           "hex": "E66100",
-          "sku": [
-            "80842"
-          ],
-          "eans": [
-            "5903175659026"
-          ]
+          "sku": ["80842"],
+          "eans": ["5903175659026"]
         },
         {
           "name": "True Red",
           "hex": "c74038",
-          "sku": [
-            "80843"
-          ],
-          "eans": [
-            "5903175659033"
-          ]
+          "sku": ["80843"],
+          "eans": ["5903175659033"]
         },
         {
           "name": "Bloody Red",
           "hex": "CC0000",
-          "sku": [
-            "80114"
-          ],
-          "eans": [
-            "5903175657947"
-          ]
+          "sku": ["80114"],
+          "eans": ["5903175657947"]
         },
         {
           "name": "Dragon Red",
           "hex": "B50000",
-          "sku": [
-            "80003"
-          ],
-          "eans": [
-            "5903175657022"
-          ]
+          "sku": ["80003"],
+          "eans": ["5903175657022"]
         },
         {
           "name": "Cherry Red",
           "hex": "A00020",
-          "sku": [
-            "80844"
-          ],
-          "eans": [
-            "5903175659040"
-          ]
+          "sku": ["80844"],
+          "eans": ["5903175659040"]
         },
         {
           "name": "Magenta",
           "hex": "C71585",
-          "sku": [
-            "80009"
-          ],
-          "eans": [
-            "5903175657084"
-          ]
+          "sku": ["80009"],
+          "eans": ["5903175657084"]
         },
         {
           "name": "Pink Panther",
           "hex": "FA3E90",
-          "sku": [
-            "80039"
-          ],
-          "eans": [
-            "5903175657107"
-          ]
+          "sku": ["80039"],
+          "eans": ["5903175657107"]
         },
         {
           "name": "Signal Violet",
           "hex": "A349A4",
-          "sku": [
-            "80849"
-          ],
-          "eans": [
-            "5903175659095"
-          ]
+          "sku": ["80849"],
+          "eans": ["5903175659095"]
         },
         {
           "name": "Lavender Violet",
@@ -304,122 +216,74 @@
         {
           "name": "Royal Blue",
           "hex": "8B008B",
-          "sku": [
-            "80848"
-          ],
-          "eans": [
-            "5903175659088"
-          ]
+          "sku": ["80848"],
+          "eans": ["5903175659088"]
         },
         {
           "name": "Navy Blue",
           "hex": "4B0082",
-          "sku": [
-            "80043"
-          ],
-          "eans": [
-            "5903175657879"
-          ]
+          "sku": ["80043"],
+          "eans": ["5903175657879"]
         },
         {
           "name": "Pigeon Blue",
           "hex": "003366",
-          "sku": [
-            "80837"
-          ],
-          "eans": [
-            "5903175655097"
-          ]
+          "sku": ["80837"],
+          "eans": ["5903175655097"]
         },
         {
           "name": "Pacific Blue",
           "hex": "6A7BA2",
-          "sku": [
-            "80016"
-          ],
-          "eans": [
-            "5903175657152"
-          ]
+          "sku": ["80016"],
+          "eans": ["5903175657152"]
         },
         {
           "name": "Baby Blue",
           "hex": "3C89DD",
-          "sku": [
-            "80847"
-          ],
-          "eans": [
-            "5903175659071"
-          ]
+          "sku": ["80847"],
+          "eans": ["5903175659071"]
         },
         {
           "name": "Blue Lagoon",
           "hex": "008080",
-          "sku": [
-            "80048"
-          ],
-          "eans": [
-            "5903175657909"
-          ]
+          "sku": ["80048"],
+          "eans": ["5903175657909"]
         },
         {
           "name": "Pastel Turquoise",
           "hex": "40E0D0",
-          "sku": [
-            "80047"
-          ],
-          "eans": [
-            "5903175657886"
-          ]
+          "sku": ["80047"],
+          "eans": ["5903175657886"]
         },
         {
           "name": "Caribbean Blue",
           "hex": "375667",
-          "sku": [
-            "80275"
-          ],
-          "eans": [
-            "5903175650887"
-          ]
+          "sku": ["80275"],
+          "eans": ["5903175650887"]
         },
         {
           "name": "Chrysocolla Green",
           "hex": "008B8B",
-          "sku": [
-            "80846"
-          ],
-          "eans": [
-            "5903175659064"
-          ]
+          "sku": ["80846"],
+          "eans": ["5903175659064"]
         },
         {
           "name": "Flipflop Green",
           "hex": "228B22",
-          "sku": [
-            "80896"
-          ],
-          "eans": [
-            "5903175659576"
-          ]
+          "sku": ["80896"],
+          "eans": ["5903175659576"]
         },
         {
           "name": "Forest Green",
           "hex": "228b22",
-          "sku": [
-            "80004"
-          ],
-          "eans": [
-            "5903175657039"
-          ]
+          "sku": ["80004"],
+          "eans": ["5903175657039"]
         },
         {
           "name": "Oregano Green",
           "hex": "006400",
-          "sku": [
-            "80845"
-          ],
-          "eans": [
-            "5903175659057"
-          ]
+          "sku": ["80845"],
+          "eans": ["5903175659057"]
         },
         {
           "name": "Fluorescent Green",
@@ -428,12 +292,8 @@
         {
           "name": "Lime Green",
           "hex": "94DE13",
-          "sku": [
-            "80014"
-          ],
-          "eans": [
-            "5903175657138"
-          ]
+          "sku": ["80014"],
+          "eans": ["5903175657138"]
         },
         {
           "name": "Fluorescent Yellow",
@@ -442,152 +302,92 @@
         {
           "name": "Military Khaki",
           "hex": "6B4F3F",
-          "sku": [
-            "80046"
-          ],
-          "eans": [
-            "5903175657916"
-          ]
+          "sku": ["80046"],
+          "eans": ["5903175657916"]
         },
         {
           "name": "Pearl Gold",
           "hex": "d7a655",
-          "sku": [
-            "80044"
-          ],
-          "eans": [
-            "5903175657862"
-          ]
+          "sku": ["80044"],
+          "eans": ["5903175657862"]
         },
         {
           "name": "Golden Line",
           "hex": "C49E4B",
-          "sku": [
-            "80005"
-          ],
-          "eans": [
-            "5903175657046"
-          ]
+          "sku": ["80005"],
+          "eans": ["5903175657046"]
         },
         {
           "name": "Rust Copper",
           "hex": "8B4513",
-          "sku": [
-            "80013"
-          ],
-          "eans": [
-            "5903175657121"
-          ]
+          "sku": ["80013"],
+          "eans": ["5903175657121"]
         },
         {
           "name": "Pearl Bronze",
           "hex": "674c30",
-          "sku": [
-            "80041"
-          ],
-          "eans": [
-            "5903175657930"
-          ]
+          "sku": ["80041"],
+          "eans": ["5903175657930"]
         },
         {
           "name": "Old Gold",
           "hex": "988856",
-          "sku": [
-            "80850"
-          ],
-          "eans": [
-            "5903175659101"
-          ]
+          "sku": ["80850"],
+          "eans": ["5903175659101"]
         },
         {
           "name": "Chocolate Brown",
           "hex": "4B2E2E",
-          "sku": [
-            "80001"
-          ],
-          "eans": [
-            "5903175657008"
-          ]
+          "sku": ["80001"],
+          "eans": ["5903175657008"]
         },
         {
           "name": "Wizard Charcoal",
           "hex": "443f44",
-          "sku": [
-            "80580"
-          ],
-          "eans": [
-            "5903175653635"
-          ]
+          "sku": ["80580"],
+          "eans": ["5903175653635"]
         },
         {
           "name": "Wizard Green",
           "hex": "464335",
-          "sku": [
-            "80579"
-          ],
-          "eans": [
-            "5903175653628"
-          ]
+          "sku": ["80579"],
+          "eans": ["5903175653628"]
         },
         {
           "name": "Wizard Indigo",
           "hex": "30302f",
-          "sku": [
-            "80581"
-          ],
-          "eans": [
-            "5903175653642"
-          ]
+          "sku": ["80581"],
+          "eans": ["5903175653642"]
         },
         {
           "name": "Silver Star",
           "hex": "8D8F91",
-          "sku": [
-            "80015"
-          ],
-          "eans": [
-            "5903175657145"
-          ]
+          "sku": ["80015"],
+          "eans": ["5903175657145"]
         },
         {
           "name": "Dark Grey",
           "hex": "555D61",
-          "sku": [
-            "80045"
-          ],
-          "eans": [
-            "5903175657893"
-          ]
+          "sku": ["80045"],
+          "eans": ["5903175657893"]
         },
         {
           "name": "Anthracite Grey",
           "hex": "45494c",
-          "sku": [
-            "80690"
-          ],
-          "eans": [
-            "5903175655042"
-          ]
+          "sku": ["80690"],
+          "eans": ["5903175655042"]
         },
         {
           "name": "Pearl Grey",
           "hex": "7D7F7D",
-          "sku": [
-            "80851"
-          ],
-          "eans": [
-            "5903175659118"
-          ]
+          "sku": ["80851"],
+          "eans": ["5903175659118"]
         },
         {
           "name": "Deep Black",
           "hex": "1C1C1C",
-          "sku": [
-            "80002"
-          ],
-          "eans": [
-            "5903175657015"
-          ]
+          "sku": ["80002"],
+          "eans": ["5903175657015"]
         },
         {
           "name": "Fluo Green",
@@ -666,287 +466,171 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        185,
-        230
-      ],
-      "bed_temp_range": [
-        0,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [185, 230],
+      "bed_temp_range": [0, 45],
       "colors": [
         {
           "name": "arctic white",
           "hex": "f6f6f6",
-          "sku": [
-            "80113"
-          ],
-          "eans": [
-            "5903175658388"
-          ]
+          "sku": ["80113"],
+          "eans": ["5903175658388"]
         },
         {
           "name": "polar white",
           "hex": "f4f4f4",
-          "sku": [
-            "80102"
-          ],
-          "eans": [
-            "5903175658272"
-          ]
+          "sku": ["80102"],
+          "eans": ["5903175658272"]
         },
         {
           "name": "light grey",
           "hex": "d7d7d7",
-          "sku": [
-            "80834"
-          ],
-          "eans": [
-            "5903175655332"
-          ]
+          "sku": ["80834"],
+          "eans": ["5903175655332"]
         },
         {
           "name": "ivory beige",
           "hex": "e6d2b5",
-          "sku": [
-            "80421"
-          ],
-          "eans": [
-            "5903175651839"
-          ]
+          "sku": ["80421"],
+          "eans": ["5903175651839"]
         },
         {
           "name": "coral",
           "hex": "e1d2b9",
-          "sku": [
-            "80099"
-          ],
-          "eans": [
-            "5903175658241"
-          ]
+          "sku": ["80099"],
+          "eans": ["5903175658241"]
         },
         {
           "name": "bahama yellow",
           "hex": "f6d32d",
-          "sku": [
-            "80107"
-          ],
-          "eans": [
-            "5903175658326"
-          ]
+          "sku": ["80107"],
+          "eans": ["5903175658326"]
         },
         {
           "name": "lion orange",
           "hex": "fff610",
-          "sku": [
-            "80101"
-          ],
-          "eans": [
-            "5903175658265"
-          ]
+          "sku": ["80101"],
+          "eans": ["5903175658265"]
         },
         {
           "name": "carrot orange",
           "hex": "e35b0e",
-          "sku": [
-            "80130"
-          ],
-          "eans": [
-            "5903175658791"
-          ]
+          "sku": ["80130"],
+          "eans": ["5903175658791"]
         },
         {
           "name": "bloody red",
           "hex": "cc0000",
-          "sku": [
-            "80112"
-          ],
-          "eans": [
-            "5903175658371"
-          ]
+          "sku": ["80112"],
+          "eans": ["5903175658371"]
         },
         {
           "name": "dragon red",
           "hex": "b50000",
-          "sku": [
-            "80133"
-          ],
-          "eans": [
-            "5903175651020"
-          ]
+          "sku": ["80133"],
+          "eans": ["5903175651020"]
         },
         {
           "name": "magenta",
           "hex": "c71585",
-          "sku": [
-            "80134"
-          ],
-          "eans": [
-            "5903175651037"
-          ]
+          "sku": ["80134"],
+          "eans": ["5903175651037"]
         },
         {
           "name": "pink panther",
           "hex": "fa3e90",
-          "sku": [
-            "80422"
-          ],
-          "eans": [
-            "5903175651822"
-          ]
+          "sku": ["80422"],
+          "eans": ["5903175651822"]
         },
         {
           "name": "lavender violet",
           "hex": "9677a4",
-          "sku": [
-            "80135"
-          ],
-          "eans": [
-            "5903175651044"
-          ]
+          "sku": ["80135"],
+          "eans": ["5903175651044"]
         },
         {
           "name": "navy blue",
           "hex": "8b008b",
-          "sku": [
-            "80108"
-          ],
-          "eans": [
-            "5903175658333"
-          ]
+          "sku": ["80108"],
+          "eans": ["5903175658333"]
         },
         {
           "name": "pacific blue",
           "hex": "003366",
-          "sku": [
-            "80106"
-          ],
-          "eans": [
-            "5903175658319"
-          ]
+          "sku": ["80106"],
+          "eans": ["5903175658319"]
         },
         {
           "name": "blue lagoon",
           "hex": "0072b2",
-          "sku": [
-            "80137"
-          ],
-          "eans": [
-            "5903175651068"
-          ]
+          "sku": ["80137"],
+          "eans": ["5903175651068"]
         },
         {
           "name": "pastel turquoise",
           "hex": "40e0d0",
-          "sku": [
-            "80136"
-          ],
-          "eans": [
-            "5903175651051"
-          ]
+          "sku": ["80136"],
+          "eans": ["5903175651051"]
         },
         {
           "name": "forest green",
           "hex": "228b22",
-          "sku": [
-            "80100"
-          ],
-          "eans": [
-            "5903175658258"
-          ]
+          "sku": ["80100"],
+          "eans": ["5903175658258"]
         },
         {
           "name": "lime green",
           "hex": "94de33",
-          "sku": [
-            "80104"
-          ],
-          "eans": [
-            "5903175658296"
-          ]
+          "sku": ["80104"],
+          "eans": ["5903175658296"]
         },
         {
           "name": "military khaki",
           "hex": "6b4f3f",
-          "sku": [
-            "80138"
-          ],
-          "eans": [
-            "5903175651075"
-          ]
+          "sku": ["80138"],
+          "eans": ["5903175651075"]
         },
         {
           "name": "pearl bronze",
           "hex": "674c30",
-          "sku": [
-            "80111"
-          ],
-          "eans": [
-            "5903175658364"
-          ]
+          "sku": ["80111"],
+          "eans": ["5903175658364"]
         },
         {
           "name": "chocolate brown",
           "hex": "4b2e2e",
-          "sku": [
-            "80420"
-          ],
-          "eans": [
-            "5903175651808"
-          ]
+          "sku": ["80420"],
+          "eans": ["5903175651808"]
         },
         {
           "name": "rust copper",
           "hex": "8b4513",
-          "sku": [
-            "80103"
-          ],
-          "eans": [
-            "5903175658289"
-          ]
+          "sku": ["80103"],
+          "eans": ["5903175658289"]
         },
         {
           "name": "pearl gold",
           "hex": "d7a655",
-          "sku": [
-            "80110"
-          ],
-          "eans": [
-            "5903175658357"
-          ]
+          "sku": ["80110"],
+          "eans": ["5903175658357"]
         },
         {
           "name": "silver star",
           "hex": "656968",
-          "sku": [
-            "80105"
-          ],
-          "eans": [
-            "5903175658302"
-          ]
+          "sku": ["80105"],
+          "eans": ["5903175658302"]
         },
         {
           "name": "dark grey",
           "hex": "555d61",
-          "sku": [
-            "80109"
-          ],
-          "eans": [
-            "5903175658340"
-          ]
+          "sku": ["80109"],
+          "eans": ["5903175658340"]
         },
         {
           "name": "deep black",
           "hex": "1c1c1c",
-          "sku": [
-            "80098"
-          ],
-          "eans": [
-            "5903175659996"
-          ]
+          "sku": ["80098"],
+          "eans": ["5903175659996"]
         }
       ],
       "country_of_origin": "PL",
@@ -964,17 +648,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [80, 100],
       "finish": "matte",
       "colors": [
         {
@@ -1014,9 +690,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1042,79 +716,49 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Blue",
           "hex": "3E4F7D",
-          "sku": [
-            "80347"
-          ],
-          "eans": [
-            "5903175650610"
-          ]
+          "sku": ["80347"],
+          "eans": ["5903175650610"]
         },
         {
           "name": "Natural",
           "hex": "F1E9D4",
-          "sku": [
-            "80346"
-          ],
-          "eans": [
-            "5903175650474"
-          ]
+          "sku": ["80346"],
+          "eans": ["5903175650474"]
         },
         {
           "name": "Obsidian Black",
           "hex": "111419",
-          "sku": [
-            "80348"
-          ],
-          "eans": [
-            "5903175650580"
-          ]
+          "sku": ["80348"],
+          "eans": ["5903175650580"]
         },
         {
           "name": "Pure Green",
           "hex": "6AB012",
-          "sku": [
-            "80352"
-          ],
-          "eans": [
-            "5903175650634"
-          ]
+          "sku": ["80352"],
+          "eans": ["5903175650634"]
         },
         {
           "name": "Pure White",
           "hex": "DCD9D4",
-          "sku": [
-            "80349"
-          ],
-          "eans": [
-            "5903175650597"
-          ]
+          "sku": ["80349"],
+          "eans": ["5903175650597"]
         },
         {
           "name": "Silver",
           "hex": "A7A3A0",
-          "sku": [
-            "80350"
-          ],
-          "eans": [
-            "5903175650627"
-          ]
+          "sku": ["80350"],
+          "eans": ["5903175650627"]
         },
         {
           "name": "Traffic Red",
           "hex": "E23235",
-          "sku": [
-            "80351"
-          ],
-          "eans": [
-            "5903175650603"
-          ]
+          "sku": ["80351"],
+          "eans": ["5903175650603"]
         }
       ],
       "country_of_origin": "PL",
@@ -1134,9 +778,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1160,9 +802,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1186,9 +826,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bahama Yellow",
@@ -1235,10 +873,7 @@
       "bed_temp": 100,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_smart_abs.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_smart_abs.pdf",
-      "extruder_temp_range": [
-        230,
-        255
-      ]
+      "extruder_temp_range": [230, 255]
     },
     {
       "name": "{color_name}",
@@ -1251,9 +886,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Electrically Conductive Black",
@@ -1304,14 +937,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL"
     },
     {
@@ -1325,9 +952,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Grass Green",
@@ -1354,14 +979,8 @@
           "hex": "EFEFEF"
         }
       ],
-      "extruder_temp_range": [
-        230,
-        265
-      ],
-      "bed_temp_range": [
-        75,
-        100
-      ],
+      "extruder_temp_range": [230, 265],
+      "bed_temp_range": [75, 100],
       "country_of_origin": "PL"
     },
     {
@@ -1393,140 +1012,85 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Bloody Red",
           "hex": "F41029",
-          "sku": [
-            "80300"
-          ],
-          "eans": [
-            "5903175650115"
-          ]
+          "sku": ["80300"],
+          "eans": ["5903175650115"]
         },
         {
           "name": "Brown Red",
           "hex": "550A0E",
-          "sku": [
-            "80852"
-          ],
-          "eans": [
-            "5903175659125"
-          ]
+          "sku": ["80852"],
+          "eans": ["5903175659125"]
         },
         {
           "name": "Dark Grey",
           "hex": "3F494B",
-          "sku": [
-            "80301"
-          ],
-          "eans": [
-            "5903175650108"
-          ]
+          "sku": ["80301"],
+          "eans": ["5903175650108"]
         },
         {
           "name": "Deep Black",
           "hex": "2C2D2F",
-          "sku": [
-            "80302"
-          ],
-          "eans": [
-            "5903175650085"
-          ]
+          "sku": ["80302"],
+          "eans": ["5903175650085"]
         },
         {
           "name": "Forest Green",
           "hex": "008E59",
-          "sku": [
-            "80532"
-          ],
-          "eans": [
-            "5903175652935"
-          ]
+          "sku": ["80532"],
+          "eans": ["5903175652935"]
         },
         {
           "name": "Lime Green",
           "hex": "90DF62",
-          "sku": [
-            "80303"
-          ],
-          "eans": [
-            "5903175650146"
-          ]
+          "sku": ["80303"],
+          "eans": ["5903175650146"]
         },
         {
           "name": "Lion Orange",
           "hex": "E04A15",
-          "sku": [
-            "80304"
-          ],
-          "eans": [
-            "5903175650153"
-          ]
+          "sku": ["80304"],
+          "eans": ["5903175650153"]
         },
         {
           "name": "Natural",
           "hex": "F5EDDA",
-          "sku": [
-            "80305"
-          ],
-          "eans": [
-            "5903175650078"
-          ]
+          "sku": ["80305"],
+          "eans": ["5903175650078"]
         },
         {
           "name": "Navy Blue",
           "hex": "003A85",
-          "sku": [
-            "80306"
-          ],
-          "eans": [
-            "5903175650122"
-          ]
+          "sku": ["80306"],
+          "eans": ["5903175650122"]
         },
         {
           "name": "Pacific Blue",
           "hex": "0080BE",
-          "sku": [
-            "80533"
-          ],
-          "eans": [
-            "5903175652928"
-          ]
+          "sku": ["80533"],
+          "eans": ["5903175652928"]
         },
         {
           "name": "Polar White",
           "hex": "F6F6F6",
-          "sku": [
-            "80307"
-          ],
-          "eans": [
-            "5903175650092"
-          ]
+          "sku": ["80307"],
+          "eans": ["5903175650092"]
         },
         {
           "name": "Silver Star",
           "hex": "A9AFAB",
-          "sku": [
-            "80308"
-          ],
-          "eans": [
-            "5903175650139"
-          ]
+          "sku": ["80308"],
+          "eans": ["5903175650139"]
         },
         {
           "name": "Traffic Yellow",
           "hex": "FBDB28",
-          "sku": [
-            "80509"
-          ],
-          "eans": [
-            "5903175652676"
-          ]
+          "sku": ["80509"],
+          "eans": ["5903175652676"]
         },
         {
           "name": "Yellow-green",
@@ -1550,9 +1114,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1589,9 +1151,7 @@
           "spool_weight": 320
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1620,9 +1180,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1651,23 +1209,15 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "X CF10™",
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "fill": "carbon fiber"
     },
@@ -1682,9 +1232,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1707,14 +1255,8 @@
           "hex": "000000"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        270
-      ],
-      "bed_temp_range": [
-        75,
-        100
-      ],
+      "extruder_temp_range": [235, 270],
+      "bed_temp_range": [75, 100],
       "country_of_origin": "PL",
       "fill": "carbon fiber"
     },
@@ -1729,9 +1271,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1742,14 +1282,8 @@
           "hex": "DFDFD3"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2023/11/en_tds_spectrum_asax_x_gf10.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2023/11/en_msds_asa-x_gf10.pdf",
@@ -1766,9 +1300,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bahama Yellow",
@@ -1804,9 +1336,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Carbon Black",
@@ -1830,9 +1360,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1857,9 +1385,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1883,9 +1409,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -1914,9 +1438,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1927,14 +1449,8 @@
           "hex": "E8E2D2"
         }
       ],
-      "extruder_temp_range": [
-        250,
-        290
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_tds_spectrum_pa6_low_warp.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_pa6_low_warp.pdf"
@@ -1955,9 +1471,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1986,9 +1500,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2016,9 +1528,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2042,9 +1552,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -2067,9 +1575,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2097,9 +1603,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2110,14 +1614,8 @@
           "hex": "EFEFEF"
         }
       ],
-      "extruder_temp_range": [
-        260,
-        300
-      ],
-      "bed_temp_range": [
-        100,
-        120
-      ],
+      "extruder_temp_range": [260, 300],
+      "bed_temp_range": [100, 120],
       "country_of_origin": "PL"
     },
     {
@@ -2136,9 +1634,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Iron Grey",
@@ -2214,9 +1710,7 @@
           "spool_weight": 150
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2240,9 +1734,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2253,10 +1745,7 @@
       "bed_temp": 80,
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_pctg_cf10.pdf",
       "fill": "carbon fiber",
-      "extruder_temp_range": [
-        250,
-        270
-      ]
+      "extruder_temp_range": [250, 270]
     },
     {
       "name": "{color_name}",
@@ -2269,9 +1758,7 @@
           "spool_weight": 150
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -2296,9 +1783,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -2310,10 +1795,7 @@
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_tds_spectrum_pctg_gf10.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/10/en_msds_spectrum_pctg_gf10.pdf",
       "fill": "glass fiber",
-      "extruder_temp_range": [
-        250,
-        270
-      ]
+      "extruder_temp_range": [250, 270]
     },
     {
       "name": "Premium {color_name}",
@@ -2339,9 +1821,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic White",
@@ -2413,14 +1893,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        230,
-        260
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_pctg.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_msds_spectrum_pctg_premium.pdf"
@@ -2435,9 +1909,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2462,9 +1934,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "PET-G Carbon",
@@ -2491,14 +1961,8 @@
           "hex": "641501"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_tds_spectrum_petg_carbon.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_carbon.pdf",
@@ -2515,9 +1979,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -2530,14 +1992,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_glow.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_glow_in_the_dark.pdf"
@@ -2553,9 +2009,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bahama Yellow",
@@ -2564,75 +2018,45 @@
         {
           "name": "Chocolate Brown",
           "hex": "611A1F",
-          "sku": [
-            "80598"
-          ],
-          "eans": [
-            "5903175653888"
-          ]
+          "sku": ["80598"],
+          "eans": ["5903175653888"]
         },
         {
           "name": "Mint Green",
           "hex": "06924D",
-          "sku": [
-            "80597"
-          ],
-          "eans": [
-            "5903175653871"
-          ]
+          "sku": ["80597"],
+          "eans": ["5903175653871"]
         },
         {
           "name": "Transparent Blue",
           "hex": "0066D9",
           "translucent": true,
-          "sku": [
-            "80052"
-          ],
-          "eans": [
-            "5903175657657"
-          ]
+          "sku": ["80052"],
+          "eans": ["5903175657657"]
         },
         {
           "name": "Transparent Orange",
           "hex": "FF7A33",
           "translucent": true,
-          "sku": [
-            "80051"
-          ],
-          "eans": [
-            "5903175657671"
-          ]
+          "sku": ["80051"],
+          "eans": ["5903175657671"]
         },
         {
           "name": "Transparent Yellow",
           "hex": "FADB24",
           "translucent": true,
-          "sku": [
-            "80049"
-          ],
-          "eans": [
-            "5903175657664"
-          ]
+          "sku": ["80049"],
+          "eans": ["5903175657664"]
         },
         {
           "name": "Turquoise Blue",
           "hex": "40E0D0",
-          "sku": [
-            "80601"
-          ],
-          "eans": [
-            "5903175653918"
-          ]
+          "sku": ["80601"],
+          "eans": ["5903175653918"]
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_premium.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_premium.pdf"
@@ -2648,23 +2072,15 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Clear",
           "hex": "EFE8D8"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL"
     },
     {
@@ -2678,23 +2094,15 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Signal White",
           "hex": "EFEFEF"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL"
     },
     {
@@ -2713,9 +2121,7 @@
           "spool_weight": 320
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2739,9 +2145,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2751,14 +2155,8 @@
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_tds_spectrum_petg_carbon.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_carbon.pdf",
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "FR V0 {color_name}",
@@ -2770,10 +2168,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -2801,9 +2196,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        2.85
-      ],
+      "diameters": [2.85],
       "colors": [
         {
           "name": "Black",
@@ -2831,9 +2224,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -2847,14 +2238,8 @@
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_frv0.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_frv0.pdf",
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "FX120 {color_name}",
@@ -2872,9 +2257,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Iron Grey",
@@ -2906,9 +2289,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aurora Gold",
@@ -2922,14 +2303,8 @@
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_glitter.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_petg_glitter.pdf",
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "Glow in the Dark {color_name}",
@@ -2947,9 +2322,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -2977,9 +2350,7 @@
           "spool_weight": 150
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Clear",
@@ -3028,9 +2399,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Clear",
@@ -3065,14 +2434,8 @@
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_ht100.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_ht100.pdf",
-      "extruder_temp_range": [
-        250,
-        280
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ]
+      "extruder_temp_range": [250, 280],
+      "bed_temp_range": [100, 110]
     },
     {
       "name": "Matte {color_name}",
@@ -3085,9 +2448,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bloody Red",
@@ -3133,14 +2494,8 @@
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_petg_matt.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_petg_matt.pdf",
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "Premium {color_name}",
@@ -3161,9 +2516,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite Grey",
@@ -3265,9 +2618,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite Grey",
@@ -3276,207 +2627,125 @@
         {
           "name": "Arctic White",
           "hex": "E1EBED",
-          "sku": [
-            "80057"
-          ],
-          "eans": [
-            "5903175657619"
-          ]
+          "sku": ["80057"],
+          "eans": ["5903175657619"]
         },
         {
           "name": "Beige",
           "hex": "EAC993",
-          "sku": [
-            "80599"
-          ],
-          "eans": [
-            "5903175653895"
-          ]
+          "sku": ["80599"],
+          "eans": ["5903175653895"]
         },
         {
           "name": "Bloody Red",
           "hex": "B8040D",
-          "sku": [
-            "80059"
-          ],
-          "eans": [
-            "5903175657596"
-          ]
+          "sku": ["80059"],
+          "eans": ["5903175657596"]
         },
         {
           "name": "Dark Grey",
           "hex": "97A29E",
-          "sku": [
-            "80310"
-          ],
-          "eans": [
-            "5903175652102"
-          ]
+          "sku": ["80310"],
+          "eans": ["5903175652102"]
         },
         {
           "name": "Deep Black",
           "hex": "232426",
-          "sku": [
-            "80056"
-          ],
-          "eans": [
-            "5903175657602"
-          ]
+          "sku": ["80056"],
+          "eans": ["5903175657602"]
         },
         {
           "name": "Glassy",
           "hex": "C8D1D6",
-          "sku": [
-            "80054"
-          ],
-          "eans": [
-            "5903175657695"
-          ]
+          "sku": ["80054"],
+          "eans": ["5903175657695"]
         },
         {
           "name": "Iceland Blue",
           "hex": "BFDFEA",
-          "sku": [
-            "80733"
-          ],
-          "eans": [
-            "5903175655219"
-          ]
+          "sku": ["80733"],
+          "eans": ["5903175655219"]
         },
         {
           "name": "Light Grey",
           "hex": "CED0CB",
-          "sku": [
-            "80600"
-          ],
-          "eans": [
-            "5903175653901"
-          ]
+          "sku": ["80600"],
+          "eans": ["5903175653901"]
         },
         {
           "name": "Lime Green",
           "hex": "B3F205",
-          "sku": [
-            "80131"
-          ],
-          "eans": [
-            "5903175657565"
-          ]
+          "sku": ["80131"],
+          "eans": ["5903175657565"]
         },
         {
           "name": "Lion Orange",
           "hex": "FFA010",
-          "sku": [
-            "80058"
-          ],
-          "eans": [
-            "5903175657626"
-          ]
+          "sku": ["80058"],
+          "eans": ["5903175657626"]
         },
         {
           "name": "Navy Blue",
           "hex": "063682",
-          "sku": [
-            "80309"
-          ],
-          "eans": [
-            "5903175652119"
-          ]
+          "sku": ["80309"],
+          "eans": ["5903175652119"]
         },
         {
           "name": "Olive Green",
           "hex": "4C543F",
-          "sku": [
-            "80603"
-          ],
-          "eans": [
-            "5903175653932"
-          ]
+          "sku": ["80603"],
+          "eans": ["5903175653932"]
         },
         {
           "name": "Pacific Blue",
           "hex": "0085CE",
-          "sku": [
-            "80061"
-          ],
-          "eans": [
-            "5903175657589"
-          ]
+          "sku": ["80061"],
+          "eans": ["5903175657589"]
         },
         {
           "name": "Pearl Gold",
           "hex": "775B36",
-          "sku": [
-            "80602"
-          ],
-          "eans": [
-            "5903175653925"
-          ]
+          "sku": ["80602"],
+          "eans": ["5903175653925"]
         },
         {
           "name": "Pink",
           "hex": "D10576",
-          "sku": [
-            "80539"
-          ],
-          "eans": [
-            "5903175653031"
-          ]
+          "sku": ["80539"],
+          "eans": ["5903175653031"]
         },
         {
           "name": "Signal Yellow",
           "hex": "FAB704",
-          "sku": [
-            "80604"
-          ],
-          "eans": [
-            "5903175653949"
-          ]
+          "sku": ["80604"],
+          "eans": ["5903175653949"]
         },
         {
           "name": "Silver Star",
           "hex": "B8B6B7",
-          "sku": [
-            "80062"
-          ],
-          "eans": [
-            "5903175657633"
-          ]
+          "sku": ["80062"],
+          "eans": ["5903175657633"]
         },
         {
           "name": "Transparent Black",
           "hex": "000002",
           "translucent": true,
-          "sku": [
-            "80473"
-          ],
-          "eans": [
-            "5903175657688"
-          ]
+          "sku": ["80473"],
+          "eans": ["5903175657688"]
         },
         {
           "name": "Transparent Red",
           "hex": "460104",
           "translucent": true,
-          "sku": [
-            "80050"
-          ],
-          "eans": [
-            "5903175657640"
-          ]
+          "sku": ["80050"],
+          "eans": ["5903175657640"]
         }
       ],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_petg_premium.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_petg_premium.pdf",
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        80
-      ]
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 80]
     },
     {
       "name": "Premium High Speed {color_name}",
@@ -3489,9 +2758,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic White",
@@ -3568,14 +2835,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/en_tds_spectrum_petg_premium_high_speed.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/en_msds_spectrum_petg_premium_high_speed.pdf"
@@ -3591,9 +2852,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Grey",
@@ -3629,9 +2888,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Carmine Red",
@@ -3666,14 +2923,8 @@
           "hex": "26A648"
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_rpetg.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_msds_spectrum_rpetg.pdf"
@@ -3689,9 +2940,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Basalt Grey",
@@ -3752,14 +3001,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        230,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        75
-      ],
+      "extruder_temp_range": [230, 255],
+      "bed_temp_range": [60, 75],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/eng_tds_the_filament_petg.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/en_msds_the_filament_petg.pdf"
@@ -3775,9 +3018,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Lite Black",
@@ -3812,14 +3053,8 @@
           "hex": "FADB24"
         }
       ],
-      "extruder_temp_range": [
-        235,
-        255
-      ],
-      "bed_temp_range": [
-        60,
-        60
-      ],
+      "extruder_temp_range": [235, 255],
+      "bed_temp_range": [60, 60],
       "country_of_origin": "PL",
       "tds_url": "https://shop.spectrumfilaments.com/data/include/cms/download/tds/EN_TDS_The_Filament_PETG_Lite.pdf?v=1756980721386"
     },
@@ -3834,9 +3069,7 @@
           "spool_weight": 150
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -3860,9 +3093,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -3889,14 +3120,8 @@
           "hex": "C80181"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "fill": "carbon fiber"
     },
@@ -3911,9 +3136,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Horizon",
@@ -3946,14 +3169,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -3972,9 +3189,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Industrial Grey",
@@ -4018,9 +3233,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Deep Black",
@@ -4047,14 +3260,8 @@
           "hex": "FF2C29"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -4068,9 +3275,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aurora Gold",
@@ -4105,14 +3310,8 @@
           "hex": "3F4647"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -4126,9 +3325,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -4141,14 +3338,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_pla_glow_in_the_dark.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_pla_glow_in_the_dark.pdf"
@@ -4164,9 +3355,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Anthracite Grey",
@@ -4216,9 +3405,7 @@
           "spool_weight": 320
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Grey",
@@ -4270,9 +3457,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic White",
@@ -4428,14 +3613,8 @@
           "hex": "55331A"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/05/en_tds_spectrum_high_speed.pdf"
     },
@@ -4450,9 +3629,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aluminum Silver",
@@ -4528,9 +3705,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aluminium Silver",
@@ -4589,14 +3764,8 @@
           "hex": "E72F1D"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -4609,9 +3778,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Dark Grey",
@@ -4659,9 +3826,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "MATT Bahama Yellow",
@@ -4740,14 +3905,8 @@
           "hex": "595959"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "finish": "matte",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_pla_matt.pdf",
@@ -4764,9 +3923,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bronze",
@@ -4777,14 +3934,8 @@
           "hex": "96511A"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -4803,9 +3954,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Apricot Orange",
@@ -4873,9 +4022,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic White",
@@ -4994,14 +4141,8 @@
           "hex": "EFEFEF"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL"
     },
     {
@@ -5020,9 +4161,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Horizon",
@@ -5066,9 +4205,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -5097,10 +4234,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Aurora Gold",
@@ -5161,10 +4295,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Blue",
@@ -5197,9 +4328,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amber Leaf",
@@ -5292,9 +4421,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic White",
@@ -5417,9 +4544,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brass",
@@ -5454,9 +4579,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Algae",
@@ -5504,9 +4627,7 @@
           "spool_type": "refill"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Arctic White",
@@ -5635,9 +4756,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aluminium Silver",
@@ -5708,14 +4827,8 @@
           "hex": "E1CD05"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_pla_silk.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_pla_silk.pdf"
@@ -5731,9 +4844,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ancient",
@@ -5783,9 +4894,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Thermoactive Red",
@@ -5809,10 +4918,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Dark Grey",
@@ -5848,9 +4954,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Basalt Grey",
@@ -5881,14 +4985,8 @@
           "hex": "FA8423"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_rpla.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/12/en_msds_spectrum_rpla.pdf"
@@ -5909,9 +5007,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Baby Blue",
@@ -5975,9 +5071,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ace Light",
@@ -5988,14 +5082,8 @@
           "hex": "A2AAAD"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2022/05/en_tds_spectrum_pla_stone_age.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2021/09/en_msds_spectrum_pla_stone_age.pdf"
@@ -6011,9 +5099,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Basalt Grey",
@@ -6072,14 +5158,8 @@
           "hex": "DAC7A0"
         }
       ],
-      "extruder_temp_range": [
-        185,
-        215
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/eng_tds_the_filament_pla.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/en_msds_the_filament_pla.pdf"
@@ -6095,9 +5175,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -6114,9 +5192,7 @@
         {
           "name": "Grey",
           "hex": "6B7376",
-          "sku": [
-            "TF-24223"
-          ]
+          "sku": ["TF-24223"]
         },
         {
           "name": "Magenta",
@@ -6143,14 +5219,8 @@
           "hex": "E8BD00"
         }
       ],
-      "extruder_temp_range": [
-        195,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        50
-      ],
+      "extruder_temp_range": [195, 220],
+      "bed_temp_range": [40, 50],
       "country_of_origin": "PL",
       "tds_url": "https://shop.spectrumfilaments.com/data/include/cms/download/tds/EN_TDS_The_Filament_PLA_Lite.pdf?v=1756980721386"
     },
@@ -6170,9 +5240,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Ebony Black",
@@ -6203,9 +5271,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -6228,9 +5294,7 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -6264,9 +5328,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bahama Yellow",
@@ -6324,9 +5386,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bahama Yellow",
@@ -6388,9 +5448,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bahama Yellow",
@@ -6447,9 +5505,7 @@
           "spool_weight": 150
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -6473,9 +5529,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -6498,14 +5552,8 @@
           "hex": "EAECF5"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "PL"
     },
     {
@@ -6519,9 +5567,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -6544,14 +5590,8 @@
           "hex": "EAECF5"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "PL"
     },
     {
@@ -6565,9 +5605,7 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -6590,14 +5628,8 @@
           "hex": "EFEFEF"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "PL"
     },
     {
@@ -6611,9 +5643,7 @@
           "spool_weight": 150
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -6638,23 +5668,15 @@
           "spool_weight": 180
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Plasma Purple",
           "hex": "C63DBA"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "PL",
       "tds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/eng_tds_the_filament_pla.pdf",
       "sds_url": "https://spectrumfilaments.com/wp-content/uploads/2024/11/en_msds_the_filament_pla.pdf"

@@ -15,18 +15,9 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        250,
-        255
-      ],
-      "bed_temp_range": [
-        30,
-        65
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [250, 255],
+      "bed_temp_range": [30, 65],
       "colors": [
         {
           "name": "Black",

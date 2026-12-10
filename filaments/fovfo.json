@@ -11,17 +11,11 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Purple Orange Sky Blue",
-          "hex": [
-            "800080",
-            "FFA500",
-            "87CEEB"
-          ],
+          "hex": ["800080", "FFA500", "87CEEB"],
           "multi_color_direction": "coaxial"
         }
       ],

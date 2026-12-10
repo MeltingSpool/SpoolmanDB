@@ -60,20 +60,14 @@ def project_single_record(
             val = record[field_name]
             if val is None:
                 if field_contract.required:
-                    raise ValueError(
-                        f"Record '{rec_id}' missing required native field '{field_name}' (value is None)"
-                    )
-                if not matches_annotation(
-                    val, field_contract.annotation, contract
-                ):
+                    raise ValueError(f"Record '{rec_id}' missing required native field '{field_name}' (value is None)")
+                if not matches_annotation(val, field_contract.annotation, contract):
                     raise ValueError(
                         f"Record '{rec_id}' field '{field_name}' is None but annotation '{ast.unparse(field_contract.annotation)}' does not accept None"
                     )
                 projected[field_name] = None
             else:
-                if not matches_annotation(
-                    val, field_contract.annotation, contract
-                ):
+                if not matches_annotation(val, field_contract.annotation, contract):
                     annot_str = ast.unparse(field_contract.annotation)
                     raise ValueError(
                         f"Record '{rec_id}' field '{field_name}' has invalid value {val!r} of type {type(val).__name__}; expected annotation '{annot_str}'"
@@ -81,9 +75,7 @@ def project_single_record(
                 projected[field_name] = val
         else:
             if field_contract.required:
-                raise ValueError(
-                    f"Record '{rec_id}' missing required native field '{field_name}'"
-                )
+                raise ValueError(f"Record '{rec_id}' missing required native field '{field_name}'")
 
     return projected
 
@@ -109,9 +101,7 @@ def project_compiled_records(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(
-        description="Validate and project compiled filaments to Spoolman-native fields."
-    )
+    parser = argparse.ArgumentParser(description="Validate and project compiled filaments to Spoolman-native fields.")
     parser.add_argument(
         "--input",
         type=Path,

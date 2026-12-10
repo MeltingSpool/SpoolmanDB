@@ -10,9 +10,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "finish": "glossy",
       "colors": [
         {
@@ -28,14 +26,8 @@
           "hex": "B87333"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        65
-      ]
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 65]
     },
     {
       "name": "Wood {color_name}",
@@ -46,9 +38,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Walnut",
@@ -59,14 +49,8 @@
           "hex": "E1C699"
         }
       ],
-      "extruder_temp_range": [
-        180,
-        210
-      ],
-      "bed_temp_range": [
-        30,
-        65
-      ],
+      "extruder_temp_range": [180, 210],
+      "bed_temp_range": [30, 65],
       "fill": "wood"
     },
     {
@@ -78,9 +62,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -111,9 +93,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Basic Black",
@@ -170,14 +150,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ]
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [70, 90]
     },
     {
       "name": "Basic Matte {color_name}",
@@ -188,9 +162,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amolen Blue",
@@ -265,14 +237,8 @@
           "hex": "E0493E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "matte"
     },
     {
@@ -284,9 +250,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Baby Blue",
@@ -361,14 +325,8 @@
           "hex": "F5F5F5"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        65
-      ]
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 65]
     },
     {
       "name": "{color_name}",
@@ -379,9 +337,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Aquamarine Blue",
@@ -416,14 +372,8 @@
           "hex": "375680"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "fill": "carbon fiber"
     },
     {
@@ -435,9 +385,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amber Yellow",
@@ -505,14 +453,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Dual Color Matte {color_name}",
@@ -523,9 +465,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Pink",
@@ -556,14 +496,8 @@
           "hex": "DD8131"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "matte"
     },
     {
@@ -575,9 +509,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black Blue",
@@ -660,14 +592,8 @@
           "hex": "40B6E4"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Glow {color_name}",
@@ -678,9 +604,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -758,14 +682,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "High Speed {color_name}",
@@ -776,9 +694,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Apple Red",
@@ -813,14 +729,8 @@
           "hex": "4921C1"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Basic {color_name}",
@@ -831,9 +741,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Apple Red",
@@ -920,14 +828,8 @@
           "hex": "D2D9B9"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Marble {color_name}",
@@ -938,9 +840,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Brick Red",
@@ -979,14 +879,8 @@
           "hex": "C65E0A"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Matte {color_name}",
@@ -997,9 +891,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",
@@ -1090,14 +982,8 @@
           "hex": "E0493E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "matte"
     },
     {
@@ -1109,9 +995,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black Red Yellow",
@@ -1138,14 +1022,8 @@
           "hex": "DB3FA9"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Galaxy Sparkle Shiny Silk {color_name}",
@@ -1156,9 +1034,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1189,14 +1065,8 @@
           "hex": "09048E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "glossy"
     },
     {
@@ -1208,9 +1078,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Apple",
@@ -1242,14 +1110,8 @@
           "hex": "E5FF6D"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "S-Series Silk {color_name}",
@@ -1260,9 +1122,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Amber Sea",
@@ -1329,14 +1189,8 @@
           "hex": "E20010"
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        65
-      ]
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 65]
     },
     {
       "name": "Shiny Glitter Silk {color_name}",
@@ -1347,9 +1201,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black Yellow Green",
@@ -1380,14 +1232,8 @@
           "hex": "9AE0DD"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "glossy"
     },
     {
@@ -1399,9 +1245,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Azure Blue",
@@ -1452,14 +1296,8 @@
           "hex": "AEB8C1"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "glossy"
     },
     {
@@ -1471,23 +1309,15 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Rainbow Kingfisher Blue Yellow Purple",
           "hex": "AD69B2"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "fill": "glass fiber"
     },
     {
@@ -1499,9 +1329,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Basic",
@@ -1512,14 +1340,8 @@
           "hex": "E78A5A"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Temperature Color Change {color_name}",
@@ -1530,9 +1352,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue to White",
@@ -1551,14 +1371,8 @@
           "hex": "E24749"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Transparent {color_name}",
@@ -1569,9 +1383,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue Green",
@@ -1594,14 +1406,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Triple Color Matte {color_name}",
@@ -1612,9 +1418,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Pink Cyan Chartreuse",
@@ -1625,14 +1429,8 @@
           "hex": "FFFB00"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "finish": "matte"
     },
     {
@@ -1644,9 +1442,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black Blue Purple",
@@ -1701,14 +1497,8 @@
           "hex": "DA8093"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "UV Color Change {color_name}",
@@ -1719,9 +1509,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1740,14 +1528,8 @@
           "hex": "BA009E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Wood {color_name}",
@@ -1758,9 +1540,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Bamboo Wood",
@@ -1799,14 +1579,8 @@
           "hex": "A6662E"
         }
       ],
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ]
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70]
     },
     {
       "name": "Glow {color_name}",
@@ -1817,9 +1591,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Blue",
@@ -1847,14 +1619,8 @@
           "glow": true
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ]
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60]
     },
     {
       "name": "{color_name}",
@@ -1865,9 +1631,7 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Basic Black",
@@ -1980,14 +1744,8 @@
           "translucent": true
         }
       ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ]
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60]
     }
   ]
 }

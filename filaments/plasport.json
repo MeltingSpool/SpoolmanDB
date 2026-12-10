@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "UV Glitter Black-Blue Starry Sky",
@@ -50,34 +42,18 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [40, 60],
       "colors": [
         {
           "name": "Red Green Blue",
-          "hex": [
-            "c8102e",
-            "1f9d55",
-            "0057b8"
-          ],
+          "hex": ["c8102e", "1f9d55", "0057b8"],
           "multi_color_direction": "coaxial"
         },
         {
           "name": "Chameleon Blue Green Purple Glitter",
-          "hex": [
-            "0057b8",
-            "1f9d55",
-            "6f2da8"
-          ],
+          "hex": ["0057b8", "1f9d55", "6f2da8"],
           "multi_color_direction": "coaxial",
           "pattern": "sparkle"
         }

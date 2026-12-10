@@ -10,17 +10,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        100,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [100, 110],
       "tds_url": "https://fasttoner.in.th/fast-3d/fast-3d-filament-abs/",
       "colors": [
         {
@@ -42,17 +34,9 @@
           "weight": 1000
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        0,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [0, 80],
       "tds_url": "https://fasttoner.in.th/fast-3d/fast-3d-petg-1-75-filament/",
       "colors": [
         {

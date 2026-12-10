@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        45,
-        45
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [45, 45],
       "colors": [
         {
           "name": "Black",
@@ -40,17 +32,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        85
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 85],
       "colors": [
         {
           "name": "Black",
@@ -59,9 +43,7 @@
         {
           "name": "Light Gray",
           "hex": "BDBDBD",
-          "sku": [
-            "FFS-PETG-LTGREY-1.75"
-          ]
+          "sku": ["FFS-PETG-LTGREY-1.75"]
         }
       ],
       "country_of_origin": "GB"
@@ -76,17 +58,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "White",
@@ -105,24 +79,14 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        35,
-        35
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [35, 35],
       "colors": [
         {
           "name": "Black",
           "hex": "2A2929",
-          "sku": [
-            "FFS-PLA-V3-BLACK-1.75"
-          ]
+          "sku": ["FFS-PLA-V3-BLACK-1.75"]
         },
         {
           "name": "Blue",
@@ -131,9 +95,7 @@
         {
           "name": "Dark Grey",
           "hex": "8F8F8F",
-          "sku": [
-            "FFS-PLA-V3-DKGREY-1.75"
-          ]
+          "sku": ["FFS-PLA-V3-DKGREY-1.75"]
         },
         {
           "name": "Green",
@@ -162,9 +124,7 @@
         {
           "name": "White",
           "hex": "EBEBEB",
-          "sku": [
-            "FFS-PLA-V3-WHITE-1.75"
-          ]
+          "sku": ["FFS-PLA-V3-WHITE-1.75"]
         }
       ],
       "country_of_origin": "GB"
@@ -179,28 +139,15 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "colors": [
         {
           "name": "Blue & Fuchsia",
-          "hex": [
-            "0B50DC",
-            "A427C1"
-          ],
+          "hex": ["0B50DC", "A427C1"],
           "multi_color_direction": "coaxial",
-          "sku": [
-            "FFS-PLA-DSILK-BLUFUS-1.75"
-          ]
+          "sku": ["FFS-PLA-DSILK-BLUFUS-1.75"]
         }
       ],
       "country_of_origin": "GB"

@@ -17,140 +17,83 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        200,
-        230
-      ],
-      "bed_temp_range": [
-        75,
-        90
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [75, 90],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "eans": [
-            "7340002119472"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-BK"
-          ]
+          "eans": ["7340002119472"],
+          "sku": ["PV24-PLA-175-1000-BK"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "eans": [
-            "7340002119526"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-WH"
-          ]
+          "eans": ["7340002119526"],
+          "sku": ["PV24-PLA-175-1000-WH"]
         },
         {
           "name": "Dark Grey",
           "hex": "545454",
-          "eans": [
-            "7340002119496"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-DG"
-          ]
+          "eans": ["7340002119496"],
+          "sku": ["PV24-PLA-175-1000-DG"]
         },
         {
           "name": "Light Grey",
           "hex": "B0B0B0",
-          "eans": [
-            "7340002119564"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-LG"
-          ]
+          "eans": ["7340002119564"],
+          "sku": ["PV24-PLA-175-1000-LG"]
         },
         {
           "name": "Matte Black",
           "hex": "1A1A1A",
           "finish": "matte",
-          "eans": [
-            "7340002119601"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-MB"
-          ]
+          "eans": ["7340002119601"],
+          "sku": ["PV24-PLA-175-1000-MB"]
         },
         {
           "name": "Blue",
           "hex": "1565C0",
-          "eans": [
-            "7340002119489"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-BL"
-          ]
+          "eans": ["7340002119489"],
+          "sku": ["PV24-PLA-175-1000-BL"]
         },
         {
           "name": "Red",
           "hex": "D32F2F",
-          "eans": [
-            "7340002119519"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-RD"
-          ]
+          "eans": ["7340002119519"],
+          "sku": ["PV24-PLA-175-1000-RD"]
         },
         {
           "name": "Green",
           "hex": "2E7D32",
-          "eans": [
-            "7340002119502"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-GR"
-          ]
+          "eans": ["7340002119502"],
+          "sku": ["PV24-PLA-175-1000-GR"]
         },
         {
           "name": "Yellow",
           "hex": "FDD835",
-          "eans": [
-            "7340002119540"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-YL"
-          ]
+          "eans": ["7340002119540"],
+          "sku": ["PV24-PLA-175-1000-YL"]
         },
         {
           "name": "Orange",
           "hex": "F57C00",
-          "eans": [
-            "7340002119557"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-OR"
-          ]
+          "eans": ["7340002119557"],
+          "sku": ["PV24-PLA-175-1000-OR"]
         },
         {
           "name": "Silver",
           "hex": "A8A9AD",
-          "eans": [
-            "7340002119533"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-SV"
-          ]
+          "eans": ["7340002119533"],
+          "sku": ["PV24-PLA-175-1000-SV"]
         },
         {
           "name": "Marble",
           "hex": "F5F5F0",
           "pattern": "marble",
-          "eans": [
-            "7340002124612"
-          ],
-          "sku": [
-            "PV24-PLA-175-1000-MR"
-          ]
+          "eans": ["7340002124612"],
+          "sku": ["PV24-PLA-175-1000-MR"]
         }
       ],
       "country_of_origin": "SE"
@@ -166,47 +109,27 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        75,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [75, 90],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "eans": [
-            "7340002119717"
-          ],
-          "sku": [
-            "PV24-PETG-175-1000-BK"
-          ]
+          "eans": ["7340002119717"],
+          "sku": ["PV24-PETG-175-1000-BK"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "eans": [
-            "7340002119724"
-          ],
-          "sku": [
-            "PV24-PETG-175-1000-WH"
-          ]
+          "eans": ["7340002119724"],
+          "sku": ["PV24-PETG-175-1000-WH"]
         },
         {
           "name": "Grey",
           "hex": "808080",
-          "eans": [
-            "7340002119731"
-          ],
-          "sku": [
-            "PV24-PETG-175-1000-GY"
-          ]
+          "eans": ["7340002119731"],
+          "sku": ["PV24-PETG-175-1000-GY"]
         }
       ],
       "country_of_origin": "SE"
@@ -226,78 +149,45 @@
           "spool_type": "cardboard"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75, 2.85],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [90, 110],
       "colors": [
         {
           "name": "Black",
           "hex": "000000",
-          "eans": [
-            "7340002119380"
-          ],
-          "sku": [
-            "PV24-ABS-175-1000-BK"
-          ]
+          "eans": ["7340002119380"],
+          "sku": ["PV24-ABS-175-1000-BK"]
         },
         {
           "name": "White",
           "hex": "FFFFFF",
-          "eans": [
-            "7340002119434"
-          ],
-          "sku": [
-            "PV24-ABS-175-1000-WH"
-          ]
+          "eans": ["7340002119434"],
+          "sku": ["PV24-ABS-175-1000-WH"]
         },
         {
           "name": "Dark Grey",
           "hex": "545454",
-          "eans": [
-            "7340002119403"
-          ],
-          "sku": [
-            "PV24-ABS-175-1000-DG"
-          ]
+          "eans": ["7340002119403"],
+          "sku": ["PV24-ABS-175-1000-DG"]
         },
         {
           "name": "Blue",
           "hex": "1565C0",
-          "eans": [
-            "7340002119397"
-          ],
-          "sku": [
-            "PV24-ABS-175-1000-BL"
-          ]
+          "eans": ["7340002119397"],
+          "sku": ["PV24-ABS-175-1000-BL"]
         },
         {
           "name": "Red",
           "hex": "D32F2F",
-          "eans": [
-            "7340002119427"
-          ],
-          "sku": [
-            "PV24-ABS-175-1000-RD"
-          ]
+          "eans": ["7340002119427"],
+          "sku": ["PV24-ABS-175-1000-RD"]
         },
         {
           "name": "Green",
           "hex": "2E7D32",
-          "eans": [
-            "7340002119410"
-          ],
-          "sku": [
-            "PV24-ABS-175-1000-GR"
-          ]
+          "eans": ["7340002119410"],
+          "sku": ["PV24-ABS-175-1000-GR"]
         }
       ],
       "country_of_origin": "SE"
@@ -312,9 +202,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Black",

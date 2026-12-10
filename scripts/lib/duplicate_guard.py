@@ -3,7 +3,11 @@
 import json
 from pathlib import Path
 
-from scripts.lib.duplicate_catalog import candidate_groups, catalog_records, confirmed_nonduplicates
+from scripts.lib.duplicate_catalog import (
+    candidate_groups,
+    catalog_records,
+    confirmed_nonduplicates,
+)
 
 
 def duplicate_review_state(root, rows=None, source_data=None):
@@ -22,7 +26,9 @@ def check_duplicate_candidates(root, source_data=None):
         for gid, rows in sorted(current.items()):
             if gid not in confirmed:
                 ids = sorted(row["record"]["id"] for row in rows)
-                errors.append(f"Unresolved duplicate candidate {gid}: {', '.join(ids)}; physical identity requires review")
+                errors.append(
+                    f"Unresolved duplicate candidate {gid}: {', '.join(ids)}; physical identity requires review"
+                )
     except (ValueError, OSError, KeyError, TypeError) as exc:
         errors.append(f"Duplicate review guard failed closed: {exc}")
     return errors, []

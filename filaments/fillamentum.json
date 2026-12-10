@@ -19,10 +19,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 250,
       "bed_temp": 95,
       "colors": [
@@ -107,10 +104,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "extruder_temp": 200,
       "bed_temp": 55,
       "colors": [
@@ -296,10 +290,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Cobalt Blue",
@@ -368,10 +359,7 @@
           "spool_weight": 210
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Aloe Green",
@@ -475,14 +463,8 @@
       "name": "{color_name}",
       "material": "ASA-CF",
       "density": 1.07,
-      "extruder_temp_range": [
-        235,
-        260
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "CZ",
       "fill": "carbon fiber",
       "weights": [
@@ -492,9 +474,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "CF10 Carbon",
@@ -506,14 +486,8 @@
       "name": "{color_name}",
       "material": "CPE-CF",
       "density": 1.25,
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "CZ",
       "fill": "carbon fiber",
       "weights": [
@@ -523,10 +497,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "CF112 Carbon",
@@ -538,14 +509,8 @@
       "name": "HG100 {color_name}",
       "material": "CPE",
       "density": 1.25,
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        70,
-        90
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [70, 90],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -554,10 +519,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Army Green",
@@ -665,14 +627,8 @@
       "name": "Extrafill {color_name}",
       "material": "HIPS",
       "density": 1.04,
-      "extruder_temp_range": [
-        220,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -681,10 +637,7 @@
           "spool_weight": 210
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Metallic Grey",
@@ -712,14 +665,8 @@
       "name": "AF80 {color_name}",
       "material": "PA12",
       "density": 1.01,
-      "extruder_temp_range": [
-        240,
-        270
-      ],
-      "bed_temp_range": [
-        80,
-        100
-      ],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [80, 100],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -728,10 +675,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Aramid",
@@ -743,14 +687,8 @@
       "name": "Crystal Clear {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -766,10 +704,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Amethyst Purple",
@@ -797,14 +732,8 @@
       "name": "Timberfill {color_name}",
       "material": "PLA",
       "density": 1.24,
-      "extruder_temp_range": [
-        190,
-        230
-      ],
-      "bed_temp_range": [
-        50,
-        70
-      ],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [50, 70],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -812,10 +741,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Champagne",
@@ -865,10 +791,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Black",
@@ -884,14 +807,8 @@
       "name": "Flexfill {color_name}",
       "material": "TPE-90A",
       "density": 1.2,
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -900,9 +817,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "colors": [
         {
           "name": "Natural",
@@ -918,14 +833,8 @@
       "name": "Flexfill {color_name}",
       "material": "TPU-92A",
       "density": 1.21,
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -934,10 +843,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Luminous Green",
@@ -957,14 +863,8 @@
       "name": "Flexfill {color_name}",
       "material": "TPU-98A",
       "density": 1.21,
-      "extruder_temp_range": [
-        210,
-        240
-      ],
-      "bed_temp_range": [
-        30,
-        60
-      ],
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [30, 60],
       "country_of_origin": "CZ",
       "weights": [
         {
@@ -973,10 +873,7 @@
           "spool_weight": 230
         }
       ],
-      "diameters": [
-        1.75,
-        2.85
-      ],
+      "diameters": [1.75, 2.85],
       "colors": [
         {
           "name": "Blue Transparent",

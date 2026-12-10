@@ -11,9 +11,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "CR",
       "colors": [
         {
@@ -22,11 +20,7 @@
         },
         {
           "name": "Arcoiris",
-          "hex": [
-            "FF0000",
-            "FFFF00",
-            "0000FF"
-          ],
+          "hex": ["FF0000", "FFFF00", "0000FF"],
           "multi_color_direction": "longitudinal"
         }
       ],
@@ -43,9 +37,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "CR",
       "colors": [
         {
@@ -82,9 +74,7 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "finish": "matte",
       "country_of_origin": "CR",
       "colors": [
@@ -108,17 +98,13 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
+      "diameters": [1.75],
       "country_of_origin": "CR",
       "colors": [
         {
           "name": "Gris",
           "hex": "949693",
-          "sku": [
-            "PRAL03"
-          ]
+          "sku": ["PRAL03"]
         },
         {
           "name": "Azul",

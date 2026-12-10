@@ -11,17 +11,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 60],
       "country_of_origin": "TH",
       "tds_url": "https://filamax3dfilament.com/pla-plus",
       "colors": [
@@ -77,17 +69,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        205,
-        225
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [205, 225],
+      "bed_temp_range": [50, 60],
       "finish": "glossy",
       "country_of_origin": "TH",
       "tds_url": "https://filamax3dfilament.com/silk-pla-plus",
@@ -154,17 +138,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        200,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [50, 60],
       "finish": "matte",
       "country_of_origin": "TH",
       "tds_url": "https://filamax3dfilament.com/pla-matte",
@@ -201,17 +177,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        190,
-        220
-      ],
-      "bed_temp_range": [
-        50,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [50, 60],
       "finish": "glossy",
       "multi_color_direction": "coaxial",
       "country_of_origin": "TH",
@@ -219,38 +187,23 @@
       "colors": [
         {
           "name": "Dark Blue-Green",
-          "hex": [
-            "00008B",
-            "008000"
-          ]
+          "hex": ["00008B", "008000"]
         },
         {
           "name": "Blue-Green",
-          "hex": [
-            "0000FF",
-            "008000"
-          ]
+          "hex": ["0000FF", "008000"]
         },
         {
           "name": "Blue-Red",
-          "hex": [
-            "0000FF",
-            "FF0000"
-          ]
+          "hex": ["0000FF", "FF0000"]
         },
         {
           "name": "Gold-Red",
-          "hex": [
-            "D4AF37",
-            "FF0000"
-          ]
+          "hex": ["D4AF37", "FF0000"]
         },
         {
           "name": "Red-Black",
-          "hex": [
-            "FF0000",
-            "000000"
-          ]
+          "hex": ["FF0000", "000000"]
         }
       ]
     },
@@ -264,17 +217,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        260
-      ],
-      "bed_temp_range": [
-        65,
-        90
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [65, 90],
       "country_of_origin": "TH",
       "tds_url": "https://h5.lazada.co.th/products/filamax-petg-filament-3d-printer-175mm-1kg-high-quality-i5854765913-s24941457211.html",
       "colors": [
@@ -339,17 +284,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        70,
-        80
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [70, 80],
       "country_of_origin": "TH",
       "tds_url": "https://filamax3dfilament.com/petg-plus",
       "colors": [
@@ -373,17 +310,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        230,
-        250
-      ],
-      "bed_temp_range": [
-        90,
-        110
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [90, 110],
       "country_of_origin": "TH",
       "tds_url": "https://filamax3dfilament.com/abs-plus",
       "colors": [
@@ -431,17 +360,9 @@
           "spool_type": "plastic"
         }
       ],
-      "diameters": [
-        1.75
-      ],
-      "extruder_temp_range": [
-        220,
-        235
-      ],
-      "bed_temp_range": [
-        40,
-        60
-      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 235],
+      "bed_temp_range": [40, 60],
       "country_of_origin": "TH",
       "tds_url": "https://filamax3dfilament.com/tpu-high-flow",
       "colors": [
