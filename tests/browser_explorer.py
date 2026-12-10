@@ -67,9 +67,12 @@ def main():
             assert repository_link.evaluate('(element) => document.activeElement === element')
         assert not errors, errors
         page.set_viewport_size({'width': 1440, 'height': 1000})
-        page.locator('.header-copy').click()
+        # Copy buttons restore their original contents after the clipboard attempt.
+        page.locator('.nav-link[href="#home"]').click()
+        copy_button = page.locator('.hero-actions [data-copy]')
+        copy_button.click()
         page.wait_for_timeout(1400)
-        assert page.locator('.header-copy .material-symbols-outlined').count() == 1
+        assert copy_button.locator('.material-symbols-outlined').count() == 1
         # Exercise fetched, untrusted catalog values through the actual DOM.
         hostile = browser.new_page()
         hostile.route('**/filaments.json', lambda route: route.fulfill(json=[{

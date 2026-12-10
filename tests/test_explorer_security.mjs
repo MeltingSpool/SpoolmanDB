@@ -9,7 +9,9 @@ const context = {
     document: {
         querySelector: () => null, querySelectorAll: () => [], addEventListener() {},
         createElement: tag => ({ tag, setAttribute() {} }),
-    }, URL,
+    },
+    URL,
+    getComputedStyle: () => ({ getPropertyValue: () => '' }),
 };
 vm.runInNewContext(source.replace(/\}\)\(\);\s*$/, 'globalThis.testApi = { documentLink, renderKnowledgeGraphChart };\n})();'), context);
 for (const url of ['javascript:alert(1)', 'data:text/html,<script>alert(1)</script>', '//evil.test/doc', 'file:///secret']) {
