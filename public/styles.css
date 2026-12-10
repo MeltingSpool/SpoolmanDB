@@ -974,6 +974,10 @@ tbody tr:hover {
 .contribute-page {
     max-width: 980px;
     margin: 0 auto;
+
+    section {
+        margin: 1em 0;
+    }
 }
 
 .contribute-hero {
