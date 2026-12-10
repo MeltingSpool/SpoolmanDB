@@ -68,16 +68,16 @@ Just want to browse the data? No problem! Access the complete filament database 
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 46,972
+- **Published records**: 46,966
 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 387 |
 | Material definitions | 196 |
-| Source filament objects | 10,270 |
-| Color entries | 32,193 |
-| Compiled filament variants | 46,972 |
-| Source filaments with country of origin | 7,560 |
+| Source filament objects | 10,269 |
+| Color entries | 32,187 |
+| Compiled filament variants | 46,966 |
+| Source filaments with country of origin | 7,559 |
 | Source filaments with TDS/product links | 5,247 |
 | Source filaments with SDS links | 1,732 |
 | Manufacturer SKU/identifier entries | 13,483 |
@@ -89,7 +89,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 8,253 |
+| `spool_type: plastic` | 8,252 |
 | `spool_type: cardboard` | 2,556 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` | 258 |

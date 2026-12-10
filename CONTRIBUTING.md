@@ -106,6 +106,20 @@ Multi-color filaments set `hex` to a list of two or more swatches instead of a
 single swatch, plus `multi_color_direction`: `coaxial` if the colors run side by
 side, `multi_color_direction`: `longitudinal` if the color changes along the spool.
 
+#### Generic filaments
+
+`filaments/generic.json` has no manufacturer to take colors from, so it uses a
+fixed palette instead of photos (see #233). That makes it the one exception to
+the "don't default to `FF0000`" rule above:
+
+- Plain color names use the [CSS named colors](https://www.w3.org/TR/css-color-4/#named-colors),
+  matched case-insensitively and ignoring spaces. "Bright X" counts as X.
+- Grey is `7F7F7F`, not CSS `808080`, so it isn't mistaken for the `808080` placeholder.
+- Clear and transparent colors use the color they're tinted with (`FFFFFF` when
+  untinted) and set `translucent: true`.
+- Named combinations such as "Black & Red" become a `hex` list built from the same palette.
+- Names with no CSS color, or that describe an effect rather than a color, don't belong in `generic.json`.
+
 `transmission_distance` is a measured positive value in millimeters per color. Never estimate it from a HEX value.
 
 ### Spool weight and type
