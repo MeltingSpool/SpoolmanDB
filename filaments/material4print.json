@@ -45,10 +45,6 @@
           "hex": "727374"
         },
         {
-          "name": "Signal red",
-          "hex": "ff4242"
-        },
-        {
           "name": "Signalrot",
           "hex": "ff4242"
         },
@@ -58,7 +54,7 @@
         },
         {
           "name": "Transparent",
-          "hex": "808080",
+          "hex": "FFFFFF",
           "translucent": true
         }
       ],
@@ -180,12 +176,8 @@
       "bed_temp_range": [50, 60],
       "colors": [
         {
-          "name": "Transp.",
-          "hex": "9d8080"
-        },
-        {
           "name": "Transparent",
-          "hex": "808080",
+          "hex": "FFFFFF",
           "translucent": true
         }
       ],
