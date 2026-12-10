@@ -8,6 +8,7 @@
     const SOURCE_FINDER_LIMIT = 8;
     const SERVED_FROM_PUBLIC_DIR = window.location.pathname.split("/").includes("public");
     const resourcePath = (file) => SERVED_FROM_PUBLIC_DIR ? "../" + file : file;
+    const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
     const displayNameApi = window.SpoolmanDisplayName || {
         getDisplayName: function (item) {
             return item && item.name ? item.name : "";
@@ -424,7 +425,7 @@
                     return `Connection: ${params.data.source.replace(/^\w+_/, "")} → ${params.data.target.replace(/^\w+_/, "")}`;
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: "rgba(245, 158, 11, 0.3)",
+                borderColor: cssVar("--chart-line"),
                 textStyle: { color: "#f4f4f5" }
             },
             legend: [{
@@ -438,7 +439,7 @@
                 data: metrics.graph.nodes,
                 links: metrics.graph.links,
                 categories: [
-                    { name: "Manufacturers", itemStyle: { color: "#f59e0b" } },
+                    { name: "Manufacturers", itemStyle: { color: cssVar("--chart-accent") } },
                     { name: "Materials", itemStyle: { color: "#06b6d4" } },
                     { name: "Color Families", itemStyle: { color: "#f43f5e" } },
                     { name: "Packaging", itemStyle: { color: "#10b981" } }
@@ -461,7 +462,7 @@
                     layoutAnimation: true
                 },
                 lineStyle: {
-                    color: "rgba(245, 158, 11, 0.15)",
+                    color: cssVar("--chart-graph-edge"),
                     width: 1,
                     curveness: 0.1
                 },
@@ -469,7 +470,7 @@
                     focus: "adjacency",
                     lineStyle: {
                         width: 3,
-                        color: "rgba(245, 158, 11, 0.6)"
+                        color: cssVar("--chart-graph-edge-hover")
                     }
                 }
             }]
@@ -494,13 +495,13 @@
 
         const option = {
             backgroundColor: "transparent",
-            color: ["#f59e0b", "#f97316", "#06b6d4", "#10b981", "#8b5cf6", "#ec4899", "#3b82f6", "#6b7280"],
+            color: [cssVar("--chart-accent"), cssVar("--chart-accent-alt"), "#06b6d4", "#10b981", "#8b5cf6", "#ec4899", "#3b82f6", "#6b7280"],
             tooltip: {
                 renderMode: "richText",
                 trigger: "item",
                 formatter: "{b}: {c} ({d}%)",
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: "rgba(245, 158, 11, 0.3)",
+                borderColor: cssVar("--chart-line"),
                 textStyle: { color: "#f4f4f5" }
             },
             series: [{
@@ -519,7 +520,7 @@
                     fontSize: 11
                 },
                 labelLine: {
-                    lineStyle: { color: "rgba(245, 158, 11, 0.3)" }
+                    lineStyle: { color: cssVar("--chart-line") }
                 },
                 data: mainData
             }]
@@ -539,7 +540,7 @@
                 trigger: "axis",
                 axisPointer: { type: "shadow" },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: "rgba(245, 158, 11, 0.3)",
+                borderColor: cssVar("--chart-line"),
                 textStyle: { color: "#f4f4f5" }
             },
             grid: {
@@ -551,7 +552,7 @@
             },
             xAxis: {
                 type: "value",
-                splitLine: { lineStyle: { color: "rgba(245, 158, 11, 0.08)" } },
+                splitLine: { lineStyle: { color: cssVar("--chart-grid-line") } },
                 axisLabel: { color: "#a1a1aa" }
             },
             yAxis: {
@@ -568,8 +569,8 @@
                         type: "linear",
                         x: 0, y: 0, x2: 1, y2: 0,
                         colorStops: [
-                            { offset: 0, color: "rgba(249, 115, 22, 0.1)" },
-                            { offset: 1, color: "#f59e0b" }
+                            { offset: 0, color: cssVar("--chart-bar-start") },
+                            { offset: 1, color: cssVar("--chart-accent") }
                         ]
                     },
                     borderRadius: [0, 4, 4, 0]
@@ -584,13 +585,13 @@
 
         const option = {
             backgroundColor: "transparent",
-            color: ["#f59e0b", "#f97316", "#06b6d4", "#10b981", "#6b7280"],
+            color: [cssVar("--chart-accent"), cssVar("--chart-accent-alt"), "#06b6d4", "#10b981", "#6b7280"],
             tooltip: {
                 renderMode: "richText",
                 trigger: "item",
                 formatter: "{b}: {c} ({d}%)",
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: "rgba(245, 158, 11, 0.3)",
+                borderColor: cssVar("--chart-line"),
                 textStyle: { color: "#f4f4f5" }
             },
             series: [{
@@ -609,7 +610,7 @@
                     fontSize: 11
                 },
                 labelLine: {
-                    lineStyle: { color: "rgba(245, 158, 11, 0.3)" }
+                    lineStyle: { color: cssVar("--chart-line") }
                 },
                 data: data
             }]
@@ -659,7 +660,7 @@
                     return tooltip;
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: "rgba(245, 158, 11, 0.3)",
+                borderColor: cssVar("--chart-line"),
                 textStyle: { color: "#f4f4f5" }
             },
             xAxis: {
@@ -686,7 +687,7 @@
                 type: "value",
                 min: 0,
                 max: 100,
-                splitLine: { lineStyle: { color: "rgba(245, 158, 11, 0.08)" } },
+                splitLine: { lineStyle: { color: cssVar("--chart-grid-line") } },
                 name: "Lightness",
                 nameTextStyle: { color: "#a1a1aa" },
                 axisLabel: { color: "#a1a1aa" }
@@ -754,7 +755,7 @@
                            `Coverage: ${val}% (${reversedCounts[idx]} / ${total} variants)`;
                 },
                 backgroundColor: "rgba(24, 24, 28, 0.95)",
-                borderColor: "rgba(245, 158, 11, 0.3)",
+                borderColor: cssVar("--chart-line"),
                 textStyle: { color: "#f4f4f5" }
             },
             grid: {
@@ -772,7 +773,7 @@
                     formatter: "{value}%",
                     color: "#a1a1aa"
                 },
-                splitLine: { lineStyle: { color: "rgba(245, 158, 11, 0.08)" } }
+                splitLine: { lineStyle: { color: cssVar("--chart-grid-line") } }
             },
             yAxis: {
                 type: "category",
@@ -788,8 +789,8 @@
                         type: "linear",
                         x: 0, y: 0, x2: 1, y2: 0,
                         colorStops: [
-                            { offset: 0, color: "rgba(249, 115, 22, 0.1)" },
-                            { offset: 1, color: "#f97316" }
+                            { offset: 0, color: cssVar("--chart-bar-start") },
+                            { offset: 1, color: cssVar("--chart-accent-alt") }
                         ]
                     },
                     borderRadius: [0, 4, 4, 0]
@@ -1225,7 +1226,7 @@
             return unavailable;
         }
         const link = document.createElement("a");
-        link.className = "tag tag-orange tag-link";
+        link.className = "tag tag-accent tag-link";
         link.href = url;
         link.target = "_blank";
         link.rel = "noopener noreferrer";
