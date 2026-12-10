@@ -124,12 +124,6 @@
           "hex": "FFFFFF",
           "eans": ["7340002119724"],
           "sku": ["PV24-PETG-175-1000-WH"]
-        },
-        {
-          "name": "Grey",
-          "hex": "808080",
-          "eans": ["7340002119731"],
-          "sku": ["PV24-PETG-175-1000-GY"]
         }
       ],
       "country_of_origin": "SE"
