@@ -68,15 +68,15 @@ Just want to browse the data? No problem! Access the complete filament database 
 
 <!-- prettier-ignore-start -->
 <!-- readme-snapshot:start -->
-- **Published records**: 46,933
+- **Published records**: 46,932
 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 387 |
 | Material definitions | 196 |
 | Source filament objects | 10,261 |
-| Color entries | 32,165 |
-| Compiled filament variants | 46,933 |
+| Color entries | 32,164 |
+| Compiled filament variants | 46,932 |
 | Source filaments with country of origin | 7,551 |
 | Source filaments with TDS/product links | 5,247 |
 | Source filaments with SDS links | 1,732 |
