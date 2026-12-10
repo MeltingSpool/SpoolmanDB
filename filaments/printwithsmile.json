@@ -414,13 +414,15 @@
         {
           "name": "PET G COLOR CHANGE",
           "sku": ["935"],
-          "hex": "808080"
+          "hex": ["9E699E", "A87B83", "A48776"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "REC PET G COLOR CHANGE",
           "sku": ["299"],
           "eans": ["8594196452993"],
-          "hex": "808080"
+          "hex": ["9E699E", "A87B83", "A48776"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "XXL Satine BLACK",
@@ -1086,31 +1088,6 @@
           "sku": ["588"],
           "eans": ["8594196455888"],
           "hex": "8b4513"
-        }
-      ],
-      "finish": "glossy"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 500,
-          "spool_type": "cardboard",
-          "spool_weight": 130
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 230],
-      "bed_temp_range": [60, 65],
-      "country_of_origin": "CZ",
-      "colors": [
-        {
-          "name": "Just GREY",
-          "sku": ["542"],
-          "eans": ["8594196455420"],
-          "hex": "808080"
         }
       ],
       "finish": "glossy"
@@ -2905,30 +2882,6 @@
           "sku": ["588"],
           "eans": ["8594196455888"],
           "hex": "8b4513"
-        }
-      ],
-      "finish": "glossy"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 750,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 230],
-      "bed_temp_range": [60, 65],
-      "country_of_origin": "CZ",
-      "colors": [
-        {
-          "name": "Just GREY",
-          "sku": ["542"],
-          "eans": ["8594196455420"],
-          "hex": "808080"
         }
       ],
       "finish": "glossy"
@@ -4711,31 +4664,6 @@
           "sku": ["588"],
           "eans": ["8594196455888"],
           "hex": "8b4513"
-        }
-      ],
-      "finish": "glossy"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 175
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 230],
-      "bed_temp_range": [60, 65],
-      "country_of_origin": "CZ",
-      "colors": [
-        {
-          "name": "Just GREY",
-          "sku": ["542"],
-          "eans": ["8594196455420"],
-          "hex": "808080"
         }
       ],
       "finish": "glossy"
@@ -6573,30 +6501,6 @@
       "country_of_origin": "CZ",
       "colors": [
         {
-          "name": "Just GREY",
-          "sku": ["542"],
-          "eans": ["8594196455420"],
-          "hex": "808080"
-        }
-      ],
-      "finish": "glossy"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 2000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 230],
-      "bed_temp_range": [60, 65],
-      "country_of_origin": "CZ",
-      "colors": [
-        {
           "name": "Just RED",
           "sku": ["534"],
           "eans": ["8594196455345"],
@@ -8359,30 +8263,6 @@
       "country_of_origin": "CZ",
       "colors": [
         {
-          "name": "Just GREY",
-          "sku": ["542"],
-          "eans": ["8594196455420"],
-          "hex": "808080"
-        }
-      ],
-      "finish": "glossy"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 2500,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 230],
-      "bed_temp_range": [60, 65],
-      "country_of_origin": "CZ",
-      "colors": [
-        {
           "name": "Just RED",
           "sku": ["534"],
           "eans": ["8594196455345"],
@@ -10125,30 +10005,6 @@
           "sku": ["588"],
           "eans": ["8594196455888"],
           "hex": "8b4513"
-        }
-      ],
-      "finish": "glossy"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 5000,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 230],
-      "bed_temp_range": [60, 65],
-      "country_of_origin": "CZ",
-      "colors": [
-        {
-          "name": "Just GREY",
-          "sku": ["542"],
-          "eans": ["8594196455420"],
-          "hex": "808080"
         }
       ],
       "finish": "glossy"
