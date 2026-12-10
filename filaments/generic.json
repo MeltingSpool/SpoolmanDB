@@ -18,7 +18,8 @@
       "colors": [
         {
           "name": "Flexsolid Clear",
-          "hex": "808080"
+          "hex": "FFFFFF",
+          "translucent": true
         }
       ],
       "country_of_origin": "CN"
@@ -72,10 +73,6 @@
         {
           "name": "Black",
           "hex": "000000"
-        },
-        {
-          "name": "Bronze",
-          "hex": "808080"
         },
         {
           "name": "Grey",
@@ -177,7 +174,8 @@
       "colors": [
         {
           "name": "Black & Red",
-          "hex": "808080"
+          "hex": ["000000", "FF0000"],
+          "multi_color_direction": "coaxial"
         }
       ],
       "country_of_origin": "CN"
@@ -275,10 +273,6 @@
         {
           "name": "Aqua blue / Fluo Green",
           "hex": "4198be"
-        },
-        {
-          "name": "Clear to green",
-          "hex": "808080"
         },
         {
           "name": "Glowing Yellow",
@@ -393,10 +387,6 @@
           "hex": "62a5d5"
         },
         {
-          "name": "Glowing color",
-          "hex": "808080"
-        },
-        {
           "name": "Green",
           "hex": "66ff44"
         },
@@ -451,28 +441,6 @@
         {
           "name": "Blue White",
           "hex": "6ac6f7"
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
-      "name": "HF {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 220],
-      "bed_temp_range": [50, 60],
-      "colors": [
-        {
-          "name": "Christmas Green",
-          "hex": "808080"
         }
       ],
       "country_of_origin": "CN"
@@ -690,7 +658,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "7F7F7F"
         },
         {
           "name": "Grey Blue",
@@ -781,7 +749,7 @@
         },
         {
           "name": "Light Grey",
-          "hex": "808080"
+          "hex": "D3D3D3"
         },
         {
           "name": "Rainbow",
@@ -936,7 +904,7 @@
         },
         {
           "name": "Beige",
-          "hex": "808080"
+          "hex": "F5F5DC"
         },
         {
           "name": "Black",
@@ -948,15 +916,11 @@
         },
         {
           "name": "Bright Yellow",
-          "hex": "808080"
+          "hex": "FFFF00"
         },
         {
           "name": "Cinza",
           "hex": "9c9c9c"
-        },
-        {
-          "name": "Dark Brown",
-          "hex": "808080"
         },
         {
           "name": "Dark Gray",
@@ -976,7 +940,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080"
+          "hex": "7F7F7F"
         },
         {
           "name": "Jade Green",
@@ -1015,12 +979,8 @@
           "hex": "57b9ff"
         },
         {
-          "name": "Super Blue",
-          "hex": "808080"
-        },
-        {
           "name": "Transparent",
-          "hex": "808080",
+          "hex": "FFFFFF",
           "translucent": true
         },
         {
@@ -1029,7 +989,7 @@
         },
         {
           "name": "Yellow",
-          "hex": "808080"
+          "hex": "FFFF00"
         }
       ],
       "country_of_origin": "CN"
@@ -1075,7 +1035,8 @@
         },
         {
           "name": "Red-Black",
-          "hex": "808080"
+          "hex": ["FF0000", "000000"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Silver",
@@ -1159,7 +1120,8 @@
       "colors": [
         {
           "name": "Bicolor Blue & Green",
-          "hex": "808080"
+          "hex": ["0000FF", "008000"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Black Red",
@@ -1419,7 +1381,7 @@
         },
         {
           "name": "Blue",
-          "hex": "808080",
+          "hex": "0000FF",
           "translucent": true
         },
         {
@@ -1429,17 +1391,17 @@
         },
         {
           "name": "Orange",
-          "hex": "808080",
+          "hex": "FFA500",
           "translucent": true
         },
         {
           "name": "Purple",
-          "hex": "808080",
+          "hex": "800080",
           "translucent": true
         },
         {
           "name": "Red",
-          "hex": "808080",
+          "hex": "FF0000",
           "translucent": true
         },
         {
@@ -1515,7 +1477,7 @@
         },
         {
           "name": "Transparent Green",
-          "hex": "808080",
+          "hex": "008000",
           "translucent": true
         }
       ],
@@ -1538,7 +1500,7 @@
       "colors": [
         {
           "name": "Clear",
-          "hex": "808080",
+          "hex": "FFFFFF",
           "translucent": true
         }
       ],
@@ -1561,7 +1523,7 @@
       "colors": [
         {
           "name": "clear",
-          "hex": "808080",
+          "hex": "FFFFFF",
           "translucent": true
         }
       ],
