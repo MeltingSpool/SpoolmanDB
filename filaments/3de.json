@@ -1156,37 +1156,37 @@
       "colors": [
         {
           "name": "Glow'n'Glitter Blue",
-          "hex": "808080",
+          "hex": "F9D7AE",
           "glow": true,
           "sku": ["207039"]
         },
         {
           "name": "Glow'n'Glitter Green",
-          "hex": "808080",
+          "hex": "F9D7AE",
           "glow": true,
           "sku": ["207038"]
         },
         {
           "name": "Glowing Blue",
-          "hex": "808080",
+          "hex": "F6D5AB",
           "glow": true,
           "sku": ["207034"]
         },
         {
           "name": "Glowing BluePurple",
-          "hex": "808080",
+          "hex": "F6D5AB",
           "glow": true,
           "sku": ["207036"]
         },
         {
           "name": "Glowing Green",
-          "hex": "808080",
+          "hex": "F6D5AB",
           "glow": true,
           "sku": ["207035"]
         },
         {
           "name": "Glowing Orange",
-          "hex": "808080",
+          "hex": "F6D5AB",
           "glow": true,
           "sku": ["207037"]
         },
@@ -1199,19 +1199,19 @@
         },
         {
           "name": "Glowing Red",
-          "hex": "808080",
+          "hex": "F6D5AB",
           "glow": true,
           "sku": ["207031"]
         },
         {
           "name": "Glowing White",
-          "hex": "808080",
+          "hex": "F6D5AB",
           "glow": true,
           "sku": ["207032"]
         },
         {
           "name": "Glowing Yellow",
-          "hex": "808080",
+          "hex": "F6D5AB",
           "glow": true,
           "sku": ["207033"]
         },
@@ -1223,9 +1223,10 @@
         },
         {
           "name": "Green-Purple",
-          "hex": "808080",
+          "hex": ["A0C588", "C1879A"],
           "glow": true,
-          "sku": ["200452"]
+          "sku": ["200452"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Multi Glow Rainbow",
@@ -1815,15 +1816,17 @@
         },
         {
           "name": "Black & Gold",
-          "hex": "808080",
+          "hex": ["000000", "B88627"],
           "finish": "glossy",
-          "sku": ["207044"]
+          "sku": ["207044"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Black & Green",
-          "hex": "808080",
+          "hex": ["000000", "2E512C"],
           "finish": "glossy",
-          "sku": ["207043"]
+          "sku": ["207043"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Blue",
@@ -1833,9 +1836,10 @@
         },
         {
           "name": "Blue & Green",
-          "hex": "808080",
+          "hex": ["0068E5", "019D54"],
           "finish": "glossy",
-          "sku": ["207041"]
+          "sku": ["207041"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Blue Purple",
@@ -1869,9 +1873,10 @@
         },
         {
           "name": "Dark Blue & Gold",
-          "hex": "808080",
+          "hex": ["0F4F7B", "8CA145"],
           "finish": "glossy",
-          "sku": ["207002"]
+          "sku": ["207002"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Deep Cyan",
@@ -1917,9 +1922,10 @@
         },
         {
           "name": "Green & Yellow",
-          "hex": "808080",
+          "hex": ["009E4A", "FFDD1A"],
           "finish": "glossy",
-          "sku": ["207042"]
+          "sku": ["207042"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Iron Grey",
@@ -1935,9 +1941,10 @@
         },
         {
           "name": "Mix Red-Sapphire Blue",
-          "hex": "808080",
+          "hex": ["944041", "3E5D81"],
           "finish": "glossy",
-          "sku": ["200222"]
+          "sku": ["200222"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Mocha Brown",
@@ -1947,9 +1954,10 @@
         },
         {
           "name": "Pink & Gold",
-          "hex": "808080",
+          "hex": ["D36075", "E4B343"],
           "finish": "glossy",
-          "sku": ["207001"]
+          "sku": ["207001"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Purple",
@@ -1972,27 +1980,31 @@
         },
         {
           "name": "Red & Black",
-          "hex": "808080",
+          "hex": ["F21534", "000000"],
           "finish": "glossy",
-          "sku": ["207040"]
+          "sku": ["207040"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Red & Blue",
-          "hex": "808080",
+          "hex": ["A35963", "0C33A6"],
           "finish": "glossy",
-          "sku": ["207003"]
+          "sku": ["207003"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Red & Gold",
-          "hex": "808080",
+          "hex": ["AF211E", "CC9F3E"],
           "finish": "glossy",
-          "sku": ["207004"]
+          "sku": ["207004"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Red & Light Green",
-          "hex": "808080",
+          "hex": ["BE542F", "B9B264"],
           "finish": "glossy",
-          "sku": ["207006"]
+          "sku": ["207006"],
+          "multi_color_direction": "coaxial"
         },
         {
           "name": "Red Copper",
@@ -2014,10 +2026,11 @@
         },
         {
           "name": "Rainbow Blue Violet",
-          "hex": "808080",
+          "hex": ["3A3D62", "83353A", "7D814E", "4A643B"],
           "finish": "glossy",
           "sku": ["210008"],
-          "eans": ["5745001109370"]
+          "eans": ["5745001109370"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Candy",
@@ -2035,10 +2048,11 @@
         },
         {
           "name": "Rainbow Forest",
-          "hex": "808080",
+          "hex": ["6CAA58", "9B924B"],
           "finish": "glossy",
           "sku": ["210010"],
-          "eans": ["5745001109394"]
+          "eans": ["5745001109394"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Macaron",
@@ -2069,7 +2083,7 @@
         },
         {
           "name": "Tricolor Gold, Blue and Fuchsia",
-          "hex": ["ffd700", "0000ff", "808080"],
+          "hex": ["ffd700", "0000ff", "AC3D87"],
           "multi_color_direction": "longitudinal",
           "finish": "glossy",
           "sku": ["207012"]
@@ -2083,7 +2097,7 @@
         },
         {
           "name": "Tricolor Gold, Fuchsia and Black",
-          "hex": ["ffd700", "808080", "000000"],
+          "hex": ["ffd700", "A04481", "000000"],
           "multi_color_direction": "longitudinal",
           "finish": "glossy",
           "sku": ["207011"]
@@ -2097,14 +2111,14 @@
         },
         {
           "name": "Tricolor Gold, Green and Fuchsia",
-          "hex": ["ffd700", "008000", "808080"],
+          "hex": ["ffd700", "008000", "A9438B"],
           "multi_color_direction": "longitudinal",
           "finish": "glossy",
           "sku": ["207017"]
         },
         {
           "name": "Tricolor Gold, Green and Pinkish",
-          "hex": ["ffd700", "008000", "808080"],
+          "hex": ["ffd700", "008000", "CE8A9B"],
           "multi_color_direction": "longitudinal",
           "finish": "glossy",
           "sku": ["207013"]
@@ -2213,27 +2227,31 @@
         },
         {
           "name": "Rainbow Glacier Blue",
-          "hex": "808080",
+          "hex": ["99B8D7", "E3EAF2"],
           "translucent": true,
-          "sku": ["207096"]
+          "sku": ["207096"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Lotus Pink",
-          "hex": "808080",
+          "hex": ["D38BA3", "F0DFE4"],
           "translucent": true,
-          "sku": ["207098"]
+          "sku": ["207098"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Mint Green",
-          "hex": "808080",
+          "hex": ["9BC8B2", "DEEBE2"],
           "translucent": true,
-          "sku": ["207097"]
+          "sku": ["207097"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Rainbow Phantom Blue",
-          "hex": "808080",
+          "hex": ["7069C5", "6893CF", "D0E1EE"],
           "translucent": true,
-          "sku": ["207099"]
+          "sku": ["207099"],
+          "multi_color_direction": "longitudinal"
         },
         {
           "name": "Red",
