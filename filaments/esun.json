@@ -2580,6 +2580,2640 @@
       ],
       "country_of_origin": "CN",
       "tds_url": "https://www.esun3d.com/epla-st-product/"
+    },
+    {
+      "name": "HS {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "FF821B",
+          "sku": ["PLA-HS175O1P1"]
+        },
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PLA-HS175B1P1"]
+        },
+        {
+          "name": "Red",
+          "hex": "B40200",
+          "sku": ["PLA-HS175R1P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PLA-HS175W1P1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFC01",
+          "sku": ["PLA-HS175Y1P1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "01378D",
+          "sku": ["PLA-HS175U1P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PLA-HS175H1P1"]
+        }
+      ]
+    },
+    {
+      "name": "HF {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [45, 65],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PLA-HF175W1P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PLA-HF175H1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Clear {color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Translucent Light Purple",
+          "hex": "463C9D",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-QZ1P1"]
+        },
+        {
+          "name": "Translucent Aqua",
+          "hex": "80B3A0",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-AQ1P1"]
+        },
+        {
+          "name": "Translucent Blue",
+          "hex": "01458E",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-U1P1"]
+        },
+        {
+          "name": "Translucent Orange",
+          "hex": "D65400",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-O1P1"]
+        },
+        {
+          "name": "Clear",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "sku": ["PLA-Clear175T1P1"]
+        },
+        {
+          "name": "Translucent Lemon Yellow",
+          "hex": "DEB332",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-LY1P1"]
+        },
+        {
+          "name": "Translucent Light Blue",
+          "hex": "0053B0",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-QU1P1"]
+        },
+        {
+          "name": "Translucent Watermelon Red",
+          "hex": "D54037",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-WR1P1"]
+        },
+        {
+          "name": "Translucent Purple",
+          "hex": "8C2455",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-Z1P1"]
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "A8E6CF",
+          "translucent": true,
+          "sku": ["PLA-Clear175T-G1P1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA-CF",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "fill": "carbon fiber",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PLA-CF175B1P1"]
+        },
+        {
+          "name": "Red",
+          "hex": "B40200",
+          "sku": ["PLA-CF175R1P1"]
+        },
+        {
+          "name": "Brown",
+          "hex": "664033",
+          "sku": ["PLA-CF175C1P1"]
+        },
+        {
+          "name": "Green",
+          "hex": "1B2D39",
+          "sku": ["PLA-CF175G1P1"]
+        },
+        {
+          "name": "Purple",
+          "hex": "793EB6",
+          "sku": ["PLA-CF175Z1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Metal {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 220],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "68676C",
+          "sku": ["PLA-Metal175S1P1"]
+        },
+        {
+          "name": "Gold",
+          "hex": "EDA10F",
+          "sku": ["PLA-Metal175J1P1"]
+        },
+        {
+          "name": "Antique Brass",
+          "hex": "A8918B",
+          "sku": ["PLA-Metal175O-AB1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Magic {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 240],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Dark Twinkling Gold",
+          "hex": "CBEACA",
+          "sku": ["PLA-MG175O-DTJ1P1"]
+        },
+        {
+          "name": "Dark Twinkling Blue",
+          "hex": "264C97",
+          "sku": ["PLA-MG175O-DTU1P1"]
+        },
+        {
+          "name": "Dark Twinkling Green",
+          "hex": "658965",
+          "sku": ["PLA-MG175O-DTG1P1"]
+        },
+        {
+          "name": "Dark Twinkling Purple",
+          "hex": "904B68",
+          "sku": ["PLA-MG175O-DTZ1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Twinkling {color_name}",
+      "material": "PLA",
+      "density": 1.41,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [200, 230],
+      "bed_temp_range": [45, 60],
+      "pattern": "sparkle",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "68676C",
+          "sku": ["PLA-TK175S1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Stars {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "pattern": "sparkle",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Galaxy Black",
+          "hex": "0B0B1A",
+          "sku": ["PLA-Stars175O-GB1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Rock {color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Tiger-porphyry",
+          "hex": "B87333",
+          "sku": ["PLA-Rock175O-TG1P1"]
+        },
+        {
+          "name": "Granite",
+          "hex": "8A8A8A",
+          "sku": ["PLA-Rock175O-TE1P1"]
+        },
+        {
+          "name": "Hornfels",
+          "hex": "6A6A6A",
+          "sku": ["PLA-Rock175O-HO1P1"]
+        },
+        {
+          "name": "Blueschist",
+          "hex": "4A5A7A",
+          "sku": ["PLA-Rock175O-BC1P1"]
+        },
+        {
+          "name": "Sandstone",
+          "hex": "D4B896",
+          "sku": ["PLA-Rock175O-SA1P1"]
+        },
+        {
+          "name": "Limestone",
+          "hex": "E8E0D0",
+          "sku": ["PLA-Rock175O-LR1P1"]
+        },
+        {
+          "name": "Quartzite",
+          "hex": "E0D8D0",
+          "sku": ["PLA-Rock175O-QT1P1"]
+        },
+        {
+          "name": "Pegmatite",
+          "hex": "D4C8B8",
+          "sku": ["PLA-Rock175O-PE1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Coffee {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [55, 65],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PLA-Coffee175B1P1"]
+        },
+        {
+          "name": "Red",
+          "hex": "B40200",
+          "sku": ["PLA-Coffee175R1P1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "01378D",
+          "sku": ["PLA-Coffee175U1P1"]
+        },
+        {
+          "name": "Brown",
+          "hex": "664033",
+          "sku": ["PLA-Coffee175C1P1"]
+        },
+        {
+          "name": "Green",
+          "hex": "1B2D39",
+          "sku": ["PLA-Coffee175G1P1"]
+        },
+        {
+          "name": "Gold",
+          "hex": "EDA10F",
+          "sku": ["PLA-Coffee175J1P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PLA-Coffee175H1P1"]
+        },
+        {
+          "name": "Purple",
+          "hex": "793EB6",
+          "sku": ["PLA-Coffee175Z1P1"]
+        },
+        {
+          "name": "Light Coffee",
+          "hex": "8F8176",
+          "sku": ["PLA-Coffee175Q-CF1P1"]
+        },
+        {
+          "name": "Coffee",
+          "hex": "9B8879",
+          "sku": ["PLA-Coffee175CF1P1"]
+        },
+        {
+          "name": "Cinnabar Red",
+          "hex": "8B402B",
+          "sku": ["PLA-Coffee175O-ZR1P1"]
+        },
+        {
+          "name": "Dark Coffee",
+          "hex": "8D7C74",
+          "sku": ["PLA-Coffee175D-CF1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Marble {color_name}",
+      "material": "PLA",
+      "density": 1.275,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "pattern": "marble",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PLA-MB175H1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Revive {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 240],
+      "bed_temp_range": [45, 65],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PLA-Revive175B1S1"]
+        }
+      ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PETG",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [60, 70],
+      "finish": "matte",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Mint Green",
+          "hex": "69C296",
+          "sku": ["PETG-MT175O-MG1P1"]
+        },
+        {
+          "name": "Peach Pink",
+          "hex": "EEB9B3",
+          "sku": ["PETG-MT175O-PF1P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PETG-MT175W1P1"]
+        },
+        {
+          "name": "Almond Yellow",
+          "hex": "E9E199",
+          "sku": ["PETG-MT175O-AY1P1"]
+        },
+        {
+          "name": "Apricot",
+          "hex": "E68A1D",
+          "sku": ["PETG-MT175O-AP1P1"]
+        },
+        {
+          "name": "Brick Red",
+          "hex": "9B5347",
+          "sku": ["PETG-MT175O-BR1P1"]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "169BEA",
+          "sku": ["PETG-MT175Q-U1P1"]
+        },
+        {
+          "name": "Light Khaki",
+          "hex": "C6C0A8",
+          "sku": ["PETG-MT175Q-K1P1"]
+        },
+        {
+          "name": "Lilac",
+          "hex": "C78DBF",
+          "sku": ["PETG-MT175O-ZA1P1"]
+        },
+        {
+          "name": "Matcha Green",
+          "hex": "989F4F",
+          "sku": ["PETG-MT175O-MC1P1"]
+        },
+        {
+          "name": "Concrete Grey",
+          "hex": "B7B7B5",
+          "sku": ["PETG-MT175O-CH1P1"]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "5F6366",
+          "sku": ["PETG-MT175D-H1P1"]
+        },
+        {
+          "name": "Blue Brick",
+          "hex": "4A6A8B",
+          "sku": ["PETG-MT175O-UB1P1"]
+        },
+        {
+          "name": "Terracotta",
+          "hex": "E2725B",
+          "sku": ["PETG-MT175O-TC1P1"]
+        },
+        {
+          "name": "Earth Brown",
+          "hex": "6B4423",
+          "sku": ["PETG-MT175O-EB1P1"]
+        },
+        {
+          "name": "Alabaster White",
+          "hex": "DDCFC2",
+          "sku": ["PETG-MT175O-AW1P1"]
+        }
+      ]
+    },
+    {
+      "name": "Luminous {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [75, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "CCC1AD",
+          "glow": true,
+          "sku": ["PETG-LM175L-U1P1"]
+        },
+        {
+          "name": "Green",
+          "hex": "BDBDA1",
+          "glow": true,
+          "sku": ["PETG-LM175L-G1P1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG+",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [75, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "FF821B",
+          "sku": ["PETG+175O1P1"]
+        },
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PETG+175B1P1"]
+        },
+        {
+          "name": "Red",
+          "hex": "B40200",
+          "sku": ["PETG+175R1P1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "68676C",
+          "sku": ["PETG+175S1P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PETG+175W1P1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFC01",
+          "sku": ["PETG+175Y1P1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "01378D",
+          "sku": ["PETG+175U1P1"]
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "BB2028",
+          "sku": ["PETG+175O-FR1P1"]
+        },
+        {
+          "name": "Green",
+          "hex": "1B2D39",
+          "sku": ["PETG+175G1P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PETG+175H1P1"]
+        },
+        {
+          "name": "Purple",
+          "hex": "793EB6",
+          "sku": ["PETG+175Z1P1"]
+        },
+        {
+          "name": "Translucent Blue",
+          "hex": "01458E",
+          "translucent": true,
+          "sku": ["PETG+175T-U1P1"]
+        },
+        {
+          "name": "Translucent Orange",
+          "hex": "D65400",
+          "translucent": true,
+          "sku": ["PETG+175T-O1P1"]
+        },
+        {
+          "name": "Clear",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "sku": ["PETG+175T1P1"]
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "A8E6CF",
+          "translucent": true,
+          "sku": ["PETG+175T-G1P1"]
+        },
+        {
+          "name": "Translucent Red",
+          "hex": "7C1317",
+          "translucent": true,
+          "sku": ["PETG+175T-R1P1"]
+        },
+        {
+          "name": "Translucent Grey",
+          "hex": "46475B",
+          "translucent": true,
+          "sku": ["PETG+175T-H1P1"]
+        }
+      ]
+    },
+    {
+      "name": "HS {color_name}",
+      "material": "PETG+",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 260],
+      "bed_temp_range": [75, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "FF821B",
+          "sku": ["PETG+HS175O1P1"]
+        },
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PETG+HS175B1P1"]
+        },
+        {
+          "name": "Red",
+          "hex": "B40200",
+          "sku": ["PETG+HS175R1P1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "68676C",
+          "sku": ["PETG+HS175S1P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PETG+HS175W1P1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFC01",
+          "sku": ["PETG+HS175Y1P1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "01378D",
+          "sku": ["PETG+HS175U1P1"]
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "BB2028",
+          "sku": ["PETG+HS175O-FR1P1"]
+        },
+        {
+          "name": "Green",
+          "hex": "1B2D39",
+          "sku": ["PETG+HS175G1P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PETG+HS175H1P1"]
+        }
+      ]
+    },
+    {
+      "name": "ESD {color_name}",
+      "material": "PETG",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp": 70,
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PETG-ESD175B1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PET-CF",
+      "density": 1.42,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 300],
+      "bed_temp_range": [70, 120],
+      "fill": "carbon fiber",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PET-CF175B1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "FR {color_name}",
+      "material": "PET",
+      "density": 1.52,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [300, 320],
+      "bed_temp_range": [70, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PET-FR175B1TZ1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PET-FR175W1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [95, 110],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS175B1P1"]
+        },
+        {
+          "name": "Red",
+          "hex": "B40200",
+          "sku": ["ABS175R1P1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "68676C",
+          "sku": ["ABS175S1P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["ABS175W1P1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "01378D",
+          "sku": ["ABS175U1P1"]
+        },
+        {
+          "name": "Cold White",
+          "hex": "DBD6DC",
+          "sku": ["ABS175C-W1P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["ABS175H1P1"]
+        },
+        {
+          "name": "Warm White",
+          "hex": "E1D7D6",
+          "sku": ["ABS175W-W1P1"]
+        }
+      ]
+    },
+    {
+      "name": "HS {color_name}",
+      "material": "ABS+",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 270],
+      "bed_temp_range": [95, 110],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "FF821B",
+          "sku": ["ABS+HS175O1P1"]
+        },
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS+HS175B1P1"]
+        },
+        {
+          "name": "Red",
+          "hex": "B40200",
+          "sku": ["ABS+HS175R1P1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "68676C",
+          "sku": ["ABS+HS175S1P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["ABS+HS175W1P1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFC01",
+          "sku": ["ABS+HS175Y1P1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "01378D",
+          "sku": ["ABS+HS175U1P1"]
+        },
+        {
+          "name": "Cold White",
+          "hex": "DBD6DC",
+          "sku": ["ABS+HS175C-W1P1"]
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "BB2028",
+          "sku": ["ABS+HS175O-FR1P1"]
+        },
+        {
+          "name": "Green",
+          "hex": "1B2D39",
+          "sku": ["ABS+HS175G1P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["ABS+HS175H1P1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS-CF",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [100, 110],
+      "fill": "carbon fiber",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS-CF175B1TZ1"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "262431",
+          "sku": ["ABS-CF175D-U1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS-GF",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [100, 120],
+      "fill": "glass fiber",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS-GF175B1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "HT {color_name}",
+      "material": "ABS",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [100, 120],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS-HT175B1TZ1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFC01",
+          "sku": ["ABS-HT175Y1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "FR {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [95, 110],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS-FR175B1P1"]
+        }
+      ]
+    },
+    {
+      "name": "ESD {color_name}",
+      "material": "ABS",
+      "density": 0.97,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 280],
+      "bed_temp_range": [70, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS-ESD175B08TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "LW {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 245],
+      "bed_temp_range": [40, 80],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ASA-LW175B075S1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["ASA-LW175W075S1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["ASA-LW175H075S1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PA",
+      "density": 1.12,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [70, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PA175B1TZ1"]
+        },
+        {
+          "name": "Clear",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "sku": ["PA175T1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PA12-CF",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [250, 290],
+      "bed_temp_range": [60, 100],
+      "fill": "carbon fiber",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PA12+CF175B1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "HT {color_name}",
+      "material": "PC",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [290, 300],
+      "bed_temp_range": [100, 110],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PC-HT175W1TZ1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PC-HT175H1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "ESD {color_name}",
+      "material": "PC",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [270, 290],
+      "bed_temp": 100,
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PC-ESD175B1TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "Industrial {color_name}",
+      "material": "PEEK",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 250,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [380, 440],
+      "bed_temp_range": [130, 150],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Yellow",
+          "hex": "FFFC01",
+          "sku": ["PEEK-ID175Y025TZ1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PEBA-90A",
+      "density": 1.01,
+      "weights": [
+        {
+          "weight": 800
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PEBA-90A175B08Y1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PEBA-90A175W08Y1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PEBA-90A175H08Y1"]
+        }
+      ]
+    },
+    {
+      "name": "85A {color_name}",
+      "material": "PEBA",
+      "density": 1.01,
+      "weights": [
+        {
+          "weight": 800
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [40, 80],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PEBA-85A175B08Y1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PEBA-85A175W08Y1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PEBA-85A175H08Y1"]
+        },
+        {
+          "name": "Clear",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "sku": ["PEBA-85A175T08Y1"]
+        }
+      ]
+    },
+    {
+      "name": "LW {color_name}",
+      "material": "PEBA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 800
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 270],
+      "bed_temp_range": [35, 75],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PEBA90A-LW175B08Y1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PEBA90A-LW175W08Y1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PEBA90A-LW175H08Y1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-85A",
+      "density": 1.12,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Clear",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "sku": ["TPU-85A175T1P1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-64D",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 250],
+      "bed_temp_range": [0, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["TPU-64D175B1P1"]
+        },
+        {
+          "name": "Clear",
+          "hex": "FFFFFF",
+          "translucent": true,
+          "sku": ["TPU-64D175T1P1"]
+        }
+      ]
+    },
+    {
+      "name": "LW {color_name}",
+      "material": "TPU",
+      "density": 1.15,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 270],
+      "bed_temp_range": [40, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["TPU-LW175B075P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["TPU-LW175W075P1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["TPU-LW175H075P1"]
+        }
+      ]
+    },
+    {
+      "name": "83A {color_name}",
+      "material": "TPE",
+      "density": 1.14,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [220, 250],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["TPE-83A175B1P1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["TPE-83A175W1P1"]
+        },
+        {
+          "name": "Butter Salmon",
+          "hex": "FFA07A",
+          "sku": ["TPE-83A175O-BS1P1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PVA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [180, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Yellow",
+          "hex": "FFFC01",
+          "sku": ["PVA175Y05B1"]
+        }
+      ]
+    },
+    {
+      "name": "Basic {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Olive Green",
+          "hex": "535645",
+          "sku": ["PLA-Basic175O-OG1R1"]
+        },
+        {
+          "name": "Orange",
+          "hex": "fda42e",
+          "sku": ["PLA-Basic175O1R1"]
+        },
+        {
+          "name": "Peak Green",
+          "hex": "a9d47b",
+          "sku": ["PLA-Basic175O-V1R1"]
+        },
+        {
+          "name": "Pink",
+          "hex": "ff6762",
+          "sku": ["PLA-Basic175P1R1"]
+        },
+        {
+          "name": "Black",
+          "hex": "0f0f0f",
+          "sku": ["PLA-Basic175B1R1"]
+        },
+        {
+          "name": "Red",
+          "hex": "d54837",
+          "sku": ["PLA-Basic175R1R1"]
+        },
+        {
+          "name": "RGB Red",
+          "hex": "e6413f",
+          "sku": ["PLA-Basic175P-R1R1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "888d93",
+          "sku": ["PLA-Basic175S1R1"]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "sku": ["PLA-Basic175W1R1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "f8df20",
+          "sku": ["PLA-Basic175Y1R1"]
+        },
+        {
+          "name": "Aqua",
+          "hex": "42c3d7",
+          "sku": ["PLA-Basic175O-AQ1R1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1533c5",
+          "sku": ["PLA-Basic175U1R1"]
+        },
+        {
+          "name": "Bone White",
+          "hex": "dcc7b2",
+          "sku": ["PLA-Basic175O-BW1R1"]
+        },
+        {
+          "name": "Brown",
+          "hex": "634432",
+          "sku": ["PLA-Basic175C1R1"]
+        },
+        {
+          "name": "Cold White",
+          "hex": "dbeefd",
+          "sku": ["PLA-Basic175C-W1R1"]
+        },
+        {
+          "name": "Beige",
+          "hex": "e1ac8c",
+          "sku": ["PLA-Basic175O-BG1R1"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "3a4056",
+          "sku": ["PLA-Basic175D-U1R1"]
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "8d091e",
+          "sku": ["PLA-Basic175O-FR1R1"]
+        },
+        {
+          "name": "Green",
+          "hex": "068e1f",
+          "sku": ["PLA-Basic175G1R1"]
+        },
+        {
+          "name": "Gold",
+          "hex": "eda10f",
+          "sku": ["PLA-Basic175J1R1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "536782",
+          "sku": ["PLA-Basic175H1R1"]
+        },
+        {
+          "name": "Holly Green",
+          "hex": "3f8278",
+          "sku": ["PLA-Basic175O-HG1R1"]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "4d9ce1",
+          "sku": ["PLA-Basic175Q-U1R1"]
+        },
+        {
+          "name": "Purple",
+          "hex": "a60056",
+          "sku": ["PLA-Basic175Z1R1"]
+        },
+        {
+          "name": "Concrete Grey",
+          "hex": "b3b3b3",
+          "sku": ["PLA-Basic175O-CH1R1"]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "536c8b",
+          "sku": ["PLA-Basic175Q-H1R1"]
+        },
+        {
+          "name": "Grape Purple",
+          "hex": "6e2d91",
+          "sku": ["PLA-Basic175O-GZ1R1"]
+        },
+        {
+          "name": "Barbie Pink",
+          "hex": "fd838e",
+          "sku": ["PLA-Basic175O-BB1R1"]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "63d0f9",
+          "sku": ["PLA-Basic175O-SU1R1"]
+        }
+      ]
+    },
+    {
+      "name": "HS {color_name}",
+      "material": "PLA+",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Milky White",
+          "hex": "c9c9c9",
+          "sku": ["PLA+HS175O-MW1R1"]
+        },
+        {
+          "name": "Mint Green",
+          "hex": "69c296",
+          "sku": ["PLA+HS175O-MG1R1"]
+        },
+        {
+          "name": "Mustard Green",
+          "hex": "e4e6a5",
+          "sku": ["PLA+HS175O-JMG1R1"]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "6d6b5e",
+          "sku": ["PLA+HS175O-OG1R1"]
+        },
+        {
+          "name": "Orange",
+          "hex": "ff5216",
+          "sku": ["PLA+HS175O1R1"]
+        },
+        {
+          "name": "Peach Pink",
+          "hex": "eeb9b3",
+          "sku": ["PLA+HS175O-PF1R1"]
+        },
+        {
+          "name": "Peak Green",
+          "hex": "7ac163",
+          "sku": ["PLA+HS175O-V1R1"]
+        },
+        {
+          "name": "Pine Green",
+          "hex": "43634e",
+          "sku": ["PLA+HS175O-PG1R1"]
+        },
+        {
+          "name": "Pink",
+          "hex": "ff7083",
+          "sku": ["PLA+HS175P1R1"]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": ["PLA+HS175B1R1"]
+        },
+        {
+          "name": "Red",
+          "hex": "fe4a3b",
+          "sku": ["PLA+HS175R1R1"]
+        },
+        {
+          "name": "RGB Blue",
+          "hex": "1e4fcf",
+          "sku": ["PLA+HS175P-U1R1"]
+        },
+        {
+          "name": "RGB Green",
+          "hex": "9aee74",
+          "sku": ["PLA+HS175P-G1R1"]
+        },
+        {
+          "name": "RGB Red",
+          "hex": "e6413f",
+          "sku": ["PLA+HS175P-R1R1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "757376",
+          "sku": ["PLA+HS175S1R1"]
+        },
+        {
+          "name": "Soft Blue",
+          "hex": "71d6e8",
+          "sku": ["PLA+HS175O-BU1R1"]
+        },
+        {
+          "name": "Soft Pink",
+          "hex": "f89f93",
+          "sku": ["PLA+HS175O-BP1R1"]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "sku": ["PLA+HS175W1R1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "fad900",
+          "sku": ["PLA+HS175Y1R1"]
+        },
+        {
+          "name": "Almond Yellow",
+          "hex": "e9e199",
+          "sku": ["PLA+HS175O-AY1R1"]
+        },
+        {
+          "name": "Apricot",
+          "hex": "e68a1d",
+          "sku": ["PLA+HS175O-AP1R1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "12296f",
+          "sku": ["PLA+HS175U1R1"]
+        },
+        {
+          "name": "Bone White",
+          "hex": "a88567",
+          "sku": ["PLA+HS175O-BW1R1"]
+        },
+        {
+          "name": "Brick Red",
+          "hex": "9b5347",
+          "sku": ["PLA+HS175O-BR1R1"]
+        },
+        {
+          "name": "Brown",
+          "hex": "6a4a3d",
+          "sku": ["PLA+HS175C1R1"]
+        },
+        {
+          "name": "Cold White",
+          "hex": "efeef3",
+          "sku": ["PLA+HS175C-W1R1"]
+        },
+        {
+          "name": "Beige",
+          "hex": "e8b99f",
+          "sku": ["PLA+HS175O-BG1R1"]
+        },
+        {
+          "name": "Coral Orange",
+          "hex": "ff8c49",
+          "sku": ["PLA+HS175O-CO1R1"]
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "a40f15",
+          "sku": ["PLA+HS175O-FR1R1"]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "2b6439",
+          "sku": ["PLA+HS175O-GG1R1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "a6a9ae",
+          "sku": ["PLA+HS175H1R1"]
+        },
+        {
+          "name": "Haze Blue",
+          "hex": "7ab9ef",
+          "sku": ["PLA+HS175O-HU1R1"]
+        },
+        {
+          "name": "Holly Green",
+          "hex": "03594e",
+          "sku": ["PLA+HS175O-HG1R1"]
+        },
+        {
+          "name": "Jade Green",
+          "hex": "53ecd0",
+          "sku": ["PLA+HS175O-JG1R1"]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "29b9de",
+          "sku": ["PLA+HS175Q-U1R1"]
+        },
+        {
+          "name": "Light Brown",
+          "hex": "b47f5f",
+          "sku": ["PLA+HS175Q-C1R1"]
+        },
+        {
+          "name": "Light Khaki",
+          "hex": "c6c0a8",
+          "sku": ["PLA+HS175Q-K1R1"]
+        },
+        {
+          "name": "Lilac",
+          "hex": "c78dbf",
+          "sku": ["PLA+HS175O-ZA1R1"]
+        },
+        {
+          "name": "Matcha Green",
+          "hex": "989f4f",
+          "sku": ["PLA+HS175O-MC1R1"]
+        },
+        {
+          "name": "Purple",
+          "hex": "3b1d4f",
+          "sku": ["PLA+HS175Z1R1"]
+        },
+        {
+          "name": "Concrete Grey",
+          "hex": "b7b7b5",
+          "sku": ["PLA+HS175O-CH1R1"]
+        }
+      ]
+    },
+    {
+      "name": "HS {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "01378D",
+          "sku": ["PLA-HS175U1R1"]
+        }
+      ]
+    },
+    {
+      "name": "Silk {color_name}",
+      "material": "PLA",
+      "density": 1.21,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Pink",
+          "hex": "ff8fca",
+          "sku": ["PLA-SK175P1R1"]
+        },
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PLA-SK175B1R1"]
+        },
+        {
+          "name": "Red",
+          "hex": "ff2c30",
+          "sku": ["PLA-SK175R1R1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "b1b1b3",
+          "sku": ["PLA-SK175S1R1"]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "sku": ["PLA-SK175W1R1"]
+        },
+        {
+          "name": "Aqua",
+          "hex": "6bbfe3",
+          "sku": ["PLA-SK175O-AQ1R1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "0064ee",
+          "sku": ["PLA-SK175U1R1"]
+        },
+        {
+          "name": "Gold",
+          "hex": "e89104",
+          "sku": ["PLA-SK175J1R1"]
+        },
+        {
+          "name": "Purple",
+          "hex": "6d22a3",
+          "sku": ["PLA-SK175Z1R1"]
+        },
+        {
+          "name": "Copper",
+          "hex": "ee771b",
+          "sku": ["PLA-SK175CO1R1"]
+        },
+        {
+          "name": "Rose Gold",
+          "hex": "ed5973",
+          "sku": ["PLA-SK175O-IO1R1"]
+        },
+        {
+          "name": "Bronze",
+          "hex": "5b5f50",
+          "sku": ["PLA-SK175O-FB1R1"]
+        }
+      ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PLA",
+      "density": 1.329,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "finish": "matte",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "MILKY WHITE",
+          "hex": "dfdbd8",
+          "sku": ["PLA-MT175O-MW1R1"]
+        },
+        {
+          "name": "MINT GREEN",
+          "hex": "8dbda3",
+          "sku": ["PLA-MT175O-MG1R1"]
+        },
+        {
+          "name": "OLIVE GREEN",
+          "hex": "1b1f11",
+          "sku": ["PLA-MT175O-OG1R1"]
+        },
+        {
+          "name": "PEACH PINK",
+          "hex": "f4b1c2",
+          "sku": ["PLA-MT175O-PF1R1"]
+        },
+        {
+          "name": "BLACK",
+          "hex": "272928",
+          "sku": ["PLA-MT175B1R1"]
+        },
+        {
+          "name": "ALMOND YELLOW",
+          "hex": "ddecb3",
+          "sku": ["PLA-MT175O-AY1R1"]
+        },
+        {
+          "name": "FIRE ENGINE RED",
+          "hex": "bb2028",
+          "sku": ["PLA-MT175O-FR1R1"]
+        },
+        {
+          "name": "LIGHT BLUE",
+          "hex": "85baca",
+          "sku": ["PLA-MT175Q-U1R1"]
+        },
+        {
+          "name": "LIGHT KHAKI",
+          "hex": "c7b8a5",
+          "sku": ["PLA-MT175Q-K1R1"]
+        },
+        {
+          "name": "LILAC",
+          "hex": "e1bae6",
+          "sku": ["PLA-MT175O-ZA1R1"]
+        },
+        {
+          "name": "MATCHA GREEN",
+          "hex": "90ba66",
+          "sku": ["PLA-MT175O-MC1R1"]
+        },
+        {
+          "name": "STRAWBERRY RED",
+          "hex": "f88ba2",
+          "sku": ["PLA-MT175O-CR1R1"]
+        },
+        {
+          "name": "TANGERINE",
+          "hex": "ff7537",
+          "sku": ["PLA-MT175O-TA1R1"]
+        },
+        {
+          "name": "MORANDI GREEN",
+          "hex": "0d353d",
+          "sku": ["PLA-MT175MO-G1R1"]
+        },
+        {
+          "name": "MORANDI PURPLE",
+          "hex": "C17B7D",
+          "sku": ["PLA-MT175MO-Z1R1"]
+        },
+        {
+          "name": "DARK GREY",
+          "hex": "596484",
+          "sku": ["PLA-MT175D-H1R1"]
+        }
+      ]
+    },
+    {
+      "name": "Luminous {color_name}",
+      "material": "PLA",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "2c95cc",
+          "sku": ["PLA-LM175L-U1R1"]
+        },
+        {
+          "name": "Green",
+          "hex": "3c4242",
+          "sku": ["PLA-LM175L-G1R1"]
+        }
+      ]
+    },
+    {
+      "name": "Stars {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Galaxy Black",
+          "hex": "0B0B1A",
+          "sku": ["PLA-Stars175O-GB1R1"]
+        }
+      ]
+    },
+    {
+      "name": "Basic {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [75, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "070707",
+          "sku": ["PETG-Basic175B1R1"]
+        },
+        {
+          "name": "Red",
+          "hex": "D82A33",
+          "sku": ["PETG-Basic175R1R1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "878286",
+          "sku": ["PETG-Basic175S1R1"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["PETG-Basic175W1R1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "0D1553",
+          "sku": ["PETG-Basic175U1R1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "878696",
+          "sku": ["PETG-Basic175H1R1"]
+        },
+        {
+          "name": "Translucent Light Purple",
+          "hex": "D8BFD8",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-QZ1R1"]
+        },
+        {
+          "name": "Translucent Blue",
+          "hex": "4A90D9",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-U1R1"]
+        },
+        {
+          "name": "Translucent Orange",
+          "hex": "ff8126",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-O1R1"]
+        },
+        {
+          "name": "Clear",
+          "hex": "F5F5F5",
+          "translucent": true,
+          "sku": ["PETG-Basic175T1R1"]
+        },
+        {
+          "name": "Translucent Light Blue",
+          "hex": "87CEEB",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-QU1R1"]
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "3CB371",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-G1R1"]
+        },
+        {
+          "name": "Translucent Red",
+          "hex": "E57373",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-R1R1"]
+        },
+        {
+          "name": "Translucent Light Pink",
+          "hex": "FFB6C1",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-QP1R1"]
+        },
+        {
+          "name": "Translucent Light Green",
+          "hex": "90EE90",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-QG1R1"]
+        },
+        {
+          "name": "Translucent Light Orange",
+          "hex": "FFB366",
+          "translucent": true,
+          "sku": ["PETG-Basic175T-QO1R1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [75, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "68676C",
+          "sku": ["PETG175S1OR1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PETG175W1OR1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "615f6c",
+          "sku": ["PETG175H1OR1"]
+        },
+        {
+          "name": "Translucent Blue",
+          "hex": "01458e",
+          "translucent": true,
+          "sku": ["PETG175T-U1OR1"]
+        },
+        {
+          "name": "Clear",
+          "hex": "dedbcc",
+          "translucent": true,
+          "sku": ["PLA+175T1OR1"]
+        }
+      ]
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PETG",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [60, 70],
+      "finish": "matte",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Mint Green",
+          "hex": "69C296",
+          "sku": ["PETG-MT175O-MG1R1"]
+        },
+        {
+          "name": "Peach Pink",
+          "hex": "EEB9B3",
+          "sku": ["PETG-MT175O-PF1R1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PETG-MT175W1R1"]
+        },
+        {
+          "name": "Almond Yellow",
+          "hex": "E9E199",
+          "sku": ["PETG-MT175O-AY1R1"]
+        },
+        {
+          "name": "Apricot",
+          "hex": "E68A1D",
+          "sku": ["PETG-MT175O-AP1R1"]
+        },
+        {
+          "name": "Brick Red",
+          "hex": "9B5347",
+          "sku": ["PETG-MT175O-BR1R1"]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "169BEA",
+          "sku": ["PETG-MT175Q-U1R1"]
+        },
+        {
+          "name": "Light Khaki",
+          "hex": "C6C0A8",
+          "sku": ["PETG-MT175Q-K1R1"]
+        },
+        {
+          "name": "Lilac",
+          "hex": "C78DBF",
+          "sku": ["PETG-MT175O-ZA1R1"]
+        },
+        {
+          "name": "Matcha Green",
+          "hex": "989F4F",
+          "sku": ["PETG-MT175O-MC1R1"]
+        },
+        {
+          "name": "Concrete Grey",
+          "hex": "B7B7B5",
+          "sku": ["PETG-MT175O-CH1R1"]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "5F6366",
+          "sku": ["PETG-MT175D-H1R1"]
+        },
+        {
+          "name": "Blue Brick",
+          "hex": "4A6A8B",
+          "sku": ["PETG-MT175O-UB1R1"]
+        },
+        {
+          "name": "Terracotta",
+          "hex": "E2725B",
+          "sku": ["PETG-MT175O-TC1R1"]
+        },
+        {
+          "name": "Earth Brown",
+          "hex": "6B4423",
+          "sku": ["PETG-MT175O-EB1R1"]
+        },
+        {
+          "name": "Alabaster White",
+          "hex": "DDCFC2",
+          "sku": ["PETG-MT175O-AW1R1"]
+        }
+      ]
+    },
+    {
+      "name": "Luminous {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [75, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "CCC1AD",
+          "glow": true,
+          "sku": ["PETG-LM175L-U1R1"]
+        },
+        {
+          "name": "Green",
+          "hex": "BDBDA1",
+          "glow": true,
+          "sku": ["PETG-LM175L-G1R1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA+",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [210, 230],
+      "bed_temp_range": [45, 60],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "e47b20",
+          "sku": ["PLA+175O5B1"]
+        },
+        {
+          "name": "Peak Green",
+          "hex": "46ca43",
+          "sku": ["PLA+175O-V5B1"]
+        },
+        {
+          "name": "Pine Green",
+          "hex": "063c22",
+          "sku": ["PLA+175O-PG5B1"]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "sku": ["PLA+175B5B1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "9b9aa2",
+          "sku": ["PLA+175S5B1"]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "sku": ["PLA+175W5B1"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "d9aa26",
+          "sku": ["PLA+175Y5B1"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1932b3",
+          "sku": ["PLA+175U5B1"]
+        },
+        {
+          "name": "Bone White",
+          "hex": "e0d7b6",
+          "sku": ["PLA+175O-BW5B1"]
+        },
+        {
+          "name": "Cold White",
+          "hex": "e2f6f7",
+          "sku": ["PLA+175C-W5B1"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "232845",
+          "sku": ["PLA+175D-U5B1"]
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "952426",
+          "sku": ["PLA+175O-FR5B1"]
+        },
+        {
+          "name": "Green",
+          "hex": "00101a",
+          "sku": ["PLA+175G5B1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PLA+175H5B1"]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "169bea",
+          "sku": ["PLA+175Q-U5B1"]
+        },
+        {
+          "name": "Purple",
+          "hex": "793eb6",
+          "sku": ["PLA+175Z5B1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [95, 105],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["ABS175B2.5B1"]
+        },
+        {
+          "name": "Cold White",
+          "hex": "DBD6DC",
+          "sku": ["ABS175C-W2.5B1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS+",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [95, 105],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "111214",
+          "sku": ["ABS+175B2.5B1"]
+        },
+        {
+          "name": "Silver",
+          "hex": "797876",
+          "sku": ["ABS+175S2.5B1"]
+        },
+        {
+          "name": "Brown",
+          "hex": "5b4337",
+          "sku": ["ABS+175C2.5B1"]
+        },
+        {
+          "name": "Cold White",
+          "hex": "dbdbdd",
+          "sku": ["ABS+175C-W2.5B1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "ABS+",
+      "density": 1.06,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [255, 275],
+      "bed_temp_range": [95, 105],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "111214",
+          "sku": ["ABS+175B5B1"]
+        },
+        {
+          "name": "White",
+          "hex": "f2f7f7",
+          "sku": ["ABS+175W5B1"]
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG+",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp_range": [230, 250],
+      "bed_temp_range": [75, 90],
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "272729",
+          "sku": ["PETG+175B2.5B1"]
+        },
+        {
+          "name": "White",
+          "hex": "F2F7F7",
+          "sku": ["PETG+175W2.5B1"]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "sku": ["PETG+175H2.5B1"]
+        }
+      ]
     }
   ]
 }
