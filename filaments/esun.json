@@ -3377,8 +3377,8 @@
       ]
     },
     {
-      "name": "ESD {color_name}",
-      "material": "PETG",
+      "name": "{color_name}",
+      "material": "PETG+ESD",
       "density": 1.22,
       "weights": [
         {
@@ -3422,8 +3422,8 @@
       ]
     },
     {
-      "name": "FR {color_name}",
-      "material": "PET",
+      "name": "{color_name}",
+      "material": "PET+FR",
       "density": 1.52,
       "weights": [
         {
@@ -3810,8 +3810,8 @@
       ]
     },
     {
-      "name": "ESD {color_name}",
-      "material": "PC",
+      "name": "{color_name}",
+      "material": "PC+ESD",
       "density": 1.22,
       "weights": [
         {
