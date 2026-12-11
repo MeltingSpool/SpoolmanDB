@@ -6,8 +6,6 @@ Depending on your comfort with programming tools like Python and JSON and how in
 
 This contributing guide is a superset of the [upstream SpoolmanDB contributing guidelines](https://github.com/Donkie/SpoolmanDB/blob/main/CONTRIBUTING.md), as we intend to follow as many of the same guidelines as possible. New values that are not in the upstream SpoolmanDB will be labeled with "Extension".
 
-_Claude Code should also read all files in `.claude/memory/`._
-
 ## Before you open a PR
 
 - Either...
