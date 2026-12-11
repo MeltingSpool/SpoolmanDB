@@ -294,26 +294,3 @@ def test_expand_filament_data_fill_metadata():
         compiled_schema = json.load(f)
 
     jsonschema.validate(results, compiled_schema)
-
-
-def test_color_display_name_preserves_public_id_input():
-    data = {
-        "name": "PLA Pure {color_name}",
-        "material": "PLA",
-        "density": 1.24,
-        "weights": [{"weight": 1000, "spool_type": SpoolType.PLASTIC}],
-        "diameters": [1.75],
-        "colors": [
-            {
-                "name": "Pure White",
-                "display_name": "PLA Pure White",
-                "hex": "FFFFFF",
-            }
-        ],
-    }
-
-    result = list(expand_filament_data("Bambu Lab", data))[0]
-
-    assert result["name"] == "PLA Pure White"
-    assert result["id"] == "bambulab_pla_plapurepurewhite_1000_175_p"
-    assert "display_name" not in result

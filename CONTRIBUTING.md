@@ -120,8 +120,6 @@ the "don't default to `FF0000`" rule above:
 - Named combinations such as "Black & Red" become a `hex` list built from the same palette.
 - Names with no CSS color, or that describe an effect rather than a color, don't belong in `generic.json`.
 
-`transmission_distance` is a measured positive value in millimeters per color. Never estimate it from a HEX value.
-
 ### Spool weight and type
 
 The `weights` property takes a list of objects, each containing the following properties:

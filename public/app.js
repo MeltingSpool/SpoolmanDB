@@ -1489,12 +1489,6 @@
             ],
             ["Nozzle / bed", formatTemps(item)],
             ["Manufacturing origin", item.country_of_origin || "Not recorded"],
-            [
-                "Transmission distance",
-                item.transmission_distance == null
-                    ? "Not measured"
-                    : item.transmission_distance + " mm",
-            ],
             ["Color HEX", colorLabel(item)],
             [
                 "SKU / identifiers",

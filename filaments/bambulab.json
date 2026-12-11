@@ -5392,8 +5392,7 @@
       "bed_temp_range": [35, 65],
       "colors": [
         {
-          "name": "Pure White",
-          "display_name": "Pure White",
+          "name": "White",
           "hex": "FFFFFF",
           "sku": ["17100"]
         },

@@ -42,8 +42,6 @@ class Weight(TypedDict):
 
 class Color(TypedDict):
     name: str
-    transmission_distance: NotRequired[float]
-    display_name: NotRequired[str]
     hex: NotRequired[str | list[str]]
     fill: NotRequired[Fill | None]
     finish: NotRequired[Finish | None]
@@ -175,7 +173,6 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
         for diameter in diameters:
             for color_obj in colors:
                 color_name = color_obj["name"]
-                color_display_name = color_obj.get("display_name")
                 color_hex_source = color_obj.get("hex")
                 color_fill = color_obj.get("fill")
                 color_finish = color_obj.get("finish")
@@ -205,7 +202,6 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     color_glow = glow
 
                 formatted_name = name.format(color_name=color_name)
-                output_name = color_display_name or formatted_name
 
                 if "hex" not in color_obj:
                     raise ValueError(f"Filament {formatted_name} by {manufacturer} has no hex specified.")
@@ -237,7 +233,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                         spool_type=spool_type,
                     ),
                     "manufacturer": manufacturer,
-                    "name": output_name,
+                    "name": formatted_name,
                     "material": material,
                     "density": density,
                     "weight": weight,
@@ -247,7 +243,6 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "diameter": diameter,
                     "color_hex": color_hex,
                     "color_hexes": color_hexes,
-                    "transmission_distance": color_obj.get("transmission_distance"),
                     "extruder_temp": extruder_temp,
                     "extruder_temp_range": extruder_temp_range,
                     "bed_temp": bed_temp,
