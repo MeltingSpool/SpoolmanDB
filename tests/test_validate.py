@@ -1,4 +1,4 @@
-from scripts.validate import check_colors, check_filament_name, check_numbers
+from scripts.validate import check_colors, check_filament_name, check_multicolor_name, check_numbers
 
 
 def test_check_filament_name_copies_lint_rules():
@@ -132,3 +132,81 @@ def test_check_numbers_copies_lint_rules():
         }
     )
     assert any("expands to" in w[0] for w in warnings)
+
+
+def test_check_multicolor_name_warns_on_single_swatch():
+    filament = {
+        "name": "Multicolor {color_name}",
+        "colors": [{"name": "Aurora", "hex": "aaccee"}],
+    }
+    errors, warnings = check_multicolor_name(filament)
+    assert not errors
+    assert len(warnings) == 1
+    assert "implies multiple colors" in warnings[0][0]
+    assert "single hex swatch" in warnings[0][0]
+
+
+def test_check_multicolor_name_matches_spelling_variants():
+    for name in (
+        "Multicolor {color_name}",
+        "Multi-Color {color_name}",
+        "Multi Color {color_name}",
+        "Multicolour {color_name}",
+        "Gradient {color_name}",
+        "Silk Rainbow {color_name}",
+        "Chameleon Silk {color_name}",
+        "Dual-Color Silk {color_name}",
+        "Matte Tri Color {color_name}",
+        "ECOFILA Bicolor {color_name}",
+    ):
+        errors, warnings = check_multicolor_name({"name": name, "colors": [{"name": "Candy", "hex": "745596"}]})
+        assert not errors, name
+        assert warnings, name
+        assert "implies multiple colors" in warnings[0][0], name
+
+
+def test_check_multicolor_name_silent_when_hexes_are_arrays():
+    errors, warnings = check_multicolor_name(
+        {
+            "name": "Gradient {color_name}",
+            "colors": [{"name": "Stripe", "hex": ["ff0001", "00ff01"]}],
+        }
+    )
+    assert not errors
+    assert not warnings
+
+
+def test_check_multicolor_name_silent_for_plain_names():
+    errors, warnings = check_multicolor_name(
+        {
+            "name": "PLA {color_name}",
+            "colors": [{"name": "White", "hex": "f0f0f0"}],
+        }
+    )
+    assert not errors
+    assert not warnings
+
+
+def test_check_multicolor_name_silent_for_lookalikes():
+    # "Colorful" and "UV Shift" describe single-color products, not multi-color
+    # spools, and must not match.
+    for name in ("Still Colorful Recycled {color_name}", "Panchroma™ UV Shift {color_name}"):
+        errors, warnings = check_multicolor_name({"name": name, "colors": [{"name": "Candy", "hex": "745596"}]})
+        assert not errors, name
+        assert not warnings, name
+
+
+def test_check_multicolor_name_silent_when_any_colorway_has_array():
+    # One documented multi-color swatch is enough; the per-colorway single-vs-
+    # array question belongs to check_colors, not here.
+    errors, warnings = check_multicolor_name(
+        {
+            "name": "Rainbow {color_name}",
+            "colors": [
+                {"name": "Stripe", "hex": ["ff0001", "00ff01"]},
+                {"name": "Solid", "hex": "e03c31"},
+            ],
+        }
+    )
+    assert not errors
+    assert not warnings

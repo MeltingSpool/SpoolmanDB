@@ -13,6 +13,9 @@ from urllib.parse import urlparse
 import jsonschema
 from unidecode import unidecode
 
+from scripts.lib.data_semantics import check_source_data_semantics
+from scripts.lib.duplicate_guard import check_duplicate_candidates
+
 FORMAT_CHECKER = jsonschema.FormatChecker()
 PLACEHOLDER = "{color_name}"
 
@@ -38,6 +41,26 @@ TEMP_BANDS = {
     "extruder_temp": (150, 450),
     "bed_temp": (0, 160),
 }
+
+# Words in a filament name that imply the filament carries more than one color;
+# such filaments should carry multi-color hex arrays (see CONTRIBUTING.md).
+# Deliberately narrow: "colorful" (Protopasta) and "UV Shift" (Polymaker) are
+# single-color products and must not match.
+MULTICOLOR_NAME = re.compile(
+    r"\b(?:"
+    r"multi[-\s]?colou?rs?"
+    r"|bi[-\s]?colou?rs?"
+    r"|dual[-\s]?colou?rs?"
+    r"|tri[-\s]?colou?rs?"
+    r"|triple[-\s]?colou?rs?"
+    r"|quad[-\s]?colou?rs?"
+    r"|four[-\s]?colou?rs?"
+    r"|gradient"
+    r"|rainbow"
+    r"|chameleon"
+    r")\b",
+    re.IGNORECASE,
+)
 
 
 @FORMAT_CHECKER.checks("uri")
@@ -123,6 +146,33 @@ def check_filament_name(
                 "it is genuinely part of the product name",
             )
         )
+
+    return errors, warnings
+
+
+def check_multicolor_name(
+    filament: dict,
+) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
+    """Warn when a name implies multiple colors but every hex is a single swatch."""
+    errors: list[tuple[str, str | None]] = []
+    warnings: list[tuple[str, str | None]] = []
+
+    name = filament.get("name", "")
+    if not MULTICOLOR_NAME.search(name):
+        return errors, warnings
+
+    colors = filament.get("colors", [])
+    if any(isinstance(color.get("hex"), list) for color in colors):
+        # At least one colorway already documents the multi-color swatches.
+        return errors, warnings
+
+    warnings.append(
+        (
+            f"name {name!r} implies multiple colors but every color has a single hex swatch",
+            "multi-color filaments set hex to a list of two or more swatches plus "
+            "multi_color_direction (see CONTRIBUTING.md)",
+        )
+    )
 
     return errors, warnings
 
@@ -314,6 +364,12 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
                 ):
                     all_valid = False
                 if print_findings(
+                    "multicolor",
+                    where,
+                    *check_multicolor_name(filament),
+                ):
+                    all_valid = False
+                if print_findings(
                     "colors",
                     where,
                     *check_colors(filament),
@@ -328,7 +384,7 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
                 ):
                     all_valid = False
         except Exception as e:
-            print(f"Validation failed for {fname} with schema {schema_path.name}:")
+            print(f"ERROR: Validation failed for {fname} with schema {schema_path.name}:")
             print(e)
             all_valid = False
 
@@ -350,7 +406,7 @@ def main():
     try:
         materials = load_json(materials_data_path)
     except Exception as e:
-        print(f"Failed to parse {materials_data_path.name}:")
+        print(f"ERROR Failed to parse {materials_data_path.name}:")
         print(e)
         sys.exit(1)
 
@@ -363,7 +419,8 @@ def main():
     ):
         print("✓ materials.json is valid.")
     else:
-        success = False
+        print("ERROR materials.json is invalid.")
+        sys.exit(1)
 
     print("\nLoading filaments directory...")
     sources: dict[str, dict] = {}
@@ -380,9 +437,8 @@ def main():
     if lint_sources(filaments_schema_path, load_json(filaments_schema_path), sources):
         print("✓ All filaments are valid against JSON schema.")
     else:
+        # lint_sources will print errors as found
         success = False
-
-    from scripts.lib.data_semantics import check_source_data_semantics
 
     print("\nChecking semantic data integrity...")
     sem_errors, sem_warnings = check_source_data_semantics(
@@ -400,8 +456,6 @@ def main():
         success = False
     else:
         print("✓ Semantic data integrity passed.")
-
-    from scripts.lib.duplicate_guard import check_duplicate_candidates
 
     print("\nChecking duplicate-candidate review guard...")
     duplicate_errors, duplicate_warnings = check_duplicate_candidates(ROOT, source_data=sources)
@@ -425,9 +479,11 @@ def main():
         ):
             print("✓ Compiled filaments.json is valid.")
         else:
+            print("ERROR: compiled filaments.json is INVALID.")
             success = False
 
     if not success:
+        print("Errors were detected.")
         sys.exit(1)
 
 
