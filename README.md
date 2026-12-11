@@ -4,116 +4,56 @@
 [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-2ea44f.svg)](CONTRIBUTING.md)
 
-An independent, community-maintained catalog of 3D-printing filament, compatible with [Spoolman](https://github.com/Donkie/Spoolman).
+An independent, community-maintained catalog of 3D-printing filament. Focused on data quality, and compatible with [Spoolman](https://github.com/Donkie/Spoolman).
+
+## Why Us?
+
+There are many databases for Spoolman. Like [Spoolman's own](https://github.com/Donkie/SpoolmanDB/), which was defunct for a long time before being revived; and
+[Icezaza2543's](https://github.com/Icezaza2543/SpoolmanDB-Community/), which improved coverage and automation. So why another project?
+
+Our DB focuses on data quality and simplicity - in that order. We initially forked from Icezaza2543's repository and worked meticulously, across [hundreds of PRs](https://github.com/MeltingSpool/SpoolmanDB/pulls?q=is%3Apr+state%3Amerged+created%3A%3C2026-12-12),
+to drastically improve data quality. This includes:
+
+- Identifying and removing duplicates
+- Verifying _all_ data from official sources as much as possible
+- Removing unverifiable, untrustworthy, and obviously wrong data
+
+The resulting database is the cleanest dataset we know of, and we welcome [contributions](CONTRIBUTING.md)!
 
 ## Using the Database
 
-### Use with Spoolman
+### With Spoolman
 
-To use the database with Spoolman, simply add a couple of lines to your configuration files:
-
-#### Docker Install
-
-Add the following lines to the `environment` variable of the `docker-compose.yml`:
+For Spoolman, simply set the following environment variables for your setup (Docker, K8s, standalone etc.)
 
 ```yaml
 - EXTERNAL_DB_URL=https://meltingspool.github.io/SpoolmanDB/
-- EXTERNAL_DB_NAME=MeltingSpool-SpoolmanDB
+- EXTERNAL_DB_NAME=MeltingSpool
 ```
-
-Then, run `docker compose up -d` to apply the changes.
-
-#### Standalone Install
-
-Add the following lines to the end of the `.env` file:
-
-```sh
-EXTERNAL_DB_URL=https://meltingspool.github.io/SpoolmanDB/
-EXTERNAL_DB_NAME=MeltingSpool-SpoolmanDB
-```
-
-Then, run `sudo systemctl restart Spoolman`.
 
 ### Other Programs
 
-If you'd like to access the data programmatically, you can fetch the compiled filaments list via the following URL:
+You can access filament and material data via the following URLs:
 
 ```
 https://meltingspool.github.io/SpoolmanDB/filaments.json
-```
-
-A list of materials is also available:
-
-```
 https://meltingspool.github.io/SpoolmanDB/materials.json
 ```
 
-> [!NOTE]
-> The published data is not covered under semantic versioning and properties may change at any time. Compatibility with Spoolman is always guaranteed, but we recommend keeping a local copy of these files with regression tests if properties change.
+### Web UI
 
-### Web-Based Explorer
-
-Just want to browse the data? No problem! Access the complete filament database via the web explorer.
-
-[**Open the Explorer**](https://meltingspool.github.io/SpoolmanDB/#explorer)
-
-![Explorer showing Sunlu PETG 2.0 variants](./explorer.png)
+Just want to browse the data? Using the [Explorer](https://meltingspool.github.io/SpoolmanDB/#explorer), you can:
 
 - Search and filter products, colors, materials, SKUs, and EAN/GTIN values.
 - Compare weights, diameters, spool types, and identifiers.
 - Open variant links or share filtered searches.
 - Follow available TDS/SDS links.
 
-## Current snapshot
-
-<!-- prettier-ignore-start -->
-<!-- readme-snapshot:start -->
-- **Published records**: 47,150
-
-| Source | Count |
-| --- | ---: |
-| Manufacturer source files | 386 |
-| Material definitions | 199 |
-| Source filament objects | 10,021 |
-| Color entries | 32,382 |
-| Compiled filament variants | 47,150 |
-| Source filaments with country of origin | 7,313 |
-| Source filaments with TDS/product links | 5,249 |
-| Source filaments with SDS links | 1,732 |
-| Manufacturer SKU/identifier entries | 14,200 |
-| EAN/GTIN entries | 3,549 |
-
-Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
-
-### Spool metadata snapshot
-
-| Source weight metadata | Entries |
-| --- | ---: |
-| `spool_type: plastic` | 7,956 |
-| `spool_type: cardboard` | 2,575 |
-| `spool_type: metal` | 0 |
-| `spool_type: refill` | 287 |
-| `spool_type` undefined | 306 |
-<!-- readme-snapshot:end -->
-<!-- prettier-ignore-end -->
-
-Counts are generated from repository source data.
-
-## Data Coverage
-
-The data available in this repository is a superset of SpoolmanDB's available data. It includes all the fields that SpoolmanDB exposes and some more.
+![Explorer showing Sunlu PETG 2.0 variants](./explorer.png)
 
 ## Contribute
 
 We happily welcome contributions! Depending on your coding knowledge and how involved you wish to get, there are a few ways to do so:
 
 - Open an issue and [report missing or incorrect data](https://github.com/MeltingSpool/SpoolmanDB/issues/new/choose)
-- Send a pull request to correct the data
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) to learn more about the policies and procedures.
-
-## Thanks to upstream
-
-Thank you to [Donkie](https://github.com/Donkie) for creating and maintaining Spoolman and SpoolmanDB, and to everyone who contributes data and reviews. We appreciate the collaboration on [Inslogic #297](https://github.com/Donkie/SpoolmanDB/pull/297), [country-of-origin support #283](https://github.com/Donkie/SpoolmanDB/pull/283), and the discussion of [material classification #309](https://github.com/Donkie/SpoolmanDB/issues/309).
-
-This project supports that work through focused, evidence-backed contributions. It is independently maintained and does not claim official status or endorsement.
+- Send a pull request to correct the data. Please read our [contribution guide](CONTRIBUTING.md) first.

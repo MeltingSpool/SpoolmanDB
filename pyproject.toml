@@ -1,13 +1,26 @@
+[project]
+name = "spoolmandb"
+version = "0"
+description = "Community-maintained catalog of 3D-printing filament for Spoolman"
+requires-python = ">=3.13"
+dependencies = [
+    "black>=26.12.0",
+    "jsonschema>=4.26.0",
+    "nodejs-wheel>=24,<25",
+    "playwright>=1.65.3",
+    "pydantic>=2.10.0",
+    "pytest>=9.2.0",
+    "unidecode>=1.3.0",
+]
+
+[tool.uv]
+package = false
+
 [tool.black]
 line-length = 120
 include = '\.pyi?$'
-extend-exclude = '''
-# A regex preceded with ^/ will apply only to files and directories
-# in the root of the project.
-^/foo.py  # exclude a file named foo.py in the root of the project (in addition to the defaults)
-'''
 
 [tool.pyright]
 pythonVersion = '3.13'
-venvPath = ''
-venv = ''
+venvPath = '.'
+venv = '.venv'

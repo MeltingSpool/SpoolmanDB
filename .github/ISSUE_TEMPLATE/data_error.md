@@ -22,9 +22,11 @@ Describe what is incorrect and what the correct value should be.
 
 ## Sources & Evidence
 
-Provide links to official documents, manufacturer websites, or photos validating the correction:
--
+Provide links to official documents, manufacturer websites, or photos with proof:
 
-## Additional Context
+- Link 1
+- Link 2
 
-Add any other information about this issue here.
+## Additional Notes
+
+Add any other details or context here.

@@ -24,13 +24,12 @@
 
 ## 🧪 Verification Checklist
 
-<!-- Please run the following validation checks locally before submitting. Check all that apply: -->
-
-- [ ] **Data compiles successfully:** Ran `python scripts/compile_filaments.py` with no errors.
-- [ ] **README snapshot is current:** Ran `python scripts/readme_snapshot.py --check` and passed.
-- [ ] **Data and schemas validate:** Ran `python scripts/validate.py` and passed.
-- [ ] **Regression tests pass:** Ran `python -m pytest` and passed.
-- [ ] **Spoolman compatibility passes:** Ran `python scripts/check_spoolman_compat.py --mode stable` and passed.
+- **For data PRs:**
+    - [ ] I **only** used official sources. I did not source data from social media, third-party filament databases, or guesswork.
+    - [ ] I ran `make validate-data` and it passed.
+    - [ ] **For spool photos:** I'm including a photo in this PR that I took myself.
+- **For code PRs:**
+    - [ ] I ran `make validate` and it passed.
 
 ---
 

@@ -3,8 +3,22 @@
 import argparse
 from pathlib import Path
 import time
+import urllib.error
+import urllib.request
 
 from playwright.sync_api import sync_playwright
+
+
+def wait_for_server(url, timeout):
+    deadline = time.monotonic() + timeout
+    while True:
+        try:
+            urllib.request.urlopen(url, timeout=5).close()
+            return
+        except (urllib.error.URLError, OSError):
+            if time.monotonic() >= deadline:
+                raise
+            time.sleep(0.5)
 
 
 def main():
@@ -12,7 +26,9 @@ def main():
     parser.add_argument("--url", default="http://localhost:8998/public/")
     parser.add_argument("--screenshot", action="store_true")
     parser.add_argument("--browser", choices=["chromium", "firefox", "webkit"], default="chromium")
+    parser.add_argument("--wait", type=float, default=0, help="seconds to wait for the server to start")
     args = parser.parse_args()
+    wait_for_server(args.url, args.wait)
     with sync_playwright() as playwright:
         browser = getattr(playwright, args.browser).launch()
         page = browser.new_page(viewport={"width": 1440, "height": 1000})

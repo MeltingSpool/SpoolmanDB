@@ -22,76 +22,39 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - name: Install dependencies
-        run: python -m pip install -r requirements.txt
-      - name: Run validation script
-        run: python scripts/validate.py
-      - name: Check README snapshot
-        run: python scripts/readme_snapshot.py --check
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Validate data
+        run: make validate-data
+      - name: Check that files are formatted
+        run: git diff --exit-code
   unittest:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - name: Set up Node.js
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: "24"
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - name: Install dependencies
-        run: |-
-          python -m pip install -r requirements.txt
-          python -m playwright install
-      - name: Check formatting of files
-        run: |-
-          npx prettier --check .
-          python -m black --check .
-      - name: Run unit tests
-        run: python -m pytest
-      - name: Run display name JavaScript test
-        run: node tests/test_display_name.mjs
-      - name: Check Explorer untrusted data handling
-        run: node tests/test_explorer_security.mjs
-      - name: Compile filaments for browser QA
-        run: python scripts/compile_filaments.py
-      - name: Run browser Explorer QA tests
-        run: |
-          python -m http.server 8998 --bind 127.0.0.1 > "$RUNNER_TEMP/explorer-http-server.log" 2>&1 &
-          server_pid=$!
-          trap 'kill "$server_pid"' EXIT
-          for attempt in {1..30}; do
-            if curl --fail --silent http://127.0.0.1:8998/public/ > /dev/null; then
-              break
-            fi
-            sleep 1
-          done
-          curl --fail --silent http://127.0.0.1:8998/public/ > /dev/null
-          python tests/browser_explorer.py --url http://127.0.0.1:8998/public/
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Install browser dependencies
+        run: uv run --quiet playwright install --with-deps chromium
+      - name: Test scripts and web UI
+        run: make validate-scripts
+      - name: Check that files are formatted
+        run: git diff --exit-code
   compile:
     runs-on: ubuntu-latest
     needs: [validate, unittest]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - name: Install dependencies
-        run: python -m pip install -r requirements.txt
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Compile filaments
-        run: python3 scripts/compile_filaments.py
+        run: make compile
       - name: Validate compiled output
-        run: python scripts/validate.py
+        run: uv run python scripts/validate.py
       - name: Check pinned Spoolman compatibility (stable, required)
-        run: python scripts/check_spoolman_compat.py --mode stable
+        run: uv run python scripts/check_spoolman_compat.py --mode stable
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: filaments
@@ -106,19 +69,15 @@ jobs:
     continue-on-error: true
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - name: Install dependencies
-        run: python -m pip install -r requirements.txt
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Compile filaments
-        run: python scripts/compile_filaments.py
+        run: make compile
       - name: Canary Spoolman compatibility (main, non-blocking)
         id: canary
         run: |
           set +e
-          python scripts/check_spoolman_compat.py --mode canary
+          uv run python scripts/check_spoolman_compat.py --mode canary
           code=$?
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
           if [ "$code" -eq 0 ]; then
@@ -128,7 +87,7 @@ jobs:
             echo "### Spoolman canary: DRIFT or failure (exit $code)" >> "$GITHUB_STEP_SUMMARY"
             echo "Advisory only — does not fail the required build job." >> "$GITHUB_STEP_SUMMARY"
             echo '```' >> "$GITHUB_STEP_SUMMARY"
-            python scripts/check_spoolman_compat.py --mode canary --diff-only 2>&1 | tee -a "$GITHUB_STEP_SUMMARY" || true
+            uv run python scripts/check_spoolman_compat.py --mode canary --diff-only 2>&1 | tee -a "$GITHUB_STEP_SUMMARY" || true
             echo '```' >> "$GITHUB_STEP_SUMMARY"
           fi
           exit 0
