@@ -245,7 +245,33 @@
           "hex": "B63507",
           "sku": ["R3DC1F102MBL"],
           "eans": ["6931677303085"]
+        }
+      ],
+      "country_of_origin": "UA",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PETG_Marble.pdf?v=1782974831",
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [70, 90]
+    },
+    {
+      "name": "Marble",
+      "material": "PETG",
+      "density": 1.28,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 127.0,
+          "spool_type": "plastic"
         },
+        {
+          "weight": 1000.0,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp": 240,
+      "bed_temp": 80,
+      "pattern": "marble",
+      "colors": [
         {
           "name": "Marble",
           "hex": "E9ECEC",
@@ -657,16 +683,41 @@
       "pattern": "marble",
       "colors": [
         {
-          "name": "Marble",
-          "hex": "E9ECEC",
-          "sku": ["R3DA1F101MBS"],
-          "eans": ["6931677317655"]
-        },
-        {
           "name": "Brick Red",
           "hex": "B63507",
           "sku": ["R3DA1F102MBL"],
           "eans": ["6931677303009"]
+        }
+      ],
+      "country_of_origin": "UA",
+      "tds_url": "https://cdn.shopify.com/s/files/1/0717/3308/4411/files/PLA_Marble_a24b7bcf-491d-4a42-95f2-8d652f94890f.pdf?v=1782894694",
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [55, 65]
+    },
+    {
+      "name": "Marble",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 127.0,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 1000.0,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "extruder_temp": 210,
+      "pattern": "marble",
+      "colors": [
+        {
+          "name": "Marble",
+          "hex": "E9ECEC",
+          "sku": ["R3DA1F101MBS"],
+          "eans": ["6931677317655"]
         }
       ],
       "country_of_origin": "UA",
