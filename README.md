@@ -73,7 +73,7 @@ Just want to browse the data? No problem! Access the complete filament database 
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 386 |
-| Material definitions | 196 |
+| Material definitions | 199 |
 | Source filament objects | 10,019 |
 | Color entries | 32,382 |
 | Compiled filament variants | 47,150 |
