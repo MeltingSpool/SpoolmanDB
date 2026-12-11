@@ -355,17 +355,17 @@
           "sku": ["PLA+175O-HU1P1"]
         },
         {
-          "name": "RGB RED",
+          "name": "RGB Red",
           "hex": "e62409",
           "sku": ["PLA+175P-R1P1"]
         },
         {
-          "name": "ALMOND YELLOW",
+          "name": "Almond Yellow",
           "hex": "dfd590",
           "sku": ["PLA+175O-AY1P1"]
         },
         {
-          "name": "APRICOT",
+          "name": "Apricot",
           "hex": "e68a1d",
           "sku": ["PLA+175O-AP1P1"]
         },
@@ -380,47 +380,47 @@
           "sku": ["PLA+175O-BP1P1"]
         },
         {
-          "name": "CORAL ORANGE",
+          "name": "Coral Orange",
           "hex": "ff7e23",
           "sku": ["PLA+175O-CO1P1"]
         },
         {
-          "name": "LIGHT KHAKI",
+          "name": "Light Khaki",
           "hex": "bdb7a1",
           "sku": ["PLA+175Q-K1P1"]
         },
         {
-          "name": "LILAC",
+          "name": "Lilac",
           "hex": "c78dbf",
           "sku": ["PLA+175O-ZA1P1"]
         },
         {
-          "name": "MATCHA GREEN",
+          "name": "Matcha Green",
           "hex": "91994c",
           "sku": ["PLA+175O-MC1P1"]
         },
         {
-          "name": "MILKY WHITE",
+          "name": "Milky White",
           "hex": "d6d5d0",
           "sku": ["PLA+175O-MW1P1"]
         },
         {
-          "name": "MINT GREEN",
+          "name": "Mint Green",
           "hex": "69c296",
           "sku": ["PLA+175O-MG1P1"]
         },
         {
-          "name": "PEACH PINK",
+          "name": "Peach Pink",
           "hex": "dab4b1",
           "sku": ["PLA+175O-PF1P1"]
         },
         {
-          "name": "RGB BLUE",
+          "name": "RGB Blue",
           "hex": "303ed2",
           "sku": ["PLA+175P-U1P1"]
         },
         {
-          "name": "RGB GREEN",
+          "name": "RGB Green",
           "hex": "0cb234",
           "sku": ["PLA+175P-G1P1"]
         },
@@ -617,62 +617,62 @@
           "sku": ["PLA+175O-HU1R1"]
         },
         {
-          "name": "RGB RED",
+          "name": "RGB Red",
           "hex": "e62409",
           "sku": ["PLA+175P-R1R1"]
         },
         {
-          "name": "ALMOND YELLOW",
+          "name": "Almond Yellow",
           "hex": "dfd590",
           "sku": ["PLA+175O-AY1R1"]
         },
         {
-          "name": "APRICOT",
+          "name": "Apricot",
           "hex": "e68a1d",
           "sku": ["PLA+175O-AP1R1"]
         },
         {
-          "name": "CORAL ORANGE",
+          "name": "Coral Orange",
           "hex": "ff7e23",
           "sku": ["PLA+175O-CO1R1"]
         },
         {
-          "name": "LIGHT KHAKI",
+          "name": "Light Khaki",
           "hex": "bdb7a1",
           "sku": ["PLA+175Q-K1R1"]
         },
         {
-          "name": "LILAC",
+          "name": "Lilac",
           "hex": "c78dbf",
           "sku": ["PLA+175O-ZA1R1"]
         },
         {
-          "name": "MATCHA GREEN",
+          "name": "Matcha Green",
           "hex": "91994c",
           "sku": ["PLA+175O-MC1R1"]
         },
         {
-          "name": "MILKY WHITE",
+          "name": "Milky White",
           "hex": "d6d5d0",
           "sku": ["PLA+175O-MW1R1"]
         },
         {
-          "name": "MINT GREEN",
+          "name": "Mint Green",
           "hex": "69c296",
           "sku": ["PLA+175O-MG1R1"]
         },
         {
-          "name": "PEACH PINK",
+          "name": "Peach Pink",
           "hex": "dab4b1",
           "sku": ["PLA+175O-PF1R1"]
         },
         {
-          "name": "RGB BLUE",
+          "name": "RGB Blue",
           "hex": "303ed2",
           "sku": ["PLA+175P-U1R1"]
         },
         {
-          "name": "RGB GREEN",
+          "name": "RGB Green",
           "hex": "0cb234",
           "sku": ["PLA+175P-G1R1"]
         },
@@ -1257,57 +1257,57 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "GOLD BLUE PURPLE",
+          "name": "Gold Blue Purple",
           "hex": "3f409a"
         },
         {
-          "name": "GOLD GREEN BLACK",
+          "name": "Gold Green Black",
           "hex": "534737",
           "sku": ["PLA-SKMC175S-JGB1P1", "EPLA-SILKMYSTIC175JGB1"]
         },
         {
-          "name": "GOLD GREEN PURPLE",
+          "name": "Gold Green Purple",
           "hex": "c58a0c"
         },
         {
-          "name": "GOLD RED GREEN",
+          "name": "Gold Red Green",
           "hex": "b5334d",
           "sku": ["PLA-SKMC175S-JRG1P1", "EPLA-SILKMYSTIC175JRG1"]
         },
         {
-          "name": "GOLD SILVER COPPER",
+          "name": "Gold Silver Copper",
           "hex": "bdbab1",
           "sku": ["PLA-SKMC175S-JSCO1P1"]
         },
         {
-          "name": "RED BLACK GOLD",
+          "name": "Red Black Gold",
           "hex": "2a2426",
           "sku": ["PLA-SKMC175S-RBJ1P1"]
         },
         {
-          "name": "RED GOLD PURPLE",
+          "name": "Red Gold Purple",
           "hex": "fd9e0c"
         },
         {
-          "name": "RED GREEN BLUE",
+          "name": "Red Green Blue",
           "hex": "223265",
           "sku": ["PLA-SKMC175S-RGU1P1"]
         },
         {
-          "name": "RED YELLOW BLUE",
+          "name": "Red Yellow Blue",
           "hex": "ece280"
         },
         {
-          "name": "BLUE ORANGE GREEN",
+          "name": "Blue Orange Green",
           "hex": "f7b585",
           "sku": ["PLA-SKMC175S-UOG1P1", "EPLA-SILKMYSTIC175UOG1"]
         },
         {
-          "name": "BLUE RED PURPLE",
+          "name": "Blue Red Purple",
           "hex": "5c0242"
         },
         {
-          "name": "COPPER PURPLE GREEN",
+          "name": "Copper Purple Green",
           "hex": "7c5f95",
           "sku": ["PLA-SKMC175S-COZG1P1"]
         }
@@ -1330,56 +1330,56 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "BLACK",
+          "name": "Black",
           "hex": "101211",
           "sku": ["PLA-Lite175B1P1", "EPLA-LITE175B1"]
         },
         {
-          "name": "BLUE",
+          "name": "Blue",
           "hex": "0d2c7c",
           "sku": ["PLA-Lite175U1P1", "EPLA-LITE175U1"]
         },
         {
-          "name": "COLD WHITE",
+          "name": "Cold White",
           "hex": "ffffff",
           "sku": ["PLA-Lite175C-W1P1", "EPLA-LITE175CW1"]
         },
         {
-          "name": "FIRE ENGINE RED",
+          "name": "Fire Engine Red",
           "hex": "8b282d",
           "sku": ["PLA-Lite175O-FR1P1", "EPLA-LITE175FR1"]
         },
         {
-          "name": "GREEN",
+          "name": "Green",
           "hex": "3e484a",
           "sku": ["PLA-Lite175G1P1", "EPLA-LITE175G1"]
         },
         {
-          "name": "GREY",
+          "name": "Grey",
           "hex": "1a3059",
           "sku": ["PLA-Lite175H1P1", "EPLA-LITE175H1"]
         },
         {
-          "name": "ORANGE",
+          "name": "Orange",
           "hex": "fc6401"
         },
         {
-          "name": "VERY PERI",
+          "name": "Very Peri",
           "hex": "675df1",
           "sku": ["PLA-Lite175O-VP1P1", "EPLA-LITE175F1"]
         },
         {
-          "name": "WHITE",
+          "name": "White",
           "hex": "c2c1bd",
           "sku": ["PLA-Lite175W1P1"]
         },
         {
-          "name": "YELLOW",
+          "name": "Yellow",
           "hex": "f6dc01",
           "sku": ["PLA-Lite175Y1P1", "EPLA-LITE175Y1"]
         },
         {
-          "name": "RED",
+          "name": "Red",
           "hex": "b40200",
           "sku": ["PLA-Lite175R1P1"]
         }
@@ -1402,53 +1402,53 @@
       "bed_temp": 60,
       "colors": [
         {
-          "name": "GREEN PINK",
+          "name": "Green Pink",
           "multi_color_direction": "coaxial",
           "hex": ["7dd274", "d556bd"],
           "sku": ["PLA-MTD175B-GP1P1"]
         },
         {
-          "name": "BLUE GREEN",
+          "name": "Blue Green",
           "multi_color_direction": "coaxial",
           "hex": ["2c4772", "79b9a1"]
         },
         {
-          "name": "BLACK RED",
+          "name": "Black Red",
           "multi_color_direction": "coaxial",
           "hex": ["3d3d3f", "ec4235"],
           "sku": ["PLA-MTD175B-BR1P1"]
         },
         {
-          "name": "BLACK WHITE",
+          "name": "Black White",
           "multi_color_direction": "coaxial",
           "hex": ["292a2c", "dadae2"],
           "sku": ["PLA-MTD175B-BW1R1"]
         },
         {
-          "name": "BLUE PURPLE",
+          "name": "Blue Purple",
           "multi_color_direction": "coaxial",
           "hex": ["5f71f1", "c683d0"],
           "sku": ["PLA-MTD175B-UZ1P1"]
         },
         {
-          "name": "GREEN PURPLE",
+          "name": "Green Purple",
           "multi_color_direction": "coaxial",
           "hex": ["81da7e", "423270"],
           "sku": ["PLA-MTD175B-GZ1P1"]
         },
         {
-          "name": "PURPLE YELLOW",
+          "name": "Purple Yellow",
           "multi_color_direction": "coaxial",
           "hex": ["8d57d1", "ffcc23"]
         },
         {
-          "name": "RED BLUE",
+          "name": "Red Blue",
           "multi_color_direction": "coaxial",
           "hex": ["b93c44", "526be2"],
           "sku": ["PLA-MTD175B-RU1P1"]
         },
         {
-          "name": "RED YELLOW",
+          "name": "Red Yellow",
           "multi_color_direction": "coaxial",
           "hex": ["f9634a", "fe8f64"],
           "sku": ["PLA-MTD175B-RY1P1"]
@@ -1478,94 +1478,94 @@
           "sku": ["ePLA-Matte175RBA1KG"]
         },
         {
-          "name": "TANGERINE",
+          "name": "Tangerine",
           "hex": "ff7537",
           "sku": ["PLA-MT175O-TA1P1", "ePLA-Matte-P175T1"]
         },
         {
-          "name": "STRAWBERRY RED",
+          "name": "Strawberry Red",
           "hex": "f88ba2",
           "sku": ["PLA-MT175O-CR1P1", "ePLA-Matte-P175SR1"]
         },
         {
-          "name": "PEACH PINK",
+          "name": "Peach Pink",
           "hex": "f4b1c2",
           "sku": ["PLA-MT175O-PF1P1", "EPLA-Matte-P175TP1A"]
         },
         {
-          "name": "MORANDI PURPLE",
+          "name": "Morandi Purple",
           "hex": "C17B7D",
           "sku": ["PLA-MT175MO-Z1P1", "ePLA-Matte-P175MDP1"]
         },
         {
-          "name": "MORANDI GREEN",
+          "name": "Morandi Green",
           "hex": "0d353d",
           "sku": ["PLA-MT175MO-G1P1", "ePLA-Matte-P175MDG1"]
         },
         {
-          "name": "MINT GREEN",
+          "name": "Mint Green",
           "hex": "8dbda3",
           "sku": ["PLA-MT175O-MG1P1", "EPLA-Matte-P175MG1A"]
         },
         {
-          "name": "MILKY WHITE",
+          "name": "Milky White",
           "hex": "dfdbd8",
           "sku": ["PLA-MT175O-MW1P1", "EPLA-Matte-P175MW1A"]
         },
         {
-          "name": "MATCHA GREEN",
+          "name": "Matcha Green",
           "hex": "90ba66",
           "sku": ["PLA-MT175O-MC1P1", "ePLA-Matte-P175MCG1"]
         },
         {
-          "name": "LILAC",
+          "name": "Lilac",
           "hex": "e1bae6",
           "sku": ["PLA-MT175O-ZA1P1", "ePLA-Matte-P175L1"]
         },
         {
-          "name": "LIGHT KHAKI",
+          "name": "Light Khaki",
           "hex": "c7b8a5",
           "sku": ["PLA-MT175Q-K1P1", "EPLA-MATTE-P175LK1KG"]
         },
         {
-          "name": "LIGHT BLUE",
+          "name": "Light Blue",
           "hex": "85baca",
           "sku": ["PLA-MT175Q-U1P1"]
         },
         {
-          "name": "DARK GREY",
+          "name": "Dark Grey",
           "hex": "596484",
           "sku": ["EPLA-MATTE-P175DH1A", "PLA-MT175D-H1P1"],
           "eans": ["6922572201828"]
         },
         {
-          "name": "BLACK",
+          "name": "Black",
           "hex": "272928",
           "sku": ["EPLA-MATTE-P175DB1A", "PLA-MT175B1P1"],
           "eans": ["6922572201798"]
         },
         {
-          "name": "ALMOND YELLOW",
+          "name": "Almond Yellow",
           "hex": "ddecb3",
           "sku": ["PLA-MT175O-AY1P1", "EPLA-Matte-P175AY1A"]
         },
         {
-          "name": "FIRE ENGINE RED",
+          "name": "Fire Engine Red",
           "hex": "bb2028",
           "sku": ["PLA-MT175O-FR1P1"]
         },
         {
-          "name": "OLIVE GREEN",
+          "name": "Olive Green",
           "hex": "1b1f11",
           "sku": ["PLA-MT175O-OG1P1"]
         },
         {
-          "name": "AQUA",
+          "name": "Aqua",
           "hex": "6bbfe3",
           "sku": ["PLA-MT175O-AQ1P1"]
         },
         {
-          "name": "CONCRETE GREY",
+          "name": "Concrete Grey",
           "hex": "b7b7b5",
           "sku": ["PLA-MT175O-CH1P1"]
         }
@@ -4587,82 +4587,82 @@
       "country_of_origin": "CN",
       "colors": [
         {
-          "name": "MILKY WHITE",
+          "name": "Milky White",
           "hex": "dfdbd8",
           "sku": ["PLA-MT175O-MW1R1"]
         },
         {
-          "name": "MINT GREEN",
+          "name": "Mint Green",
           "hex": "8dbda3",
           "sku": ["PLA-MT175O-MG1R1"]
         },
         {
-          "name": "OLIVE GREEN",
+          "name": "Olive Green",
           "hex": "1b1f11",
           "sku": ["PLA-MT175O-OG1R1"]
         },
         {
-          "name": "PEACH PINK",
+          "name": "Peach Pink",
           "hex": "f4b1c2",
           "sku": ["PLA-MT175O-PF1R1"]
         },
         {
-          "name": "BLACK",
+          "name": "Black",
           "hex": "272928",
           "sku": ["PLA-MT175B1R1"]
         },
         {
-          "name": "ALMOND YELLOW",
+          "name": "Almond Yellow",
           "hex": "ddecb3",
           "sku": ["PLA-MT175O-AY1R1"]
         },
         {
-          "name": "FIRE ENGINE RED",
+          "name": "Fire Engine Red",
           "hex": "bb2028",
           "sku": ["PLA-MT175O-FR1R1"]
         },
         {
-          "name": "LIGHT BLUE",
+          "name": "Light Blue",
           "hex": "85baca",
           "sku": ["PLA-MT175Q-U1R1"]
         },
         {
-          "name": "LIGHT KHAKI",
+          "name": "Light Khaki",
           "hex": "c7b8a5",
           "sku": ["PLA-MT175Q-K1R1"]
         },
         {
-          "name": "LILAC",
+          "name": "Lilac",
           "hex": "e1bae6",
           "sku": ["PLA-MT175O-ZA1R1"]
         },
         {
-          "name": "MATCHA GREEN",
+          "name": "Matcha Green",
           "hex": "90ba66",
           "sku": ["PLA-MT175O-MC1R1"]
         },
         {
-          "name": "STRAWBERRY RED",
+          "name": "Strawberry Red",
           "hex": "f88ba2",
           "sku": ["PLA-MT175O-CR1R1"]
         },
         {
-          "name": "TANGERINE",
+          "name": "Tangerine",
           "hex": "ff7537",
           "sku": ["PLA-MT175O-TA1R1"]
         },
         {
-          "name": "MORANDI GREEN",
+          "name": "Morandi Green",
           "hex": "0d353d",
           "sku": ["PLA-MT175MO-G1R1"]
         },
         {
-          "name": "MORANDI PURPLE",
+          "name": "Morandi Purple",
           "hex": "C17B7D",
           "sku": ["PLA-MT175MO-Z1R1"]
         },
         {
-          "name": "DARK GREY",
+          "name": "Dark Grey",
           "hex": "596484",
           "sku": ["PLA-MT175D-H1R1"]
         }
