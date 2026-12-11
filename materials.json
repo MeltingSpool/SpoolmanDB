@@ -156,6 +156,18 @@
     "density": 1.04
   },
   {
+    "material": "PET+FR",
+    "density": 1.38
+  },
+  {
+    "material": "PETG+ESD",
+    "density": 1.27
+  },
+  {
+    "material": "PC+ESD",
+    "density": 1.2
+  },
+  {
     "material": "ABS+GF20",
     "density": 1.18
   },
