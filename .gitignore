@@ -1,6 +1,11 @@
-filaments.json
+# Generated files
+/filaments.json
+
+# Misc
+.venv
+.DS_Store
+.idea/
+.claude/
 __pycache__/
 .pytest_cache/
 *.pyc
-.venv
-.claude/worktrees

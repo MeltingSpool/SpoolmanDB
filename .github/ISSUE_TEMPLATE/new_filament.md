@@ -23,7 +23,7 @@ assignees: []
 
 ## Verification Sources
 
-Provide official links to manufacturer specifications, store listings, or datasheets:
+Provide official links to manufacturer specifications, datasheets, or spool photos:
 
 - [Link 1](url)
 - [Link 2](url)

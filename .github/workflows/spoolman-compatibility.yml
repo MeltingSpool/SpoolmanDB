@@ -14,32 +14,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - name: Install validation dependencies
-        run: python -m pip install -r requirements.txt
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Compile filaments
-        run: python scripts/compile_filaments.py
+        run: make compile
       - name: Validate compiled output
-        run: python scripts/validate.py
+        run: uv run python scripts/validate.py
       - name: Check stable Spoolman pin (offline)
-        run: python scripts/check_spoolman_compat.py --mode stable
+        run: uv run python scripts/check_spoolman_compat.py --mode stable
 
   pin-integrity:
     name: Pin integrity (local snapshot vs configured commit)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - name: Install validation dependencies
-        run: python -m pip install -r requirements.txt
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Verify local snapshot matches configured stable commit
-        run: python scripts/check_spoolman_compat.py --mode verify-pin
+        run: uv run python scripts/check_spoolman_compat.py --mode verify-pin
 
   canary:
     name: Canary vs main (advisory)
@@ -47,21 +39,17 @@ jobs:
     continue-on-error: true
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Set up Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
-          python-version: "3.13"
-      - name: Install validation dependencies
-        run: python -m pip install -r requirements.txt
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
       - name: Compile filaments
-        run: python scripts/compile_filaments.py
+        run: make compile
       - name: Validate compiled output
-        run: python scripts/validate.py
+        run: uv run python scripts/validate.py
       - name: Check canary Spoolman main + field drift
         id: canary
         run: |
           set +e
-          python scripts/check_spoolman_compat.py --mode canary 2>&1 | tee canary.log
+          uv run python scripts/check_spoolman_compat.py --mode canary 2>&1 | tee canary.log
           code=${PIPESTATUS[0]}
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
           {

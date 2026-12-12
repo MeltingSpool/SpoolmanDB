@@ -2,41 +2,54 @@
 
 Thanks for helping to keep the filament data accurate and up-to-date!
 
-Depending on your comfort with programming tools like Python and JSON and how involved in the codebase you wish to get, you can [open an issue for a data report](https://github.com/MeltingSpool/SpoolmanDB/issues/new/choose) or a pull request for a source-file edit.
+> [!TIP]
+> Depending on your comfort with programming tools you can either follow the rest of this guide and open a pull request, or you can [open an issue](https://github.com/MeltingSpool/SpoolmanDB/issues/new/choose). Both are welcome!
 
-This contributing guide is a superset of the [upstream SpoolmanDB contributing guidelines](https://github.com/Donkie/SpoolmanDB/blob/main/CONTRIBUTING.md), as we intend to follow as many of the same guidelines as possible. New values that are not in the upstream SpoolmanDB will be labeled with "Extension".
-
-## Before you open a PR
+## PR rules
 
 - Either...
     - One manufacturer per PR. Size doesn't matter; a full catalog in one PR is fine.
     - One specific kind of change across multiple manufacturers, such as for a cleanup.
-- Link your sources and/or provide evidence in the PR description.
+- Don't change the workflows, schema or compile script in a data PR. If the
+  schema needs changing, open a separate PR and say why.
 - Check the [open PRs](https://github.com/MeltingSpool/SpoolmanDB/pulls) to make sure you're not opening a duplicate.
-- Run the validation below.
+- [Check your changes](#checking-your-changes) before opening a PR.
 
-To update a PR, push to the same branch. Don't open a new one.
+## Local setup
 
-### Setting up dev env
+You only need two tools:
 
-For local development, use Python 3.13+ and Node.js 24+. We strongly recommend creating a virtualenv to manage Python dependencies.
+- [uv](https://docs.astral.sh/uv/getting-started/installation/), which installs everything else. It uses a gitignored `.venv` folder - nothing is installed system-wide.
+- `make`. It comes with macOS (via the Xcode command line tools) and most Linux distributions. On Windows, use [WSL](https://learn.microsoft.com/windows/wsl/install).
 
-Once you've set up and activated your virtualenv, run the following:
-
-```sh
-pip install -r requirements.txt
-```
+Run `make` on its own to list the available commands.
 
 ## Make a data change
 
 1. Edit or add `filaments/<manufacturer_slug>.json`. Prefer one manufacturer or one related correction set per pull request.
-2. Match names, colors, weights, diameters, and temperatures to manufacturer evidence.
-3. Add source links and/or evidence to the pull request.
-4. Do not guess missing density, color, tare, identifiers, spool type, or temperature. If you don't know some data, skip it.
+2. Add source links and/or evidence to the pull request.
+3. Make sure to follow all [data rules](#data-rules).
+4. Do not guess missing tare, identifiers, spool type, or temperature. If you can't find the data, skip it. Density is the exception: see below.
+
+## Data rules
 
 ### Data sources
 
-Data should come from manufacturer pages, documents, package labels, and recorded measurements. When the publisher does not provide (correct) color data, the color(s) should be carefully sampled from product images. Unknown data such as density, country of origin and tare must be left blank rather than guessed. **Don't use AI to generate the data** as it will hallucinate values it thinks are plausible.
+> [!IMPORTANT]
+> We accept **ONLY** these sources:
+>
+> - Official website or TDS files of the manufacturer
+> - Package and spool labels
+> - For spool weights only, a photo _you personally take_ and attach to the PR
+>
+> PRs relying on any other sources will be rejected.
+
+Data must come from manufacturer pages, documents, and package labels. When the publisher does not provide (correct) color data, the color(s) should be carefully sampled from product images. Unknown data such as country of origin and tare must be left blank rather than guessed.
+
+`density` is required, but most manufacturers don't publish it. If they don't, use the material's default density from `materials.json`.
+
+> [!CAUTION]
+> **Don't use AI to generate any data** as it will hallucinate values it thinks are plausible.
 
 ### Naming
 
@@ -58,8 +71,6 @@ Data should come from manufacturer pages, documents, package labels, and recorde
 "name": "Hyper {color_name}"
 ```
 
-Spell it the way the manufacturer does, including their capitalisation.
-
 `{color_name}` is required when `colors` contains multiple entries. With exactly
 one color entry, a fixed product name such as `"name": "eMarble"` is also allowed.
 Keep the color entry and its hex value; its name is only added to the product
@@ -77,16 +88,19 @@ every manufacturer, so it has to mean the same thing everywhere.
 | TPU for AMS       | `"material": "TPU"`, `"name": "{color_name} for AMS"`       |
 | TPU 95A           | `"material": "TPU-95A"`, `"name": "{color_name}"`           |
 | PLA-CF High Speed | `"material": "PLA-CF"`, `"name": "High Speed {color_name}"` |
-| PC-FR             | `"material": "PC+FR"`, `"name": "{color_name}"`             |
+| ABS-FR            | `"material": "ABS+FR"`, `"name": "{color_name}"`            |
+| ABS-ESD           | `"material": "ABS+ESD"`, `"name": "{color_name}"`           |
+
+Flame-retardant (`FR`) and anti-static (`ESD`) grades are part of the material.
+Check `materials.json` for the existing spelling before writing a new one.
 
 `-CF` and `-GF` mean a real carbon or glass fiber additive: `PETG-CF`, `ASA-GF`,
 `PETG-CF10`. `-95A` and `-55D` on TPU are shore hardness.
 
 Some blends really are their own material and keep a compound name, like `PA6-GF`
 or `PC+ABS`. If the term describes what the plastic is, it goes in `material`. If
-it describes a product line, it goes in `name`.
-
-Carbon fiber filled products need the confirmed base polymer, such as `PETG-CF`. Do not submit `CF` or `Carbon Fiber` unless a base polymer is separately confirmed.
+it describes a product line, it goes in `name`. If you're not sure, say so in your
+PR and we will help.
 
 ### Colors
 
@@ -104,11 +118,35 @@ Multi-color filaments set `hex` to a list of two or more swatches instead of a
 single swatch, plus `multi_color_direction`: `coaxial` if the colors run side by
 side, `multi_color_direction`: `longitudinal` if the color changes along the spool.
 
-#### Generic filaments
+### Spool weight and type
+
+> [!IMPORTANT]
+> This data **MUST** come from either the official source for the manufacturer, or a photo _you personally took_ of an empty spool.
+
+The `weights` property takes a list of objects, each containing the following properties:
+
+- **weight**, number, required: The _net_ weight of the filament, without the spool or any cardboard insert
+- **spool_weight**, number: The weight of the empty spool
+- **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
+    - _(Extension)_ `refill` is for refills sold without a spool. It exists to make contributions easier. Spoolman only accepts `plastic`, `cardboard` and `metal`, so we automatically convert it to `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
+
+Every combination of `weights`, `diameters` and `colors` becomes its own database entry, so only group them in one filament if every combination is actually sold. Otherwise, split it into separate filaments.
+
+### Temperatures
+
+`extruder_temp` and `bed_temp` are single values: the temperature to start at
+that works in most cases. If the manufacturer publishes a range you can also add
+`extruder_temp_range` and `bed_temp_range` as two-element arrays.
+
+> [!IMPORTANT]
+> If the manufacturer only publishes a range, add the range alone. Don't pick a
+> single value out of it.
+
+### Generic filaments
 
 `filaments/generic.json` has no manufacturer to take colors from, so it uses a
-fixed palette instead of photos (see #233). That makes it the one exception to
-the "don't default to `FF0000`" rule above:
+fixed palette instead of photos. That makes it the one exception to the
+"don't default to `FF0000`" rule above:
 
 - Plain color names use the [CSS named colors](https://www.w3.org/TR/css-color-4/#named-colors),
   matched case-insensitively and ignoring spaces. "Bright X" counts as X.
@@ -118,120 +156,23 @@ the "don't default to `FF0000`" rule above:
 - Named combinations such as "Black & Red" become a `hex` list built from the same palette.
 - Names with no CSS color, or that describe an effect rather than a color, don't belong in `generic.json`.
 
-### Spool weight and type
+### Other properties
 
-The `weights` property takes a list of objects, each containing the following properties:
-
-- **weight**, number, required: The _net_ weight of the filament, without the spool
-- **spool_weight**, number: The weight of the empty spool (see below)
-- **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
-    - _(Extension)_ Use `refill` for refills sold without a spool. Spoolman only accepts `plastic`, `cardboard` and `metal`, so the build publishes refills with `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
-
-#### Weights, diameters and colors multiply
-
-The build generates every combination of `weights` × `diameters` × `colors`. Two
-weights, two diameters and ten colors gives you forty database entries.
-
-So only group things in one object if every combination is actually sold. If the
-1 kg spool comes in ten colors but the 5 kg only comes in black, that's two
-filament objects, not one object with two weights.
-
-Same for spool types. A filament sold on both cardboard and plastic gets a second
-entry under `weights`, but only if every color is available on both.
-
-`weight` is the filament's net weight and is required. `spool_weight` is the
-weight of the empty spool and is optional: only set it from a manufacturer value
-or your own measurement, and leave it out otherwise. Don't use the shipping
-weight from a store listing for either.
-
-### Temperatures
-
-`extruder_temp` and `bed_temp` are single values: the temperature to start at
-that works in most cases. If the manufacturer publishes a range you can also add
-`extruder_temp_range` and `bed_temp_range` as two-element arrays.
-
-_(Extension):_ Upstream suggests leaving the bed temperature out if none is needed, however we recommend keeping bed temp data instead. Heated beds are a standard feature on 3D printers and help a lot with preventing print failures.
-
-### Other extensions
-
-This version also supports the following properties:
+We also support the following properties. Include them when possible.
 
 - `sds_url`: a link to the safety data sheet
 - `tds_url`: a link to the technical data sheet
 - `sku`: the product SKU as provided by the manufacturer
 - `eans`: EAN or GTIN barcodes for the product
 
-## Keep the diff clean
+## Checking your changes
 
-- **Don't commit `filaments.json`.** It's generated and gitignored. Committing it
-  adds a six-figure line count to your diff.
-- Don't commit system files like `.DS_Store` or local workspace files like `.venv`.
-- Don't change the workflows, schema or compile script in a data PR. If the
-  schema needs changing, open a separate PR and say why.
-- Use Prettier and Black to format files before committing them.
-    - ```sh
-      npx prettier --write .
-      python -m black --write .
-      ```
-- Spell the field names exactly. Unknown keys will fail validation.
+| Command                 | What it does                                                                                                        |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `make validate-data`    | Formats the files, then compiles and checks the filament data. Enough for data-only changes.                        |
+| `make validate-scripts` | Formats the files, then runs the tests for the scripts and the web UI. Needed if you changed any code.              |
+| `make validate`         | Runs both. Your change is ready for a PR when this passes.                                                          |
+| `make format`           | Formats the files with Prettier and Black. The validate commands already do this, so you rarely need it on its own. |
+| `make web`              | Runs the web UI with your local data at `http://localhost:8998/public/`.                                            |
 
-## Things we don't store
-
-There are certain fields that have been asked to be added, both upstream and here. Here are fields we will not add, and why:
-
-- **Price:** Prices not only differ across countries and retailers, but time as well. It would be too difficult to track the prices for every spool in the database.
-- **`silk` and `metallic` finishes:** They look like `glossy`, and nobody
-  filtering a list would know which one to pick. Put it in the name and use
-  `"finish": "glossy"`.
-- **Scraping scripts:** Commit the data they produce, not the script. When they're committed to the repository, the maintenance burden is passed onto the repository owners.
-
-_(Extension)_ Upstream decided not to add diameter tolerance as it is not consistently published; however, we may add that data at a later time.
-
-## Testing
-
-### Validate data
-
-```sh
-python scripts/readme_snapshot.py --write
-python scripts/compile_filaments.py
-python scripts/validate.py
-python scripts/audit_duplicates.py --all
-python scripts/check_spoolman_compat.py --mode stable
-```
-
-Stable compatibility is merge-blocking and uses the offline contract pinned in [`contracts/upstream_status.json`](contracts/upstream_status.json). The canary check is advisory:
-
-```sh
-python scripts/check_spoolman_compat.py --mode canary
-```
-
-Before opening a pull request, confirm valid JSON and schemas, source evidence, duplicate safety, accurate colors, and minimal unrelated formatting changes.
-
-### Verify scripts
-
-If any of the scripts change, run the unittests with:
-
-```sh
-python -m pytest
-```
-
-If the website changes, run:
-
-```sh
-python tests/browser_explorer.py
-```
-
-### Running the explorer locally
-
-```sh
-python scripts/compile_filaments.py
-python scripts/validate.py
-python -m pytest
-node tests/test_display_name.mjs
-node tests/test_explorer_security.mjs
-python scripts/check_spoolman_compat.py --mode stable
-python scripts/readme_snapshot.py --check
-python -m http.server 8998
-```
-
-Open `http://localhost:8998/public/` to preview the Explorer.
+The validate commands may reformat files you touched. Commit those changes too: CI fails if any file isn't formatted.
