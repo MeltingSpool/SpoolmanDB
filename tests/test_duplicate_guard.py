@@ -99,9 +99,7 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
 
 def test_malformed_exemption_fails_closed(git_catalog):
     root, _ = git_catalog
-    (root / "docs/ignored_warnings.json").write_text(
-        '{"duplicates":[{"manufacturer":"Acme"}],"warnings":[]}'
-    )
+    (root / "docs/ignored_warnings.json").write_text('{"duplicates":[{"manufacturer":"Acme"}],"warnings":[]}')
     assert guard(root)[0]
 
 

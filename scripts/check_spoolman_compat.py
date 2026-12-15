@@ -427,7 +427,9 @@ def matches_annotation(
     if isinstance(annotation, ast.Constant) and annotation.value is None:
         return value is None
     if isinstance(annotation, ast.Subscript):
-        return isinstance(value, list) and all(matches_annotation(item, annotation.slice, spoolman_schema) for item in value)
+        return isinstance(value, list) and all(
+            matches_annotation(item, annotation.slice, spoolman_schema) for item in value
+        )
     if not isinstance(annotation, ast.Name):
         return False
 
@@ -456,7 +458,9 @@ def validate_schema_spool_types(
     spool_field = spoolman_schema.fields.get("spool_type")
     if spool_field is None:
         raise RuntimeError("Upstream ExternalFilament no longer defines spool_type")
-    unsupported = [value for value in schema_enum if not matches_annotation(value, spool_field.annotation, spoolman_schema)]
+    unsupported = [
+        value for value in schema_enum if not matches_annotation(value, spool_field.annotation, spoolman_schema)
+    ]
 
     if unsupported:
         raise RuntimeError(
