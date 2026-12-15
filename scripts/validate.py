@@ -159,21 +159,16 @@ def check_multicolor_name(
     warnings: list[tuple[str, str | None]] = []
 
     name = filament.get("name", "")
-    if not MULTICOLOR_NAME.search(name):
-        return errors, warnings
 
-    colors = filament.get("colors", [])
-    if any(isinstance(color.get("hex"), list) for color in colors):
-        # At least one colorway already documents the multi-color swatches.
-        return errors, warnings
-
-    warnings.append(
-        (
-            f"name {name!r} implies multiple colors but every color has a single hex swatch",
-            "multi-color filaments set hex to a list of two or more swatches plus "
-            "multi_color_direction (see CONTRIBUTING.md)",
-        )
-    )
+    for color in filament.get("colors", []):
+        color_name = name.replace(PLACEHOLDER, color.get("name", ""))
+        if MULTICOLOR_NAME.search(color_name) and not isinstance(color.get("hex"), list):
+            warnings.append(
+                (
+                    f"color {color_name!r} implies multiple colors but only has a single hex swatch",
+                    "multi-color filaments set hex to a list of two or more swatches plus " "multi_color_direction",
+                )
+            )
 
     return errors, warnings
 

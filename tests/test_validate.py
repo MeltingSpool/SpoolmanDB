@@ -196,7 +196,7 @@ def test_check_multicolor_name_silent_for_lookalikes():
         assert not warnings, name
 
 
-def test_check_multicolor_name_silent_when_any_colorway_has_array():
+def test_check_multicolor_name_when_any_colorway_has_array():
     # One documented multi-color swatch is enough; the per-colorway single-vs-
     # array question belongs to check_colors, not here.
     errors, warnings = check_multicolor_name(
@@ -209,4 +209,5 @@ def test_check_multicolor_name_silent_when_any_colorway_has_array():
         }
     )
     assert not errors
-    assert not warnings
+    assert warnings
+    assert "implies multiple colors" in warnings[0][0]
