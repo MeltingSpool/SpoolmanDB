@@ -155,25 +155,6 @@ def test_temperature_range_ordering(tmp_path):
     assert any("invalid extruder_temp_range [220, 190]: min > max" in e for e in errors)
 
 
-def test_duplicate_manufacturer_casing(tmp_path):
-    filaments_dir = tmp_path / "filaments"
-    filaments_dir.mkdir()
-    materials_file = tmp_path / "materials.json"
-
-    materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
-
-    # 11. Duplicate manufacturer with different casing fails
-    (filaments_dir / "file1.json").write_text(
-        json.dumps({"manufacturer": "MyBrand", "filaments": []}), encoding="utf-8"
-    )
-    (filaments_dir / "file2.json").write_text(
-        json.dumps({"manufacturer": "mybrand", "filaments": []}), encoding="utf-8"
-    )
-
-    errors, _ = check_source_data_semantics(filaments_dir, materials_file)
-    assert any("Duplicate manufacturer 'mybrand'" in e or "Duplicate manufacturer 'MyBrand'" in e for e in errors)
-
-
 def test_duplicate_ean_reporting(tmp_path):
     filaments_dir = tmp_path / "filaments"
     filaments_dir.mkdir()

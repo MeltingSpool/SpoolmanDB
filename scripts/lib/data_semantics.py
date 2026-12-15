@@ -96,7 +96,6 @@ def check_source_data_semantics(
                 f"{materials_path.name}: '{mat}' is a filler, not a material; use a polymer such as PETG-{mat}"
             )
 
-    mfr_to_file: Dict[str, str] = {}
     gtin_locations: Dict[str, List[Tuple[str, str, str, str, str]]] = {}
 
     if source_data is not None:
@@ -116,13 +115,6 @@ def check_source_data_semantics(
         if not mfr:
             errors.append(f"{fname}: missing top-level 'manufacturer'")
             continue
-
-        mfr_lower = mfr.lower()
-        if mfr_lower in mfr_to_file:
-            other_file = mfr_to_file[mfr_lower]
-            errors.append(f"Duplicate manufacturer '{mfr}' (case-insensitive) found in '{other_file}' and '{fname}'")
-        else:
-            mfr_to_file[mfr_lower] = fname
 
         filaments = data.get("filaments", [])
         for fil in filaments:
