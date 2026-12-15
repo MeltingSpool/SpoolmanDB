@@ -13,7 +13,7 @@ from scripts.validate import Finding, Report, _file_findings, _make_validator
 ROOT = Path(__file__).parent.parent
 
 
-def test_check_filament_name_copies_lint_rules():
+def test_check_filament_name_rules():
     errors, warnings = check_filament_name(
         "PLA",
         "PLA",
@@ -43,7 +43,7 @@ def test_check_filament_name_copies_lint_rules():
     assert "repeats the material name" in warnings[0][1]
 
 
-def test_check_colors_copies_lint_rules():
+def test_check_colors_rules():
     errors, warnings = check_colors(
         {
             "colors": [
@@ -109,7 +109,7 @@ def test_check_colors_copies_lint_rules():
     assert "pure CSS value" in warnings[0][1]
 
 
-def test_check_numbers_copies_lint_rules():
+def test_check_numbers_rules():
     filament = {
         "material": "PLA",
         "density": 1.24,
