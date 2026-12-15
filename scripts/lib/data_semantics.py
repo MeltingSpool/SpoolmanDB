@@ -36,7 +36,7 @@ def validate_gtin_checksum(gtin_str: str) -> bool:
 
 PLACEHOLDER = "{color_name}"
 
-# From lint_filaments.py: real filament rarely lands exactly on a web colour.
+# Real filament rarely lands exactly on a web colour.
 PURE_HEX_OK = {"000000", "ffffff"}
 
 # Typical density (g/cm3) bands per base material; out-of-band is a warning,
@@ -95,7 +95,7 @@ def check_filament_name(
     manufacturer: str,
     color_count: int,
 ) -> CheckerResult:
-    """Copy the source-name checks used by lint_filaments.py.
+    """Checks the filament name against the manufacturer and material.
 
     Findings are tagged with the ``name`` category.
     """
@@ -194,7 +194,7 @@ def check_multicolor_name(
 def check_colors(
     filament: dict,
 ) -> CheckerResult:
-    """Copy the source-color checks used by lint_filaments.py.
+    """Checks color names and hex swatches.
 
     Findings are tagged with the ``colors`` category.
     """
@@ -269,7 +269,7 @@ def check_colors(
 def check_numbers(
     filament: dict,
 ) -> CheckerResult:
-    """Copy the numeric checks used by lint_filaments.py.
+    """Checks density, temperatures and the entry count.
 
     Findings are tagged per check group: density out-of-band → ``density``,
     temperature problems → ``temp``, entry-count explosion → ``entries``.
@@ -421,7 +421,7 @@ def check_duplicate_gtins(sources: list[tuple[str, dict]]) -> list[str]:
     ``sources`` is a list of ``(filename, data)``.
     """
     warnings: list[str] = []
-    gtin_locations: dict[str, list[tuple[str, str, str, str, str]]] = {}
+    gtin_locations: dict[str, list[tuple[str, str, str, str]]] = {}
 
     for fname, data in sources:
         mfr = data.get("manufacturer", "")
@@ -430,13 +430,11 @@ def check_duplicate_gtins(sources: list[tuple[str, dict]]) -> list[str]:
             for c in fil.get("colors", []) or []:
                 color_name = c.get("name", "<unnamed>")
                 for gtin in c.get("eans", []) or []:
-                    if gtin not in gtin_locations:
-                        gtin_locations[gtin] = []
-                    gtin_locations[gtin].append((fname, mfr, fil_name, color_name, "eans"))
+                    gtin_locations.setdefault(gtin, []).append((fname, mfr, fil_name, color_name))
 
     for gtin, locs in sorted(gtin_locations.items()):
         if len(locs) > 1:
-            loc_descs = [f"'{l[0]}' ({l[1]} / {l[2]} / {l[3]} / {l[4]})" for l in locs]
+            loc_descs = [f"'{l[0]}' ({l[1]} / {l[2]} / {l[3]} / eans)" for l in locs]
             warnings.append(f"Duplicate GTIN '{gtin}' found in {len(locs)} places: {', '.join(loc_descs)}")
 
     return warnings

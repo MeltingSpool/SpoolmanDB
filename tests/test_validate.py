@@ -8,7 +8,7 @@ from scripts.lib.data_semantics import (
     check_numbers,
 )
 from scripts.lib.ignored_warnings import compute_warning_hash
-from scripts.validate import Report, _file_findings, _make_validator
+from scripts.validate import Finding, Report, _file_findings, _make_validator
 
 ROOT = Path(__file__).parent.parent
 
@@ -254,14 +254,14 @@ def test_file_findings_handles_per_filament_semantics():
 
 def test_report_filters_and_counts_ignored_warnings():
     report = Report()
-    report.add("error", "schema", "a.json", "boom")
-    report.add("warning", "name", "a.json", "warn1")
+    report.add_many([Finding("error", "schema", "a.json", "boom")])
+    report.add_many([Finding("warning", "name", "a.json", "warn1")])
     error_counts, warning_counts = report.counts_by_type()
     assert error_counts["schema"] == 1
     assert warning_counts["name"] == 1
     assert report.ignored_count == 0
 
     ignored = Report({compute_warning_hash("name", "warn1")})
-    ignored.add("warning", "name", "a.json", "warn1")
+    ignored.add_many([Finding("warning", "name", "a.json", "warn1")])
     assert ignored.ignored_count == 1
     assert not ignored.warnings

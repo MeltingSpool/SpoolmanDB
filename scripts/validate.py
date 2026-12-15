@@ -123,10 +123,6 @@ class Report:
         self.findings: list[Finding] = []
         self.ignored_count = 0
 
-    def add(self, severity: str, category: str, file: str, message: str, location: str = "", hint: str | None = None):
-        """Record a single finding built from its parts."""
-        self.add_many([Finding(severity, category, file, message, location, hint)])
-
     def add_many(self, findings: list[Finding]) -> list[Finding]:
         """Record pre-built findings; returns the ones that were not ignored."""
         kept: list[Finding] = []
