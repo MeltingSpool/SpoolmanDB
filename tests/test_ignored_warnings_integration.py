@@ -2,11 +2,6 @@
 
 import json
 import pytest
-from pathlib import Path
-import sys
-
-sys.path.insert(0, "/Users/queengooborg/Developer/git/SpoolmanDB")
-
 from scripts.lib.data_semantics import check_source_data_semantics
 from scripts.lib.ignored_warnings import compute_warning_hash
 
@@ -63,7 +58,7 @@ class TestIgnoredWarningsIntegration:
         (docs_dir / "ignored_warnings.json").write_text(
             json.dumps(
                 {
-                    "groups": [],
+                    "duplicates": [],
                     "warnings": [
                         {
                             "id": warning_hash,
@@ -142,13 +137,12 @@ class TestIgnoredWarningsIntegration:
         (docs_dir / "ignored_warnings.json").write_text(
             json.dumps(
                 {
-                    "groups": [],
+                    "duplicates": [],
                     "warnings": [
                         {
                             "id": dup_warning_hash,
                             "message": warnings1[0],
                             "reason": "Test: duplicate GTIN is intentional",
-                            "source": "http://example.com",
                         }
                     ],
                 }

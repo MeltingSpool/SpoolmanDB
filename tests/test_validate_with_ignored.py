@@ -2,12 +2,8 @@
 
 import json
 import pytest
-from pathlib import Path
-import sys
 import io
 from contextlib import redirect_stdout
-
-sys.path.insert(0, "/Users/queengooborg/Developer/git/SpoolmanDB")
 
 from scripts.validate import check_colors, check_numbers, check_filament_name, print_findings
 from scripts.lib.ignored_warnings import compute_warning_hash

@@ -17,7 +17,7 @@ def load_ignored_warnings(root: Path) -> dict:
         data = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(data, dict):
             raise ValueError("ignored_warnings.json must be a JSON object")
-        # Return the full structure (groups is legacy, warnings is for ignored warnings)
+        # Return the full structure: duplicates for confirmed non-duplicates, warnings for ignored warnings
         return {
             "duplicates": data.get("duplicates", []),
             "warnings": data.get("warnings", []),

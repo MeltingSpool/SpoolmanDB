@@ -2,10 +2,6 @@
 
 import json
 import pytest
-from pathlib import Path
-import sys
-
-sys.path.insert(0, "/Users/queengooborg/Developer/git/SpoolmanDB")
 
 from scripts.lib.ignored_warnings import (
     compute_warning_hash,
@@ -96,7 +92,7 @@ class TestIgnoredWarningsFile:
 class TestAddIgnoredWarning:
     def test_add_warning(self, temp_catalog):
         """Should add a warning to the ignore list."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
         wh = add_ignored_warning(
             temp_catalog,
             "semantics",
@@ -122,9 +118,7 @@ class TestRemoveIgnoredWarning:
     def test_remove_existing_warning(self, temp_catalog):
         """Should remove an existing warning."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps(
-                {"groups": [], "warnings": [{"id": "hash1", "message": "test", "source": "test", "reason": "test"}]}
-            )
+            json.dumps({"duplicates": [], "warnings": [{"id": "hash1", "message": "test", "reason": "test"}]})
         )
         result = remove_ignored_warning(temp_catalog, "hash1")
         assert result is True
@@ -132,7 +126,7 @@ class TestRemoveIgnoredWarning:
 
     def test_remove_nonexistent_warning(self, temp_catalog):
         """Should return False for non-existent warning."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
         result = remove_ignored_warning(temp_catalog, "nonexistent")
         assert result is False
 
@@ -140,7 +134,7 @@ class TestRemoveIgnoredWarning:
 class TestListIgnoredWarnings:
     def test_list_empty(self, temp_catalog):
         """Should return empty dict when no warnings."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
         warnings = list_ignored_warnings(temp_catalog)
         assert warnings == {}
 
@@ -149,10 +143,10 @@ class TestListIgnoredWarnings:
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(
             json.dumps(
                 {
-                    "groups": [],
+                    "duplicates": [],
                     "warnings": [
-                        {"id": "hash1", "message": "test1", "source": "test1", "reason": "test1"},
-                        {"id": "hash2", "message": "test2", "source": "test2", "reason": "test2"},
+                        {"id": "hash1", "message": "test1", "reason": "test1"},
+                        {"id": "hash2", "message": "test2", "reason": "test2"},
                     ],
                 }
             )

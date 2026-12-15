@@ -595,47 +595,25 @@ def confirmed_nonduplicates(payload):
         raise ValueError("ignored_warnings must have 'duplicates' field")
 
     ignored_duplicates = payload["duplicates"]
+    if not isinstance(ignored_duplicates, list):
+        raise ValueError("ignored_warnings 'duplicates' must be an array")
     confirmed = set()
-
-    if isinstance(ignored_duplicates, dict):
-        # Legacy dictionary format
-        for gid, entry in ignored_duplicates.items():
-            if not isinstance(entry, dict) or set(entry) != {
-                "ids",
-                "reason",
-                "source",
-            }:
-                raise ValueError(f"ignored_warnings {gid}: invalid fields")
-            ids = entry["ids"]
-            if (
-                not isinstance(ids, list)
-                or len(ids) < 2
-                or not all(isinstance(identity, str) and identity for identity in ids)
-                or len(set(ids)) != len(ids)
-                or gid != group_id(ids)
-            ):
-                raise ValueError(f"ignored_warnings {gid}: invalid exact membership")
-            if not isinstance(entry["reason"], str) and entry["reason"].strip():
-                raise ValueError(f"ignored_warnings {gid}: missing review evidence")
-            confirmed.add(gid)
-    else:
-        # New array format (no source field)
-        for entry in ignored_duplicates:
-            if not isinstance(entry, dict):
-                raise ValueError("ignored_warnings groups must be objects")
-            if set(entry.keys()) != {"ids", "reason"}:
-                raise ValueError(f"ignored_warnings: invalid fields in group")
-            ids = entry["ids"]
-            gid = group_id(ids)
-            if (
-                not isinstance(ids, list)
-                or len(ids) < 2
-                or not all(isinstance(identity, str) and identity for identity in ids)
-                or len(set(ids)) != len(ids)
-            ):
-                raise ValueError(f"ignored_warnings {gid}: invalid exact membership")
-            if not isinstance(entry["reason"], str) and entry["reason"].strip():
-                raise ValueError(f"ignored_warnings {gid}: missing review evidence")
-            confirmed.add(gid)
+    for entry in ignored_duplicates:
+        if not isinstance(entry, dict):
+            raise ValueError("ignored_warnings groups must be objects")
+        if set(entry.keys()) != {"ids", "reason"}:
+            raise ValueError(f"ignored_warnings: invalid fields in group")
+        ids = entry["ids"]
+        if (
+            not isinstance(ids, list)
+            or len(ids) < 2
+            or not all(isinstance(identity, str) and identity for identity in ids)
+            or len(set(ids)) != len(ids)
+        ):
+            raise ValueError("ignored_warnings: invalid exact membership")
+        gid = group_id(ids)
+        if not isinstance(entry["reason"], str) or not entry["reason"].strip():
+            raise ValueError(f"ignored_warnings {gid}: missing review evidence")
+        confirmed.add(gid)
 
     return confirmed
