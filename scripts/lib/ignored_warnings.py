@@ -46,7 +46,7 @@ def compute_warning_hash(warning_type: str, message: str) -> str:
     """Compute a stable hash for a warning to use as an ID.
 
     Args:
-        warning_type: Type of warning (e.g., 'semantics', 'name', 'colors', 'numbers')
+        warning_type: The warning's category (e.g., 'name', 'colors', 'gtin')
         message: The full warning message text
 
     Returns:

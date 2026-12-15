@@ -26,8 +26,8 @@ def main():
     add_parser.add_argument(
         "--type",
         required=True,
-        choices=["semantics", "name", "multicolor", "colors", "numbers"],
-        help="Warning type",
+        choices=["colors", "density", "entries", "gtin", "multicolor", "name"],
+        help="Warning category, as shown in the validation output",
     )
     add_parser.add_argument(
         "--message",
