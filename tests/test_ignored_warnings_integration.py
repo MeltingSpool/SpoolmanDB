@@ -4,7 +4,8 @@ import json
 import pytest
 from pathlib import Path
 import sys
-sys.path.insert(0, '/Users/queengooborg/Developer/git/SpoolmanDB')
+
+sys.path.insert(0, "/Users/queengooborg/Developer/git/SpoolmanDB")
 
 from scripts.lib.data_semantics import check_source_data_semantics
 from scripts.lib.ignored_warnings import compute_warning_hash
@@ -60,17 +61,19 @@ class TestIgnoredWarningsIntegration:
 
         # Create ignored_warnings.json with this warning (new array format)
         (docs_dir / "ignored_warnings.json").write_text(
-            json.dumps({
-                "groups": [],
-                "warnings": [
-                    {
-                        "id": warning_hash,
-                        "message": warning_msg,
-                        "reason": "Test: duplicate GTIN is intentional",
-                        "source": "http://example.com",
-                    }
-                ],
-            })
+            json.dumps(
+                {
+                    "groups": [],
+                    "warnings": [
+                        {
+                            "id": warning_hash,
+                            "message": warning_msg,
+                            "reason": "Test: duplicate GTIN is intentional",
+                            "source": "http://example.com",
+                        }
+                    ],
+                }
+            )
         )
 
         # Verify warning is now ignored
@@ -138,17 +141,19 @@ class TestIgnoredWarningsIntegration:
 
         # Create ignored_warnings.json with only the duplicate GTIN warning ignored
         (docs_dir / "ignored_warnings.json").write_text(
-            json.dumps({
-                "groups": [],
-                "warnings": [
-                    {
-                        "id": dup_warning_hash,
-                        "message": warnings1[0],
-                        "reason": "Test: duplicate GTIN is intentional",
-                        "source": "http://example.com",
-                    }
-                ],
-            })
+            json.dumps(
+                {
+                    "groups": [],
+                    "warnings": [
+                        {
+                            "id": dup_warning_hash,
+                            "message": warnings1[0],
+                            "reason": "Test: duplicate GTIN is intentional",
+                            "source": "http://example.com",
+                        }
+                    ],
+                }
+            )
         )
 
         # Run with ignored_warnings_root

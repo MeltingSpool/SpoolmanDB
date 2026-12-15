@@ -6,7 +6,8 @@ from pathlib import Path
 import sys
 import io
 from contextlib import redirect_stdout
-sys.path.insert(0, '/Users/queengooborg/Developer/git/SpoolmanDB')
+
+sys.path.insert(0, "/Users/queengooborg/Developer/git/SpoolmanDB")
 
 from scripts.validate import check_colors, check_numbers, check_filament_name, print_findings
 from scripts.lib.ignored_warnings import compute_warning_hash
@@ -55,9 +56,7 @@ class TestValidateIgnoredWarnings:
         ]
 
         # Compute hashes
-        hashes = {
-            compute_warning_hash("test", w[0]): w[0] for w in warnings
-        }
+        hashes = {compute_warning_hash("test", w[0]): w[0] for w in warnings}
 
         # Ignore warnings 1 and 3
         ignored_ids = {list(hashes.keys())[0], list(hashes.keys())[2]}

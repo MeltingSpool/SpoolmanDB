@@ -4,7 +4,8 @@ import json
 import pytest
 from pathlib import Path
 import sys
-sys.path.insert(0, '/Users/queengooborg/Developer/git/SpoolmanDB')
+
+sys.path.insert(0, "/Users/queengooborg/Developer/git/SpoolmanDB")
 
 from scripts.lib.ignored_warnings import (
     compute_warning_hash,
@@ -50,15 +51,13 @@ class TestComputeWarningHash:
         """Hash should be a SHA256 hex digest (64 characters)."""
         hash_value = compute_warning_hash("test", "test message")
         assert len(hash_value) == 64
-        assert all(c in '0123456789abcdef' for c in hash_value)
+        assert all(c in "0123456789abcdef" for c in hash_value)
 
 
 class TestIgnoredWarningsFile:
     def test_load_empty_file(self, temp_catalog):
         """Load empty ignored_warnings.json file."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({"groups": [], "warnings": []})
-        )
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
         ignored = load_ignored_warnings(temp_catalog)
         assert ignored == {"groups": [], "warnings": []}
 
@@ -86,9 +85,7 @@ class TestIgnoredWarningsFile:
 
     def test_create_ignored_warning_entry(self):
         """Should create a proper entry."""
-        entry = create_ignored_warning_entry(
-            "test_hash", "test message", "http://example.com", "Test reason"
-        )
+        entry = create_ignored_warning_entry("test_hash", "test message", "http://example.com", "Test reason")
         assert entry == {
             "id": "test_hash",
             "message": "test message",
@@ -100,9 +97,7 @@ class TestIgnoredWarningsFile:
 class TestAddIgnoredWarning:
     def test_add_warning(self, temp_catalog):
         """Should add a warning to the ignore list."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({"groups": [], "warnings": []})
-        )
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
         wh = add_ignored_warning(
             temp_catalog,
             "semantics",
@@ -130,7 +125,9 @@ class TestRemoveIgnoredWarning:
     def test_remove_existing_warning(self, temp_catalog):
         """Should remove an existing warning."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({"groups": [], "warnings": [{"id": "hash1", "message": "test", "source": "test", "reason": "test"}]})
+            json.dumps(
+                {"groups": [], "warnings": [{"id": "hash1", "message": "test", "source": "test", "reason": "test"}]}
+            )
         )
         result = remove_ignored_warning(temp_catalog, "hash1")
         assert result is True
@@ -138,9 +135,7 @@ class TestRemoveIgnoredWarning:
 
     def test_remove_nonexistent_warning(self, temp_catalog):
         """Should return False for non-existent warning."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({"groups": [], "warnings": []})
-        )
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
         result = remove_ignored_warning(temp_catalog, "nonexistent")
         assert result is False
 
@@ -148,22 +143,22 @@ class TestRemoveIgnoredWarning:
 class TestListIgnoredWarnings:
     def test_list_empty(self, temp_catalog):
         """Should return empty dict when no warnings."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({"groups": [], "warnings": []})
-        )
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
         warnings = list_ignored_warnings(temp_catalog)
         assert warnings == {}
 
     def test_list_with_warnings(self, temp_catalog):
         """Should return all warnings."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({
-                "groups": [],
-                "warnings": [
-                    {"id": "hash1", "message": "test1", "source": "test1", "reason": "test1"},
-                    {"id": "hash2", "message": "test2", "source": "test2", "reason": "test2"},
-                ],
-            })
+            json.dumps(
+                {
+                    "groups": [],
+                    "warnings": [
+                        {"id": "hash1", "message": "test1", "source": "test1", "reason": "test1"},
+                        {"id": "hash2", "message": "test2", "source": "test2", "reason": "test2"},
+                    ],
+                }
+            )
         )
         warnings = list_ignored_warnings(temp_catalog)
         assert len(warnings) == 2
