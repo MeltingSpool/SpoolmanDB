@@ -326,32 +326,29 @@ def main():
         help="Report directory outside filaments/contracts; stdout JSON otherwise",
     )
     args = parser.parse_args()
-    try:
-        evidence = json.loads(args.evidence.read_text(encoding="utf-8")) if args.evidence else {}
-        if args.all and (args.evidence or args.upstream_ref):
-            raise ValueError("--all classifies current memberships; use --brand for survivor/name evidence")
-        report = audit_all(args.root) if args.all else audit_brand(args.root, args.brand, args.upstream_ref, **evidence)
-        if args.output:
-            output = args.output.resolve()
-            if any(
-                output.is_relative_to((args.root / directory).resolve()) for directory in ("filaments", "contracts")
-            ):
-                raise ValueError("reports cannot overwrite catalog sources/contracts")
-            output.mkdir(parents=True, exist_ok=True)
-            for suffix, content in (
-                ("json", json.dumps(report, indent=2, ensure_ascii=False) + "\n"),
-                ("md", markdown_report(report)),
-            ):
-                path = output / f"{'all' if args.all else args.brand}.{suffix}"
-                if path.exists():
-                    raise ValueError(f"report already exists: {path}")
-                path.write_text(content, encoding="utf-8")
-        else:
-            print(console_output(report))
-        if args.all and report["summary"]["unresolved"]:
-            parser.exit(1)
-    except (ValueError, OSError, KeyError) as exc:
-        parser.exit(1, f"ERROR: {exc}\n")
+    evidence = json.loads(args.evidence.read_text(encoding="utf-8")) if args.evidence else {}
+    if args.all and (args.evidence or args.upstream_ref):
+        raise ValueError("--all classifies current memberships; use --brand for survivor/name evidence")
+    report = audit_all(args.root) if args.all else audit_brand(args.root, args.brand, args.upstream_ref, **evidence)
+    if args.output:
+        output = args.output.resolve()
+        if any(
+            output.is_relative_to((args.root / directory).resolve()) for directory in ("filaments", "contracts")
+        ):
+            raise ValueError("reports cannot overwrite catalog sources/contracts")
+        output.mkdir(parents=True, exist_ok=True)
+        for suffix, content in (
+            ("json", json.dumps(report, indent=2, ensure_ascii=False) + "\n"),
+            ("md", markdown_report(report)),
+        ):
+            path = output / f"{'all' if args.all else args.brand}.{suffix}"
+            if path.exists():
+                raise ValueError(f"report already exists: {path}")
+            path.write_text(content, encoding="utf-8")
+    else:
+        print(console_output(report))
+    if args.all and report["summary"]["unresolved"]:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
