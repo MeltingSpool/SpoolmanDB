@@ -1,5 +1,9 @@
 # Agent instructions
 
+## Formatting
+
+Run `make format` after making changes — especially before committing — to keep the codebase consistently formatted.
+
 ## Commits
 
 Any commit made by Claude Code must end with a `Co-Authored-By` line:
