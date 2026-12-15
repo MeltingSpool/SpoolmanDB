@@ -185,13 +185,12 @@ To add a warning to the ignore list:
 python scripts/audit_ignored_warnings.py add \
   --type <warning_type> \
   --message "<exact warning message>" \
-  --reason "<your reason>" \
-  --source "<URL or commit SHA>"
+  --reason "<your reason>"
 ```
 
 Where `<warning_type>` is one of: `semantics`, `name`, `multicolor`, `colors`, or `numbers`.
 
-The warning message must match exactly what appears in the validation output. The source should be a URL or commit SHA that documents why this warning is being ignored.
+The warning message must match exactly what appears in the validation output. The reason should explain why this warning is being ignored (reference a GitHub PR if helpful).
 
 To list currently ignored warnings:
 

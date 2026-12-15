@@ -69,7 +69,6 @@ class TestIgnoredWarningsIntegration:
                             "id": warning_hash,
                             "message": warning_msg,
                             "reason": "Test: duplicate GTIN is intentional",
-                            "source": "http://example.com",
                         }
                     ],
                 }

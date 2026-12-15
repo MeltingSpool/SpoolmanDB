@@ -63,7 +63,6 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
                     {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "source": "a" * 40,
                     }
                 ],
                 "warnings": [],
@@ -85,7 +84,6 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
                     {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "source": "a" * 40,
                     }
                 ],
                 "warnings": [],
@@ -122,7 +120,6 @@ def test_full_audit_reports_not_duplicate(duplicate_catalog):
                     {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "source": "a" * 40,
                     }
                 ],
                 "warnings": [],

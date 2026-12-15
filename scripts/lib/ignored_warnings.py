@@ -12,14 +12,14 @@ def load_ignored_warnings(root: Path) -> dict:
     """
     path = root / "docs" / "ignored_warnings.json"
     if not path.exists():
-        return {"groups": [], "warnings": []}
+        return {"duplicates": [], "warnings": []}
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(data, dict):
             raise ValueError("ignored_warnings.json must be a JSON object")
         # Return the full structure (groups is legacy, warnings is for ignored warnings)
         return {
-            "groups": data.get("groups", []),
+            "duplicates": data.get("duplicates", []),
             "warnings": data.get("warnings", []),
         }
     except (ValueError, OSError, KeyError, TypeError) as exc:
@@ -45,12 +45,11 @@ def compute_warning_hash(warning_type: str, message: str) -> str:
     return hashlib.sha256(content.encode("utf-8")).hexdigest()
 
 
-def create_ignored_warning_entry(warning_hash: str, message: str, source: str, reason: str) -> dict:
+def create_ignored_warning_entry(warning_hash: str, message: str, reason: str) -> dict:
     """Create an entry for the ignored warnings array."""
     return {
         "id": warning_hash,
         "message": message,
-        "source": source,
         "reason": reason,
     }
 
@@ -86,7 +85,7 @@ def check_ignored_warnings(root: Path, warnings: list, warning_type: str = "sema
     return [], active_warnings
 
 
-def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str, source: str) -> str:
+def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str) -> str:
     """Add a warning to the ignore list.
 
     Args:
@@ -94,7 +93,6 @@ def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str
         warning_type: Type of warning being ignored
         message: The warning message to ignore
         reason: Explanation for why this warning is ignored
-        source: Reference (URL or commit SHA) documenting the decision
 
     Returns:
         The warning hash that was added
@@ -105,7 +103,7 @@ def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str
     warning_hash = compute_warning_hash(warning_type, message)
     if "warnings" not in ignored:
         ignored["warnings"] = []
-    ignored["warnings"].append(create_ignored_warning_entry(warning_hash, message, source, reason))
+    ignored["warnings"].append(create_ignored_warning_entry(warning_hash, message, reason))
 
     # Write back with proper formatting
     path.write_text(

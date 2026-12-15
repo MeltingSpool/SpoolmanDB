@@ -5,8 +5,7 @@
         "overture_tpu-95a_gray_1000_175_c",
         "overture_tpu-95a_grey_1000_175_c"
       ],
-      "reason": "Owner decision OV083: TPU Gray/Grey are NOT duplicate; distinct HEX values {\"overture_tpu-95a_gray_1000_175_c\": \"9F9F9F\", \"overture_tpu-95a_grey_1000_175_c\": \"E2E7E9\"}. Exact owner-reviewed swatch evidence; no general HEX identity rule. IDs updated after the name cleanup and the TPU-95A reclassification.",
-      "source": "8925b25a53388b569033b97ad10e74ceb648cd2b"
+      "reason": "Owner decision OV083: TPU Gray/Grey are NOT duplicate; distinct HEX values {\"overture_tpu-95a_gray_1000_175_c\": \"9F9F9F\", \"overture_tpu-95a_grey_1000_175_c\": \"E2E7E9\"}. Exact owner-reviewed swatch evidence; no general HEX identity rule. IDs updated after the name cleanup and the TPU-95A reclassification."
     }
   ],
   "warnings": []

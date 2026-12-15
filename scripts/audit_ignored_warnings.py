@@ -44,11 +44,6 @@ def main():
         required=True,
         help="Reason for ignoring this warning",
     )
-    add_parser.add_argument(
-        "--source",
-        required=True,
-        help="Source reference (URL or commit SHA) documenting the decision",
-    )
 
     # Remove command
     remove_parser = subparsers.add_parser("remove", help="Remove a warning from ignore list")
@@ -80,13 +75,12 @@ def main():
                 print(f"  {wh}")
                 print(f"    Message: {warning['message']}")
                 print(f"    Reason: {warning['reason']}")
-                print(f"    Source: {warning['source']}")
                 print()
 
     elif args.command == "add":
         root = args.root
         try:
-            wh = add_ignored_warning(root, args.type, args.message, args.reason, args.source)
+            wh = add_ignored_warning(root, args.type, args.message, args.reason)
             print(f"Added ignored warning: {wh}")
         except ValueError as e:
             print(f"Error adding ignored warning: {e}", file=sys.stderr)

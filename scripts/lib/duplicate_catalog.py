@@ -591,17 +591,6 @@ def catalog_digest(root):
 
 
 def confirmed_nonduplicates(payload):
-    def valid_source(source):
-        import re
-        from urllib.parse import urlparse
-
-        if not isinstance(source, str):
-            return False
-        parsed = urlparse(source)
-        return bool(
-            re.fullmatch(r"[0-9a-fA-F]{40}", source) or (parsed.scheme in ("http", "https") and parsed.hostname)
-        )
-
     if not isinstance(payload, dict) or "duplicates" not in payload:
         raise ValueError("ignored_warnings must have 'duplicates' field")
 
@@ -626,15 +615,15 @@ def confirmed_nonduplicates(payload):
                 or gid != group_id(ids)
             ):
                 raise ValueError(f"ignored_warnings {gid}: invalid exact membership")
-            if not isinstance(entry["reason"], str) and entry["reason"].strip() or not valid_source(entry["source"]):
+            if not isinstance(entry["reason"], str) and entry["reason"].strip():
                 raise ValueError(f"ignored_warnings {gid}: missing review evidence")
             confirmed.add(gid)
     else:
-        # New array format (no separate id field - compute from ids)
+        # New array format (no source field)
         for entry in ignored_duplicates:
             if not isinstance(entry, dict):
                 raise ValueError("ignored_warnings groups must be objects")
-            if set(entry.keys()) != {"ids", "reason", "source"}:
+            if set(entry.keys()) != {"ids", "reason"}:
                 raise ValueError(f"ignored_warnings: invalid fields in group")
             ids = entry["ids"]
             gid = group_id(ids)
@@ -645,7 +634,7 @@ def confirmed_nonduplicates(payload):
                 or len(set(ids)) != len(ids)
             ):
                 raise ValueError(f"ignored_warnings {gid}: invalid exact membership")
-            if not isinstance(entry["reason"], str) and entry["reason"].strip() or not valid_source(entry["source"]):
+            if not isinstance(entry["reason"], str) and entry["reason"].strip():
                 raise ValueError(f"ignored_warnings {gid}: missing review evidence")
             confirmed.add(gid)
 

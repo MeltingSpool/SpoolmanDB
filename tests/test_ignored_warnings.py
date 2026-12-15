@@ -57,14 +57,14 @@ class TestComputeWarningHash:
 class TestIgnoredWarningsFile:
     def test_load_empty_file(self, temp_catalog):
         """Load empty ignored_warnings.json file."""
-        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
         ignored = load_ignored_warnings(temp_catalog)
-        assert ignored == {"groups": [], "warnings": []}
+        assert ignored == {"duplicates": [], "warnings": []}
 
     def test_load_missing_file(self, temp_catalog):
         """Missing file should return empty config (no ignored warnings)."""
         ignored = load_ignored_warnings(temp_catalog)
-        assert ignored == {"groups": [], "warnings": []}
+        assert ignored == {"duplicates": [], "warnings": []}
 
     def test_load_malformed_json(self, temp_catalog):
         """Malformed JSON should raise ValueError."""
@@ -76,8 +76,8 @@ class TestIgnoredWarningsFile:
         """Should return set of warning IDs."""
         ignored = {
             "warnings": [
-                {"id": "hash1", "message": "test", "source": "test", "reason": "test"},
-                {"id": "hash2", "message": "test2", "source": "test2", "reason": "test2"},
+                {"id": "hash1", "message": "test", "reason": "test"},
+                {"id": "hash2", "message": "test2", "reason": "test2"},
             ],
         }
         ids = get_ignored_warning_ids(ignored)
@@ -85,11 +85,10 @@ class TestIgnoredWarningsFile:
 
     def test_create_ignored_warning_entry(self):
         """Should create a proper entry."""
-        entry = create_ignored_warning_entry("test_hash", "test message", "http://example.com", "Test reason")
+        entry = create_ignored_warning_entry("test_hash", "test message", "Test reason")
         assert entry == {
             "id": "test_hash",
             "message": "test message",
-            "source": "http://example.com",
             "reason": "Test reason",
         }
 
@@ -103,7 +102,6 @@ class TestAddIgnoredWarning:
             "semantics",
             "Duplicate GTIN '123456789' found",
             "Test reason",
-            "http://example.com",
         )
         assert len(wh) == 64  # SHA256 hash length
         assert wh in get_ignored_warning_ids(load_ignored_warnings(temp_catalog))
@@ -115,7 +113,6 @@ class TestAddIgnoredWarning:
             "semantics",
             "Duplicate GTIN '123456789' found",
             "Test reason",
-            "http://example.com",
         )
         assert (temp_catalog / "docs" / "ignored_warnings.json").exists()
         assert wh in get_ignored_warning_ids(load_ignored_warnings(temp_catalog))
