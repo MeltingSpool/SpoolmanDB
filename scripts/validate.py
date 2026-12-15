@@ -264,7 +264,7 @@ def _file_findings(
         return schema_findings
 
     findings: list[Finding] = []
-    manufacturer = data.get("manufacturer", "")
+    manufacturer = data["manufacturer"]
 
     # 2. Filename should match the manufacturer (transliterated stem).
     expected_stem = re.sub(r"[^a-z0-9]", "", unidecode((manufacturer or "").lower()))
@@ -281,7 +281,7 @@ def _file_findings(
         )
 
     # 3. Per-filament checks.
-    for index, filament in enumerate(data.get("filaments", [])):
+    for index, filament in enumerate(data["filaments"]):
         loc = f"filaments[{index}]"
 
         for results in [
@@ -339,9 +339,12 @@ def main():
         data = _load_json_or_report(fpath, file_display, report)
         if data is None:
             continue
-        loaded[fpath.name] = data
         findings = _file_findings(fpath.name, data, file_display, validator, valid_materials)
         _print_file_section(file_display, report.add_many(findings))
+        # Cross-file checks only see files whose structure validated; a
+        # structurally broken file already reported its schema errors.
+        if not any(f.category == "schema" for f in findings):
+            loaded[fpath.name] = data
     print()
 
     # ---- cross-file checks ---------------------------------------------

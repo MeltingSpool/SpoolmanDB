@@ -1,4 +1,9 @@
-"""Semantic data integrity checks for SpoolmanDB source files."""
+"""Semantic data integrity checks for SpoolmanDB source files.
+
+Every check assumes its input passed filaments.schema.json, so required
+fields are indexed directly and only optional ones (eans, temperature
+ranges) go through ``.get``.
+"""
 
 import re
 from pathlib import Path
@@ -80,11 +85,11 @@ MULTICOLOR_NAME = re.compile(
 )
 
 
-def base_material(material: str) -> str:
+def _base_material(material: str) -> str:
     return re.split(r"[-+]", material)[0]
 
 
-def squash(text: str) -> str:
+def _squash(text: str) -> str:
     """Lowercase text and drop separators for stable name comparisons."""
     return re.sub(r"[^a-z0-9]+", "", text.lower().replace("/", "+"))
 
@@ -121,11 +126,11 @@ def check_filament_name(
             )
         )
 
-    remainder = squash(name.replace(PLACEHOLDER, ""))
-    _material = squash(material)
-    _manufacturer = squash(manufacturer)
+    remainder = _squash(name.replace(PLACEHOLDER, ""))
+    _material = _squash(material)
+    _manufacturer = _squash(manufacturer)
 
-    if remainder in {_material, base_material(_material)}:
+    if remainder in {_material, _base_material(_material)}:
         errors.append(
             (
                 "name",
@@ -133,7 +138,7 @@ def check_filament_name(
                 f'use "name": "{PLACEHOLDER}"',
             )
         )
-    elif _material in remainder or base_material(_material) in remainder:
+    elif _material in remainder or _base_material(_material) in remainder:
         if not (_material == "pp" and " pp " not in remainder):
             warnings.append(
                 (
@@ -175,11 +180,11 @@ def check_multicolor_name(
     errors: list[TaggedFinding] = []
     warnings: list[TaggedFinding] = []
 
-    name = filament.get("name", "")
+    name = filament["name"]
 
-    for color in filament.get("colors", []):
-        color_name = name.replace(PLACEHOLDER, color.get("name", ""))
-        if MULTICOLOR_NAME.search(color_name) and not isinstance(color.get("hex"), list):
+    for color in filament["colors"]:
+        color_name = name.replace(PLACEHOLDER, color["name"])
+        if MULTICOLOR_NAME.search(color_name) and not isinstance(color["hex"], list):
             warnings.append(
                 (
                     "multicolor",
@@ -202,8 +207,8 @@ def check_colors(
     warnings: list[TaggedFinding] = []
     seen: dict[str, int] = {}
 
-    for i, color in enumerate(filament.get("colors", [])):
-        name = color.get("name", "")
+    for i, color in enumerate(filament["colors"]):
+        name = color["name"]
 
         if PLACEHOLDER in name:
             errors.append(
@@ -222,7 +227,7 @@ def check_colors(
                 )
             )
 
-        key = squash(name)
+        key = _squash(name)
         if key in seen:
             errors.append(
                 (
@@ -236,7 +241,7 @@ def check_colors(
 
         # The hex shape (swatch or multi-color array) is enforced by the
         # schema; tie multi-color arrays to multi_color_direction here.
-        hex_value = color.get("hex")
+        hex_value = color["hex"]
         if isinstance(hex_value, list) != ("multi_color_direction" in color or "multi_color_direction" in filament):
             errors.append(
                 (
@@ -246,13 +251,7 @@ def check_colors(
                 )
             )
 
-        if isinstance(hex_value, list):
-            hex_values = hex_value
-        elif hex_value is not None:
-            hex_values = [hex_value]
-        else:
-            hex_values = []
-        for value in hex_values:
+        for value in hex_value if isinstance(hex_value, list) else [hex_value]:
             v = value.lower()[:6]
             if v not in PURE_HEX_OK and re.fullmatch(r"(00|ff|80|c0|40){3}", v):
                 warnings.append(
@@ -278,7 +277,7 @@ def check_numbers(
     warnings: list[TaggedFinding] = []
 
     material = filament["material"]
-    band = DENSITY_BANDS.get(base_material(material))
+    band = DENSITY_BANDS.get(_base_material(material))
     density = filament["density"]
     if band and not (band[0] <= density <= band[1]):
         warnings.append(
@@ -310,7 +309,7 @@ def check_numbers(
                 )
             )
 
-    combos = len(filament.get("weights", [])) * len(filament.get("diameters", [])) * len(filament.get("colors", []))
+    combos = len(filament["weights"]) * len(filament["diameters"]) * len(filament["colors"])
     if combos > 60:
         warnings.append(
             (
@@ -358,10 +357,10 @@ def check_filament_semantics(
     errors: list[TaggedFinding] = []
     warnings: list[TaggedFinding] = []
 
-    fil_name = filament.get("name", "<unnamed>")
+    fil_name = filament["name"]
+    mat = filament["material"]
 
-    mat = filament.get("material")
-    if mat and FILLER_ONLY.fullmatch(mat.strip()):
+    if FILLER_ONLY.fullmatch(mat.strip()):
         errors.append(
             (
                 "material",
@@ -369,7 +368,7 @@ def check_filament_semantics(
                 None,
             )
         )
-    elif mat and mat.lower() not in valid_materials:
+    elif mat.lower() not in valid_materials:
         errors.append(
             (
                 "material",
@@ -380,7 +379,7 @@ def check_filament_semantics(
 
     for temp_field in ("extruder_temp_range", "bed_temp_range"):
         trange = filament.get(temp_field)
-        if trange and isinstance(trange, list) and len(trange) == 2 and trange[0] > trange[1]:
+        if trange and trange[0] > trange[1]:
             errors.append(
                 (
                     "temp",
@@ -390,9 +389,9 @@ def check_filament_semantics(
                 )
             )
 
-    for c in filament.get("colors", []) or []:
-        color_name = c.get("name", "<unnamed>")
-        for gtin in c.get("eans", []) or []:
+    for c in filament["colors"]:
+        color_name = c["name"]
+        for gtin in c.get("eans", []):
             if len(gtin) not in (8, 12, 13, 14):
                 errors.append(
                     (
@@ -418,18 +417,19 @@ def check_filament_semantics(
 def check_duplicate_gtins(sources: list[tuple[str, dict]]) -> list[str]:
     """Duplicate-GTIN warnings across files.
 
-    ``sources`` is a list of ``(filename, data)``.
+    ``sources`` is a list of ``(filename, data)`` of schema-validated files;
+    only ``eans`` is optional within them.
     """
     warnings: list[str] = []
     gtin_locations: dict[str, list[tuple[str, str, str, str]]] = {}
 
     for fname, data in sources:
-        mfr = data.get("manufacturer", "")
-        for fil in data.get("filaments", []):
-            fil_name = fil.get("name", "<unnamed>")
-            for c in fil.get("colors", []) or []:
-                color_name = c.get("name", "<unnamed>")
-                for gtin in c.get("eans", []) or []:
+        mfr = data["manufacturer"]
+        for fil in data["filaments"]:
+            fil_name = fil["name"]
+            for c in fil["colors"]:
+                color_name = c["name"]
+                for gtin in c.get("eans", []):
                     gtin_locations.setdefault(gtin, []).append((fname, mfr, fil_name, color_name))
 
     for gtin, locs in sorted(gtin_locations.items()):
