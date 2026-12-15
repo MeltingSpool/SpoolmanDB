@@ -3,7 +3,6 @@
 import json
 import re
 from pathlib import Path
-from typing import Dict, List, Tuple, Optional
 
 from scripts.lib.ignored_warnings import (
     compute_warning_hash,
@@ -331,16 +330,16 @@ def check_numbers(
     return errors, warnings
 
 
-def known_materials(materials_data: dict) -> Tuple[set, set]:
+def known_materials(materials_data: dict) -> tuple[set, set]:
     """Return (valid_materials, valid_materials_lower) from a parsed materials.json."""
     valid_materials = {m["material"] for m in materials_data if "material" in m}
     valid_materials_lower = {m["material"].lower() for m in materials_data if "material" in m}
     return valid_materials, valid_materials_lower
 
 
-def check_materials_fillers(materials_data: dict, materials_path: Path) -> List[str]:
+def check_materials_fillers(materials_data: dict, materials_path: Path) -> list[str]:
     """Errors for filler-only entries in materials.json (a filler is not a polymer)."""
-    errors: List[str] = []
+    errors: list[str] = []
     valid_materials, _ = known_materials(materials_data)
     for mat in sorted(valid_materials):
         if FILLER_ONLY.fullmatch(mat.strip()):
@@ -425,19 +424,19 @@ def check_filament_semantics(
 
 
 def check_duplicate_gtins(
-    sources: List[Tuple[str, dict]],
-    ignored_ids: Optional[set] = None,
-) -> List[str]:
+    sources: list[tuple[str, dict]],
+    ignored_ids: set | None = None,
+) -> list[str]:
     """Duplicate-GTIN warnings across files.
 
     ``sources`` is a list of ``(filename, data)``. ``ignored_ids`` filters out
     already-reviewed duplicate-GTIN warnings (type ``gtin``).
     """
-    warnings: List[str] = []
+    warnings: list[str] = []
     if ignored_ids is None:
         ignored_ids = set()
 
-    gtin_locations: Dict[str, List[Tuple[str, str, str, str, str]]] = {}
+    gtin_locations: dict[str, list[tuple[str, str, str, str, str]]] = {}
 
     for fname, data in sources:
         mfr = data.get("manufacturer", "")
@@ -463,10 +462,10 @@ def check_duplicate_gtins(
 def check_source_data_semantics(
     filaments_dir: Path,
     materials_path: Path,
-    source_data: Dict[str, dict] | None = None,
+    source_data: dict[str, dict] | None = None,
     materials_data: dict | None = None,
     ignored_warnings_root: Path | None = None,
-) -> Tuple[List[str], List[str]]:
+) -> tuple[list[str], list[str]]:
     """Perform semantic validation on source filament JSON files.
 
     Pass ``source_data`` (filename -> parsed JSON) and/or ``materials_data``
@@ -479,8 +478,8 @@ def check_source_data_semantics(
     Returns:
         (errors, warnings): Tuple of error message strings and warning message strings.
     """
-    errors: List[str] = []
-    warnings: List[str] = []
+    errors: list[str] = []
+    warnings: list[str] = []
 
     # Load ignored warnings if root is provided
     ignored_ids: set = set()
