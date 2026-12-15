@@ -65,31 +65,6 @@ def create_ignored_warning_entry(warning_hash: str, message: str, reason: str) -
     }
 
 
-def check_ignored_warnings(root: Path, warnings: list, warning_type: str = "semantics") -> tuple[list, list]:
-    """Filter out warnings that have been explicitly ignored.
-
-    Args:
-        root: Path to the catalog root
-        warnings: List of warning tuples (message, hint) from validators
-        warning_type: Type of warnings being filtered (e.g., 'semantics', 'name', 'colors')
-
-    Returns:
-        Tuple of (errors, warnings) where ignored warnings have been removed
-    """
-    ignored_ids = load_ignored_ids(root)
-
-    # Filter warnings based on their hash
-    active_warnings = []
-    for warning in warnings:
-        if isinstance(warning, tuple) and len(warning) >= 1:
-            message = str(warning[0])
-            warning_hash = compute_warning_hash(warning_type, message)
-            if warning_hash not in ignored_ids:
-                active_warnings.append(warning)
-
-    return [], active_warnings
-
-
 def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str) -> str:
     """Add a warning to the ignore list.
 

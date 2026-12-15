@@ -84,7 +84,7 @@ def paint(text: str, *styles: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# The low-level checks (unchanged behaviour; unit-tested directly)
+# Format checkers
 # ---------------------------------------------------------------------------
 
 
@@ -232,6 +232,18 @@ def load_json(path: Path):
         return json.load(f)
 
 
+def _load_json_or_report(path: Path, file_display: str, report: Report) -> dict | None:
+    """Load a JSON file; on failure record and print the parse error, returning None."""
+    try:
+        return load_json(path)
+    except Exception as e:
+        _print_file_section(
+            file_display,
+            report.add_many([Finding("error", "schema", file_display, f"failed to parse JSON: {e}")]),
+        )
+        return None
+
+
 def _make_validator(schema: dict) -> jsonschema.Draft202012Validator:
     return jsonschema.Draft202012Validator(schema, format_checker=FORMAT_CHECKER)
 
@@ -246,8 +258,7 @@ def _file_findings(
     data: dict,
     file_display: str,
     validator: jsonschema.Draft202012Validator,
-    valid_materials: set,
-    valid_materials_lower: set,
+    valid_materials: set[str],
 ) -> list[Finding]:
     """Run every per-file check against one source file and return its findings."""
     # 1. JSON schema (structure). If the structure is invalid the deeper
@@ -282,7 +293,7 @@ def _file_findings(
             check_multicolor_name(filament),
             check_colors(filament),
             check_numbers(filament),
-            check_filament_semantics(manufacturer, filament, valid_materials, valid_materials_lower),
+            check_filament_semantics(manufacturer, filament, valid_materials),
         ]:
             for category, message, hint in results[0]:
                 # Errors
@@ -306,11 +317,8 @@ def main():
     print()
 
     # ---- materials.json -------------------------------------------------
-    try:
-        materials = load_json(materials_data_path)
-    except Exception as e:
-        kept = report.add_many([Finding("error", "schema", "materials.json", f"failed to parse JSON: {e}")])
-        _print_file_section("materials.json", kept)
+    materials = _load_json_or_report(materials_data_path, "materials.json", report)
+    if materials is None:
         _print_summary(report)
         sys.exit(1)
 
@@ -326,31 +334,27 @@ def main():
     # ---- filament source files ------------------------------------------
     fpaths = sorted(filaments_dir.glob("*.json"))
     validator = _make_validator(load_json(filaments_schema_path))
-    valid_materials, valid_materials_lower = known_materials(materials)
+    valid_materials = known_materials(materials)
 
     print(paint(f"Filaments ({len(fpaths)} files)", "bold"))
     loaded: dict[str, dict] = {}
     for fpath in fpaths:
         file_display = f"filaments/{fpath.name}"
-        try:
-            data = load_json(fpath)
-        except Exception as e:
-            kept = report.add_many([Finding("error", "schema", file_display, f"failed to parse JSON: {e}")])
-            _print_file_section(file_display, kept)
+        data = _load_json_or_report(fpath, file_display, report)
+        if data is None:
             continue
         loaded[fpath.name] = data
-        findings = _file_findings(fpath.name, data, file_display, validator, valid_materials, valid_materials_lower)
+        findings = _file_findings(fpath.name, data, file_display, validator, valid_materials)
         _print_file_section(file_display, report.add_many(findings))
     print()
 
     # ---- cross-file checks ---------------------------------------------
     cross_warnings = check_duplicate_gtins(list(loaded.items()))
-    dup_errors, dup_warnings = check_duplicate_candidates(ROOT, source_data=loaded)
+    dup_errors = check_duplicate_candidates(ROOT, source_data=loaded)
 
     cross_file = "cross-file checks"
     cross_findings = [Finding("warning", "gtin", cross_file, warn) for warn in cross_warnings]
     cross_findings += [Finding("error", "duplicates", cross_file, err) for err in dup_errors]
-    cross_findings += [Finding("warning", "duplicates", cross_file, warn) for warn in dup_warnings]
     kept = report.add_many(cross_findings)
     if kept:
         _print_file_section(cross_file, kept)
@@ -361,14 +365,11 @@ def main():
     compiled_schema = ROOT / "filaments.compiled.schema.json"
     if compiled_data.exists():
         compiled_display = "filaments.json (compiled)"
-        try:
-            compiled = load_json(compiled_data)
-        except Exception as e:
-            kept = report.add_many([Finding("error", "schema", compiled_display, f"failed to parse JSON: {e}")])
-        else:
+        compiled = _load_json_or_report(compiled_data, compiled_display, report)
+        if compiled is not None:
             compiled_validator = _make_validator(load_json(compiled_schema))
             kept = report.add_many(_schema_findings(compiled_validator, compiled, compiled_display))
-        _print_file_section(compiled_display, kept)
+            _print_file_section(compiled_display, kept)
         print()
 
     # ---- summary --------------------------------------------------------

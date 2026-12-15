@@ -1,13 +1,7 @@
 """Semantic data integrity checks for SpoolmanDB source files."""
 
-import json
 import re
 from pathlib import Path
-
-from scripts.lib.ignored_warnings import (
-    compute_warning_hash,
-    load_ignored_ids,
-)
 
 # A filler is not a polymer, with or without a loading (CF, GF15, 15% Carbon Fiber).
 FILLER_ONLY = re.compile(
@@ -330,18 +324,15 @@ def check_numbers(
     return errors, warnings
 
 
-def known_materials(materials_data: dict) -> tuple[set, set]:
-    """Return (valid_materials, valid_materials_lower) from a parsed materials.json."""
-    valid_materials = {m["material"] for m in materials_data if "material" in m}
-    valid_materials_lower = {m["material"].lower() for m in materials_data if "material" in m}
-    return valid_materials, valid_materials_lower
+def known_materials(materials_data: dict) -> set[str]:
+    """Lowercase material names from a parsed materials.json, for membership checks."""
+    return {m["material"].lower() for m in materials_data if "material" in m}
 
 
 def check_materials_fillers(materials_data: dict, materials_path: Path) -> list[str]:
     """Errors for filler-only entries in materials.json (a filler is not a polymer)."""
     errors: list[str] = []
-    valid_materials, _ = known_materials(materials_data)
-    for mat in sorted(valid_materials):
+    for mat in sorted({m["material"] for m in materials_data if "material" in m}):
         if FILLER_ONLY.fullmatch(mat.strip()):
             errors.append(
                 f"{materials_path.name}: '{mat}' is a filler, not a material; use a polymer such as PETG-{mat}"
@@ -352,10 +343,11 @@ def check_materials_fillers(materials_data: dict, materials_path: Path) -> list[
 def check_filament_semantics(
     manufacturer: str,
     filament: dict,
-    valid_materials: set,
-    valid_materials_lower: set,
+    valid_materials: set[str],
 ) -> CheckerResult:
     """Semantic checks for a single filament that do not need other files.
+
+    ``valid_materials`` is the lowercase set from :func:`known_materials`.
 
     Returns tagged ``(errors, warnings)``. Findings are tagged per check
     group: material problems → ``material``, reversed temperature ranges →
@@ -377,7 +369,7 @@ def check_filament_semantics(
                 None,
             )
         )
-    elif mat and mat not in valid_materials and mat.lower() not in valid_materials_lower:
+    elif mat and mat.lower() not in valid_materials:
         errors.append(
             (
                 "material",
@@ -423,19 +415,12 @@ def check_filament_semantics(
     return errors, warnings
 
 
-def check_duplicate_gtins(
-    sources: list[tuple[str, dict]],
-    ignored_ids: set | None = None,
-) -> list[str]:
+def check_duplicate_gtins(sources: list[tuple[str, dict]]) -> list[str]:
     """Duplicate-GTIN warnings across files.
 
-    ``sources`` is a list of ``(filename, data)``. ``ignored_ids`` filters out
-    already-reviewed duplicate-GTIN warnings (type ``gtin``).
+    ``sources`` is a list of ``(filename, data)``.
     """
     warnings: list[str] = []
-    if ignored_ids is None:
-        ignored_ids = set()
-
     gtin_locations: dict[str, list[tuple[str, str, str, str, str]]] = {}
 
     for fname, data in sources:
@@ -452,75 +437,6 @@ def check_duplicate_gtins(
     for gtin, locs in sorted(gtin_locations.items()):
         if len(locs) > 1:
             loc_descs = [f"'{l[0]}' ({l[1]} / {l[2]} / {l[3]} / {l[4]})" for l in locs]
-            warning_msg = f"Duplicate GTIN '{gtin}' found in {len(locs)} places: {', '.join(loc_descs)}"
-            if compute_warning_hash("gtin", warning_msg) not in ignored_ids:
-                warnings.append(warning_msg)
+            warnings.append(f"Duplicate GTIN '{gtin}' found in {len(locs)} places: {', '.join(loc_descs)}")
 
     return warnings
-
-
-def check_source_data_semantics(
-    filaments_dir: Path,
-    materials_path: Path,
-    source_data: dict[str, dict] | None = None,
-    materials_data: dict | None = None,
-    ignored_warnings_root: Path | None = None,
-) -> tuple[list[str], list[str]]:
-    """Perform semantic validation on source filament JSON files.
-
-    Pass ``source_data`` (filename -> parsed JSON) and/or ``materials_data``
-    (parsed materials dict) to reuse data that was already loaded, so the
-    files are not opened a second time.
-
-    Pass ``ignored_warnings_root`` to enable ignoring warnings via
-    docs/ignored_warnings.json.
-
-    Returns:
-        (errors, warnings): Tuple of error message strings and warning message strings.
-    """
-    errors: list[str] = []
-    warnings: list[str] = []
-
-    # Load ignored warnings if root is provided
-    ignored_ids: set = set()
-    if ignored_warnings_root is not None:
-        ignored_ids = load_ignored_ids(ignored_warnings_root)
-
-    if materials_data is None:
-        try:
-            with materials_path.open(encoding="utf-8") as f:
-                materials_data = json.load(f)
-        except Exception as exc:
-            errors.append(f"Failed to load materials from {materials_path}: {exc}")
-            return errors, warnings
-
-    valid_materials, valid_materials_lower = known_materials(materials_data)
-    errors.extend(check_materials_fillers(materials_data, materials_path))
-
-    if source_data is not None:
-        sources = list(source_data.items())
-    else:
-        sources = []
-        for fpath in sorted(filaments_dir.glob("*.json")):
-            fname = fpath.name
-            try:
-                with fpath.open(encoding="utf-8") as f:
-                    sources.append((fname, json.load(f)))
-            except Exception as exc:
-                errors.append(f"Failed to parse JSON in {fname}: {exc}")
-
-    for _fname, data in sources:
-        mfr = data.get("manufacturer", "")
-        if not mfr:
-            # Required by the JSON schema; skip without re-reporting here.
-            continue
-        for fil in data.get("filaments", []):
-            fe, fw = check_filament_semantics(mfr, fil, valid_materials, valid_materials_lower)
-            # Flattened to plain message strings for this stable entry point;
-            # the validator keeps the per-finding categories.
-            errors.extend(message for _category, message, _hint in fe)
-            warnings.extend(message for _category, message, _hint in fw)
-
-    warnings.extend(check_duplicate_gtins(sources, ignored_ids))
-
-    return errors, warnings

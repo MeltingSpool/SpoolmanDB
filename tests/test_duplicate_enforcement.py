@@ -41,14 +41,13 @@ def check(root):
 
 def test_existing_candidate_fails_full_enforcement(duplicate_catalog):
     root = duplicate_catalog
-    errors, warnings = check(root)
+    errors = check(root)
     assert len(errors) == 1
-    assert warnings == []
 
 
 def test_head_only_candidate_fails_full_enforcement(duplicate_catalog):
     root = duplicate_catalog
-    assert len(check(root)[0]) == 1
+    assert len(check(root)) == 1
 
 
 def test_exact_not_duplicate_membership_passes(duplicate_catalog):
@@ -69,7 +68,7 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
             }
         )
     )
-    assert check(root) == ([], [])
+    assert check(root) == []
 
 
 def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog):
@@ -99,7 +98,7 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
         }
     )
     source.write_text(json.dumps(data))
-    assert check(root)[0]
+    assert check(root)
 
 
 def test_full_audit_reports_unresolved(duplicate_catalog):

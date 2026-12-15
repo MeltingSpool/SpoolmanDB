@@ -19,7 +19,8 @@ def duplicate_review_state(root, rows=None, source_data=None):
     return current, confirmed
 
 
-def check_duplicate_candidates(root, source_data=None):
+def check_duplicate_candidates(root, source_data=None) -> list[str]:
+    """Errors for duplicate candidates that were never confirmed as distinct products."""
     errors = []
     try:
         current, confirmed = duplicate_review_state(root, source_data=source_data)
@@ -31,4 +32,4 @@ def check_duplicate_candidates(root, source_data=None):
                 )
     except (ValueError, OSError, KeyError, TypeError) as exc:
         errors.append(f"Duplicate review guard failed closed: {exc}")
-    return errors, []
+    return errors

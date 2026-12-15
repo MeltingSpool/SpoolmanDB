@@ -45,29 +45,26 @@ def guard(root):
 def test_new_and_existing_groups_both_fail(git_catalog):
     root, git = git_catalog
     add_duplicate(root)
-    errors, warnings = guard(root)
+    errors = guard(root)
     assert len(errors) == 1
     assert "Unresolved" in errors[0]
-    assert warnings == []
     git("add", ".")
     git("commit", "-m", "existing candidate fixture")
-    errors, warnings = guard(root)
+    errors = guard(root)
     assert len(errors) == 1
-    assert warnings == []
 
 
 def test_head_only_candidates_are_errors(git_catalog):
     root, _ = git_catalog
     add_duplicate(root)
-    assert len(guard(root)[0]) == 1
-    assert guard(root)[1] == []
+    assert len(guard(root)) == 1
 
 
 def test_guard_uses_existing_compiler_source_json_semantics(git_catalog):
     root, _ = git_catalog
     source = root / "filaments/acme.json"
     source.write_text(source.read_text().replace('"density": 1.27', '"density": 1.27, "bed_temp": 70, "bed_temp": 80'))
-    assert guard(root) == ([], [])
+    assert guard(root) == []
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     assert catalog.catalog_records(root)[0]["record"]["bed_temp"] == 80
 
@@ -92,15 +89,15 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
             }
         )
     )
-    assert guard(root) == ([], [])
+    assert guard(root) == []
     add_duplicate(root, "PETG ({color_name})")
-    assert len(guard(root)[0]) == 1
+    assert len(guard(root)) == 1
 
 
 def test_malformed_exemption_fails_closed(git_catalog):
     root, _ = git_catalog
     (root / "docs/ignored_warnings.json").write_text('{"duplicates":[{"manufacturer":"Acme"}],"warnings":[]}')
-    assert guard(root)[0]
+    assert guard(root)
 
 
 def test_auditor_skips_only_reviewed_exact_group(git_catalog):

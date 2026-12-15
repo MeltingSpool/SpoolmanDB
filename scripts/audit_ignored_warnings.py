@@ -9,12 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from scripts.lib.ignored_warnings import (
-    add_ignored_warning,
-    list_ignored_warnings,
-    load_ignored_warnings,
-    remove_ignored_warning,
-)
+from scripts.lib.ignored_warnings import add_ignored_warning, list_ignored_warnings, remove_ignored_warning
 
 
 def main():
@@ -59,19 +54,17 @@ def main():
     if args.command == "list":
         root = args.root
         try:
-            ignored = load_ignored_warnings(root)
+            warnings = list_ignored_warnings(root)
         except ValueError as e:
             print(f"Error loading ignored warnings: {e}", file=sys.stderr)
             sys.exit(1)
 
-        warnings = ignored.get("warnings", [])
         if not warnings:
             print("No ignored warnings.")
         else:
             print(f"Ignored warnings ({len(warnings)} total):")
             print()
-            for warning in sorted(warnings, key=lambda w: w.get("id", "")):
-                wh = warning.get("id", "")
+            for wh, warning in sorted(warnings.items()):
                 print(f"  {wh}")
                 print(f"    Message: {warning['message']}")
                 print(f"    Reason: {warning['reason']}")
@@ -89,12 +82,12 @@ def main():
     elif args.command == "remove":
         root = args.root
         try:
-            ignored = load_ignored_warnings(root)
+            removed = remove_ignored_warning(root, args.hash)
         except ValueError as e:
             print(f"Error loading ignored warnings: {e}", file=sys.stderr)
             sys.exit(1)
 
-        if remove_ignored_warning(root, args.hash):
+        if removed:
             print(f"Removed ignored warning: {args.hash}")
         else:
             print(f"Warning hash not found: {args.hash}", file=sys.stderr)

@@ -247,7 +247,6 @@ def test_file_findings_handles_per_filament_semantics():
         data,
         "filaments/branda.json",
         _make_validator(schema),
-        {"PLA"},
         {"pla"},
     )
     assert any(f.category == "material" and "UnknownMat" in f.message for f in findings)
