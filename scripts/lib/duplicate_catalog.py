@@ -501,7 +501,7 @@ def catalog_records(root, ref=None, source_data=None):
     elif source_data is not None:
         sources = list(source_data.items())
     else:
-        # Match the existing compiler's JSON loader; contract/review parsing is stricter.
+        # Match the existing compiler's JSON loader; schema/review parsing is stricter.
         sources = [
             (path.name, json.loads(path.read_text(encoding="utf-8")))
             for path in sorted((root / "filaments").glob("*.json"))

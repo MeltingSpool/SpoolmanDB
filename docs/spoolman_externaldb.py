@@ -1,4 +1,4 @@
-"""Reviewed AST-only snapshot of Spoolman's external filament data contract.
+"""Reviewed AST-only snapshot of Spoolman's external filament data schema.
 
 Stable version and commit are defined only in docs/upstream_status.json
 (upstreams.spoolman.stable.version / commit). This path is
