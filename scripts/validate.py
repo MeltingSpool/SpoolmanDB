@@ -41,11 +41,7 @@ from scripts.lib.data_semantics import (  # noqa: E402
     check_materials_fillers,
 )
 from scripts.lib.duplicate_guard import check_duplicate_candidates  # noqa: E402
-from scripts.lib.ignored_warnings import (  # noqa: E402
-    compute_warning_hash,
-    get_ignored_warning_ids,
-    load_ignored_warnings,
-)
+from scripts.lib.ignored_warnings import compute_warning_hash, load_ignored_ids  # noqa: E402
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
 
@@ -322,13 +318,7 @@ def main():
     filaments_schema_path = ROOT / "filaments.schema.json"
     filaments_dir = ROOT / "filaments"
 
-    # Load ignored warnings (a malformed file just means nothing is ignored).
-    try:
-        ignored_ids = get_ignored_warning_ids(load_ignored_warnings(ROOT))
-    except ValueError:
-        ignored_ids = set()
-
-    report = Report(ignored_ids)
+    report = Report(load_ignored_ids(ROOT))
 
     print(paint("Validating SpoolmanDB catalog", "bold"))
     print()

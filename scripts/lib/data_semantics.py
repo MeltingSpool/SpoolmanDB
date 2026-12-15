@@ -7,8 +7,7 @@ from typing import Dict, List, Tuple, Optional
 
 from scripts.lib.ignored_warnings import (
     compute_warning_hash,
-    get_ignored_warning_ids,
-    load_ignored_warnings,
+    load_ignored_ids,
 )
 
 # A filler is not a polymer, with or without a loading (CF, GF15, 15% Carbon Fiber).
@@ -486,12 +485,7 @@ def check_source_data_semantics(
     # Load ignored warnings if root is provided
     ignored_ids: set = set()
     if ignored_warnings_root is not None:
-        try:
-            ignored_warnings = load_ignored_warnings(ignored_warnings_root)
-            ignored_ids = get_ignored_warning_ids(ignored_warnings)
-        except ValueError:
-            # If the file is malformed, treat all warnings as active
-            pass
+        ignored_ids = load_ignored_ids(ignored_warnings_root)
 
     if materials_data is None:
         try:

@@ -31,6 +31,17 @@ def get_ignored_warning_ids(ignored_warnings: dict) -> set:
     return {w["id"] for w in ignored_warnings.get("warnings", [])}
 
 
+def load_ignored_ids(root: Path) -> set:
+    """Return the set of ignored warning IDs from docs/ignored_warnings.json.
+
+    A malformed file means nothing is ignored.
+    """
+    try:
+        return get_ignored_warning_ids(load_ignored_warnings(root))
+    except ValueError:
+        return set()
+
+
 def compute_warning_hash(warning_type: str, message: str) -> str:
     """Compute a stable hash for a warning to use as an ID.
 
@@ -65,13 +76,7 @@ def check_ignored_warnings(root: Path, warnings: list, warning_type: str = "sema
     Returns:
         Tuple of (errors, warnings) where ignored warnings have been removed
     """
-    try:
-        ignored = load_ignored_warnings(root)
-    except ValueError:
-        # If the file is malformed, treat all warnings as active
-        return [], warnings
-
-    ignored_ids = get_ignored_warning_ids(ignored)
+    ignored_ids = load_ignored_ids(root)
 
     # Filter warnings based on their hash
     active_warnings = []
