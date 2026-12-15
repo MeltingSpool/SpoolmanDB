@@ -193,3 +193,9 @@ def confirmed_nonduplicates(payload):
         confirmed.add(gid)
 
     return confirmed
+
+
+def load_confirmed_nonduplicates(root):
+    """The confirmed non-duplicate group IDs recorded in docs/ignored_warnings.json."""
+    path = Path(root) / "docs" / "ignored_warnings.json"
+    return confirmed_nonduplicates(json.loads(path.read_text(encoding="utf-8")))

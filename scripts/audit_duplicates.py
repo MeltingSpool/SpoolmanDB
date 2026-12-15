@@ -15,10 +15,11 @@ from scripts.lib.duplicate_catalog import (
     candidate_groups,
     catalog_digest,
     catalog_records,
-    confirmed_nonduplicates,
     git_output,
+    load_confirmed_nonduplicates,
     normalize_name,
 )
+from scripts.lib.duplicate_guard import duplicate_review_state
 
 
 def valid_source(source):
@@ -47,9 +48,7 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
     records = [row for row in all_records if row["filename"] == filename]
     if not records:
         raise ValueError(f"brand source not found: {filename}")
-    confirmed = confirmed_nonduplicates(
-        json.loads((root / "docs" / "ignored_warnings.json").read_text(encoding="utf-8"))
-    )
+    confirmed = load_confirmed_nonduplicates(root)
     upstream_sha, upstream_families = None, set()
     if upstream_ref:
         upstream_sha = git_output(root, "rev-parse", "--verify", f"{upstream_ref}^{{commit}}").strip()
@@ -179,8 +178,6 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
 
 
 def audit_all(root):
-    from scripts.lib.duplicate_guard import duplicate_review_state
-
     rows = catalog_records(root)
     current, confirmed = duplicate_review_state(root, rows)
     groups = []
