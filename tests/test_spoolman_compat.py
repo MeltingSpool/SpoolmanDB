@@ -17,8 +17,8 @@ from scripts.check_spoolman_compat import (
 )
 
 ROOT = Path(__file__).parent.parent
-UPSTREAM_CONFIG = ROOT / "contracts" / "upstream_status.json"
-# Version/commit come only from contracts/upstream_status.json (no hardcoded pin).
+UPSTREAM_CONFIG = ROOT / "docs" / "upstream_status.json"
+# Version/commit come only from docs/upstream_status.json (no hardcoded pin).
 _UPSTREAM = load_upstream_config(UPSTREAM_CONFIG)
 STABLE_SNAPSHOT = _UPSTREAM.local_snapshot
 
@@ -177,7 +177,7 @@ def test_compiled_schema_spool_values_must_be_upstream_compatible():
 
 
 def test_upstream_config_is_sole_stable_pin_source():
-    """Stable pin lives only in contracts/spoolman_upstream.json."""
+    """Stable pin lives only in docs/spoolman_upstream.json."""
     config = load_upstream_config(UPSTREAM_CONFIG)
 
     with UPSTREAM_CONFIG.open(encoding="utf-8") as file:

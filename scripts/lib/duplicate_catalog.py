@@ -581,7 +581,7 @@ def candidate_groups(records):
 def catalog_digest(root):
     """Byte fingerprint for stale review/plan detection."""
     root = Path(root)
-    files = sorted((root / "filaments").glob("*.json")) + [root / "contracts" / "not_duplicates.json"]
+    files = sorted((root / "filaments").glob("*.json")) + [root / "docs" / "not_duplicates.json"]
     digest = hashlib.sha256()
     for path in files:
         digest.update(path.relative_to(root).as_posix().encode() + b"\0")

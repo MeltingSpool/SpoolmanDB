@@ -47,9 +47,7 @@ def audit_brand(root, brand, upstream_ref=None, official_names=None, upstream_ex
     records = [row for row in all_records if row["filename"] == filename]
     if not records:
         raise ValueError(f"brand source not found: {filename}")
-    confirmed = confirmed_nonduplicates(
-        json.loads((root / "contracts" / "not_duplicates.json").read_text(encoding="utf-8"))
-    )
+    confirmed = confirmed_nonduplicates(json.loads((root / "docs" / "not_duplicates.json").read_text(encoding="utf-8")))
     upstream_sha, upstream_families = None, set()
     if upstream_ref:
         upstream_sha = git_output(root, "rev-parse", "--verify", f"{upstream_ref}^{{commit}}").strip()
@@ -323,7 +321,7 @@ def main():
     parser.add_argument(
         "--output",
         type=Path,
-        help="Report directory outside filaments/contracts; stdout JSON otherwise",
+        help="Report directory outside filaments/docs; stdout JSON otherwise",
     )
     args = parser.parse_args()
     evidence = json.loads(args.evidence.read_text(encoding="utf-8")) if args.evidence else {}
@@ -332,10 +330,8 @@ def main():
     report = audit_all(args.root) if args.all else audit_brand(args.root, args.brand, args.upstream_ref, **evidence)
     if args.output:
         output = args.output.resolve()
-        if any(
-            output.is_relative_to((args.root / directory).resolve()) for directory in ("filaments", "contracts")
-        ):
-            raise ValueError("reports cannot overwrite catalog sources/contracts")
+        if any(output.is_relative_to((args.root / directory).resolve()) for directory in ("filaments", "docs")):
+            raise ValueError("reports cannot overwrite catalog sources/docs")
         output.mkdir(parents=True, exist_ok=True)
         for suffix, content in (
             ("json", json.dumps(report, indent=2, ensure_ascii=False) + "\n"),

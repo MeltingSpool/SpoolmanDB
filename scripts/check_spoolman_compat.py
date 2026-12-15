@@ -1,6 +1,6 @@
 """Validate compiled data against Spoolman's external DB contract.
 
-Upstream refs are configured in contracts/upstream_status.json:
+Upstream refs are configured in docs/upstream_status.json:
 
 - stable  (required): pinned Spoolman release / commit; blocks merge
 - canary  (advisory): current master; reports ExternalFilament drift
@@ -22,7 +22,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).parent.parent
-UPSTREAM_CONFIG_PATH = ROOT / "contracts" / "upstream_status.json"
+UPSTREAM_CONFIG_PATH = ROOT / "docs" / "upstream_status.json"
 ENUM_CLASS_NAMES = {
     "SpoolType",
     "Finish",
@@ -74,7 +74,7 @@ class UpstreamConfig:
 
 @dataclass(frozen=True)
 class FieldChange:
-    """One ExternalFilament field/type difference between two contracts."""
+    """One ExternalFilament field/type difference between two versions."""
 
     field: str
     kind: str
@@ -338,7 +338,7 @@ def compare_external_filament_fields(
     stable: SpoolmanContract,
     canary: SpoolmanContract,
 ) -> list[FieldChange]:
-    """Report exact ExternalFilament field/type changes between two contracts."""
+    """Report exact ExternalFilament field/type changes between two versions."""
     changes: list[FieldChange] = []
     stable_names = set(stable.fields)
     canary_names = set(canary.fields)
@@ -555,7 +555,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
             "Check compiled filaments against Spoolman's external DB contract. "
-            "Stable pin and canary ref live in contracts/upstream_status.json."
+            "Stable pin and canary ref live in docs/upstream_status.json."
         )
     )
     parser.add_argument(
@@ -563,7 +563,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         choices=("stable", "canary", "verify-pin"),
         default="stable",
         help=(
-            "stable: required pin from contracts/upstream_status.json "
+            "stable: required pin from docs/upstream_status.json "
             "(default, offline snapshot). "
             "canary: advisory check against Donkie/Spoolman master plus "
             "ExternalFilament field/type drift report vs stable. "

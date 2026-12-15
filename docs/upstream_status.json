@@ -7,7 +7,7 @@
       "repository": "Donkie/Spoolman",
       "status": "active_upstream",
       "contract_path": "spoolman/externaldb.py",
-      "local_snapshot": "contracts/spoolman_externaldb.py",
+      "local_snapshot": "docs/spoolman_externaldb.py",
       "stable": {
         "version": "v0.27.1",
         "commit": "ff8efd517b76a4b2783f29c89e9b9fbcd8cd167b"
