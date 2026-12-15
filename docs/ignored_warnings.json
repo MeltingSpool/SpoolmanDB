@@ -1,7 +1,6 @@
 {
-  "groups": [
+  "duplicates": [
     {
-      "id": "dup-741395243637723b6e03b7daf6f401ef9bc800e4608be5e392d90d11ae45aaec",
       "ids": [
         "overture_tpu-95a_gray_1000_175_c",
         "overture_tpu-95a_grey_1000_175_c"

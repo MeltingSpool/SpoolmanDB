@@ -29,7 +29,7 @@ def duplicate_catalog(tmp_path):
             }
         )
     )
-    (tmp_path / "docs/ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
+    (tmp_path / "docs/ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
 
     return tmp_path
 
@@ -59,9 +59,8 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
     (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "groups": [
+                "duplicates": [
                     {
-                        "id": gid,
                         "ids": ids,
                         "reason": "Reviewed distinct products",
                         "source": "a" * 40,
@@ -82,9 +81,8 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
     (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "groups": [
+                "duplicates": [
                     {
-                        "id": gid,
                         "ids": ids,
                         "reason": "Reviewed distinct products",
                         "source": "a" * 40,
@@ -120,9 +118,8 @@ def test_full_audit_reports_not_duplicate(duplicate_catalog):
     (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "groups": [
+                "duplicates": [
                     {
-                        "id": gid,
                         "ids": ids,
                         "reason": "Reviewed distinct products",
                         "source": "a" * 40,

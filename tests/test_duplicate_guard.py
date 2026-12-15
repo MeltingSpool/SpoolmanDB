@@ -22,7 +22,7 @@ def git_catalog(tmp_path):
     }
     source = tmp_path / "filaments/acme.json"
     source.write_text(json.dumps({"manufacturer": "Acme", "filaments": [definition]}))
-    (tmp_path / "docs/ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
+    (tmp_path / "docs/ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
     git("init")
     git("config", "user.name", "Fixture")
     git("config", "user.email", "fixture@example.invalid")
@@ -82,9 +82,8 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
     path.write_text(
         json.dumps(
             {
-                "groups": [
+                "duplicates": [
                     {
-                        "id": gid,
                         "ids": [row["record"]["id"] for row in rows],
                         "reason": "different confirmed products",
                         "source": "a" * 40,
@@ -101,7 +100,9 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
 
 def test_malformed_exemption_fails_closed(git_catalog):
     root, _ = git_catalog
-    (root / "docs/ignored_warnings.json").write_text('{"groups":[{"id":"all","manufacturer":"Acme"}],"warnings":[]}')
+    (root / "docs/ignored_warnings.json").write_text(
+        '{"duplicates":[{"manufacturer":"Acme"}],"warnings":[]}'
+    )
     assert guard(root)[0]
 
 
@@ -113,9 +114,8 @@ def test_auditor_skips_only_reviewed_exact_group(git_catalog):
     (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "groups": [
+                "duplicates": [
                     {
-                        "id": group["group_id"],
                         "ids": group["ids"],
                         "reason": "different confirmed products",
                         "source": "a" * 40,
