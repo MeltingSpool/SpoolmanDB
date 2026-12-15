@@ -69,17 +69,18 @@ def main():
             print(f"Error loading ignored warnings: {e}", file=sys.stderr)
             sys.exit(1)
 
-        warnings = ignored.get("warnings", {})
+        warnings = ignored.get("warnings", [])
         if not warnings:
             print("No ignored warnings.")
         else:
             print(f"Ignored warnings ({len(warnings)} total):")
             print()
-            for wh, info in sorted(warnings.items()):
+            for warning in sorted(warnings, key=lambda w: w.get("id", "")):
+                wh = warning.get("id", "")
                 print(f"  {wh}")
-                print(f"    Message: {info['message']}")
-                print(f"    Reason: {info['reason']}")
-                print(f"    Source: {info['source']}")
+                print(f"    Message: {warning['message']}")
+                print(f"    Reason: {warning['reason']}")
+                print(f"    Source: {warning['source']}")
                 print()
 
     elif args.command == "add":
