@@ -1,13 +1,12 @@
 {
-  "schema_version": 1,
   "last_reviewed": "2026-11-18",
   "upstreams": {
     "spoolman": {
       "name": "Spoolman (Application Server)",
       "repository": "Donkie/Spoolman",
       "status": "active_upstream",
-      "contract_path": "spoolman/externaldb.py",
-      "local_snapshot": "contracts/spoolman_externaldb.py",
+      "schema_path": "spoolman/externaldb.py",
+      "local_snapshot": "docs/spoolman_externaldb.py",
       "stable": {
         "version": "v0.27.1",
         "commit": "ff8efd517b76a4b2783f29c89e9b9fbcd8cd167b"
@@ -16,7 +15,7 @@
         "ref": "master"
       },
       "canary_status": "passing",
-      "description": "Active upstream application server implementing ExternalFilament contract."
+      "description": "Active upstream application server implementing ExternalFilament schema."
     },
     "spoolmandb_upstream": {
       "name": "SpoolmanDB (Original Static Data Repository)",
@@ -26,28 +25,28 @@
       "latest_known_commit_date": "2026-11-18",
       "historical_community_base_commit": "5b61e755926568ec3b3235701684595872b70b49",
       "historical_community_base_commit_date": "2025-11-28",
-      "description": "Inspected current source JSON; selective field-level reconciliation with explicit evidence and identity deferrals. See docs/audits/2026-10-30-reconciliation.md and docs/audits/2026-11-16-upstream-imports.md."
+      "description": "Inspected current source JSON; selective field-level reconciliation with explicit evidence and identity deferrals."
     }
   },
   "capabilities": {
     "refill_spool_type": {
       "feature": "refill packaging sentinel",
       "status": "extension",
-      "spoolman_support": "Absent from ExternalFilament contract; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
+      "spoolman_support": "Absent from ExternalFilament schema; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
       "community_status": "Supported",
       "upstream_references": ["Donkie/SpoolmanDB#26"]
     },
     "sds_tds_urls": {
       "feature": "Safety Data Sheet (SDS) and Technical Data Sheet (TDS) URLs",
       "status": "extension",
-      "spoolman_support": "Absent from ExternalFilament contract (upstream data/app proposals pending)",
+      "spoolman_support": "Absent from ExternalFilament schema (upstream data/app proposals pending)",
       "community_status": "Supported with strict URI format validation",
       "upstream_references": ["Donkie/SpoolmanDB#282", "Donkie/Spoolman#395"]
     },
     "sku": {
       "feature": "Manufacturer SKUs and product identifiers",
       "status": "extension",
-      "spoolman_support": "Absent from ExternalFilament contract",
+      "spoolman_support": "Absent from ExternalFilament schema",
       "community_status": "Supported as sku metadata in community source files",
       "upstream_references": [
         "Donkie/SpoolmanDB#198",
@@ -58,7 +57,7 @@
     "eans_gtin": {
       "feature": "EAN / GTIN barcode identifiers",
       "status": "extension",
-      "spoolman_support": "Absent from ExternalFilament contract",
+      "spoolman_support": "Absent from ExternalFilament schema",
       "community_status": "Supported (eans metadata in source files)",
       "upstream_references": [
         "Donkie/SpoolmanDB#198",

@@ -2,7 +2,7 @@
 
 Note on Architecture & Intent:
 This module provides a deterministic projection layer for architectural preparedness in case
-a future Spoolman release enforces strict contract field parsing (rejecting extra/unknown fields).
+a future Spoolman release enforces strict schema field parsing (rejecting extra/unknown fields).
 It is NOT a claim that current Spoolman releases require a stripped export, nor does it alter
 the primary rich 'filaments.json' artifact published by SpoolmanDB.
 """
@@ -21,60 +21,60 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.check_spoolman_compat import (
-    load_spoolman_contract,
+    load_spoolman_schema,
     load_upstream_config,
     matches_annotation,
-    SpoolmanContract,
+    SpoolmanSchema,
 )
 
 FILAMENTS_JSON_PATH = ROOT / "filaments.json"
 
 
-def get_native_contract(config_path: Path | None = None) -> SpoolmanContract:
-    """Load and parse the pinned Spoolman contract using authoritative config."""
+def get_native_schema(config_path: Path | None = None) -> SpoolmanSchema:
+    """Load and parse the pinned Spoolman schema using authoritative config."""
     cfg = load_upstream_config(config_path) if config_path else load_upstream_config()
     snapshot_path = cfg.local_snapshot
     if not snapshot_path.is_file():
-        raise RuntimeError(f"Spoolman contract snapshot file missing at {snapshot_path}")
+        raise RuntimeError(f"Spoolman schema snapshot file missing at {snapshot_path}")
     source = snapshot_path.read_text(encoding="utf-8")
-    return load_spoolman_contract(source)
+    return load_spoolman_schema(source)
 
 
 def project_single_record(
     record: Dict[str, Any],
-    contract: SpoolmanContract,
+    schema: SpoolmanSchema,
 ) -> Dict[str, Any]:
     """Project a single Community compiled filament dictionary to Spoolman-native fields.
 
     Requirements:
-    1. Only include keys present in contract.fields.
+    1. Only include keys present in schema.fields.
     2. Preserve public `id` exactly.
-    3. Fail (raise ValueError) if any required field according to the contract is missing or None.
+    3. Fail (raise ValueError) if any required field according to the schema is missing or None.
     4. Validate every retained native field against its pinned AST annotation / enum constraints.
     """
     rec_id = record.get("id", "<unknown_id>")
     projected: Dict[str, Any] = {}
 
-    for field_name, field_contract in contract.fields.items():
+    for field_name, field_schema in schema.fields.items():
         if field_name in record:
             val = record[field_name]
             if val is None:
-                if field_contract.required:
+                if field_schema.required:
                     raise ValueError(f"Record '{rec_id}' missing required native field '{field_name}' (value is None)")
-                if not matches_annotation(val, field_contract.annotation, contract):
+                if not matches_annotation(val, field_schema.annotation, schema):
                     raise ValueError(
-                        f"Record '{rec_id}' field '{field_name}' is None but annotation '{ast.unparse(field_contract.annotation)}' does not accept None"
+                        f"Record '{rec_id}' field '{field_name}' is None but annotation '{ast.unparse(field_schema.annotation)}' does not accept None"
                     )
                 projected[field_name] = None
             else:
-                if not matches_annotation(val, field_contract.annotation, contract):
-                    annot_str = ast.unparse(field_contract.annotation)
+                if not matches_annotation(val, field_schema.annotation, schema):
+                    annot_str = ast.unparse(field_schema.annotation)
                     raise ValueError(
                         f"Record '{rec_id}' field '{field_name}' has invalid value {val!r} of type {type(val).__name__}; expected annotation '{annot_str}'"
                     )
                 projected[field_name] = val
         else:
-            if field_contract.required:
+            if field_schema.required:
                 raise ValueError(f"Record '{rec_id}' missing required native field '{field_name}'")
 
     return projected
@@ -82,16 +82,16 @@ def project_single_record(
 
 def project_compiled_records(
     records: Sequence[Dict[str, Any]],
-    contract: SpoolmanContract | None = None,
+    schema: SpoolmanSchema | None = None,
 ) -> List[Dict[str, Any]]:
     """Project a sequence of compiled filament records to Spoolman-native fields."""
-    if contract is None:
-        contract = get_native_contract()
+    if schema is None:
+        schema = get_native_schema()
 
     projected_list: List[Dict[str, Any]] = []
     for idx, rec in enumerate(records):
         try:
-            proj = project_single_record(rec, contract)
+            proj = project_single_record(rec, schema)
             projected_list.append(proj)
         except ValueError as exc:
             rec_id = rec.get("id", f"index {idx}")
@@ -120,12 +120,12 @@ def main() -> None:
         print(f"ERROR: Failed to parse input file {args.input}: {exc}", file=sys.stderr)
         sys.exit(1)
 
-    contract = get_native_contract()
-    print(f"Loaded Spoolman native contract ({len(contract.fields)} fields).")
+    schema = get_native_schema()
+    print(f"Loaded Spoolman native schema ({len(schema.fields)} fields).")
     print(f"Projecting {len(records)} compiled filament records...")
 
     try:
-        projected = project_compiled_records(records, contract)
+        projected = project_compiled_records(records, schema)
         print(f"✓ Projection successful ({len(projected)} records).")
         if records:
             sample_in_keys = set(records[0].keys())

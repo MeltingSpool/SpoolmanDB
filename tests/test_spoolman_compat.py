@@ -5,20 +5,20 @@ from pathlib import Path
 import pytest
 from scripts.check_spoolman_compat import (
     compare_external_filament_fields,
-    load_spoolman_contract,
-    load_stable_contract,
+    load_spoolman_schema,
+    load_stable_schema,
     load_upstream_config,
     main,
     matches_annotation,
-    resolve_contract_source,
+    resolve_schema_source,
     validate_compiled_data,
     validate_schema_spool_types,
     verify_pin_integrity,
 )
 
 ROOT = Path(__file__).parent.parent
-UPSTREAM_CONFIG = ROOT / "contracts" / "upstream_status.json"
-# Version/commit come only from contracts/upstream_status.json (no hardcoded pin).
+UPSTREAM_CONFIG = ROOT / "docs" / "upstream_status.json"
+# Version/commit come only from docs/upstream_status.json (no hardcoded pin).
 _UPSTREAM = load_upstream_config(UPSTREAM_CONFIG)
 STABLE_SNAPSHOT = _UPSTREAM.local_snapshot
 
@@ -101,83 +101,83 @@ def compiled_record(**overrides):
 
 
 def test_upstream_model_accepts_community_metadata_and_rejects_bad_spool_type():
-    contract = load_spoolman_contract(UPSTREAM_MODEL)
+    schema = load_spoolman_schema(UPSTREAM_MODEL)
 
-    validate_compiled_data([compiled_record()], contract)
+    validate_compiled_data([compiled_record()], schema)
 
     # Spoolman's SpoolType enum has no "refill"; one such record rejects the whole file.
     with pytest.raises(RuntimeError, match="incompatible spool_type"):
         validate_compiled_data(
             [compiled_record(spool_type="refill")],
-            contract,
+            schema,
         )
 
     with pytest.raises(RuntimeError, match="incompatible spool_type"):
         validate_compiled_data(
             [compiled_record(spool_type="wood")],
-            contract,
+            schema,
         )
 
     without_required_id = compiled_record()
     del without_required_id["id"]
     with pytest.raises(RuntimeError, match="missing required field id"):
-        validate_compiled_data([without_required_id], contract)
+        validate_compiled_data([without_required_id], schema)
 
 
 def test_upstream_source_is_parsed_without_execution():
     source_with_top_level_side_effect = 'raise RuntimeError("downloaded source was executed")\n' + UPSTREAM_MODEL
-    contract = load_spoolman_contract(source_with_top_level_side_effect)
-    validate_compiled_data([compiled_record()], contract)
+    schema = load_spoolman_schema(source_with_top_level_side_effect)
+    validate_compiled_data([compiled_record()], schema)
 
     source_with_model_config = UPSTREAM_MODEL.replace(
         "class ExternalFilament(BaseModel):",
         'class ExternalFilament(BaseModel):\n    model_config = {"extra": "forbid"}',
     )
     with pytest.raises(RuntimeError, match="manual review required"):
-        load_spoolman_contract(source_with_model_config)
+        load_spoolman_schema(source_with_model_config)
 
     source_with_constraint = UPSTREAM_MODEL.replace(
         'weight: float = Field(description="weight")',
         'weight: float = Field(description="weight", gt=0)',
     )
     with pytest.raises(RuntimeError, match="added validation options: gt"):
-        load_spoolman_contract(source_with_constraint)
+        load_spoolman_schema(source_with_constraint)
 
     source_with_dynamic_default = "REQUIRED = ...\n" + UPSTREAM_MODEL.replace(
         'id: str = Field(description="id")',
         'id: str = Field(REQUIRED, description="id")',
     )
     with pytest.raises(RuntimeError, match="dynamic default"):
-        load_spoolman_contract(source_with_dynamic_default)
+        load_spoolman_schema(source_with_dynamic_default)
 
 
 def test_compiled_schema_spool_values_must_be_upstream_compatible():
-    contract = load_spoolman_contract(UPSTREAM_MODEL)
-    schema = {"items": {"properties": {"spool_type": {"enum": ["plastic", "cardboard", "metal", None]}}}}
+    spoolman_schema = load_spoolman_schema(UPSTREAM_MODEL)
+    compiled_schema = {"items": {"properties": {"spool_type": {"enum": ["plastic", "cardboard", "metal", None]}}}}
 
-    validate_schema_spool_types(schema, contract)
+    validate_schema_spool_types(compiled_schema, spoolman_schema)
 
-    refill_allowed = copy.deepcopy(schema)
+    refill_allowed = copy.deepcopy(compiled_schema)
     refill_allowed["items"]["properties"]["spool_type"]["enum"].append("refill")
     with pytest.raises(RuntimeError, match="rejected by Spoolman"):
-        validate_schema_spool_types(refill_allowed, contract)
+        validate_schema_spool_types(refill_allowed, spoolman_schema)
 
-    incompatible = copy.deepcopy(schema)
+    incompatible = copy.deepcopy(compiled_schema)
     incompatible["items"]["properties"]["spool_type"]["enum"].append("wood")
     with pytest.raises(RuntimeError, match="rejected by Spoolman"):
-        validate_schema_spool_types(incompatible, contract)
+        validate_schema_spool_types(incompatible, spoolman_schema)
 
     non_nullable_source = UPSTREAM_MODEL.replace(
         "spool_type: SpoolType | None",
         "spool_type: SpoolType",
     )
-    non_nullable_contract = load_spoolman_contract(non_nullable_source)
+    non_nullable_schema = load_spoolman_schema(non_nullable_source)
     with pytest.raises(RuntimeError, match="None"):
-        validate_schema_spool_types(schema, non_nullable_contract)
+        validate_schema_spool_types(compiled_schema, non_nullable_schema)
 
 
 def test_upstream_config_is_sole_stable_pin_source():
-    """Stable pin lives only in contracts/spoolman_upstream.json."""
+    """Stable pin lives only in docs/spoolman_upstream.json."""
     config = load_upstream_config(UPSTREAM_CONFIG)
 
     with UPSTREAM_CONFIG.open(encoding="utf-8") as file:
@@ -187,10 +187,10 @@ def test_upstream_config_is_sole_stable_pin_source():
     assert config.stable_commit == raw["stable"]["commit"]
     assert config.canary_ref == raw["canary"]["ref"]
     assert config.repository == raw["repository"]
-    assert config.contract_path == raw["contract_path"]
+    assert config.schema_path == raw["schema_path"]
     assert config.local_snapshot == (ROOT / raw["local_snapshot"]).resolve()
-    assert config.stable_url.endswith(f"/{raw['stable']['commit']}/{raw['contract_path']}")
-    assert config.canary_url.endswith(f"/{raw['canary']['ref']}/{raw['contract_path']}")
+    assert config.stable_url.endswith(f"/{raw['stable']['commit']}/{raw['schema_path']}")
+    assert config.canary_url.endswith(f"/{raw['canary']['ref']}/{raw['schema_path']}")
     # Structured pin fields must be non-empty and not redefined in this test module.
     assert config.stable_commit
     assert config.stable_version
@@ -198,16 +198,16 @@ def test_upstream_config_is_sole_stable_pin_source():
 
 
 def test_stable_mode_is_deterministic_offline():
-    """Pinned mode always resolves the same local snapshot and contract fields."""
+    """Pinned mode always resolves the same local snapshot and schema fields."""
     config = load_upstream_config(UPSTREAM_CONFIG)
 
-    source_a, label_a, etag_a = resolve_contract_source(
+    source_a, label_a, etag_a = resolve_schema_source(
         mode="stable",
         config=config,
         upstream_url=None,
         upstream_file=None,
     )
-    source_b, label_b, etag_b = resolve_contract_source(
+    source_b, label_b, etag_b = resolve_schema_source(
         mode="stable",
         config=config,
         upstream_url=None,
@@ -220,11 +220,11 @@ def test_stable_mode_is_deterministic_offline():
     assert config.stable_version in label_a
     assert label_a == label_b
 
-    contract_a = load_spoolman_contract(source_a)
-    contract_b = load_stable_contract(config)
-    assert set(contract_a.fields) == set(contract_b.fields)
-    assert {name: (ast_unparse(field.annotation), field.required) for name, field in contract_a.fields.items()} == {
-        name: (ast_unparse(field.annotation), field.required) for name, field in contract_b.fields.items()
+    schema_a = load_spoolman_schema(source_a)
+    schema_b = load_stable_schema(config)
+    assert set(schema_a.fields) == set(schema_b.fields)
+    assert {name: (ast_unparse(field.annotation), field.required) for name, field in schema_a.fields.items()} == {
+        name: (ast_unparse(field.annotation), field.required) for name, field in schema_b.fields.items()
     }
 
 
@@ -236,7 +236,7 @@ def ast_unparse(node):
 
 def test_compare_external_filament_fields_reports_exact_drift():
     """Master/canary mode detects field and type drift vs the stable pin."""
-    stable = load_spoolman_contract(UPSTREAM_MODEL)
+    stable = load_spoolman_schema(UPSTREAM_MODEL)
 
     drifted_source = (
         UPSTREAM_MODEL.replace(
@@ -257,7 +257,7 @@ def test_compare_external_filament_fields_reports_exact_drift():
             '    spool_weight: float = Field(description="spool weight")',
         )
     )
-    canary = load_spoolman_contract(drifted_source)
+    canary = load_spoolman_schema(drifted_source)
     changes = compare_external_filament_fields(stable, canary)
     by_field = {(change.field, change.kind): change for change in changes}
 
@@ -280,17 +280,17 @@ def test_compare_external_filament_fields_reports_exact_drift():
     assert by_field[("spool_weight", "required_changed")].stable == "optional"
     assert by_field[("spool_weight", "required_changed")].canary == "required"
 
-    # Identical contracts produce no drift.
+    # Identical schemas produce no drift.
     assert compare_external_filament_fields(stable, stable) == []
 
 
 def test_compare_reports_enum_member_drift():
-    stable = load_spoolman_contract(UPSTREAM_MODEL)
+    stable = load_spoolman_schema(UPSTREAM_MODEL)
     canary_source = UPSTREAM_MODEL.replace(
         'METAL = "metal"',
         'METAL = "metal"\n    WOOD = "wood"',
     )
-    canary = load_spoolman_contract(canary_source)
+    canary = load_spoolman_schema(canary_source)
     changes = compare_external_filament_fields(stable, canary)
     assert any(
         change.field == "enum:SpoolType" and change.kind == "added" and change.canary == "wood" for change in changes
@@ -372,9 +372,9 @@ def test_cli_canary_diff_only_detects_master_drift(tmp_path, monkeypatch, capsys
 
 
 def test_verify_pin_integrity_matches_when_remote_equals_local():
-    """Pin integrity compares remote stable commit contract to local snapshot."""
+    """Pin integrity compares remote stable commit schema to local snapshot."""
     config = load_upstream_config(UPSTREAM_CONFIG)
-    # Remote full upstream files may include extra modules; field contracts must match.
+    # Remote full upstream files may include extra modules; field schemas must match.
     remote = STABLE_SNAPSHOT.read_text(encoding="utf-8")
     changes, label, etag = verify_pin_integrity(config, remote_source=remote)
     assert changes == []
@@ -439,56 +439,56 @@ def test_matches_annotation_shared_matcher_coverage():
     """Verify shared AST annotation matcher correctly handles primitives, float/int compat, bool, unions, lists, enums, Any."""
     import ast
 
-    contract = load_spoolman_contract(UPSTREAM_MODEL)
+    schema = load_spoolman_schema(UPSTREAM_MODEL)
 
     def parse_expr(expr_str: str) -> ast.expr:
         return ast.parse(expr_str, mode="eval").body
 
     # 1. Primitives: str, float/int compatibility, bool
     str_expr = parse_expr("str")
-    assert matches_annotation("hello", str_expr, contract) is True
-    assert matches_annotation(123, str_expr, contract) is False
-    assert matches_annotation(True, str_expr, contract) is False
+    assert matches_annotation("hello", str_expr, schema) is True
+    assert matches_annotation(123, str_expr, schema) is False
+    assert matches_annotation(True, str_expr, schema) is False
 
     float_expr = parse_expr("float")
-    assert matches_annotation(1.24, float_expr, contract) is True
-    assert matches_annotation(100, float_expr, contract) is True  # int compatible with float
-    assert matches_annotation(True, float_expr, contract) is False  # bool is not float
-    assert matches_annotation("1.24", float_expr, contract) is False
+    assert matches_annotation(1.24, float_expr, schema) is True
+    assert matches_annotation(100, float_expr, schema) is True  # int compatible with float
+    assert matches_annotation(True, float_expr, schema) is False  # bool is not float
+    assert matches_annotation("1.24", float_expr, schema) is False
 
     int_expr = parse_expr("int")
-    assert matches_annotation(100, int_expr, contract) is True
-    assert matches_annotation(1.24, int_expr, contract) is False
-    assert matches_annotation(True, int_expr, contract) is False
+    assert matches_annotation(100, int_expr, schema) is True
+    assert matches_annotation(1.24, int_expr, schema) is False
+    assert matches_annotation(True, int_expr, schema) is False
 
     bool_expr = parse_expr("bool")
-    assert matches_annotation(True, bool_expr, contract) is True
-    assert matches_annotation(False, bool_expr, contract) is True
-    assert matches_annotation(1, bool_expr, contract) is False
-    assert matches_annotation("true", bool_expr, contract) is False
+    assert matches_annotation(True, bool_expr, schema) is True
+    assert matches_annotation(False, bool_expr, schema) is True
+    assert matches_annotation(1, bool_expr, schema) is False
+    assert matches_annotation("true", bool_expr, schema) is False
 
     # 2. Optional/union values: T | None
     union_expr = parse_expr("str | None")
-    assert matches_annotation("hello", union_expr, contract) is True
-    assert matches_annotation(None, union_expr, contract) is True
-    assert matches_annotation(123, union_expr, contract) is False
+    assert matches_annotation("hello", union_expr, schema) is True
+    assert matches_annotation(None, union_expr, schema) is True
+    assert matches_annotation(123, union_expr, schema) is False
 
     # 3. List values: valid list[str], invalid scalar, invalid element type
     list_expr = parse_expr("list[str]")
-    assert matches_annotation(["a", "b"], list_expr, contract) is True
-    assert matches_annotation("a", list_expr, contract) is False
-    assert matches_annotation(["a", 123], list_expr, contract) is False
+    assert matches_annotation(["a", "b"], list_expr, schema) is True
+    assert matches_annotation("a", list_expr, schema) is False
+    assert matches_annotation(["a", 123], list_expr, schema) is False
 
     # 4. Enums: SpoolType, Finish, etc.
     spool_enum_expr = parse_expr("SpoolType")
-    assert matches_annotation("plastic", spool_enum_expr, contract) is True
-    assert matches_annotation("invalid_spool", spool_enum_expr, contract) is False
+    assert matches_annotation("plastic", spool_enum_expr, schema) is True
+    assert matches_annotation("invalid_spool", spool_enum_expr, schema) is False
 
     finish_enum_expr = parse_expr("Finish")
-    assert matches_annotation("matte", finish_enum_expr, contract) is True
-    assert matches_annotation("invalid_finish", finish_enum_expr, contract) is False
+    assert matches_annotation("matte", finish_enum_expr, schema) is True
+    assert matches_annotation("invalid_finish", finish_enum_expr, schema) is False
 
     # 5. Any
     any_expr = parse_expr("Any")
-    assert matches_annotation("anything", any_expr, contract) is True
-    assert matches_annotation(123, any_expr, contract) is True
+    assert matches_annotation("anything", any_expr, schema) is True
+    assert matches_annotation(123, any_expr, schema) is True

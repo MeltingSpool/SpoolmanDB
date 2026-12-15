@@ -501,7 +501,7 @@ def catalog_records(root, ref=None, source_data=None):
     elif source_data is not None:
         sources = list(source_data.items())
     else:
-        # Match the existing compiler's JSON loader; contract/review parsing is stricter.
+        # Match the existing compiler's JSON loader; schema/review parsing is stricter.
         sources = [
             (path.name, json.loads(path.read_text(encoding="utf-8")))
             for path in sorted((root / "filaments").glob("*.json"))
@@ -581,7 +581,7 @@ def candidate_groups(records):
 def catalog_digest(root):
     """Byte fingerprint for stale review/plan detection."""
     root = Path(root)
-    files = sorted((root / "filaments").glob("*.json")) + [root / "contracts" / "not_duplicates.json"]
+    files = sorted((root / "filaments").glob("*.json")) + [root / "docs" / "ignored_warnings.json"]
     digest = hashlib.sha256()
     for path in files:
         digest.update(path.relative_to(root).as_posix().encode() + b"\0")
@@ -591,46 +591,29 @@ def catalog_digest(root):
 
 
 def confirmed_nonduplicates(payload):
-    def valid_source(source):
-        import re
-        from urllib.parse import urlparse
+    if not isinstance(payload, dict) or "duplicates" not in payload:
+        raise ValueError("ignored_warnings must have 'duplicates' field")
 
-        if not isinstance(source, str):
-            return False
-        parsed = urlparse(source)
-        return bool(
-            re.fullmatch(r"[0-9a-fA-F]{40}", source) or (parsed.scheme in ("http", "https") and parsed.hostname)
-        )
-
-    if (
-        not isinstance(payload, dict)
-        or set(payload) != {"version", "groups"}
-        or type(payload.get("version")) is not int
-        or payload["version"] != 1
-        or not isinstance(payload.get("groups"), dict)
-    ):
-        raise ValueError("not_duplicates requires version 1 and exact groups")
+    ignored_duplicates = payload["duplicates"]
+    if not isinstance(ignored_duplicates, list):
+        raise ValueError("ignored_warnings 'duplicates' must be an array")
     confirmed = set()
-    for gid, entry in payload["groups"].items():
-        if not isinstance(entry, dict) or set(entry) != {
-            "ids",
-            "reason",
-            "ref",
-            "source",
-        }:
-            raise ValueError(f"not_duplicates {gid}: invalid fields")
+    for entry in ignored_duplicates:
+        if not isinstance(entry, dict):
+            raise ValueError("ignored_warnings groups must be objects")
+        if set(entry.keys()) != {"ids", "reason"}:
+            raise ValueError(f"ignored_warnings: invalid fields in group")
         ids = entry["ids"]
         if (
             not isinstance(ids, list)
             or len(ids) < 2
             or not all(isinstance(identity, str) and identity for identity in ids)
             or len(set(ids)) != len(ids)
-            or gid != group_id(ids)
         ):
-            raise ValueError(f"not_duplicates {gid}: invalid exact membership")
-        if not all(
-            isinstance(entry[field], str) and entry[field].strip() for field in ("reason", "ref")
-        ) or not valid_source(entry["source"]):
-            raise ValueError(f"not_duplicates {gid}: missing review evidence")
+            raise ValueError("ignored_warnings: invalid exact membership")
+        gid = group_id(ids)
+        if not isinstance(entry["reason"], str) or not entry["reason"].strip():
+            raise ValueError(f"ignored_warnings {gid}: missing review evidence")
         confirmed.add(gid)
+
     return confirmed

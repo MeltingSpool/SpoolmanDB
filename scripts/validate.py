@@ -15,6 +15,7 @@ from unidecode import unidecode
 
 from scripts.lib.data_semantics import check_source_data_semantics
 from scripts.lib.duplicate_guard import check_duplicate_candidates
+from scripts.lib.ignored_warnings import compute_warning_hash, get_ignored_warning_ids, load_ignored_warnings
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
 PLACEHOLDER = "{color_name}"
@@ -299,16 +300,26 @@ def print_findings(
     where: str,
     errors: list[tuple[str, str | None]],
     warnings: list[tuple[str, str | None]],
+    ignored_ids: set | None = None,
 ) -> bool:
     """Print lint findings; return True if any error was found."""
     for message, hint in errors:
         print(f"ERROR {label}: {where}: {message}")
         if hint:
             print(f"  Hint: {hint}")
+
+    # Filter warnings based on ignored_ids
+    if ignored_ids is None:
+        ignored_ids = set()
+
     for message, hint in warnings:
+        warning_hash = compute_warning_hash(label, message)
+        if warning_hash in ignored_ids:
+            continue
         print(f"WARN {label}: {where}: {message}")
         if hint:
             print(f"  Hint: {hint}")
+
     return bool(errors)
 
 
@@ -333,9 +344,12 @@ def validate_against(
         return False
 
 
-def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> bool:
+def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict], ignored_ids: set | None = None) -> bool:
     """Run schema and name/color/number checks over already-loaded source files."""
     all_valid = True
+
+    if ignored_ids is None:
+        ignored_ids = set()
 
     for fname, data in sources.items():
         try:
@@ -361,18 +375,21 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
                         manufacturer,
                         len(filament["colors"]),
                     ),
+                    ignored_ids,
                 ):
                     all_valid = False
                 if print_findings(
                     "multicolor",
                     where,
                     *check_multicolor_name(filament),
+                    ignored_ids,
                 ):
                     all_valid = False
                 if print_findings(
                     "colors",
                     where,
                     *check_colors(filament),
+                    ignored_ids,
                 ):
                     all_valid = False
                 # density/weights/diameters are schema-required, so present
@@ -381,6 +398,7 @@ def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict]) -> b
                     "numbers",
                     where,
                     *check_numbers(filament),
+                    ignored_ids,
                 ):
                     all_valid = False
         except Exception as e:
@@ -433,8 +451,17 @@ def main():
             print(e)
             success = False
 
+    # Load ignored warnings
+    ignored_ids: set = set()
+    try:
+        ignored_warnings = load_ignored_warnings(ROOT)
+        ignored_ids = get_ignored_warning_ids(ignored_warnings)
+    except ValueError:
+        # If the file is malformed, treat all warnings as active
+        pass
+
     print("\nValidating filaments directory...")
-    if lint_sources(filaments_schema_path, load_json(filaments_schema_path), sources):
+    if lint_sources(filaments_schema_path, load_json(filaments_schema_path), sources, ignored_ids):
         print("✓ All filaments are valid against JSON schema.")
     else:
         # lint_sources will print errors as found
@@ -446,6 +473,7 @@ def main():
         materials_data_path,
         source_data=sources,
         materials_data=materials,
+        ignored_warnings_root=ROOT,
     )
     for warn in sem_warnings:
         print(f"WARN semantics: {warn}")

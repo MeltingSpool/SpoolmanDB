@@ -11,7 +11,7 @@ def git_catalog(tmp_path):
         return subprocess.run(["git", *args], cwd=tmp_path, check=True, capture_output=True, text=True).stdout.strip()
 
     (tmp_path / "filaments").mkdir()
-    (tmp_path / "contracts").mkdir()
+    (tmp_path / "docs").mkdir()
     definition = {
         "name": "PETG {color_name}",
         "material": "PETG",
@@ -22,7 +22,7 @@ def git_catalog(tmp_path):
     }
     source = tmp_path / "filaments/acme.json"
     source.write_text(json.dumps({"manufacturer": "Acme", "filaments": [definition]}))
-    (tmp_path / "contracts/not_duplicates.json").write_text(json.dumps({"version": 1, "groups": {}}))
+    (tmp_path / "docs/ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
     git("init")
     git("config", "user.name", "Fixture")
     git("config", "user.email", "fixture@example.invalid")
@@ -78,19 +78,17 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     groups = catalog.candidate_groups(catalog.catalog_records(root))
     gid, rows = next(iter(groups.items()))
-    path = root / "contracts/not_duplicates.json"
+    path = root / "docs/ignored_warnings.json"
     path.write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    gid: {
+                "duplicates": [
+                    {
                         "ids": [row["record"]["id"] for row in rows],
                         "reason": "different confirmed products",
-                        "ref": "owner review",
-                        "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )
@@ -101,7 +99,7 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
 
 def test_malformed_exemption_fails_closed(git_catalog):
     root, _ = git_catalog
-    (root / "contracts/not_duplicates.json").write_text('{"version":1,"groups":{"all":{"manufacturer":"Acme"}}}')
+    (root / "docs/ignored_warnings.json").write_text('{"duplicates":[{"manufacturer":"Acme"}],"warnings":[]}')
     assert guard(root)[0]
 
 
@@ -110,18 +108,16 @@ def test_auditor_skips_only_reviewed_exact_group(git_catalog):
     add_duplicate(root)
     audit = importlib.import_module("scripts.audit_duplicates").audit_brand
     group = audit(root, "acme")["groups"][0]
-    (root / "contracts/not_duplicates.json").write_text(
+    (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    group["group_id"]: {
+                "duplicates": [
+                    {
                         "ids": group["ids"],
                         "reason": "different confirmed products",
-                        "ref": "owner review",
-                        "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )

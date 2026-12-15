@@ -9,7 +9,7 @@ from scripts.audit_duplicates import audit_all
 @pytest.fixture
 def duplicate_catalog(tmp_path):
     (tmp_path / "filaments").mkdir()
-    (tmp_path / "contracts").mkdir()
+    (tmp_path / "docs").mkdir()
     definition = {
         "name": "PETG {color_name}",
         "material": "PETG",
@@ -29,7 +29,7 @@ def duplicate_catalog(tmp_path):
             }
         )
     )
-    (tmp_path / "contracts/not_duplicates.json").write_text(json.dumps({"version": 1, "groups": {}}))
+    (tmp_path / "docs/ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
 
     return tmp_path
 
@@ -56,18 +56,16 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(catalog.candidate_groups(catalog.catalog_records(root)).items()))
     ids = [row["record"]["id"] for row in rows]
-    (root / "contracts/not_duplicates.json").write_text(
+    (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    gid: {
+                "duplicates": [
+                    {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "ref": "evidence",
-                        "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )
@@ -79,18 +77,16 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(catalog.candidate_groups(catalog.catalog_records(root)).items()))
     ids = [row["record"]["id"] for row in rows]
-    (root / "contracts/not_duplicates.json").write_text(
+    (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    gid: {
+                "duplicates": [
+                    {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "ref": "evidence",
-                        "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )
@@ -117,18 +113,16 @@ def test_full_audit_reports_not_duplicate(duplicate_catalog):
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(catalog.candidate_groups(catalog.catalog_records(root)).items()))
     ids = [row["record"]["id"] for row in rows]
-    (root / "contracts/not_duplicates.json").write_text(
+    (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    gid: {
+                "duplicates": [
+                    {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "ref": "evidence",
-                        "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )

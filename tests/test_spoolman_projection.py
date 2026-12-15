@@ -1,12 +1,12 @@
-"""Unit tests for strict Spoolman contract projection architecture."""
+"""Unit tests for strict Spoolman schema projection architecture."""
 
 import json
 from pathlib import Path
 import pytest
 
-from scripts.check_spoolman_compat import load_spoolman_contract
+from scripts.check_spoolman_compat import load_spoolman_schema
 from scripts.project_spoolman import (
-    get_native_contract,
+    get_native_schema,
     project_compiled_records,
     project_single_record,
 )
@@ -46,8 +46,8 @@ def sample_community_record():
 
 def test_native_field_projection_and_extension_stripping(sample_community_record):
     """1. Native fields retained, extension fields stripped, public ID preserved exactly."""
-    contract = get_native_contract()
-    projected = project_single_record(sample_community_record, contract)
+    schema = get_native_schema()
+    projected = project_single_record(sample_community_record, schema)
 
     # Public ID preserved exactly
     assert projected["id"] == "branda_pla_plared_1000_175_n"
@@ -90,10 +90,10 @@ def test_project_entire_committed_filaments_json_dataset():
             records.extend(get_filaments_from_data(load_json(file)))
         records.sort(key=lambda x: (x["manufacturer"], x["material"], x["name"]))
 
-    contract = get_native_contract()
+    schema = get_native_schema()
 
     # Project the entire dataset
-    projected_list = project_compiled_records(records, contract)
+    projected_list = project_compiled_records(records, schema)
     assert len(projected_list) == len(records)
 
     # Assert all IDs are preserved exactly and in the same order
@@ -101,8 +101,8 @@ def test_project_entire_committed_filaments_json_dataset():
     proj_ids = [p["id"] for p in projected_list]
     assert src_ids == proj_ids
 
-    # Assert every projected key belongs to pinned contract.fields
-    native_keys = set(contract.fields.keys())
+    # Assert every projected key belongs to pinned schema.fields
+    native_keys = set(schema.fields.keys())
     for item in projected_list:
         item_keys = set(item.keys())
         assert item_keys.issubset(native_keys)
@@ -110,9 +110,9 @@ def test_project_entire_committed_filaments_json_dataset():
         assert "country_of_origin" not in item
 
 
-def test_future_contract_field_behavior(sample_community_record):
-    """9. Future contract field behavior: if contract adds a new native field, projection includes and validates it."""
-    future_contract_source = """
+def test_future_schema_field_behavior(sample_community_record):
+    """9. Future schema field behavior: if schema adds a new native field, projection includes and validates it."""
+    future_schema_source = """
 from enum import Enum
 
 from pydantic import BaseModel, Field, RootModel
@@ -144,10 +144,10 @@ class ExternalFilament(BaseModel):
 class ExternalFilamentsFile(RootModel):
     root: list[ExternalFilament] = Field(...)
 """
-    future_contract = load_spoolman_contract(future_contract_source)
-    assert "sds_url" in future_contract.fields
+    future_schema = load_spoolman_schema(future_schema_source)
+    assert "sds_url" in future_schema.fields
 
-    projected = project_single_record(sample_community_record, future_contract)
+    projected = project_single_record(sample_community_record, future_schema)
     assert projected["sds_url"] == "https://example.com/sds.pdf"
     assert "tds_url" not in projected
     assert "is_refill" not in projected
