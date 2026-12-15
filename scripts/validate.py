@@ -39,6 +39,7 @@ from scripts.lib.data_semantics import (  # noqa: E402
     check_duplicate_gtins,
     check_filament_semantics,
     check_materials_fillers,
+    known_materials,
 )
 from scripts.lib.duplicate_guard import check_duplicate_candidates  # noqa: E402
 from scripts.lib.ignored_warnings import compute_warning_hash, load_ignored_ids  # noqa: E402
@@ -246,12 +247,6 @@ def _make_validator(schema: dict) -> jsonschema.Draft202012Validator:
     return jsonschema.Draft202012Validator(schema, format_checker=FORMAT_CHECKER)
 
 
-def _known_materials(materials_data) -> tuple[set, set]:
-    valid_materials = {m["material"] for m in materials_data if "material" in m}
-    valid_materials_lower = {m["material"].lower() for m in materials_data if "material" in m}
-    return valid_materials, valid_materials_lower
-
-
 # ---------------------------------------------------------------------------
 # Per-file processing
 # ---------------------------------------------------------------------------
@@ -351,7 +346,7 @@ def main():
 
     filaments_schema = load_json(filaments_schema_path)
     validator = _make_validator(filaments_schema)
-    valid_materials, valid_materials_lower = _known_materials(materials)
+    valid_materials, valid_materials_lower = known_materials(materials)
 
     print(paint(f"Filaments ({len(sources)} files)", "bold"))
     for fname, data in sources:

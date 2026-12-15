@@ -331,7 +331,7 @@ def check_numbers(
     return errors, warnings
 
 
-def _known_materials(materials_data: dict) -> Tuple[set, set]:
+def known_materials(materials_data: dict) -> Tuple[set, set]:
     """Return (valid_materials, valid_materials_lower) from a parsed materials.json."""
     valid_materials = {m["material"] for m in materials_data if "material" in m}
     valid_materials_lower = {m["material"].lower() for m in materials_data if "material" in m}
@@ -341,7 +341,7 @@ def _known_materials(materials_data: dict) -> Tuple[set, set]:
 def check_materials_fillers(materials_data: dict, materials_path: Path) -> List[str]:
     """Errors for filler-only entries in materials.json (a filler is not a polymer)."""
     errors: List[str] = []
-    valid_materials, _ = _known_materials(materials_data)
+    valid_materials, _ = known_materials(materials_data)
     for mat in sorted(valid_materials):
         if FILLER_ONLY.fullmatch(mat.strip()):
             errors.append(
@@ -495,7 +495,7 @@ def check_source_data_semantics(
             errors.append(f"Failed to load materials from {materials_path}: {exc}")
             return errors, warnings
 
-    valid_materials, valid_materials_lower = _known_materials(materials_data)
+    valid_materials, valid_materials_lower = known_materials(materials_data)
     errors.extend(check_materials_fillers(materials_data, materials_path))
 
     if source_data is not None:
