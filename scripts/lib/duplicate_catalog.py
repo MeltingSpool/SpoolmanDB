@@ -615,7 +615,6 @@ def confirmed_nonduplicates(payload):
         if not isinstance(entry, dict) or set(entry) != {
             "ids",
             "reason",
-            "ref",
             "source",
         }:
             raise ValueError(f"not_duplicates {gid}: invalid fields")
@@ -628,9 +627,7 @@ def confirmed_nonduplicates(payload):
             or gid != group_id(ids)
         ):
             raise ValueError(f"not_duplicates {gid}: invalid exact membership")
-        if not all(
-            isinstance(entry[field], str) and entry[field].strip() for field in ("reason", "ref")
-        ) or not valid_source(entry["source"]):
+        if not isinstance(entry["reason"], str) and entry["reason"].strip() or not valid_source(entry["source"]):
             raise ValueError(f"not_duplicates {gid}: missing review evidence")
         confirmed.add(gid)
     return confirmed
