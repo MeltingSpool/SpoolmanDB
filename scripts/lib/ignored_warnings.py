@@ -22,13 +22,8 @@ def load_ignored_warnings(root: Path) -> dict:
             "duplicates": data.get("duplicates", []),
             "warnings": data.get("warnings", []),
         }
-    except (ValueError, OSError, KeyError, TypeError) as exc:
+    except (ValueError, OSError) as exc:
         raise ValueError(f"Failed to load ignored_warnings.json: {exc}")
-
-
-def get_ignored_warning_ids(ignored_warnings: dict) -> set:
-    """Extract set of ignored warning IDs from the configuration."""
-    return {w["id"] for w in ignored_warnings.get("warnings", [])}
 
 
 def load_ignored_ids(root: Path) -> set:
@@ -37,7 +32,7 @@ def load_ignored_ids(root: Path) -> set:
     A malformed file means nothing is ignored.
     """
     try:
-        return get_ignored_warning_ids(load_ignored_warnings(root))
+        return {w["id"] for w in load_ignored_warnings(root)["warnings"]}
     except ValueError:
         return set()
 
@@ -56,15 +51,6 @@ def compute_warning_hash(warning_type: str, message: str) -> str:
     return hashlib.sha256(content.encode("utf-8")).hexdigest()
 
 
-def create_ignored_warning_entry(warning_hash: str, message: str, reason: str) -> dict:
-    """Create an entry for the ignored warnings array."""
-    return {
-        "id": warning_hash,
-        "message": message,
-        "reason": reason,
-    }
-
-
 def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str) -> str:
     """Add a warning to the ignore list.
 
@@ -81,9 +67,7 @@ def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str
     ignored = load_ignored_warnings(root)
 
     warning_hash = compute_warning_hash(warning_type, message)
-    if "warnings" not in ignored:
-        ignored["warnings"] = []
-    ignored["warnings"].append(create_ignored_warning_entry(warning_hash, message, reason))
+    ignored["warnings"].append({"id": warning_hash, "message": message, "reason": reason})
 
     # Write back with proper formatting
     path.write_text(
@@ -106,9 +90,6 @@ def remove_ignored_warning(root: Path, warning_hash: str) -> bool:
     path = root / "docs" / "ignored_warnings.json"
     ignored = load_ignored_warnings(root)
 
-    if "warnings" not in ignored:
-        return False
-
     for i, w in enumerate(ignored["warnings"]):
         if w.get("id") == warning_hash:
             del ignored["warnings"][i]
@@ -123,4 +104,4 @@ def remove_ignored_warning(root: Path, warning_hash: str) -> bool:
 def list_ignored_warnings(root: Path) -> dict:
     """List all ignored warnings."""
     ignored = load_ignored_warnings(root)
-    return {w["id"]: w for w in ignored.get("warnings", [])}
+    return {w["id"]: w for w in ignored["warnings"]}
