@@ -602,32 +602,67 @@ def confirmed_nonduplicates(payload):
             re.fullmatch(r"[0-9a-fA-F]{40}", source) or (parsed.scheme in ("http", "https") and parsed.hostname)
         )
 
-    if (
-        not isinstance(payload, dict)
-        or set(payload) != {"version", "groups"}
-        or type(payload.get("version")) is not int
-        or payload["version"] != 1
-        or not isinstance(payload.get("groups"), dict)
-    ):
-        raise ValueError("not_duplicates requires version 1 and exact groups")
+    if not isinstance(payload, dict) or "groups" not in payload:
+        raise ValueError("ignored_warnings must have 'groups' field")
+
+    groups = payload["groups"]
+
+    # Handle legacy format with dictionary groups
+    if isinstance(groups, dict):
+        if "version" in payload:
+            if payload["version"] != 1:
+                raise ValueError("ignored_warnings requires version 1")
+            groups_payload = groups
+        else:
+            groups_payload = groups
+    # Handle new format with array groups
+    elif isinstance(groups, list):
+        groups_payload = groups
+    else:
+        raise ValueError("ignored_warnings 'groups' must be an object or array")
+
     confirmed = set()
-    for gid, entry in payload["groups"].items():
-        if not isinstance(entry, dict) or set(entry) != {
-            "ids",
-            "reason",
-            "source",
-        }:
-            raise ValueError(f"not_duplicates {gid}: invalid fields")
-        ids = entry["ids"]
-        if (
-            not isinstance(ids, list)
-            or len(ids) < 2
-            or not all(isinstance(identity, str) and identity for identity in ids)
-            or len(set(ids)) != len(ids)
-            or gid != group_id(ids)
-        ):
-            raise ValueError(f"not_duplicates {gid}: invalid exact membership")
-        if not isinstance(entry["reason"], str) and entry["reason"].strip() or not valid_source(entry["source"]):
-            raise ValueError(f"not_duplicates {gid}: missing review evidence")
-        confirmed.add(gid)
+
+    if isinstance(groups_payload, dict):
+        # Legacy dictionary format
+        for gid, entry in groups_payload.items():
+            if not isinstance(entry, dict) or set(entry) != {
+                "ids",
+                "reason",
+                "source",
+            }:
+                raise ValueError(f"ignored_warnings {gid}: invalid fields")
+            ids = entry["ids"]
+            if (
+                not isinstance(ids, list)
+                or len(ids) < 2
+                or not all(isinstance(identity, str) and identity for identity in ids)
+                or len(set(ids)) != len(ids)
+                or gid != group_id(ids)
+            ):
+                raise ValueError(f"ignored_warnings {gid}: invalid exact membership")
+            if not isinstance(entry["reason"], str) and entry["reason"].strip() or not valid_source(entry["source"]):
+                raise ValueError(f"ignored_warnings {gid}: missing review evidence")
+            confirmed.add(gid)
+    else:
+        # New array format
+        for entry in groups_payload:
+            if not isinstance(entry, dict):
+                raise ValueError("ignored_warnings groups must be objects")
+            if set(entry.keys()) != {"id", "ids", "reason", "source"}:
+                raise ValueError(f"ignored_warnings: invalid fields in group")
+            ids = entry["ids"]
+            gid = entry["id"]
+            if (
+                not isinstance(ids, list)
+                or len(ids) < 2
+                or not all(isinstance(identity, str) and identity for identity in ids)
+                or len(set(ids)) != len(ids)
+                or gid != group_id(ids)
+            ):
+                raise ValueError(f"ignored_warnings {gid}: invalid exact membership")
+            if not isinstance(entry["reason"], str) and entry["reason"].strip() or not valid_source(entry["source"]):
+                raise ValueError(f"ignored_warnings {gid}: missing review evidence")
+            confirmed.add(gid)
+
     return confirmed

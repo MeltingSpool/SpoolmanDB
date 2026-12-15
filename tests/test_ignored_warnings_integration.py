@@ -58,17 +58,18 @@ class TestIgnoredWarningsIntegration:
         warning_msg = warnings[0]
         warning_hash = compute_warning_hash("semantics", warning_msg)
 
-        # Create ignored_warnings.json with this warning
+        # Create ignored_warnings.json with this warning (new array format)
         (docs_dir / "ignored_warnings.json").write_text(
             json.dumps({
-                "version": 1,
-                "warnings": {
-                    warning_hash: {
+                "groups": [],
+                "warnings": [
+                    {
+                        "id": warning_hash,
                         "message": warning_msg,
                         "reason": "Test: duplicate GTIN is intentional",
                         "source": "http://example.com",
                     }
-                },
+                ],
             })
         )
 
@@ -138,14 +139,15 @@ class TestIgnoredWarningsIntegration:
         # Create ignored_warnings.json with only the duplicate GTIN warning ignored
         (docs_dir / "ignored_warnings.json").write_text(
             json.dumps({
-                "version": 1,
-                "warnings": {
-                    dup_warning_hash: {
+                "groups": [],
+                "warnings": [
+                    {
+                        "id": dup_warning_hash,
                         "message": warnings1[0],
                         "reason": "Test: duplicate GTIN is intentional",
                         "source": "http://example.com",
                     }
-                },
+                ],
             })
         )
 

@@ -14,7 +14,7 @@ def duplicate_review_state(root, rows=None, source_data=None):
     """Check the confirmed non-duplicates and return current exact membership classes."""
     root = Path(root)
     current = candidate_groups(catalog_records(root, source_data=source_data) if rows is None else rows)
-    path = root / "docs" / "not_duplicates.json"
+    path = root / "docs" / "ignored_warnings.json"
     confirmed = confirmed_nonduplicates(json.loads(path.read_text(encoding="utf-8")))
     return current, confirmed
 

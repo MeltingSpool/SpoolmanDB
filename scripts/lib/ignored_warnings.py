@@ -6,22 +6,29 @@ from pathlib import Path
 
 
 def load_ignored_warnings(root: Path) -> dict:
-    """Load ignored warnings configuration from docs/ignored_warnings.json."""
+    """Load ignored warnings configuration from docs/ignored_warnings.json.
+
+    The format uses arrays instead of dictionaries for groups and warnings.
+    """
     path = root / "docs" / "ignored_warnings.json"
     if not path.exists():
-        return {"version": 1, "warnings": {}}
+        return {"groups": [], "warnings": []}
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
-        if not isinstance(data, dict) or data.get("version") != 1:
-            raise ValueError("ignored_warnings.json must have version 1")
-        return data
+        if not isinstance(data, dict):
+            raise ValueError("ignored_warnings.json must be a JSON object")
+        # Return the full structure (groups is legacy, warnings is for ignored warnings)
+        return {
+            "groups": data.get("groups", []),
+            "warnings": data.get("warnings", []),
+        }
     except (ValueError, OSError, KeyError, TypeError) as exc:
         raise ValueError(f"Failed to load ignored_warnings.json: {exc}")
 
 
 def get_ignored_warning_ids(ignored_warnings: dict) -> set:
     """Extract set of ignored warning IDs from the configuration."""
-    return set(ignored_warnings.get("warnings", {}).keys())
+    return {w["id"] for w in ignored_warnings.get("warnings", [])}
 
 
 def compute_warning_hash(warning_type: str, message: str) -> str:
@@ -39,8 +46,9 @@ def compute_warning_hash(warning_type: str, message: str) -> str:
 
 
 def create_ignored_warning_entry(warning_hash: str, message: str, source: str, reason: str) -> dict:
-    """Create an entry for the ignored warnings file."""
+    """Create an entry for the ignored warnings array."""
     return {
+        "id": warning_hash,
         "message": message,
         "source": source,
         "reason": reason,
@@ -95,9 +103,9 @@ def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str
     ignored = load_ignored_warnings(root)
 
     warning_hash = compute_warning_hash(warning_type, message)
-    ignored["warnings"][warning_hash] = create_ignored_warning_entry(
-        warning_hash, message, source, reason
-    )
+    if "warnings" not in ignored:
+        ignored["warnings"] = []
+    ignored["warnings"].append(create_ignored_warning_entry(warning_hash, message, source, reason))
 
     # Write back with proper formatting
     path.write_text(
@@ -120,17 +128,21 @@ def remove_ignored_warning(root: Path, warning_hash: str) -> bool:
     path = root / "docs" / "ignored_warnings.json"
     ignored = load_ignored_warnings(root)
 
-    if warning_hash in ignored["warnings"]:
-        del ignored["warnings"][warning_hash]
-        path.write_text(
-            json.dumps(ignored, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-        )
-        return True
+    if "warnings" not in ignored:
+        return False
+
+    for i, w in enumerate(ignored["warnings"]):
+        if w.get("id") == warning_hash:
+            del ignored["warnings"][i]
+            path.write_text(
+                json.dumps(ignored, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
+            return True
     return False
 
 
 def list_ignored_warnings(root: Path) -> dict:
     """List all ignored warnings."""
     ignored = load_ignored_warnings(root)
-    return ignored.get("warnings", {})
+    return {w["id"]: w for w in ignored.get("warnings", [])}

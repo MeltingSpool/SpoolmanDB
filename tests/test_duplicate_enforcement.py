@@ -29,7 +29,7 @@ def duplicate_catalog(tmp_path):
             }
         )
     )
-    (tmp_path / "docs/not_duplicates.json").write_text(json.dumps({"version": 1, "groups": {}}))
+    (tmp_path / "docs/ignored_warnings.json").write_text(json.dumps({"groups": [], "warnings": []}))
 
     return tmp_path
 
@@ -56,17 +56,18 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(catalog.candidate_groups(catalog.catalog_records(root)).items()))
     ids = [row["record"]["id"] for row in rows]
-    (root / "docs/not_duplicates.json").write_text(
+    (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    gid: {
+                "groups": [
+                    {
+                        "id": gid,
                         "ids": ids,
                         "reason": "Reviewed distinct products",
                         "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )
@@ -78,17 +79,18 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(catalog.candidate_groups(catalog.catalog_records(root)).items()))
     ids = [row["record"]["id"] for row in rows]
-    (root / "docs/not_duplicates.json").write_text(
+    (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    gid: {
+                "groups": [
+                    {
+                        "id": gid,
                         "ids": ids,
                         "reason": "Reviewed distinct products",
                         "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )
@@ -115,17 +117,18 @@ def test_full_audit_reports_not_duplicate(duplicate_catalog):
     catalog = importlib.import_module("scripts.lib.duplicate_catalog")
     gid, rows = next(iter(catalog.candidate_groups(catalog.catalog_records(root)).items()))
     ids = [row["record"]["id"] for row in rows]
-    (root / "docs/not_duplicates.json").write_text(
+    (root / "docs/ignored_warnings.json").write_text(
         json.dumps(
             {
-                "version": 1,
-                "groups": {
-                    gid: {
+                "groups": [
+                    {
+                        "id": gid,
                         "ids": ids,
                         "reason": "Reviewed distinct products",
                         "source": "a" * 40,
                     }
-                },
+                ],
+                "warnings": [],
             }
         )
     )
