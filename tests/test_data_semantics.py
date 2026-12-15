@@ -192,31 +192,40 @@ def test_duplicate_ean_reporting(tmp_path):
     assert "Duplicate GTIN '4006381333931'" in warnings[0]
 
 
-def test_country_of_origin_requires_iso_alpha2(tmp_path):
+def test_country_of_origin_enforced_by_schema():
+    # ``country_of_origin`` is validated by the schema's ISO 3166-1 alpha-2 enum,
+    # not by the semantic layer, so an invalid code is a schema error.
+    import jsonschema
+
+    schema = json.loads((ROOT / "filaments.schema.json").read_text(encoding="utf-8"))
+    filament = {
+        "name": "PLA {color_name}",
+        "material": "PLA",
+        "density": 1.24,
+        "weights": [{"weight": 1000}],
+        "diameters": [1.75],
+        "colors": [{"name": "Red", "hex": "FF0000"}],
+    }
+
+    # A valid code passes the schema.
+    good = {"manufacturer": "BrandA", "filaments": [{**filament, "country_of_origin": "CN"}]}
+    jsonschema.validate(instance=good, schema=schema)
+
+    # A non-code fails the schema.
+    bad = {"manufacturer": "BrandB", "filaments": [{**filament, "country_of_origin": "China"}]}
+    with pytest.raises(jsonschema.ValidationError):
+        jsonschema.validate(instance=bad, schema=schema)
+
+
+def test_semantics_does_not_duplicate_schema_country_check(tmp_path):
+    # The semantic layer must not re-check ``country_of_origin`` (the schema owns it);
+    # an invalid code produces no *semantic* error.
     filaments_dir = tmp_path / "filaments"
     filaments_dir.mkdir()
     materials_file = tmp_path / "materials.json"
     materials_file.write_text(json.dumps([{"material": "PLA", "density": 1.24}]), encoding="utf-8")
 
-    valid = {
-        "manufacturer": "BrandA",
-        "filaments": [
-            {
-                "name": "PLA {color_name}",
-                "material": "PLA",
-                "density": 1.24,
-                "weights": [{"weight": 1000}],
-                "diameters": [1.75],
-                "colors": [{"name": "Red", "hex": "FF0000"}],
-                "country_of_origin": "CN",
-            }
-        ],
-    }
-    (filaments_dir / "valid.json").write_text(json.dumps(valid), encoding="utf-8")
-    errors, _ = check_source_data_semantics(filaments_dir, materials_file)
-    assert errors == []
-
-    invalid = {
+    data = {
         "manufacturer": "BrandB",
         "filaments": [
             {
@@ -230,7 +239,6 @@ def test_country_of_origin_requires_iso_alpha2(tmp_path):
             }
         ],
     }
-    (filaments_dir / "invalid.json").write_text(json.dumps(invalid), encoding="utf-8")
+    (filaments_dir / "invalid.json").write_text(json.dumps(data), encoding="utf-8")
     errors, _ = check_source_data_semantics(filaments_dir, materials_file)
-    assert any("invalid country_of_origin 'China'" in e for e in errors)
-    assert any("ISO 3166-1 alpha-2" in e for e in errors)
+    assert not any("country_of_origin" in e for e in errors)
