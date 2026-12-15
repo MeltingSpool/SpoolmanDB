@@ -1,16 +1,15 @@
-"""Tests for validate.py with ignored warnings."""
+"""Tests for the validator with ignored warnings."""
 
-import json
-import pytest
 import io
 from contextlib import redirect_stdout
 
-from scripts.validate import check_colors, check_numbers, check_filament_name, print_findings
+from scripts.lib.data_semantics import check_colors, check_filament_name, check_numbers
 from scripts.lib.ignored_warnings import compute_warning_hash
+from scripts.validate import Report, _print_file_section
 
 
 class TestValidateIgnoredWarnings:
-    """Test that validate.py correctly filters ignored warnings."""
+    """Test that the validator correctly filters ignored warnings."""
 
     def test_check_colors_produces_warnings(self, tmp_path):
         """Pure CSS color warnings should be producible."""
@@ -42,25 +41,26 @@ class TestValidateIgnoredWarnings:
         assert len(warnings) == 1
         assert "repeats the material name" in warnings[0][1]
 
-    def test_print_findings_filters_warnings(self, tmp_path):
-        """print_findings should filter warnings based on ignored_ids."""
-        errors = []
+    def test_ignored_warnings_are_filtered_from_output(self, tmp_path):
+        """Warnings whose hash is ignored should not be rendered."""
         warnings = [
             ("Warning 1", "hint1"),
             ("Warning 2", "hint2"),
             ("Warning 3", "hint3"),
         ]
 
-        # Compute hashes
-        hashes = {compute_warning_hash("test", w[0]): w[0] for w in warnings}
-
         # Ignore warnings 1 and 3
-        ignored_ids = {list(hashes.keys())[0], list(hashes.keys())[2]}
+        ignored_ids = {compute_warning_hash("test", w[0]) for w in (warnings[0], warnings[2])}
+
+        report = Report(ignored_ids)
+        for message, hint in warnings:
+            report.add("warning", "test", "test_file", message, "", hint)
+        assert report.ignored_count == 2
 
         # Capture output
         output = io.StringIO()
         with redirect_stdout(output):
-            result = print_findings("test", "test_file", errors, warnings, ignored_ids)
+            _print_file_section("test_file", report.warnings)
 
         output_text = output.getvalue()
 
@@ -68,4 +68,3 @@ class TestValidateIgnoredWarnings:
         assert "Warning 1" not in output_text
         assert "Warning 2" in output_text
         assert "Warning 3" not in output_text
-        assert not result  # No errors, so returns False

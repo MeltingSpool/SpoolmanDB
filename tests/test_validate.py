@@ -1,17 +1,14 @@
 import json
-
 from pathlib import Path
 
-from scripts.validate import (
-    Report,
-    _file_findings,
-    _make_validator,
+from scripts.lib.data_semantics import (
     check_colors,
     check_filament_name,
     check_multicolor_name,
     check_numbers,
-    compute_warning_hash,
 )
+from scripts.lib.ignored_warnings import compute_warning_hash
+from scripts.validate import Report, _file_findings, _make_validator
 
 ROOT = Path(__file__).parent.parent
 
@@ -136,7 +133,7 @@ def test_check_numbers_copies_lint_rules():
     assert any("outside the usual" in w[1] for w in warnings)
     assert any("is outside 150-450" in e[1] for e in errors)
     assert any("lies outside its own" in e[1] for e in errors)
-    # Reversed ranges (min > max) are reported by check_source_data_semantics,
+    # Reversed ranges (min > max) are reported by check_filament_semantics,
     # not check_numbers.
 
     errors, warnings = check_numbers(
@@ -250,7 +247,6 @@ def test_file_findings_handles_per_filament_semantics():
         data,
         "filaments/branda.json",
         _make_validator(schema),
-        "BrandA",
         {"PLA"},
         {"pla"},
     )

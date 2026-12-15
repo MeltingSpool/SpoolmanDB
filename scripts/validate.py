@@ -107,7 +107,7 @@ def _check_uri(val):
 @dataclass
 class Finding:
     severity: str  # "error" | "warning"
-    category: str  # "schema", "filename", "name", "multicolor", "colors", "density",
+    category: str  # "schema", "semantics", "name", "multicolor", "colors", "density",
     # "temp", "entries", "material", "gtin", "duplicates"
     file: str
     message: str
@@ -124,14 +124,24 @@ class Report:
         self.ignored_count = 0
 
     def add(self, severity: str, category: str, file: str, message: str, location: str = "", hint: str | None = None):
-        if severity == "warning" and compute_warning_hash(category, message) in self.ignored_ids:
-            self.ignored_count += 1
-            return
-        self.findings.append(Finding(severity, category, file, message, location, hint))
+        """Record a single finding built from its parts."""
+        self.add_many([Finding(severity, category, file, message, location, hint)])
 
-    def add_many(self, findings: list[Finding]) -> None:
+    def add_many(self, findings: list[Finding]) -> list[Finding]:
+        """Record pre-built findings; returns the ones that were not ignored."""
+        kept: list[Finding] = []
         for f in findings:
-            self.add(f.severity, f.category, f.file, f.message, f.location, f.hint)
+            if self._is_ignored(f):
+                self.ignored_count += 1
+            else:
+                self.findings.append(f)
+                kept.append(f)
+        return kept
+
+    def _is_ignored(self, f: Finding) -> bool:
+        if f.severity != "warning" or not self.ignored_ids:
+            return False
+        return compute_warning_hash(f.category, f.message) in self.ignored_ids
 
     @property
     def errors(self) -> list[Finding]:
@@ -140,9 +150,6 @@ class Report:
     @property
     def warnings(self) -> list[Finding]:
         return [f for f in self.findings if f.severity == "warning"]
-
-    def findings_for(self, file: str) -> list[Finding]:
-        return [f for f in self.findings if f.file == file]
 
     def counts_by_type(self) -> tuple[Counter, Counter]:
         return (
@@ -161,20 +168,27 @@ def _json_path(path) -> str:
     return out
 
 
+def _schema_findings(validator: jsonschema.Draft202012Validator, data, file_display: str) -> list[Finding]:
+    """Schema errors for one document, sorted by JSON path."""
+    errors = sorted(validator.iter_errors(data), key=lambda e: list(e.absolute_path))
+    return [
+        Finding("error", "schema", file_display, error.message, _json_path(error.absolute_path)) for error in errors
+    ]
+
+
 def _render_finding(f: Finding) -> None:
-    if f.severity == "error":
-        sym = paint("✗", "error")
-        cat = paint(f.category, "error")
-    else:
-        sym = paint("⚠", "warn")
-        cat = paint(f.category, "warn")
-    seg = [cat]
+    symbol, style = ("✗", "error") if f.severity == "error" else ("⚠", "warn")
+    seg = [paint(f.category, style)]
     if f.location:
         seg.append(paint(f.location, "dim"))
     seg.append(f.message)
-    print("    " + sym + "  " + " · ".join(seg))
+    print("    " + paint(symbol, style) + "  " + " · ".join(seg))
     if f.hint:
         print(paint(f"        ↳ {f.hint}", "dim"))
+
+
+def _plural(n: int, word: str) -> str:
+    return f"{n} {word}{'s' if n != 1 else ''}"
 
 
 def _print_file_section(file: str, findings: list[Finding]) -> None:
@@ -185,21 +199,21 @@ def _print_file_section(file: str, findings: list[Finding]) -> None:
     mark = paint("✗", "error") if has_error else paint("⚠", "warn")
     n_err = sum(1 for f in findings if f.severity == "error")
     n_warn = len(findings) - n_err
-    detail = f" ({n_err} error{'s' if n_err != 1 else ''}, {n_warn} warning{'s' if n_warn != 1 else ''})"
+    detail = f" ({_plural(n_err, 'error')}, {_plural(n_warn, 'warning')})"
     print("  " + mark + " " + paint(file, "header") + paint(detail, "dim"))
     for f in findings:
         _render_finding(f)
 
 
-def _print_summary(report: Report, ignored_count: int) -> None:
+def _print_summary(report: Report) -> None:
     errors = report.errors
     warnings = report.warnings
     e_counts, w_counts = report.counts_by_type()
 
     print(paint("─" * 64, "dim"))
-    summary = f"Result: {len(errors)} error{'s' if len(errors) != 1 else ''}, {len(warnings)} warning{'s' if len(warnings) != 1 else ''}"
-    if ignored_count:
-        summary += f" ({ignored_count} warning{'s' if ignored_count != 1 else ''} ignored)"
+    summary = f"Result: {_plural(len(errors), 'error')}, {_plural(len(warnings), 'warning')}"
+    if report.ignored_count:
+        summary += f" ({_plural(report.ignored_count, 'warning')} ignored)"
     if errors:
         print(paint(summary, "error", "bold"))
     elif warnings:
@@ -209,33 +223,8 @@ def _print_summary(report: Report, ignored_count: int) -> None:
 
     if e_counts or w_counts:
         print(f"  Category     {paint("Errors", "error")}   {paint("Warnings", "warn")}")
-        for cat in sorted(w_counts):
+        for cat in sorted(e_counts.keys() | w_counts.keys()):
             print(f"  {cat:<12} {paint(f"{e_counts[cat]:<8}", "error")} {paint(w_counts[cat], "warn")}")
-
-
-def print_findings(
-    label: str,
-    where: str,
-    errors: list[tuple[str, str | None]],
-    warnings: list[tuple[str, str | None]],
-    ignored_ids: set | None = None,
-) -> bool:
-    """Print lint findings for one label/location; return True if any error.
-
-    Kept as a small public helper (used by the tests). The main flow routes
-    findings through :class:`Report` so they can be grouped by file and counted.
-    """
-    if ignored_ids is None:
-        ignored_ids = set()
-    had_error = False
-    for message, hint in errors:
-        had_error = True
-        _render_finding(Finding("error", label, where, message, "", hint))
-    for message, hint in warnings:
-        if compute_warning_hash(label, message) in ignored_ids:
-            continue
-        _render_finding(Finding("warning", label, where, message, "", hint))
-    return had_error
 
 
 def load_json(path: Path):
@@ -257,20 +246,18 @@ def _file_findings(
     data: dict,
     file_display: str,
     validator: jsonschema.Draft202012Validator,
-    manufacturer: str,
     valid_materials: set,
     valid_materials_lower: set,
 ) -> list[Finding]:
     """Run every per-file check against one source file and return its findings."""
-    findings: list[Finding] = []
-
     # 1. JSON schema (structure). If the structure is invalid the deeper
     #    field-level checks are unreliable, so stop here.
-    schema_errors = sorted(validator.iter_errors(data), key=lambda e: list(e.absolute_path))
-    if schema_errors:
-        for error in schema_errors:
-            findings.append(Finding("error", "schema", file_display, error.message, _json_path(error.absolute_path)))
-        return findings
+    schema_findings = _schema_findings(validator, data, file_display)
+    if schema_findings:
+        return schema_findings
+
+    findings: list[Finding] = []
+    manufacturer = data.get("manufacturer", "")
 
     # 2. Filename should match the manufacturer (transliterated stem).
     expected_stem = re.sub(r"[^a-z0-9]", "", unidecode((manufacturer or "").lower()))
@@ -322,87 +309,70 @@ def main():
     try:
         materials = load_json(materials_data_path)
     except Exception as e:
-        report.add("error", "schema", "materials.json", f"failed to parse JSON: {e}")
-        _print_file_section("materials.json", report.findings_for("materials.json"))
-        _print_summary(report, report.ignored_count)
+        kept = report.add_many([Finding("error", "schema", "materials.json", f"failed to parse JSON: {e}")])
+        _print_file_section("materials.json", kept)
+        _print_summary(report)
         sys.exit(1)
 
     materials_validator = _make_validator(load_json(materials_schema_path))
-    for error in sorted(materials_validator.iter_errors(materials), key=lambda e: list(e.absolute_path)):
-        report.add("error", "schema", "materials.json", error.message, _json_path(error.absolute_path))
-    for err in check_materials_fillers(materials, materials_data_path):
-        report.add("error", "semantics", "materials.json", err)
-    _print_file_section("materials.json", report.findings_for("materials.json"))
+    materials_findings = _schema_findings(materials_validator, materials, "materials.json")
+    materials_findings += [
+        Finding("error", "semantics", "materials.json", err)
+        for err in check_materials_fillers(materials, materials_data_path)
+    ]
+    _print_file_section("materials.json", report.add_many(materials_findings))
     print()
 
-    # ---- load filament source files ------------------------------------
-    sources: list[tuple[str, dict | None]] = []
-    for fpath in sorted(filaments_dir.glob("*.json")):
-        try:
-            sources.append((fpath.name, load_json(fpath)))
-        except Exception as e:
-            sources.append((fpath.name, None))
-            report.add("error", "schema", f"filaments/{fpath.name}", f"failed to parse JSON: {e}")
-
-    filaments_schema = load_json(filaments_schema_path)
-    validator = _make_validator(filaments_schema)
+    # ---- filament source files ------------------------------------------
+    fpaths = sorted(filaments_dir.glob("*.json"))
+    validator = _make_validator(load_json(filaments_schema_path))
     valid_materials, valid_materials_lower = known_materials(materials)
 
-    print(paint(f"Filaments ({len(sources)} files)", "bold"))
-    for fname, data in sources:
-        file_display = f"filaments/{fname}"
-        if data is None:
-            # Parse errors were already recorded above.
-            _print_file_section(file_display, report.findings_for(file_display))
+    print(paint(f"Filaments ({len(fpaths)} files)", "bold"))
+    loaded: dict[str, dict] = {}
+    for fpath in fpaths:
+        file_display = f"filaments/{fpath.name}"
+        try:
+            data = load_json(fpath)
+        except Exception as e:
+            kept = report.add_many([Finding("error", "schema", file_display, f"failed to parse JSON: {e}")])
+            _print_file_section(file_display, kept)
             continue
-        manufacturer = data.get("manufacturer", "")
-        file_findings = _file_findings(
-            fname, data, file_display, validator, manufacturer, valid_materials, valid_materials_lower
-        )
-        report.add_many(file_findings)
-        _print_file_section(file_display, report.findings_for(file_display))
+        loaded[fpath.name] = data
+        findings = _file_findings(fpath.name, data, file_display, validator, valid_materials, valid_materials_lower)
+        _print_file_section(file_display, report.add_many(findings))
     print()
 
     # ---- cross-file checks ---------------------------------------------
-    loadable = [(n, d) for n, d in sources if d is not None]
-    cross_warnings = check_duplicate_gtins(loadable, None)
-    dup_errors, dup_warnings = check_duplicate_candidates(ROOT, source_data={n: d for n, d in loadable})
+    cross_warnings = check_duplicate_gtins(list(loaded.items()))
+    dup_errors, dup_warnings = check_duplicate_candidates(ROOT, source_data=loaded)
 
     cross_file = "cross-file checks"
-    for warn in cross_warnings:  # duplicate GTIN (hash type "gtin")
-        report.add("warning", "gtin", cross_file, warn)
-    for err in dup_errors:
-        report.add("error", "duplicates", cross_file, err)
-    for warn in dup_warnings:
-        report.add("warning", "duplicates", cross_file, warn)
-    if report.findings_for(cross_file):
-        _print_file_section(cross_file, report.findings_for(cross_file))
+    cross_findings = [Finding("warning", "gtin", cross_file, warn) for warn in cross_warnings]
+    cross_findings += [Finding("error", "duplicates", cross_file, err) for err in dup_errors]
+    cross_findings += [Finding("warning", "duplicates", cross_file, warn) for warn in dup_warnings]
+    kept = report.add_many(cross_findings)
+    if kept:
+        _print_file_section(cross_file, kept)
         print()
 
     # ---- compiled filaments.json ---------------------------------------
     compiled_data = ROOT / "filaments.json"
     compiled_schema = ROOT / "filaments.compiled.schema.json"
     if compiled_data.exists():
+        compiled_display = "filaments.json (compiled)"
         try:
             compiled = load_json(compiled_data)
         except Exception as e:
-            report.add("error", "schema", "filaments.json (compiled)", f"failed to parse JSON: {e}")
-            _print_file_section("filaments.json (compiled)", report.findings_for("filaments.json (compiled)"))
+            kept = report.add_many([Finding("error", "schema", compiled_display, f"failed to parse JSON: {e}")])
         else:
             compiled_validator = _make_validator(load_json(compiled_schema))
-            for error in sorted(compiled_validator.iter_errors(compiled), key=lambda e: list(e.absolute_path)):
-                report.add(
-                    "error",
-                    "schema",
-                    "filaments.json (compiled)",
-                    error.message,
-                    _json_path(error.absolute_path),
-                )
-            _print_file_section("filaments.json (compiled)", report.findings_for("filaments.json (compiled)"))
+            kept = report.add_many(_schema_findings(compiled_validator, compiled, compiled_display))
+        _print_file_section(compiled_display, kept)
         print()
 
     # ---- summary --------------------------------------------------------
-    _print_summary(report, report.ignored_count)
+    _print_summary(report)
 
     if report.errors:
         sys.exit(1)
