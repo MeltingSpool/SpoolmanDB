@@ -3,7 +3,13 @@
 import json
 import re
 from pathlib import Path
-from typing import Dict, List, Tuple
+from typing import Dict, List, Tuple, Optional
+
+from scripts.lib.ignored_warnings import (
+    compute_warning_hash,
+    get_ignored_warning_ids,
+    load_ignored_warnings,
+)
 
 # ISO 3166-1 alpha-2 country codes. country_of_origin must be one of these when set.
 ISO_3166_1_ALPHA_2 = frozenset("""
@@ -46,6 +52,7 @@ def check_source_data_semantics(
     materials_path: Path,
     source_data: Dict[str, dict] | None = None,
     materials_data: dict | None = None,
+    ignored_warnings_root: Path | None = None,
 ) -> Tuple[List[str], List[str]]:
     """Perform semantic validation on source filament JSON files.
 
@@ -53,11 +60,24 @@ def check_source_data_semantics(
     (parsed materials dict) to reuse data that was already loaded, so the
     files are not opened a second time.
 
+    Pass ``ignored_warnings_root`` to enable ignoring warnings via
+    docs/ignored_warnings.json.
+
     Returns:
         (errors, warnings): Tuple of error message strings and warning message strings.
     """
     errors: List[str] = []
     warnings: List[str] = []
+
+    # Load ignored warnings if root is provided
+    ignored_ids: set = set()
+    if ignored_warnings_root is not None:
+        try:
+            ignored_warnings = load_ignored_warnings(ignored_warnings_root)
+            ignored_ids = get_ignored_warning_ids(ignored_warnings)
+        except ValueError:
+            # If the file is malformed, treat all warnings as active
+            pass
 
     if materials_data is None:
         try:
@@ -155,6 +175,9 @@ def check_source_data_semantics(
     for gtin, locs in sorted(gtin_locations.items()):
         if len(locs) > 1:
             loc_descs = [f"'{l[0]}' ({l[1]} / {l[2]} / {l[3]} / {l[4]})" for l in locs]
-            warnings.append(f"Duplicate GTIN '{gtin}' found in {len(locs)} places: {', '.join(loc_descs)}")
+            warning_msg = f"Duplicate GTIN '{gtin}' found in {len(locs)} places: {', '.join(loc_descs)}"
+            warning_hash = compute_warning_hash("semantics", warning_msg)
+            if warning_hash not in ignored_ids:
+                warnings.append(warning_msg)
 
     return errors, warnings

@@ -175,4 +175,39 @@ We also support the following properties. Include them when possible.
 | `make format`           | Formats the files with Prettier and Black. The validate commands already do this, so you rarely need it on its own. |
 | `make web`              | Runs the web UI with your local data at `http://localhost:8998/public/`.                                            |
 
+### Ignoring validator warnings
+
+Sometimes a validator warning is a false positive or represents an intentional decision by the manufacturer. You can ignore specific warnings by adding them to `docs/ignored_warnings.json`.
+
+To add a warning to the ignore list:
+
+```bash
+python scripts/audit_ignored_warnings.py add \
+  --type <warning_type> \
+  --message "<exact warning message>" \
+  --reason "<your reason>" \
+  --source "<URL or commit SHA>"
+```
+
+Where `<warning_type>` is one of: `semantics`, `name`, `multicolor`, `colors`, or `numbers`.
+
+The warning message must match exactly what appears in the validation output. The source should be a URL or commit SHA that documents why this warning is being ignored.
+
+To list currently ignored warnings:
+
+```bash
+python scripts/audit_ignored_warnings.py list
+```
+
+To remove a warning from the ignore list:
+
+```bash
+python scripts/audit_ignored_warnings.py remove --hash <warning_hash>
+```
+
+The warning hash is shown when listing ignored warnings.
+
+> [!NOTE]
+> This is intended for warnings only. Errors (like duplicate manufacturers, invalid GTIN checksums, etc.) cannot be ignored - they must be fixed.
+
 The validate commands may reformat files you touched. Commit those changes too: CI fails if any file isn't formatted.
