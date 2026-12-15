@@ -52,7 +52,7 @@ class TestIgnoredWarningsIntegration:
 
         # Compute hash of the warning message
         warning_msg = warnings[0]
-        warning_hash = compute_warning_hash("semantics", warning_msg)
+        warning_hash = compute_warning_hash("gtin", warning_msg)
 
         # Create ignored_warnings.json with this warning (new array format)
         (docs_dir / "ignored_warnings.json").write_text(
@@ -131,7 +131,7 @@ class TestIgnoredWarningsIntegration:
         # We should have 1 warning (duplicate GTIN) and 1 error (invalid checksum)
         assert len(warnings1) == 1
         assert "Duplicate GTIN" in warnings1[0]
-        dup_warning_hash = compute_warning_hash("semantics", warnings1[0])
+        dup_warning_hash = compute_warning_hash("gtin", warnings1[0])
 
         # Create ignored_warnings.json with only the duplicate GTIN warning ignored
         (docs_dir / "ignored_warnings.json").write_text(
