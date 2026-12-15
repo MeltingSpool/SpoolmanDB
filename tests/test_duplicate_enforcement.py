@@ -64,7 +64,6 @@ def test_exact_not_duplicate_membership_passes(duplicate_catalog):
                     gid: {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "ref": "evidence",
                         "source": "a" * 40,
                     }
                 },
@@ -87,7 +86,6 @@ def test_new_member_does_not_inherit_not_duplicate_membership(duplicate_catalog)
                     gid: {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "ref": "evidence",
                         "source": "a" * 40,
                     }
                 },
@@ -125,7 +123,6 @@ def test_full_audit_reports_not_duplicate(duplicate_catalog):
                     gid: {
                         "ids": ids,
                         "reason": "Reviewed distinct products",
-                        "ref": "evidence",
                         "source": "a" * 40,
                     }
                 },

@@ -87,7 +87,6 @@ def test_exact_nonduplicate_exemption_does_not_cover_new_member(git_catalog):
                     gid: {
                         "ids": [row["record"]["id"] for row in rows],
                         "reason": "different confirmed products",
-                        "ref": "owner review",
                         "source": "a" * 40,
                     }
                 },
@@ -118,7 +117,6 @@ def test_auditor_skips_only_reviewed_exact_group(git_catalog):
                     group["group_id"]: {
                         "ids": group["ids"],
                         "reason": "different confirmed products",
-                        "ref": "owner review",
                         "source": "a" * 40,
                     }
                 },
