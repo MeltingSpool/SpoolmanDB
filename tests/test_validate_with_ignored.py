@@ -22,7 +22,7 @@ class TestValidateIgnoredWarnings:
 
         errors, warnings = check_colors(filament)
         assert len(warnings) == 1
-        assert "pure CSS value" in warnings[0][0]
+        assert "pure CSS value" in warnings[0][1]
 
     def test_check_numbers_produces_warnings(self, tmp_path):
         """Density out-of-band warnings should be producible."""
@@ -34,13 +34,13 @@ class TestValidateIgnoredWarnings:
 
         errors, warnings = check_numbers(filament)
         assert len(warnings) == 1
-        assert "outside the usual" in warnings[0][0]
+        assert "outside the usual" in warnings[0][1]
 
     def test_check_filament_name_produces_warnings(self, tmp_path):
         """Name repeating material warnings should be producible."""
         errors, warnings = check_filament_name("PLA+ Red", "PLA+", "Test", 1)
         assert len(warnings) == 1
-        assert "repeats the material name" in warnings[0][0]
+        assert "repeats the material name" in warnings[0][1]
 
     def test_print_findings_filters_warnings(self, tmp_path):
         """print_findings should filter warnings based on ignored_ids."""
