@@ -24,7 +24,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from urllib.parse import urlparse
 
+import colorama
 import jsonschema
+from colorama import Fore, Style
 from unidecode import unidecode
 
 ROOT = Path(__file__).parent.parent
@@ -51,13 +53,13 @@ FORMAT_CHECKER = jsonschema.FormatChecker()
 # Colors
 # ---------------------------------------------------------------------------
 
-STYLE = {
-    "error": "31",  # red
-    "warn": "33",  # yellow
-    "ok": "32",  # green
-    "header": "36",  # cyan
-    "bold": "1",
-    "dim": "2",
+STYLES = {
+    "error": Fore.RED,
+    "warn": Fore.YELLOW,
+    "ok": Fore.GREEN,
+    "header": Fore.CYAN,
+    "bold": Style.BRIGHT,
+    "dim": Style.DIM,
 }
 
 
@@ -76,11 +78,10 @@ _COLORS = _colors_enabled()
 
 
 def paint(text: str, *styles: str) -> str:
-    """Wrap ``text`` in ANSI styles; a no-op when color is disabled."""
+    """Wrap ``text`` in colors; a no-op when color is disabled."""
     if not _COLORS or not styles:
         return text
-    codes = ";".join(STYLE[s] for s in styles)
-    return f"\033[{codes}m{text}\033[0m"
+    return "".join(STYLES[style] for style in styles) + text + Style.RESET_ALL
 
 
 # ---------------------------------------------------------------------------
@@ -302,6 +303,9 @@ def _file_findings(
 
 
 def main():
+    # Enable ANSI handling on legacy Windows consoles; a no-op elsewhere.
+    colorama.just_fix_windows_console()
+
     materials_schema_path = ROOT / "materials.schema.json"
     materials_data_path = ROOT / "materials.json"
     filaments_schema_path = ROOT / "filaments.schema.json"
