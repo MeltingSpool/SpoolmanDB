@@ -67,8 +67,10 @@ STYLES = {
 }
 
 
-def paint(text: str, *styles: str) -> str:
-    """Colorize text with a given style."""
+def paint(text, *styles: str) -> str:
+    """Colorize text with a given style. Values that are not strings (counts,
+    for one) are converted with str() first."""
+    text = str(text)
     return "".join(STYLES[style] for style in styles) + text + Style.RESET_ALL
 
 
