@@ -188,7 +188,7 @@ python scripts/audit_ignored_warnings.py add \
   --reason "<your reason>"
 ```
 
-Where `<warning_type>` is one of: `semantics`, `name`, `multicolor`, `colors`, or `numbers`.
+Where `<warning_type>` is the warning's category, one of: `colors`, `density`, `entries`, `gtin`, `multicolor`, or `name` — as shown at the start of each warning in the validation output.
 
 The warning message must match exactly what appears in the validation output. The reason should explain why this warning is being ignored (reference a GitHub PR if helpful).
 
@@ -207,6 +207,6 @@ python scripts/audit_ignored_warnings.py remove --hash <warning_hash>
 The warning hash is shown when listing ignored warnings.
 
 > [!NOTE]
-> This is intended for warnings only. Errors (like duplicate manufacturers, invalid GTIN checksums, etc.) cannot be ignored - they must be fixed.
+> This is intended for warnings only. Errors (like invalid GTIN checksums or unresolved duplicate candidates) cannot be ignored - they must be fixed.
 
 The validate commands may reformat files you touched. Commit those changes too: CI fails if any file isn't formatted.

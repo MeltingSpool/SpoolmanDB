@@ -30,7 +30,7 @@ validate-data: format compile ## Check the filament data (enough for data-only c
 	@echo "✓ Data is ready for a PR"
 
 validate-scripts: format compile ## Test the scripts and the web UI
-	@$(RUN) python -m pytest --quiet
+	@$(RUN) python -m pytest
 	@$(RUN) node tests/test_display_name.mjs
 	@$(RUN) node tests/test_explorer_security.mjs
 	@$(RUN) playwright install chromium

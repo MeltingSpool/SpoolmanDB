@@ -5,9 +5,8 @@ import pytest
 
 from scripts.lib.ignored_warnings import (
     compute_warning_hash,
-    get_ignored_warning_ids,
+    load_ignored_ids,
     load_ignored_warnings,
-    create_ignored_warning_entry,
     add_ignored_warning,
     remove_ignored_warning,
     list_ignored_warnings,
@@ -27,19 +26,19 @@ def temp_catalog(tmp_path):
 class TestComputeWarningHash:
     def test_same_warning_same_hash(self):
         """Same warning message should produce the same hash."""
-        hash1 = compute_warning_hash("semantics", "Duplicate GTIN '123456789' found")
-        hash2 = compute_warning_hash("semantics", "Duplicate GTIN '123456789' found")
+        hash1 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
+        hash2 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
         assert hash1 == hash2
 
     def test_different_warning_different_hash(self):
         """Different warning messages should produce different hashes."""
-        hash1 = compute_warning_hash("semantics", "Duplicate GTIN '123456789' found")
-        hash2 = compute_warning_hash("semantics", "Duplicate GTIN '987654321' found")
+        hash1 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
+        hash2 = compute_warning_hash("gtin", "Duplicate GTIN '987654321' found")
         assert hash1 != hash2
 
     def test_different_warning_type_different_hash(self):
         """Same message but different warning type should produce different hashes."""
-        hash1 = compute_warning_hash("semantics", "Duplicate GTIN '123456789' found")
+        hash1 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
         hash2 = compute_warning_hash("name", "Duplicate GTIN '123456789' found")
         assert hash1 != hash2
 
@@ -68,25 +67,22 @@ class TestIgnoredWarningsFile:
         with pytest.raises(ValueError, match="Failed to load ignored_warnings.json"):
             load_ignored_warnings(temp_catalog)
 
-    def test_get_ignored_warning_ids(self):
-        """Should return set of warning IDs."""
-        ignored = {
-            "warnings": [
-                {"id": "hash1", "message": "test", "reason": "test"},
-                {"id": "hash2", "message": "test2", "reason": "test2"},
-            ],
-        }
-        ids = get_ignored_warning_ids(ignored)
-        assert ids == {"hash1", "hash2"}
-
-    def test_create_ignored_warning_entry(self):
-        """Should create a proper entry."""
-        entry = create_ignored_warning_entry("test_hash", "test message", "Test reason")
-        assert entry == {
-            "id": "test_hash",
-            "message": "test message",
-            "reason": "Test reason",
-        }
+    def test_load_ignored_ids(self, temp_catalog):
+        """Should return the set of warning IDs, ignoring a malformed file."""
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
+            json.dumps(
+                {
+                    "duplicates": [],
+                    "warnings": [
+                        {"id": "hash1", "message": "test", "reason": "test"},
+                        {"id": "hash2", "message": "test2", "reason": "test2"},
+                    ],
+                }
+            )
+        )
+        assert load_ignored_ids(temp_catalog) == {"hash1", "hash2"}
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text("invalid json")
+        assert load_ignored_ids(temp_catalog) == set()
 
 
 class TestAddIgnoredWarning:
@@ -95,23 +91,23 @@ class TestAddIgnoredWarning:
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
         wh = add_ignored_warning(
             temp_catalog,
-            "semantics",
+            "gtin",
             "Duplicate GTIN '123456789' found",
             "Test reason",
         )
         assert len(wh) == 64  # SHA256 hash length
-        assert wh in get_ignored_warning_ids(load_ignored_warnings(temp_catalog))
+        assert wh in load_ignored_ids(temp_catalog)
 
     def test_add_warning_creates_file(self, temp_catalog):
         """Should create the file if it doesn't exist."""
         wh = add_ignored_warning(
             temp_catalog,
-            "semantics",
+            "gtin",
             "Duplicate GTIN '123456789' found",
             "Test reason",
         )
         assert (temp_catalog / "docs" / "ignored_warnings.json").exists()
-        assert wh in get_ignored_warning_ids(load_ignored_warnings(temp_catalog))
+        assert wh in load_ignored_ids(temp_catalog)
 
 
 class TestRemoveIgnoredWarning:
@@ -122,7 +118,7 @@ class TestRemoveIgnoredWarning:
         )
         result = remove_ignored_warning(temp_catalog, "hash1")
         assert result is True
-        assert "hash1" not in get_ignored_warning_ids(load_ignored_warnings(temp_catalog))
+        assert "hash1" not in load_ignored_ids(temp_catalog)
 
     def test_remove_nonexistent_warning(self, temp_catalog):
         """Should return False for non-existent warning."""

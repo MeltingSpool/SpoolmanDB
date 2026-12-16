@@ -1,67 +1,92 @@
-import argparse
-import sys
+"""Validate the SpoolmanDB catalog.
+
+The validator walks the source files one at a time. For each file it runs every
+check that applies to that file — JSON schema, source-name, multi-color, color,
+numeric and per-filament semantic checks — and reports the findings grouped
+under the file before moving on to the next one. Checks that need more than one
+file (duplicate GTIN, the duplicate-candidate review
+guard) run once the files have been walked.
+
+Output is rendered with colors, symbols and indentation, and a summary with the
+total warning/error counts broken down by check type is printed at the end.
+
+Structural constraints that the JSON schema already enforces (required fields,
+types, the ``country_of_origin`` enum, …) are not re-checked here; the schema is
+the single source of truth for those.
+"""
+
 import json
+import os
 import re
+import sys
+from collections import Counter
+from dataclasses import dataclass
 from pathlib import Path
+from urllib.parse import urlparse
+
+import colorama
+import jsonschema
+from colorama import Fore, Style
+from unidecode import unidecode
 
 ROOT = Path(__file__).parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from urllib.parse import urlparse
-
-import jsonschema
-from unidecode import unidecode
-
-from scripts.lib.data_semantics import check_source_data_semantics
-from scripts.lib.duplicate_guard import check_duplicate_candidates
-from scripts.lib.ignored_warnings import compute_warning_hash, get_ignored_warning_ids, load_ignored_warnings
+from scripts.lib.data_semantics import (  # noqa: E402
+    check_filament_name,
+    check_multicolor_name,
+    check_colors,
+    check_numbers,
+    check_duplicate_gtins,
+    check_filament_semantics,
+    check_materials_fillers,
+    known_materials,
+)
+from scripts.lib.duplicate_guard import check_duplicate_candidates  # noqa: E402
+from scripts.lib.ignored_warnings import compute_warning_hash, load_ignored_ids  # noqa: E402
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
-PLACEHOLDER = "{color_name}"
 
-# From lint_filaments.py: real filament rarely lands exactly on a web colour.
-PURE_HEX_OK = {"000000", "ffffff"}
 
-# Typical density (g/cm3) bands per base material; out-of-band is a warning,
-# not an error, since filled and foaming filaments differ a lot.
-DENSITY_BANDS = {
-    "PLA": (1.15, 1.35),
-    "PETG": (1.20, 1.32),
-    "ABS": (1.00, 1.10),
-    "ASA": (1.02, 1.15),
-    "TPU": (1.10, 1.30),
-    "PC": (1.15, 1.25),
-    "PVA": (1.20, 1.30),
-    "HIPS": (1.00, 1.10),
-    "PCTG": (1.20, 1.30),
+# ---------------------------------------------------------------------------
+# Colors
+# ---------------------------------------------------------------------------
+
+STYLES = {
+    "error": Fore.RED,
+    "warn": Fore.YELLOW,
+    "ok": Fore.GREEN,
+    "header": Fore.CYAN,
+    "bold": Style.BRIGHT,
+    "dim": Style.DIM,
 }
 
-# Plausible temperature (C) bands; out-of-band is an error.
-TEMP_BANDS = {
-    "extruder_temp": (150, 450),
-    "bed_temp": (0, 160),
-}
 
-# Words in a filament name that imply the filament carries more than one color;
-# such filaments should carry multi-color hex arrays (see CONTRIBUTING.md).
-# Deliberately narrow: "colorful" (Protopasta) and "UV Shift" (Polymaker) are
-# single-color products and must not match.
-MULTICOLOR_NAME = re.compile(
-    r"\b(?:"
-    r"multi[-\s]?colou?rs?"
-    r"|bi[-\s]?colou?rs?"
-    r"|dual[-\s]?colou?rs?"
-    r"|tri[-\s]?colou?rs?"
-    r"|triple[-\s]?colou?rs?"
-    r"|quad[-\s]?colou?rs?"
-    r"|four[-\s]?colou?rs?"
-    r"|gradient"
-    r"|rainbow"
-    r"|chameleon"
-    r")\b",
-    re.IGNORECASE,
-)
+def _colors_enabled() -> bool:
+    if os.environ.get("NO_COLOR"):
+        return False
+    if os.environ.get("FORCE_COLOR"):
+        return True
+    try:
+        return sys.stdout.isatty()
+    except Exception:
+        return False
+
+
+_COLORS = _colors_enabled()
+
+
+def paint(text: str, *styles: str) -> str:
+    """Wrap ``text`` in colors; a no-op when color is disabled."""
+    if not _COLORS or not styles:
+        return text
+    return "".join(STYLES[style] for style in styles) + text + Style.RESET_ALL
+
+
+# ---------------------------------------------------------------------------
+# Format checkers
+# ---------------------------------------------------------------------------
 
 
 @FORMAT_CHECKER.checks("uri")
@@ -75,247 +100,128 @@ def _check_uri(val):
         return False
 
 
-def base_material(material: str) -> str:
-    return re.split(r"[-+]", material)[0]
+# ---------------------------------------------------------------------------
+# Findings and reporting
+# ---------------------------------------------------------------------------
 
 
-def squash(text: str) -> str:
-    """Lowercase text and drop separators for stable name comparisons."""
-    return re.sub(r"[^a-z0-9]+", "", text.lower().replace("/", "+"))
+@dataclass
+class Finding:
+    severity: str  # "error" | "warning"
+    category: str  # "schema", "semantics", "name", "multicolor", "colors", "density",
+    # "temp", "entries", "material", "gtin", "duplicates"
+    file: str
+    message: str
+    location: str = ""  # e.g. "filaments[2]" or a JSON path; "" for file-level
+    hint: str | None = None
 
 
-def check_filament_name(
-    name: str,
-    material: str,
-    manufacturer: str,
-    color_count: int,
-) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
-    """Copy the source-name checks used by lint_filaments.py."""
-    errors: list[tuple[str, str | None]] = []
-    warnings: list[tuple[str, str | None]] = []
+class Report:
+    """Collects findings, filters ignored warnings, and provides counts."""
 
-    if color_count > 1 and PLACEHOLDER not in name:
-        errors.append(
-            (
-                f"name {name!r} is missing the {PLACEHOLDER} placeholder",
-                f'Use "name": "{PLACEHOLDER}"',
-            )
-        )
-        return errors, warnings
+    def __init__(self, ignored_ids: set | None = None):
+        self.ignored_ids = set(ignored_ids or ())
+        self.findings: list[Finding] = []
+        self.ignored_count = 0
 
-    if not name or name != name.strip() or "  " in name:
-        errors.append(
-            (
-                f"name {name!r} is empty or has leading, trailing or doubled whitespace",
-                None,
-            )
-        )
+    def add_many(self, findings: list[Finding]) -> list[Finding]:
+        """Record pre-built findings; returns the ones that were not ignored."""
+        kept: list[Finding] = []
+        for f in findings:
+            if self._is_ignored(f):
+                self.ignored_count += 1
+            else:
+                self.findings.append(f)
+                kept.append(f)
+        return kept
 
-    remainder = squash(name.replace(PLACEHOLDER, ""))
-    _material = squash(material)
-    _manufacturer = squash(manufacturer)
+    def _is_ignored(self, f: Finding) -> bool:
+        if f.severity != "warning" or not self.ignored_ids:
+            return False
+        return compute_warning_hash(f.category, f.message) in self.ignored_ids
 
-    if remainder in {_material, base_material(_material)}:
-        errors.append(
-            (
-                f"name {name!r} is just the material, which is already in the material field",
-                f'use "name": "{PLACEHOLDER}"',
-            )
-        )
-    elif _material in remainder or base_material(_material) in remainder:
-        if not (_material == "pp" and " pp " not in remainder):
-            warnings.append(
-                (
-                    f"name {name!r} repeats the material name",
-                    "the material is already a field, drop it from the name unless "
-                    "it is genuinely part of the product name",
-                )
-            )
+    @property
+    def errors(self) -> list[Finding]:
+        return [f for f in self.findings if f.severity == "error"]
 
-    if remainder in {_manufacturer, _manufacturer + _material}:
-        errors.append(
-            (
-                f"name {name!r} is just the manufacturer, which is already in the manufacturer field",
-                f'use "name": "{PLACEHOLDER}"',
-            )
-        )
-    elif _manufacturer and _manufacturer in remainder:
-        warnings.append(
-            (
-                f"name {name!r} repeats the manufacturer name",
-                "the manufacturer is already a field, drop it from the name unless "
-                "it is genuinely part of the product name",
-            )
+    @property
+    def warnings(self) -> list[Finding]:
+        return [f for f in self.findings if f.severity == "warning"]
+
+    def counts_by_type(self) -> tuple[Counter, Counter]:
+        return (
+            Counter(f.category for f in self.errors),
+            Counter(f.category for f in self.warnings),
         )
 
-    return errors, warnings
+
+def _json_path(path) -> str:
+    """Render a jsonschema ``absolute_path`` deque as a short JSON pointer."""
+    if not path:
+        return ""
+    out = "$"
+    for part in path:
+        out += f"[{part}]" if isinstance(part, int) else f".{part}"
+    return out
 
 
-def check_multicolor_name(
-    filament: dict,
-) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
-    """Warn when a name implies multiple colors but every hex is a single swatch."""
-    errors: list[tuple[str, str | None]] = []
-    warnings: list[tuple[str, str | None]] = []
-
-    name = filament.get("name", "")
-
-    for color in filament.get("colors", []):
-        color_name = name.replace(PLACEHOLDER, color.get("name", ""))
-        if MULTICOLOR_NAME.search(color_name) and not isinstance(color.get("hex"), list):
-            warnings.append(
-                (
-                    f"color {color_name!r} implies multiple colors but only has a single hex swatch",
-                    "multi-color filaments set hex to a list of two or more swatches plus " "multi_color_direction",
-                )
-            )
-
-    return errors, warnings
+def _schema_findings(validator: jsonschema.Draft202012Validator, data, file_display: str) -> list[Finding]:
+    """Schema errors for one document, sorted by JSON path."""
+    errors = sorted(validator.iter_errors(data), key=lambda e: list(e.absolute_path))
+    return [
+        Finding("error", "schema", file_display, error.message, _json_path(error.absolute_path)) for error in errors
+    ]
 
 
-def check_colors(
-    filament: dict,
-) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
-    """Copy the source-color checks used by lint_filaments.py."""
-    errors: list[tuple[str, str | None]] = []
-    warnings: list[tuple[str, str | None]] = []
-    seen: dict[str, int] = {}
-
-    for i, color in enumerate(filament.get("colors", [])):
-        name = color.get("name", "")
-
-        if PLACEHOLDER in name:
-            errors.append(
-                (
-                    f"color name {name!r} contains {PLACEHOLDER}",
-                    "the placeholder belongs in the filament name field; this field " "takes the literal color name",
-                )
-            )
-        if name != name.strip() or "  " in name:
-            errors.append(
-                (
-                    f"color name {name!r} has leading, trailing or doubled whitespace",
-                    None,
-                )
-            )
-
-        key = squash(name)
-        if key in seen:
-            errors.append(
-                (
-                    f"duplicate color name {name!r} (also at color[{seen[key]}])",
-                    None,
-                )
-            )
-        else:
-            seen[key] = i
-
-        # The hex shape (swatch or multi-color array) is enforced by the
-        # schema; tie multi-color arrays to multi_color_direction here.
-        hex_value = color.get("hex")
-        if isinstance(hex_value, list) != ("multi_color_direction" in color or "multi_color_direction" in filament):
-            errors.append(
-                (
-                    f"color {name!r}: multi-color hex and multi_color_direction must be set together",
-                    None,
-                )
-            )
-
-        if isinstance(hex_value, list):
-            hex_values = hex_value
-        elif hex_value is not None:
-            hex_values = [hex_value]
-        else:
-            hex_values = []
-        for value in hex_values:
-            v = value.lower()[:6]
-            if v not in PURE_HEX_OK and re.fullmatch(r"(00|ff|80|c0|40){3}", v):
-                warnings.append(
-                    (
-                        f"color {name!r} uses the pure CSS value {value!r}",
-                        "real filament rarely lands exactly on a web colour; take it " "from a product photo",
-                    )
-                )
-
-    return errors, warnings
+def _render_finding(f: Finding) -> None:
+    symbol, style = ("✗", "error") if f.severity == "error" else ("⚠", "warn")
+    seg = [paint(f.category, style)]
+    if f.location:
+        seg.append(paint(f.location, "dim"))
+    seg.append(f.message)
+    print("    " + paint(symbol, style) + "  " + " · ".join(seg))
+    if f.hint:
+        print(paint(f"        ↳ {f.hint}", "dim"))
 
 
-def check_numbers(
-    filament: dict,
-) -> tuple[list[tuple[str, str | None]], list[tuple[str, str | None]]]:
-    """Copy the numeric checks used by lint_filaments.py."""
-    errors: list[tuple[str, str | None]] = []
-    warnings: list[tuple[str, str | None]] = []
-
-    material = filament["material"]
-    band = DENSITY_BANDS.get(base_material(material))
-    density = filament["density"]
-    if band and not (band[0] <= density <= band[1]):
-        warnings.append(
-            (
-                f"density {density} is outside the usual {band[0]}-{band[1]} for {material}",
-                "fine if the manufacturer publishes it (filled and foaming filaments "
-                "differ a lot); link the source in the PR",
-            )
-        )
-
-    for field, (lo, hi) in TEMP_BANDS.items():
-        if field in filament and not (lo <= filament[field] <= hi):
-            errors.append(
-                (
-                    f"{field} {filament[field]} is outside {lo}-{hi}",
-                    None,
-                )
-            )
-        # Reversed ranges (min > max) are reported by check_source_data_semantics.
-        rng = filament.get(f"{field}_range")
-        if rng and field in filament and not (rng[0] <= filament[field] <= rng[1]):
-            errors.append(
-                (
-                    f"{field} {filament[field]} lies outside its own {field}_range {rng}",
-                    None,
-                )
-            )
-
-    combos = len(filament.get("weights", [])) * len(filament.get("diameters", [])) * len(filament.get("colors", []))
-    if combos > 60:
-        warnings.append(
-            (
-                f"expands to {combos} database entries",
-                "every weight x diameter x colour combination is generated; split the "
-                "object up if some of those combinations are not actually sold",
-            )
-        )
-
-    return errors, warnings
+def _plural(n: int, word: str) -> str:
+    return f"{n} {word}{'s' if n != 1 else ''}"
 
 
-def print_findings(
-    label: str,
-    where: str,
-    errors: list[tuple[str, str | None]],
-    warnings: list[tuple[str, str | None]],
-    ignored_ids: set | None = None,
-) -> bool:
-    """Print lint findings; return True if any error was found."""
-    for message, hint in errors:
-        print(f"ERROR {label}: {where}: {message}")
-        if hint:
-            print(f"  Hint: {hint}")
+def _print_file_section(file: str, findings: list[Finding]) -> None:
+    if not findings:
+        print(paint("  ✓", "ok") + f" {file}")
+        return
+    has_error = any(f.severity == "error" for f in findings)
+    mark = paint("✗", "error") if has_error else paint("⚠", "warn")
+    n_err = sum(1 for f in findings if f.severity == "error")
+    n_warn = len(findings) - n_err
+    detail = f" ({_plural(n_err, 'error')}, {_plural(n_warn, 'warning')})"
+    print("  " + mark + " " + paint(file, "header") + paint(detail, "dim"))
+    for f in findings:
+        _render_finding(f)
 
-    # Filter warnings based on ignored_ids
-    if ignored_ids is None:
-        ignored_ids = set()
 
-    for message, hint in warnings:
-        warning_hash = compute_warning_hash(label, message)
-        if warning_hash in ignored_ids:
-            continue
-        print(f"WARN {label}: {where}: {message}")
-        if hint:
-            print(f"  Hint: {hint}")
+def _print_summary(report: Report) -> None:
+    errors = report.errors
+    warnings = report.warnings
+    e_counts, w_counts = report.counts_by_type()
 
-    return bool(errors)
+    print(paint("─" * 64, "dim"))
+    summary = f"Result: {_plural(len(errors), 'error')}, {_plural(len(warnings), 'warning')}"
+    if report.ignored_count:
+        summary += f" ({_plural(report.ignored_count, 'warning')} ignored)"
+    if errors:
+        print(paint(summary, "error", "bold"))
+    elif warnings:
+        print(paint(summary, "warn", "bold"))
+    else:
+        print(paint(summary, "ok", "bold"))
+
+    if e_counts or w_counts:
+        print(f"  Category     {paint("Errors", "error")}   {paint("Warnings", "warn")}")
+        for cat in sorted(e_counts.keys() | w_counts.keys()):
+            print(f"  {cat:<12} {paint(f"{e_counts[cat]:<8}", "error")} {paint(w_counts[cat], "warn")}")
 
 
 def load_json(path: Path):
@@ -323,190 +229,156 @@ def load_json(path: Path):
         return json.load(f)
 
 
-def validate_against(
-    schema_path: Path,
-    schema: dict,
-    data,
-    data_name: str,
-) -> bool:
-    """Validate already-loaded JSON data against a schema; print and fail on error."""
+def _load_json_or_report(path: Path, file_display: str, report: Report) -> dict | None:
+    """Load a JSON file; on failure record and print the parse error, returning None."""
     try:
-        jsonschema.validate(instance=data, schema=schema, format_checker=FORMAT_CHECKER)
-        return True
+        return load_json(path)
     except Exception as e:
-        print(f"Validation failed for {data_name} with schema {schema_path.name}:")
-        print(e)
-        return False
+        _print_file_section(
+            file_display,
+            report.add_many([Finding("error", "schema", file_display, f"failed to parse JSON: {e}")]),
+        )
+        return None
 
 
-def lint_sources(schema_path: Path, schema: dict, sources: dict[str, dict], ignored_ids: set | None = None) -> bool:
-    """Run schema and name/color/number checks over already-loaded source files."""
-    all_valid = True
+def _make_validator(schema: dict) -> jsonschema.Draft202012Validator:
+    return jsonschema.Draft202012Validator(schema, format_checker=FORMAT_CHECKER)
 
-    if ignored_ids is None:
-        ignored_ids = set()
 
-    for fname, data in sources.items():
-        try:
-            jsonschema.validate(instance=data, schema=schema, format_checker=FORMAT_CHECKER)
-            manufacturer = data.get("manufacturer", "")
+# ---------------------------------------------------------------------------
+# Per-file processing
+# ---------------------------------------------------------------------------
 
-            expected_stem = re.sub(r"[^a-z0-9]", "", unidecode(manufacturer.lower()))
-            if expected_stem and fname.removesuffix(".json").lower() != expected_stem:
-                print(f"WARN name: {fname}: filename does not match manufacturer {manufacturer!r}")
-                print(f"  Hint: consider {expected_stem}.json")
 
-            for index, filament in enumerate(data.get("filaments", [])):
-                required = {"name", "material", "colors"}
-                if not required <= filament.keys():
-                    continue
-                where = f"{fname} filaments[{index}]"
-                if print_findings(
-                    "name",
-                    where,
-                    *check_filament_name(
-                        filament["name"],
-                        filament["material"],
-                        manufacturer,
-                        len(filament["colors"]),
-                    ),
-                    ignored_ids,
-                ):
-                    all_valid = False
-                if print_findings(
-                    "multicolor",
-                    where,
-                    *check_multicolor_name(filament),
-                    ignored_ids,
-                ):
-                    all_valid = False
-                if print_findings(
-                    "colors",
-                    where,
-                    *check_colors(filament),
-                    ignored_ids,
-                ):
-                    all_valid = False
-                # density/weights/diameters are schema-required, so present
-                # once jsonschema validation above has passed.
-                if print_findings(
-                    "numbers",
-                    where,
-                    *check_numbers(filament),
-                    ignored_ids,
-                ):
-                    all_valid = False
-        except Exception as e:
-            print(f"ERROR: Validation failed for {fname} with schema {schema_path.name}:")
-            print(e)
-            all_valid = False
+def _file_findings(
+    fname: str,
+    data: dict,
+    file_display: str,
+    validator: jsonschema.Draft202012Validator,
+    valid_materials: set[str],
+) -> list[Finding]:
+    """Run every per-file check against one source file and return its findings."""
+    # 1. JSON schema (structure). If the structure is invalid the deeper
+    #    field-level checks are unreliable, so stop here.
+    schema_findings = _schema_findings(validator, data, file_display)
+    if schema_findings:
+        return schema_findings
 
-    return all_valid
+    findings: list[Finding] = []
+    manufacturer = data["manufacturer"]
+
+    # 2. Filename should match the manufacturer (transliterated stem).
+    expected_stem = re.sub(r"[^a-z0-9]", "", unidecode((manufacturer or "").lower()))
+    if expected_stem and fname.removesuffix(".json").lower() != expected_stem:
+        findings.append(
+            Finding(
+                "warning",
+                "name",
+                file_display,
+                f"filename does not match manufacturer {manufacturer!r}",
+                "filename",
+                f"consider {expected_stem}.json",
+            )
+        )
+
+    # 3. Per-filament checks.
+    for index, filament in enumerate(data["filaments"]):
+        loc = f"filaments[{index}]"
+
+        for results in [
+            check_filament_name(filament["name"], filament["material"], manufacturer, len(filament["colors"])),
+            check_multicolor_name(filament),
+            check_colors(filament),
+            check_numbers(filament),
+            check_filament_semantics(manufacturer, filament, valid_materials),
+        ]:
+            for category, message, hint in results[0]:
+                # Errors
+                findings.append(Finding("error", category, file_display, message, loc, hint))
+            for category, message, hint in results[1]:
+                # Warnings
+                findings.append(Finding("warning", category, file_display, message, loc, hint))
+
+    return findings
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Validate SpoolmanDB data files.")
-    args = parser.parse_args()
+    # Enable ANSI handling on legacy Windows consoles; a no-op elsewhere.
+    colorama.just_fix_windows_console()
 
     materials_schema_path = ROOT / "materials.schema.json"
     materials_data_path = ROOT / "materials.json"
     filaments_schema_path = ROOT / "filaments.schema.json"
     filaments_dir = ROOT / "filaments"
 
-    success = True
+    report = Report(load_ignored_ids(ROOT))
 
-    print("Loading materials.json...")
-    try:
-        materials = load_json(materials_data_path)
-    except Exception as e:
-        print(f"ERROR Failed to parse {materials_data_path.name}:")
-        print(e)
+    print(paint("Validating SpoolmanDB catalog", "bold"))
+    print()
+
+    # ---- materials.json -------------------------------------------------
+    materials = _load_json_or_report(materials_data_path, "materials.json", report)
+    if materials is None:
+        _print_summary(report)
         sys.exit(1)
 
-    print("\nValidating materials.json...")
-    if validate_against(
-        materials_schema_path,
-        load_json(materials_schema_path),
-        materials,
-        materials_data_path.name,
-    ):
-        print("✓ materials.json is valid.")
-    else:
-        print("ERROR materials.json is invalid.")
-        sys.exit(1)
+    materials_validator = _make_validator(load_json(materials_schema_path))
+    materials_findings = _schema_findings(materials_validator, materials, "materials.json")
+    materials_findings += [
+        Finding("error", "semantics", "materials.json", err)
+        for err in check_materials_fillers(materials, materials_data_path)
+    ]
+    _print_file_section("materials.json", report.add_many(materials_findings))
+    print()
 
-    print("\nLoading filaments directory...")
-    sources: dict[str, dict] = {}
-    for fpath in sorted(filaments_dir.glob("*.json")):
-        try:
-            with fpath.open(encoding="utf-8") as f:
-                sources[fpath.name] = json.load(f)
-        except Exception as e:
-            print(f"Failed to parse {fpath.name}:")
-            print(e)
-            success = False
+    # ---- filament source files ------------------------------------------
+    fpaths = sorted(filaments_dir.glob("*.json"))
+    validator = _make_validator(load_json(filaments_schema_path))
+    valid_materials = known_materials(materials)
 
-    # Load ignored warnings
-    ignored_ids: set = set()
-    try:
-        ignored_warnings = load_ignored_warnings(ROOT)
-        ignored_ids = get_ignored_warning_ids(ignored_warnings)
-    except ValueError:
-        # If the file is malformed, treat all warnings as active
-        pass
+    print(paint(f"Filaments ({len(fpaths)} files)", "bold"))
+    loaded: dict[str, dict] = {}
+    for fpath in fpaths:
+        file_display = f"filaments/{fpath.name}"
+        data = _load_json_or_report(fpath, file_display, report)
+        if data is None:
+            continue
+        findings = _file_findings(fpath.name, data, file_display, validator, valid_materials)
+        _print_file_section(file_display, report.add_many(findings))
+        # Cross-file checks only see files whose structure validated; a
+        # structurally broken file already reported its schema errors.
+        if not any(f.category == "schema" for f in findings):
+            loaded[fpath.name] = data
+    print()
 
-    print("\nValidating filaments directory...")
-    if lint_sources(filaments_schema_path, load_json(filaments_schema_path), sources, ignored_ids):
-        print("✓ All filaments are valid against JSON schema.")
-    else:
-        # lint_sources will print errors as found
-        success = False
+    # ---- cross-file checks ---------------------------------------------
+    cross_warnings = check_duplicate_gtins(list(loaded.items()))
+    dup_errors = check_duplicate_candidates(ROOT, source_data=loaded)
 
-    print("\nChecking semantic data integrity...")
-    sem_errors, sem_warnings = check_source_data_semantics(
-        filaments_dir,
-        materials_data_path,
-        source_data=sources,
-        materials_data=materials,
-        ignored_warnings_root=ROOT,
-    )
-    for warn in sem_warnings:
-        print(f"WARN semantics: {warn}")
+    cross_file = "cross-file checks"
+    cross_findings = [Finding("warning", "gtin", cross_file, warn) for warn in cross_warnings]
+    cross_findings += [Finding("error", "duplicates", cross_file, err) for err in dup_errors]
+    kept = report.add_many(cross_findings)
+    if kept:
+        _print_file_section(cross_file, kept)
+        print()
 
-    if sem_errors:
-        for err in sem_errors:
-            print(f"ERROR semantics: {err}", file=sys.stderr)
-        success = False
-    else:
-        print("✓ Semantic data integrity passed.")
-
-    print("\nChecking duplicate-candidate review guard...")
-    duplicate_errors, duplicate_warnings = check_duplicate_candidates(ROOT, source_data=sources)
-    print(f"Duplicate candidates: {len(duplicate_warnings)} existing warning(s), {len(duplicate_errors)} error(s).")
-    for warning in duplicate_warnings:
-        print(f"WARN duplicates: {warning}")
-    for error in duplicate_errors:
-        print(f"ERROR duplicates: {error}", file=sys.stderr)
-    if duplicate_errors:
-        success = False
-
+    # ---- compiled filaments.json ---------------------------------------
     compiled_data = ROOT / "filaments.json"
     compiled_schema = ROOT / "filaments.compiled.schema.json"
     if compiled_data.exists():
-        print("\nValidating compiled filaments.json...")
-        if validate_against(
-            compiled_schema,
-            load_json(compiled_schema),
-            load_json(compiled_data),
-            compiled_data.name,
-        ):
-            print("✓ Compiled filaments.json is valid.")
-        else:
-            print("ERROR: compiled filaments.json is INVALID.")
-            success = False
+        compiled_display = "filaments.json (compiled)"
+        compiled = _load_json_or_report(compiled_data, compiled_display, report)
+        if compiled is not None:
+            compiled_validator = _make_validator(load_json(compiled_schema))
+            kept = report.add_many(_schema_findings(compiled_validator, compiled, compiled_display))
+            _print_file_section(compiled_display, kept)
+        print()
 
-    if not success:
-        print("Errors were detected.")
+    # ---- summary --------------------------------------------------------
+    _print_summary(report)
+
+    if report.errors:
         sys.exit(1)
 
 

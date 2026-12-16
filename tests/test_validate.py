@@ -1,7 +1,19 @@
-from scripts.validate import check_colors, check_filament_name, check_multicolor_name, check_numbers
+import json
+from pathlib import Path
+
+from scripts.lib.data_semantics import (
+    check_colors,
+    check_filament_name,
+    check_multicolor_name,
+    check_numbers,
+)
+from scripts.lib.ignored_warnings import compute_warning_hash
+from scripts.validate import Finding, Report, _file_findings, _make_validator
+
+ROOT = Path(__file__).parent.parent
 
 
-def test_check_filament_name_copies_lint_rules():
+def test_check_filament_name_rules():
     errors, warnings = check_filament_name(
         "PLA",
         "PLA",
@@ -9,7 +21,7 @@ def test_check_filament_name_copies_lint_rules():
         1,
     )
     assert errors
-    assert "is just the material" in errors[0][0]
+    assert "is just the material" in errors[0][1]
 
     errors, warnings = check_filament_name(
         "Plus",
@@ -18,7 +30,7 @@ def test_check_filament_name_copies_lint_rules():
         2,
     )
     assert errors
-    assert "missing the {color_name} placeholder" in errors[0][0]
+    assert "missing the {color_name} placeholder" in errors[0][1]
 
     errors, warnings = check_filament_name(
         "PolyLite PLA {color_name}",
@@ -28,10 +40,10 @@ def test_check_filament_name_copies_lint_rules():
     )
     assert not errors
     assert warnings
-    assert "repeats the material name" in warnings[0][0]
+    assert "repeats the material name" in warnings[0][1]
 
 
-def test_check_colors_copies_lint_rules():
+def test_check_colors_rules():
     errors, warnings = check_colors(
         {
             "colors": [
@@ -40,7 +52,7 @@ def test_check_colors_copies_lint_rules():
         }
     )
     assert errors
-    assert "contains {color_name}" in errors[0][0]
+    assert "contains {color_name}" in errors[0][1]
 
     errors, warnings = check_colors(
         {
@@ -50,8 +62,8 @@ def test_check_colors_copies_lint_rules():
             ]
         }
     )
-    assert any("whitespace" in e[0] for e in errors)
-    assert any("duplicate color name" in e[0] for e in errors)
+    assert any("whitespace" in e[1] for e in errors)
+    assert any("duplicate color name" in e[1] for e in errors)
 
     errors, warnings = check_colors(
         {
@@ -61,7 +73,7 @@ def test_check_colors_copies_lint_rules():
         }
     )
     assert errors
-    assert "multi-color hex and multi_color_direction must be set together" in errors[0][0]
+    assert "multi-color hex and multi_color_direction must be set together" in errors[0][1]
 
     errors, warnings = check_colors(
         {
@@ -82,7 +94,7 @@ def test_check_colors_copies_lint_rules():
         }
     )
     assert errors
-    assert "multi-color hex and multi_color_direction must be set together" in errors[0][0]
+    assert "multi-color hex and multi_color_direction must be set together" in errors[0][1]
 
     errors, warnings = check_colors(
         {
@@ -94,10 +106,10 @@ def test_check_colors_copies_lint_rules():
     )
     assert not errors
     assert len(warnings) == 1
-    assert "pure CSS value" in warnings[0][0]
+    assert "pure CSS value" in warnings[0][1]
 
 
-def test_check_numbers_copies_lint_rules():
+def test_check_numbers_rules():
     filament = {
         "material": "PLA",
         "density": 1.24,
@@ -118,10 +130,10 @@ def test_check_numbers_copies_lint_rules():
             "extruder_temp_range": [190, 230],
         }
     )
-    assert any("outside the usual" in w[0] for w in warnings)
-    assert any("is outside 150-450" in e[0] for e in errors)
-    assert any("lies outside its own" in e[0] for e in errors)
-    # Reversed ranges (min > max) are reported by check_source_data_semantics,
+    assert any("outside the usual" in w[1] for w in warnings)
+    assert any("is outside 150-450" in e[1] for e in errors)
+    assert any("lies outside its own" in e[1] for e in errors)
+    # Reversed ranges (min > max) are reported by check_filament_semantics,
     # not check_numbers.
 
     errors, warnings = check_numbers(
@@ -131,7 +143,7 @@ def test_check_numbers_copies_lint_rules():
             "colors": [{"name": f"Color {i}", "hex": "f0f0f0"} for i in range(4)],
         }
     )
-    assert any("expands to" in w[0] for w in warnings)
+    assert any("expands to" in w[1] for w in warnings)
 
 
 def test_check_multicolor_name_warns_on_single_swatch():
@@ -142,8 +154,8 @@ def test_check_multicolor_name_warns_on_single_swatch():
     errors, warnings = check_multicolor_name(filament)
     assert not errors
     assert len(warnings) == 1
-    assert "implies multiple colors" in warnings[0][0]
-    assert "single hex swatch" in warnings[0][0]
+    assert "implies multiple colors" in warnings[0][1]
+    assert "single hex swatch" in warnings[0][1]
 
 
 def test_check_multicolor_name_matches_spelling_variants():
@@ -162,7 +174,7 @@ def test_check_multicolor_name_matches_spelling_variants():
         errors, warnings = check_multicolor_name({"name": name, "colors": [{"name": "Candy", "hex": "745596"}]})
         assert not errors, name
         assert warnings, name
-        assert "implies multiple colors" in warnings[0][0], name
+        assert "implies multiple colors" in warnings[0][1], name
 
 
 def test_check_multicolor_name_silent_when_hexes_are_arrays():
@@ -210,4 +222,46 @@ def test_check_multicolor_name_when_any_colorway_has_array():
     )
     assert not errors
     assert warnings
-    assert "implies multiple colors" in warnings[0][0]
+    assert "implies multiple colors" in warnings[0][1]
+
+
+def test_file_findings_handles_per_filament_semantics():
+    # Regression: _file_findings crashed on the first per-filament semantic
+    # error; semantic findings now carry their own category ("material").
+    schema = json.loads((ROOT / "filaments.schema.json").read_text(encoding="utf-8"))
+    data = {
+        "manufacturer": "BrandA",
+        "filaments": [
+            {
+                "name": "PLA {color_name}",
+                "material": "UnknownMat",
+                "density": 1.24,
+                "weights": [{"weight": 1000}],
+                "diameters": [1.75],
+                "colors": [{"name": "White", "hex": "f0f0f0"}],
+            }
+        ],
+    }
+    findings = _file_findings(
+        "branda.json",
+        data,
+        "filaments/branda.json",
+        _make_validator(schema),
+        {"pla"},
+    )
+    assert any(f.category == "material" and "UnknownMat" in f.message for f in findings)
+
+
+def test_report_filters_and_counts_ignored_warnings():
+    report = Report()
+    report.add_many([Finding("error", "schema", "a.json", "boom")])
+    report.add_many([Finding("warning", "name", "a.json", "warn1")])
+    error_counts, warning_counts = report.counts_by_type()
+    assert error_counts["schema"] == 1
+    assert warning_counts["name"] == 1
+    assert report.ignored_count == 0
+
+    ignored = Report({compute_warning_hash("name", "warn1")})
+    ignored.add_many([Finding("warning", "name", "a.json", "warn1")])
+    assert ignored.ignored_count == 1
+    assert not ignored.warnings
