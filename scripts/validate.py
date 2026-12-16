@@ -7,6 +7,11 @@ under the file before moving on to the next one. Checks that need more than one
 file (duplicate GTIN, the duplicate-candidate review
 guard) run once the files have been walked.
 
+Pass one or more source file names (``1233d.json`` or ``filaments/1233d.json``) to
+validate only those files. In that mode ``materials.json`` is read for its material
+list but not checked, and the cross-file checks run against the selected files
+alone.
+
 Output is rendered with colors, symbols and indentation, and a summary with the
 total warning/error counts broken down by check type is printed at the end.
 
@@ -19,6 +24,7 @@ its schema check lives in tests/test_compile.py instead: a compiled file can
 only disagree with the compiled schema when the compile script is wrong.
 """
 
+import argparse
 import json
 import re
 import sys
@@ -293,9 +299,50 @@ def _file_findings(
     return findings
 
 
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Validate the SpoolmanDB catalog, or a single filament source file.")
+    parser.add_argument(
+        "files",
+        nargs="*",
+        metavar="FILE",
+        help="filament source file(s) to validate, e.g. 1233d.json or filaments/1233d.json; "
+        "default: every file in filaments/",
+    )
+    return parser.parse_args(argv)
+
+
+def resolve_fpaths(names: list[str], filaments_dir: Path) -> list[Path]:
+    """Resolve CLI file names to existing paths under ``filaments_dir``.
+
+    A bare name (``1233d.json``) and a path pointing into the directory
+    (``filaments/1233d.json``) both work. Exits with an error if a name does not
+    match an existing file.
+    """
+    fpaths: list[Path] = []
+    seen: set[Path] = set()
+    missing: list[str] = []
+    for name in names:
+        path = filaments_dir / Path(name).name
+        if not path.is_file():
+            missing.append(name)
+            continue
+        if path not in seen:
+            seen.add(path)
+            fpaths.append(path)
+    if missing:
+        print(
+            paint(f"error: no such filament file(s) in {filaments_dir.name}/: {', '.join(missing)}", "error", "bold"),
+            file=sys.stderr,
+        )
+        raise SystemExit(1)
+    return fpaths
+
+
 def main():
     # Enable ANSI handling on legacy Windows consoles; a no-op elsewhere.
     colorama.just_fix_windows_console()
+
+    args = parse_args()
 
     materials_schema_path = ROOT / "materials.schema.json"
     materials_data_path = ROOT / "materials.json"
@@ -303,31 +350,37 @@ def main():
     filaments_dir = ROOT / "filaments"
 
     report = Report(load_ignored_ids(ROOT))
+    selected = resolve_fpaths(args.files, filaments_dir) if args.files else None
 
     print(paint("Validating SpoolmanDB catalog", "bold"))
     print()
 
     # ---- materials.json -------------------------------------------------
+    # In selected-file mode materials.json is only read to supply the known
+    # material list; it is not validated itself.
     materials = _load_json_or_report(materials_data_path, "materials.json", report)
     if materials is None:
         _print_summary(report)
         sys.exit(1)
 
-    materials_validator = _make_validator(load_json(materials_schema_path))
-    materials_findings = _schema_findings(materials_validator, materials, "materials.json")
-    materials_findings += [
-        Finding("error", "semantics", "materials.json", err)
-        for err in check_materials_fillers(materials, materials_data_path)
-    ]
-    _print_file_section("materials.json", report.add_many(materials_findings))
-    print()
+    if selected is None:
+        materials_validator = _make_validator(load_json(materials_schema_path))
+        materials_findings = _schema_findings(materials_validator, materials, "materials.json")
+        materials_findings += [
+            Finding("error", "semantics", "materials.json", err)
+            for err in check_materials_fillers(materials, materials_data_path)
+        ]
+        _print_file_section("materials.json", report.add_many(materials_findings))
+        print()
 
     # ---- filament source files ------------------------------------------
-    fpaths = sorted(filaments_dir.glob("*.json"))
+    fpaths = selected if selected is not None else sorted(filaments_dir.glob("*.json"))
     validator = _make_validator(load_json(filaments_schema_path))
     valid_materials = known_materials(materials)
 
-    print(paint(f"Filaments ({len(fpaths)} files)", "bold"))
+    print(paint(f"Filaments ({plural(len(fpaths), 'file')})", "bold"))
+    if selected is not None:
+        print(paint("  selected files only; cross-file checks are scoped to them", "dim"))
     loaded: dict[str, dict] = {}
     for fpath in fpaths:
         file_display = f"filaments/{fpath.name}"

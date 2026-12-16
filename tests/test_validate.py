@@ -1,6 +1,8 @@
 import json
 from pathlib import Path
 
+import pytest
+
 from scripts.lib.data_semantics import (
     check_colors,
     check_filament_name,
@@ -8,7 +10,7 @@ from scripts.lib.data_semantics import (
     check_numbers,
 )
 from scripts.lib.ignored_warnings import compute_warning_hash
-from scripts.validate import Finding, Report, _file_findings, _make_validator
+from scripts.validate import Finding, Report, _file_findings, _make_validator, resolve_fpaths
 
 ROOT = Path(__file__).parent.parent
 
@@ -265,3 +267,26 @@ def test_report_filters_and_counts_ignored_warnings():
     ignored.add_many([Finding("warning", "name", "a.json", "warn1")])
     assert ignored.ignored_count == 1
     assert not ignored.warnings
+
+
+def test_resolve_fpaths_accepts_bare_names_and_paths(tmp_path):
+    filaments_dir = tmp_path / "filaments"
+    filaments_dir.mkdir()
+    (filaments_dir / "1233d.json").write_text("{}")
+    (filaments_dir / "brandb.json").write_text("{}")
+
+    assert resolve_fpaths(["1233d.json"], filaments_dir) == [filaments_dir / "1233d.json"]
+    assert resolve_fpaths(["filaments/brandb.json", "1233d.json"], filaments_dir) == [
+        filaments_dir / "brandb.json",
+        filaments_dir / "1233d.json",
+    ]
+    # Duplicated names are resolved only once, in first-seen order.
+    assert resolve_fpaths(["1233d.json", "filaments/1233d.json"], filaments_dir) == [filaments_dir / "1233d.json"]
+
+
+def test_resolve_fpaths_exits_on_missing_file(tmp_path):
+    filaments_dir = tmp_path / "filaments"
+    filaments_dir.mkdir()
+    with pytest.raises(SystemExit) as excinfo:
+        resolve_fpaths(["nope.json"], filaments_dir)
+    assert excinfo.value.code == 1
