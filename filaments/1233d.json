@@ -29,7 +29,7 @@
           "hex": "ffffff"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "{color_name}",
@@ -55,7 +55,7 @@
           "hex": "ffffff"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Chameleon {color_name}",
@@ -90,7 +90,7 @@
           "hex": "dee10e"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Fluorescent {color_name}",
@@ -112,7 +112,7 @@
           "hex": "bfff00"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Glitter {color_name}",
@@ -139,7 +139,7 @@
           "hex": "9c3c2f"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "High Speed {color_name}",
@@ -165,7 +165,7 @@
           "hex": "ffffff"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "{color_name}",
@@ -187,7 +187,7 @@
           "hex": "000000"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Matte {color_name}",
@@ -218,7 +218,7 @@
         }
       ],
       "finish": "matte",
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "{color_name}",
@@ -256,7 +256,7 @@
           "hex": "ffffff"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Matte {color_name}",
@@ -279,7 +279,7 @@
         }
       ],
       "finish": "matte",
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Silk {color_name}",
@@ -301,7 +301,7 @@
           "hex": "e9a7b4"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "{color_name}",
@@ -437,7 +437,7 @@
           "hex": "ffff00"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Silk Rainbow {color_name}",
@@ -460,7 +460,7 @@
           "multi_color_direction": "longitudinal"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Tough {color_name}",
@@ -482,7 +482,7 @@
           "hex": "000000"
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Translucent {color_name}",
@@ -505,7 +505,7 @@
           "translucent": true
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Translucent {color_name}",
@@ -528,7 +528,7 @@
           "translucent": true
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Transparent {color_name}",
@@ -556,7 +556,7 @@
           "translucent": true
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Transparent {color_name}",
@@ -579,7 +579,7 @@
           "translucent": true
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
       "name": "Wood {color_name}",
@@ -606,7 +606,7 @@
         }
       ],
       "fill": "wood",
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     }
   ]
 }
