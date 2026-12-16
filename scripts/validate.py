@@ -63,24 +63,8 @@ STYLES = {
 }
 
 
-def _colors_enabled() -> bool:
-    if os.environ.get("NO_COLOR"):
-        return False
-    if os.environ.get("FORCE_COLOR"):
-        return True
-    try:
-        return sys.stdout.isatty()
-    except Exception:
-        return False
-
-
-_COLORS = _colors_enabled()
-
-
 def paint(text: str, *styles: str) -> str:
-    """Wrap ``text`` in colors; a no-op when color is disabled."""
-    if not _COLORS or not styles:
-        return text
+    """Colorize text with a given style."""
     return "".join(STYLES[style] for style in styles) + text + Style.RESET_ALL
 
 
