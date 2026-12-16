@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 
+import jsonschema
 import pytest
 from scripts.compile_filaments import (
     expand_filament_data,
@@ -8,6 +9,7 @@ from scripts.compile_filaments import (
     get_filaments_from_data,
     load_json,
     SpoolType,
+    Fill,
     Finish,
     MultiColorDirection,
     normalize_spool_type,
@@ -15,6 +17,11 @@ from scripts.compile_filaments import (
 from scripts.validate import _make_validator, _schema_findings
 
 ROOT = Path(__file__).parent.parent
+
+
+def _compiled_schema() -> dict:
+    with (ROOT / "filaments.compiled.schema.json").open(encoding="utf-8") as f:
+        return json.load(f)
 
 
 def test_generate_id_normalization():
@@ -248,11 +255,6 @@ def test_is_refill_source_field_is_rejected():
 
 
 def test_expand_filament_data_fill_metadata():
-    import json
-    import jsonschema
-    from pathlib import Path
-    from scripts.compile_filaments import Fill
-
     filament_data = {
         "name": "Nylon {color_name}",
         "material": "PA",
@@ -297,43 +299,14 @@ def test_expand_filament_data_fill_metadata():
     assert results[0]["id"] == res_no_fill_id["id"]
 
     # Validate against compiled schema
-    compiled_schema_path = Path(__file__).parent.parent / "filaments.compiled.schema.json"
-    with compiled_schema_path.open(encoding="utf-8") as f:
-        compiled_schema = json.load(f)
-
-    jsonschema.validate(results, compiled_schema)
-
-
-def _compiled_schema_findings(data) -> list:
-    """Schema findings for compiled catalog data, with the validator's messages."""
-    schema_path = ROOT / "filaments.compiled.schema.json"
-    with schema_path.open(encoding="utf-8") as f:
-        schema = json.load(f)
-    return _schema_findings(_make_validator(schema), data, "filaments.json")
-
-
-def _format_findings(findings, limit: int = 10) -> str:
-    lines = [f"{f.location}: {f.message}" + (f" — {f.hint}" if f.hint else "") for f in findings[:limit]]
-    if len(findings) > limit:
-        lines.append(f"... and {len(findings) - limit} more")
-    return "\n".join(lines)
-
-
-def test_filaments_json_validates_against_compiled_schema():
-    """The compiled catalog is generated from the source files, so a schema
-    violation here means the compile script or the compiled schema is wrong."""
-    with (ROOT / "filaments.json").open(encoding="utf-8") as f:
-        data = json.load(f)
-    findings = _compiled_schema_findings(data)
-    assert not findings, _format_findings(findings)
+    jsonschema.validate(results, _compiled_schema())
 
 
 def test_compiling_sources_produces_schema_valid_output():
-    """Compiling the source files must produce output that satisfies the
-    compiled schema — this catches a wrong compile script even when the
-    committed filaments.json has not been rebuilt."""
+    """Compiling the source files must satisfy the compiled schema — a violation
+    here means the compile script or the compiled schema is wrong."""
     compiled = []
     for path in sorted((ROOT / "filaments").glob("*.json")):
         compiled.extend(get_filaments_from_data(load_json(path)))
-    findings = _compiled_schema_findings(compiled)
-    assert not findings, _format_findings(findings)
+    findings = _schema_findings(_make_validator(_compiled_schema()), compiled, "filaments.json")
+    assert not findings, "\n".join(f"{f.location}: {f.message}" for f in findings[:10])

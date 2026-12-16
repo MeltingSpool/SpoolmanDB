@@ -9,7 +9,7 @@ field note — as the hint.
 import re
 
 # jsonschema type names, phrased the way the docs describe them.
-_EXPECTED_TYPES = {
+_TYPE_PHRASES = {
     "array": "an array",
     "boolean": "true or false",
     "integer": "a whole number",
@@ -19,16 +19,20 @@ _EXPECTED_TYPES = {
     "string": "a string",
 }
 
-# Python values behind a parsed JSON document, for the "got X" clause.
-_ACTUAL_TYPES = {
-    bool: "true or false",
-    dict: "an object",
-    float: "a number",
-    int: "a whole number",
-    list: "an array",
-    str: "a string",
+# The Python type standing behind each name above, for the "got X" clause.
+_PYTHON_TYPES = {
+    bool: "boolean",
+    dict: "object",
+    float: "number",
+    int: "integer",
+    list: "array",
+    str: "string",
     type(None): "null",
 }
+
+# The source schema lists 250 codes and the compiled one only checks the
+# pattern; both get this rather than jsonschema's raw dump.
+_COUNTRY_CODE = "country_of_origin {!r} is not a valid ISO 3166-1 alpha-2 code"
 
 # Guidance for fields the schema does not document with a $comment. The
 # schema's own $comment wins when it has one, so this only fills the gaps.
@@ -60,8 +64,13 @@ def _json_value(value) -> str:
     return repr(value)
 
 
-def _plural(n: int, word: str) -> str:
-    return f"{n} {word}{'s' if n != 1 else ''}"
+def plural(n: int, word: str) -> str:
+    """Count with a noun, singularising at one. Shared with the validator's summary."""
+    if n == 1:
+        return f"1 {word}"
+    if word.endswith("y"):
+        return f"{n} {word[:-1]}ies"
+    return f"{n} {word}s"
 
 
 def _field_of(error) -> str | None:
@@ -93,13 +102,14 @@ def schema_error_parts(error) -> tuple[str, str | None]:
         expected = error.validator_value
         if isinstance(expected, str):
             expected = [expected]
-        expected_text = " or ".join(_EXPECTED_TYPES.get(t, t) for t in expected)
-        actual = _ACTUAL_TYPES.get(type(error.instance), type(error.instance).__name__)
+        expected_text = " or ".join(_TYPE_PHRASES.get(t, t) for t in expected)
+        json_type = _PYTHON_TYPES.get(type(error.instance), type(error.instance).__name__)
+        actual = _TYPE_PHRASES.get(json_type, json_type)
         return f"{subject} must be {expected_text}, got {actual}", hint
 
     if kind == "enum":
         if field == "country_of_origin":
-            return f"country_of_origin {error.instance!r} is not a valid ISO 3166-1 alpha-2 code", hint
+            return _COUNTRY_CODE.format(error.instance), hint
         values = error.validator_value
         if len(values) <= 6:
             listed = ", ".join(_json_value(v) for v in values)
@@ -108,7 +118,7 @@ def schema_error_parts(error) -> tuple[str, str | None]:
 
     if kind == "pattern":
         if field == "country_of_origin":
-            return f"country_of_origin {error.instance!r} is not a valid ISO 3166-1 alpha-2 code", hint
+            return _COUNTRY_CODE.format(error.instance), hint
         if field == "material":
             return f"material {error.instance!r} is not a valid material name", hint
         if field == "hex":
@@ -145,10 +155,10 @@ def schema_error_parts(error) -> tuple[str, str | None]:
         low = error.schema.get("minItems")
         high = error.schema.get("maxItems")
         if low is not None and low == high:
-            return f"{subject} must have exactly {_plural(low, 'entry')}", hint
+            return f"{subject} must have exactly {plural(low, 'entry')}", hint
         if kind == "minItems":
-            return f"{subject} must have at least {_plural(low, 'entry')}", hint
-        return f"{subject} must have at most {_plural(high, 'entry')}", hint
+            return f"{subject} must have at least {plural(low, 'entry')}", hint
+        return f"{subject} must have at most {plural(high, 'entry')}", hint
 
     if kind == "uniqueItems":
         return f"{subject} must not contain duplicate entries", hint

@@ -20,7 +20,6 @@ only disagree with the compiled schema when the compile script is wrong.
 """
 
 import json
-import os
 import re
 import sys
 from collections import Counter
@@ -49,7 +48,7 @@ from scripts.lib.data_semantics import (  # noqa: E402
 )
 from scripts.lib.duplicate_guard import check_duplicate_candidates  # noqa: E402
 from scripts.lib.ignored_warnings import compute_warning_hash, load_ignored_ids  # noqa: E402
-from scripts.lib.schema_messages import schema_error_parts  # noqa: E402
+from scripts.lib.schema_messages import plural, schema_error_parts  # noqa: E402
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
 
@@ -68,9 +67,9 @@ STYLES = {
 }
 
 
-def paint(text, *styles: str) -> str:
-    """Colorize text with a given style."""
-    return "".join(STYLES[style] for style in styles) + str(text) + Style.RESET_ALL
+def paint(text: str, *styles: str) -> str:
+    """Wrap ``text`` in the given styles."""
+    return "".join(STYLES[style] for style in styles) + text + Style.RESET_ALL
 
 
 # ---------------------------------------------------------------------------
@@ -180,10 +179,6 @@ def _render_finding(f: Finding) -> None:
         print(paint(f"        ↳ {f.hint}", "dim"))
 
 
-def _plural(n: int, word: str) -> str:
-    return f"{n} {word}{'s' if n != 1 else ''}"
-
-
 def _print_file_section(file: str, findings: list[Finding]) -> None:
     if not findings:
         print(paint("  ✓", "ok") + f" {file}")
@@ -192,7 +187,7 @@ def _print_file_section(file: str, findings: list[Finding]) -> None:
     mark = paint("✗", "error") if has_error else paint("⚠", "warn")
     n_err = sum(1 for f in findings if f.severity == "error")
     n_warn = len(findings) - n_err
-    detail = f" ({_plural(n_err, 'error')}, {_plural(n_warn, 'warning')})"
+    detail = f" ({plural(n_err, 'error')}, {plural(n_warn, 'warning')})"
     print("  " + mark + " " + paint(file, "header") + paint(detail, "dim"))
     for f in findings:
         _render_finding(f)
@@ -204,9 +199,9 @@ def _print_summary(report: Report) -> None:
     e_counts, w_counts = report.counts_by_type()
 
     print(paint("─" * 64, "dim"))
-    summary = f"Result: {_plural(len(errors), 'error')}, {_plural(len(warnings), 'warning')}"
+    summary = f"Result: {plural(len(errors), 'error')}, {plural(len(warnings), 'warning')}"
     if report.ignored_count:
-        summary += f" ({_plural(report.ignored_count, 'warning')} ignored)"
+        summary += f" ({plural(report.ignored_count, 'warning')} ignored)"
     if errors:
         print(paint(summary, "error", "bold"))
     elif warnings:
@@ -217,7 +212,7 @@ def _print_summary(report: Report) -> None:
     if e_counts or w_counts:
         print(f"  Category     {paint("Errors", "error")}   {paint("Warnings", "warn")}")
         for cat in sorted(e_counts.keys() | w_counts.keys()):
-            print(f"  {cat:<12} {paint(f"{e_counts[cat]:<8}", "error")} {paint(w_counts[cat], "warn")}")
+            print(f"  {cat:<12} {paint(f"{e_counts[cat]:<8}", "error")} {paint(str(w_counts[cat]), "warn")}")
 
 
 def load_json(path: Path):
