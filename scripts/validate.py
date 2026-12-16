@@ -13,6 +13,10 @@ total warning/error counts broken down by check type is printed at the end.
 Structural constraints that the JSON schema already enforces (required fields,
 types, the ``country_of_origin`` enum, …) are not re-checked here; the schema is
 the single source of truth for those.
+
+The compiled catalog (filaments.json) is generated from the source files, so
+its schema check lives in tests/test_compile.py instead: a compiled file can
+only disagree with the compiled schema when the compile script is wrong.
 """
 
 import json
@@ -345,18 +349,6 @@ def main():
     kept = report.add_many(cross_findings)
     if kept:
         _print_file_section(cross_file, kept)
-        print()
-
-    # ---- compiled filaments.json ---------------------------------------
-    compiled_data = ROOT / "filaments.json"
-    compiled_schema = ROOT / "filaments.compiled.schema.json"
-    if compiled_data.exists():
-        compiled_display = "filaments.json (compiled)"
-        compiled = _load_json_or_report(compiled_data, compiled_display, report)
-        if compiled is not None:
-            compiled_validator = _make_validator(load_json(compiled_schema))
-            kept = report.add_many(_schema_findings(compiled_validator, compiled, compiled_display))
-            _print_file_section(compiled_display, kept)
         print()
 
     # ---- summary --------------------------------------------------------
