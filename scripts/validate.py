@@ -49,6 +49,7 @@ from scripts.lib.data_semantics import (  # noqa: E402
 )
 from scripts.lib.duplicate_guard import check_duplicate_candidates  # noqa: E402
 from scripts.lib.ignored_warnings import compute_warning_hash, load_ignored_ids  # noqa: E402
+from scripts.lib.schema_messages import schema_error_parts  # noqa: E402
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
 
@@ -158,9 +159,16 @@ def _json_path(path) -> str:
 def _schema_findings(validator: jsonschema.Draft202012Validator, data, file_display: str) -> list[Finding]:
     """Schema errors for one document, sorted by JSON path."""
     errors = sorted(validator.iter_errors(data), key=lambda e: list(e.absolute_path))
-    return [
-        Finding("error", "schema", file_display, error.message, _json_path(error.absolute_path)) for error in errors
-    ]
+    # A bad URL trips both the pattern and the uri format check; the pattern
+    # message says what is wrong, so the format one is dropped in that case.
+    patterned = {tuple(e.absolute_path) for e in errors if e.validator == "pattern"}
+    findings = []
+    for error in errors:
+        if error.validator == "format" and tuple(error.absolute_path) in patterned:
+            continue
+        message, hint = schema_error_parts(error)
+        findings.append(Finding("error", "schema", file_display, message, _json_path(error.absolute_path), hint))
+    return findings
 
 
 def _render_finding(f: Finding) -> None:
