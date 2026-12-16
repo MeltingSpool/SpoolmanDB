@@ -175,6 +175,14 @@ We also support the following properties. Include them when possible.
 | `make format`           | Formats the files with Prettier and Black. The validate commands already do this, so you rarely need it on its own. |
 | `make web`              | Runs the web UI with your local data at `http://localhost:8998/public/`.                                            |
 
+While iterating on a single file you can also validate just that file:
+
+```bash
+uv run python scripts/validate.py 1233d.json
+```
+
+(`filaments/1233d.json` also works.) In that mode `materials.json` is not checked and the cross-file checks are scoped to the selected file, so run the full `make validate-data` before submitting.
+
 ### Ignoring validator warnings
 
 Sometimes a validator warning is a false positive or represents an intentional decision by the manufacturer. You can ignore specific warnings by adding them to `docs/ignored_warnings.json`.
