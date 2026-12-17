@@ -2429,10 +2429,11 @@
         {
           "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 267
+          "spool_weight": 140
         }
       ],
       "diameters": [1.75],
+      "tolerance": 0.03,
       "colors": [
         {
           "name": "Black&Blue&Purple",
@@ -2559,6 +2560,11 @@
           "hex": "FFB9FF"
         },
         {
+          "name": "Radiant Gold",
+          "hex": "EBA429",
+          "sku": ["B0102426"]
+        },
+        {
           "name": "Red&Blue",
           "hex": "7E74B0"
         },
@@ -2614,8 +2620,9 @@
         }
       ],
       "country_of_origin": "CN",
-      "extruder_temp": 205,
-      "bed_temp": 60
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [55, 70],
+      "tds_url": "https://file.globalso.com/file_manage/3828/20250903/eryone-silk-pla-tds.pdf"
     },
     {
       "name": "Silk {color_name}",
