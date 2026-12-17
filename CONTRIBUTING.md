@@ -132,6 +132,12 @@ The `weights` property takes a list of objects, each containing the following pr
 
 Every combination of `weights`, `diameters` and `colors` becomes its own database entry, so only group them in one filament if every combination is actually sold. Otherwise, split it into separate filaments.
 
+### Diameters
+
+`diameters` is a list of the target diameters the product is sold in, in millimeters. These are most commonly `1.75` or `2.85`.
+
+_(Extension)_ `tolerance` is the manufacturer's stated diameter tolerance in millimetres: the ± deviation from the nominal diameter, so `0.03` means `1.75 mm ± 0.03 mm`. It's optional — only set it when the manufacturer publishes a value, and only when that value is the same for every diameter in `diameters`. If the tolerance differs by diameter, split the filament into one entry per diameter.
+
 ### Temperatures
 
 `extruder_temp` and `bed_temp` are single values: the temperature to start at
@@ -156,14 +162,13 @@ fixed palette instead of photos. That makes it the one exception to the
 - Named combinations such as "Black & Red" become a `hex` list built from the same palette.
 - Names with no CSS color, or that describe an effect rather than a color, don't belong in `generic.json`.
 
-### Other properties
+### SDS and TDS URLs (Extension)
 
-We also support the following properties. Include them when possible.
+MeltingSpool supports URLs to the safety data sheet and technical data sheet for filaments. These can be set using the `sds_url` and `tds_url` properties respectively.
 
-- `sds_url`: a link to the safety data sheet
-- `tds_url`: a link to the technical data sheet
-- `sku`: the product SKU as provided by the manufacturer
-- `eans`: EAN or GTIN barcodes for the product
+### Barcodes and SKUs (Extension)
+
+MeltingSpool can store product codes on individual colors. Set the EAN or GTIN barcode via the `eans` property, and the manufacturer's internal SKU using the `sku` property. Both are an array of strings.
 
 ## Checking your changes
 

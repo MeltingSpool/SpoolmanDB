@@ -69,6 +69,11 @@
               "exclusiveMinimum": 0
             }
           },
+          "tolerance": {
+            "$comment": "Diameter tolerance in millimetres: the ± deviation from the nominal diameter the manufacturer states (e.g. 0.03 means 1.75 mm ± 0.03 mm). Omit if not published.",
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
           "extruder_temp": {
             "type": "integer"
           },

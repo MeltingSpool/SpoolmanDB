@@ -302,6 +302,28 @@ def test_expand_filament_data_fill_metadata():
     jsonschema.validate(results, _compiled_schema())
 
 
+def test_expand_filament_data_tolerance():
+    base = {
+        "name": "Tol {color_name}",
+        "material": "PLA",
+        "density": 1.24,
+        "weights": [{"weight": 1000, "spool_type": SpoolType.PLASTIC}],
+        "diameters": [1.75],
+        "colors": [{"name": "Red", "hex": "FF0000"}],
+    }
+
+    # Omitted tolerance compiles to null on every expanded record.
+    without = list(expand_filament_data("BrandX", base))
+    assert all(r["tolerance"] is None for r in without)
+    jsonschema.validate(without, _compiled_schema())
+
+    # A stated tolerance propagates to every expanded record.
+    with_tolerance = dict(base, tolerance=0.03)
+    results = list(expand_filament_data("BrandX", with_tolerance))
+    assert all(r["tolerance"] == 0.03 for r in results)
+    jsonschema.validate(results, _compiled_schema())
+
+
 def test_compiling_sources_produces_schema_valid_output():
     """Compiling the source files must satisfy the compiled schema — a violation
     here means the compile script or the compiled schema is wrong."""

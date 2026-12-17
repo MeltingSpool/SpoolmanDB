@@ -63,6 +63,7 @@ class Filament(TypedDict):
     weights: list[Weight]
     diameters: list[float]
     colors: list[Color]
+    tolerance: NotRequired[float]
     extruder_temp: NotRequired[int]
     extruder_temp_range: NotRequired[list[int]]
     bed_temp: NotRequired[int]
@@ -149,6 +150,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
     weights = data["weights"]
     diameters = data["diameters"]
     colors = data["colors"]
+    tolerance = data.get("tolerance")
     extruder_temp = data.get("extruder_temp")
     extruder_temp_range = data.get("extruder_temp_range")
     bed_temp = data.get("bed_temp")
@@ -241,6 +243,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "spool_type": publish_spool_type(spool_type),
                     "is_refill": spool_type == SpoolType.REFILL,
                     "diameter": diameter,
+                    "tolerance": tolerance,
                     "color_hex": color_hex,
                     "color_hexes": color_hexes,
                     "extruder_temp": extruder_temp,
