@@ -2187,57 +2187,13 @@
       "diameters": [1.75],
       "colors": [
         {
-          "name": "Black&Blue&Purple",
-          "hex": "362E7C"
-        },
-        {
-          "name": "Black & Dark Gold",
-          "hex": "C5C1A5"
-        },
-        {
-          "name": "Black & dark green",
-          "hex": "063B46"
-        },
-        {
-          "name": "Black&Gold&Purple",
-          "hex": "80550F"
-        },
-        {
-          "name": "Black&Purple",
-          "hex": "4E2971"
-        },
-        {
-          "name": "Black&Red",
-          "hex": "522E38"
-        },
-        {
-          "name": "Black & Red & Gold",
-          "hex": "963801"
-        },
-        {
-          "name": "Black & Rose",
-          "hex": "50254D"
-        },
-        {
           "name": "Blue",
           "hex": "52DCFF",
           "sku": ["B0102005"]
         },
         {
-          "name": "Blue&Green",
-          "hex": "2BA7A2"
-        },
-        {
-          "name": "Blue green & Orange",
-          "hex": "00848E"
-        },
-        {
-          "name": "Blue & Purple",
-          "hex": "1837BA"
-        },
-        {
           "name": "Copper",
-          "hex": "DA7A6F",
+          "hex": "CB8D85",
           "sku": ["B0102003"]
         },
         {
@@ -2246,45 +2202,9 @@
           "sku": ["B0102004"]
         },
         {
-          "name": "Dark Green & Midnight Blue & Black",
-          "hex": "5A825E"
-        },
-        {
-          "name": "Dark green&Purple&Yellow",
-          "hex": "BA5B7D"
-        },
-        {
           "name": "Gold",
-          "hex": "F29F43",
+          "hex": "E7B572",
           "sku": ["B0102001"]
-        },
-        {
-          "name": "Gold & Blue",
-          "hex": "00ABD2"
-        },
-        {
-          "name": "Gold&Blue&Purple",
-          "hex": "00479E"
-        },
-        {
-          "name": "Gold&Copper",
-          "hex": "CF7C41"
-        },
-        {
-          "name": "Gold&Green&Purple",
-          "hex": "AA821A"
-        },
-        {
-          "name": "Gold&Purple",
-          "hex": "A73E51"
-        },
-        {
-          "name": "Gold&Silver",
-          "hex": "B09A6A"
-        },
-        {
-          "name": "GOLD&SILVER&COPPER",
-          "hex": "FDDAB6"
         },
         {
           "name": "Green",
@@ -2292,77 +2212,9 @@
           "sku": ["B0102414"]
         },
         {
-          "name": "Midnight Blue & Black",
-          "hex": "193F79"
-        },
-        {
-          "name": "Midnight Blue & Silver",
-          "hex": "242C79"
-        },
-        {
-          "name": "Orange & Blue",
-          "hex": "9189AB"
-        },
-        {
-          "name": "ORANGE&BLUE&GREEN",
-          "hex": "FFFF72"
-        },
-        {
           "name": "Pink",
           "hex": "FFCDD9",
           "sku": ["B0102006"]
-        },
-        {
-          "name": "Purple & Green",
-          "hex": "0D5C3F"
-        },
-        {
-          "name": "Purple & Orange",
-          "hex": "862EA7"
-        },
-        {
-          "name": "Purple & Teal & Burnt Orange",
-          "hex": "FFB9FF"
-        },
-        {
-          "name": "Red&Blue",
-          "hex": "7E74B0"
-        },
-        {
-          "name": "Red&Blue&Green",
-          "hex": "1AD7CC"
-        },
-        {
-          "name": "Red&Gold",
-          "hex": "FE7D7B"
-        },
-        {
-          "name": "Red&Gold&Blue",
-          "hex": "D5C2C8"
-        },
-        {
-          "name": "Red&Gold&Purple",
-          "hex": "F9A799"
-        },
-        {
-          "name": "Red&Green",
-          "hex": "494922"
-        },
-        {
-          "name": "Red&Purple&Green",
-          "hex": "F3DABE"
-        },
-        {
-          "name": "Red&Yellow&Blue",
-          "hex": "F5AAF1"
-        },
-        {
-          "name": "Rose Red & Light Blue",
-          "hex": "543269"
-        },
-        {
-          "name": "Sapphire green & Orange red & Gold",
-          "hex": "F2B7A7"
         },
         {
           "name": "Silver",
@@ -2373,10 +2225,6 @@
           "name": "White",
           "hex": "F0F0EE",
           "sku": ["B0102007"]
-        },
-        {
-          "name": "Yellow&Green",
-          "hex": "74B73C"
         }
       ],
       "country_of_origin": "CN",
@@ -2398,42 +2246,24 @@
       "tolerance": 0.03,
       "colors": [
         {
-          "name": "Black&Blue&Purple",
-          "hex": "362E7C"
+          "name": "Apple Green",
+          "hex": "71BE53",
+          "sku": ["B0102489"]
         },
         {
-          "name": "Black & Dark Gold",
-          "hex": "C5C1A5"
+          "name": "Apricot",
+          "hex": "E9B599",
+          "sku": ["B0102496"]
         },
         {
-          "name": "Black & dark green",
-          "hex": "063B46"
+          "name": "Azalea Pink",
+          "hex": "D362B0",
+          "sku": ["B0102466"]
         },
         {
-          "name": "Black & Gold & Purple",
-          "multi_color_direction": "coaxial",
-          "hex": ["000000", "D5983E", "5B3378"]
-        },
-        {
-          "name": "Black&Purple",
-          "hex": "4E2971"
-        },
-        {
-          "name": "Black&Red",
-          "hex": "522E38"
-        },
-        {
-          "name": "Black & Red & Gold",
-          "hex": "963801"
-        },
-        {
-          "name": "Black & Rose",
-          "hex": "50254D"
-        },
-        {
-          "name": "Black & Rose Red",
-          "multi_color_direction": "coaxial",
-          "hex": ["000000", "C21E56"]
+          "name": "Black",
+          "hex": "222121",
+          "sku": ["B0102497"]
         },
         {
           "name": "Blue",
@@ -2441,20 +2271,28 @@
           "sku": ["B0102005"]
         },
         {
-          "name": "Blue&Green",
-          "hex": "2BA7A2"
+          "name": "Brass",
+          "hex": "8A6C26",
+          "sku": ["B0102491"]
         },
         {
-          "name": "Blue green & Orange",
-          "hex": "00848E"
+          "name": "Champagne",
+          "hex": "8F7559",
+          "sku": ["B0102493"]
         },
         {
-          "name": "Blue & Purple",
-          "hex": "1837BA"
+          "name": "Cherry Pink",
+          "hex": "F6A1C0",
+          "sku": ["B0102462"]
+        },
+        {
+          "name": "Coffee Gold",
+          "hex": "BE866B",
+          "sku": ["B0102435"]
         },
         {
           "name": "Copper",
-          "hex": "B36A51",
+          "hex": "CB8D85",
           "sku": ["B0102003"]
         },
         {
@@ -2463,45 +2301,14 @@
           "sku": ["B0102004"]
         },
         {
-          "name": "Dark Green & Midnight Blue & Black",
-          "hex": "5A825E"
-        },
-        {
-          "name": "Dark green&Purple&Yellow",
-          "hex": "BA5B7D"
+          "name": "Desert Gold",
+          "hex": "C8A68C",
+          "sku": ["B0102492"]
         },
         {
           "name": "Gold",
-          "hex": "D5983E",
+          "hex": "E7B572",
           "sku": ["B0102001"]
-        },
-        {
-          "name": "Gold & Blue",
-          "hex": "00ABD2"
-        },
-        {
-          "name": "Gold&Blue&Purple",
-          "hex": "00479E"
-        },
-        {
-          "name": "Gold&Copper",
-          "hex": "CF7C41"
-        },
-        {
-          "name": "Gold&Green&Purple",
-          "hex": "AA821A"
-        },
-        {
-          "name": "Gold&Purple",
-          "hex": "A73E51"
-        },
-        {
-          "name": "Gold&Silver",
-          "hex": "B09A6A"
-        },
-        {
-          "name": "GOLD&SILVER&COPPER",
-          "hex": "FDDAB6"
         },
         {
           "name": "Green",
@@ -2509,20 +2316,49 @@
           "sku": ["B0102414"]
         },
         {
-          "name": "Midnight Blue & Black",
-          "hex": "193F79"
+          "name": "Gunmetal Gray",
+          "hex": "666764",
+          "sku": ["B0102490"]
         },
         {
-          "name": "Midnight Blue & Silver",
-          "hex": "242C79"
+          "name": "Lake Blue",
+          "hex": "128280",
+          "sku": ["B0102463"]
         },
         {
-          "name": "Orange & Blue",
-          "hex": "9189AB"
+          "name": "Metallic Ceramic Red",
+          "hex": "CB374C",
+          "sku": ["B0102427"]
         },
         {
-          "name": "ORANGE&BLUE&GREEN",
-          "hex": "FFFF72"
+          "name": "Mocha Brown",
+          "hex": "6E4F3A",
+          "sku": ["B0102495"]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "185795",
+          "sku": ["B0102842"]
+        },
+        {
+          "name": "Neon Green",
+          "hex": "647F1C",
+          "sku": ["B0102461"]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "4D8063",
+          "sku": ["B0102494"]
+        },
+        {
+          "name": "Orange",
+          "hex": "CA5817",
+          "sku": ["B0102460"]
+        },
+        {
+          "name": "Pale Creamy Yellow",
+          "hex": "E2CB9C",
+          "sku": ["B0102433"]
         },
         {
           "name": "Pink",
@@ -2530,16 +2366,9 @@
           "sku": ["B0102006"]
         },
         {
-          "name": "Purple & Green",
-          "hex": "0D5C3F"
-        },
-        {
-          "name": "Purple & Orange",
-          "hex": "862EA7"
-        },
-        {
-          "name": "Purple & Teal & Burnt Orange",
-          "hex": "FFB9FF"
+          "name": "Purple",
+          "hex": "B879D1",
+          "sku": ["B0102841"]
         },
         {
           "name": "Radiant Gold",
@@ -2547,44 +2376,24 @@
           "sku": ["B0102426"]
         },
         {
-          "name": "Red&Blue",
-          "hex": "7E74B0"
+          "name": "Rose Gold",
+          "hex": "C8A68C",
+          "sku": ["B0102432"]
         },
         {
-          "name": "Red&Blue&Green",
-          "hex": "1AD7CC"
+          "name": "Rose Red",
+          "hex": "C33596",
+          "sku": ["B0102464"]
         },
         {
-          "name": "Red&Gold",
-          "hex": "FE7D7B"
+          "name": "Royal Blue",
+          "hex": "1156AC",
+          "sku": ["B0102430"]
         },
         {
-          "name": "Red&Gold&Blue",
-          "hex": "D5C2C8"
-        },
-        {
-          "name": "Red&Gold&Purple",
-          "hex": "F9A799"
-        },
-        {
-          "name": "Red&Green",
-          "hex": "494922"
-        },
-        {
-          "name": "Red&Purple&Green",
-          "hex": "F3DABE"
-        },
-        {
-          "name": "Red&Yellow&Blue",
-          "hex": "F5AAF1"
-        },
-        {
-          "name": "Rose Red & Light Blue",
-          "hex": "543269"
-        },
-        {
-          "name": "Sapphire green & Orange red & Gold",
-          "hex": "F2B7A7"
+          "name": "Scarlet",
+          "hex": "AE423E",
+          "sku": ["B0102434"]
         },
         {
           "name": "Silver",
@@ -2592,13 +2401,19 @@
           "sku": ["B0102002"]
         },
         {
+          "name": "Taro Purple",
+          "hex": "C9BED2",
+          "sku": ["B0102431"]
+        },
+        {
           "name": "White",
           "hex": "F0F0EE",
           "sku": ["B0102007"]
         },
         {
-          "name": "Yellow&Green",
-          "hex": "74B73C"
+          "name": "Yellow",
+          "hex": "FACD56",
+          "sku": ["B0102840"]
         }
       ],
       "country_of_origin": "CN",
@@ -2619,57 +2434,13 @@
       "diameters": [1.75],
       "colors": [
         {
-          "name": "Black&Blue&Purple",
-          "hex": "362E7C"
-        },
-        {
-          "name": "Black & Dark Gold",
-          "hex": "C5C1A5"
-        },
-        {
-          "name": "Black & dark green",
-          "hex": "063B46"
-        },
-        {
-          "name": "Black&Gold&Purple",
-          "hex": "80550F"
-        },
-        {
-          "name": "Black&Purple",
-          "hex": "4E2971"
-        },
-        {
-          "name": "Black&Red",
-          "hex": "522E38"
-        },
-        {
-          "name": "Black & Red & Gold",
-          "hex": "963801"
-        },
-        {
-          "name": "Black & Rose",
-          "hex": "50254D"
-        },
-        {
           "name": "Blue",
           "hex": "52DCFF",
           "sku": ["B0102005"]
         },
         {
-          "name": "Blue&Green",
-          "hex": "2BA7A2"
-        },
-        {
-          "name": "Blue green & Orange",
-          "hex": "00848E"
-        },
-        {
-          "name": "Blue & Purple",
-          "hex": "1837BA"
-        },
-        {
           "name": "Copper",
-          "hex": "DA7A6F",
+          "hex": "CB8D85",
           "sku": ["B0102003"]
         },
         {
@@ -2678,45 +2449,9 @@
           "sku": ["B0102004"]
         },
         {
-          "name": "Dark Green & Midnight Blue & Black",
-          "hex": "5A825E"
-        },
-        {
-          "name": "Dark green&Purple&Yellow",
-          "hex": "BA5B7D"
-        },
-        {
           "name": "Gold",
-          "hex": "F29F43",
+          "hex": "E7B572",
           "sku": ["B0102001"]
-        },
-        {
-          "name": "Gold & Blue",
-          "hex": "00ABD2"
-        },
-        {
-          "name": "Gold&Blue&Purple",
-          "hex": "00479E"
-        },
-        {
-          "name": "Gold&Copper",
-          "hex": "CF7C41"
-        },
-        {
-          "name": "Gold&Green&Purple",
-          "hex": "AA821A"
-        },
-        {
-          "name": "Gold&Purple",
-          "hex": "A73E51"
-        },
-        {
-          "name": "Gold&Silver",
-          "hex": "B09A6A"
-        },
-        {
-          "name": "GOLD&SILVER&COPPER",
-          "hex": "FDDAB6"
         },
         {
           "name": "Green",
@@ -2724,77 +2459,9 @@
           "sku": ["B0102414"]
         },
         {
-          "name": "Midnight Blue & Black",
-          "hex": "193F79"
-        },
-        {
-          "name": "Midnight Blue & Silver",
-          "hex": "242C79"
-        },
-        {
-          "name": "Orange & Blue",
-          "hex": "9189AB"
-        },
-        {
-          "name": "ORANGE&BLUE&GREEN",
-          "hex": "FFFF72"
-        },
-        {
           "name": "Pink",
           "hex": "FFCDD9",
           "sku": ["B0102006"]
-        },
-        {
-          "name": "Purple & Green",
-          "hex": "0D5C3F"
-        },
-        {
-          "name": "Purple & Orange",
-          "hex": "862EA7"
-        },
-        {
-          "name": "Purple & Teal & Burnt Orange",
-          "hex": "FFB9FF"
-        },
-        {
-          "name": "Red&Blue",
-          "hex": "7E74B0"
-        },
-        {
-          "name": "Red&Blue&Green",
-          "hex": "1AD7CC"
-        },
-        {
-          "name": "Red&Gold",
-          "hex": "FE7D7B"
-        },
-        {
-          "name": "Red&Gold&Blue",
-          "hex": "D5C2C8"
-        },
-        {
-          "name": "Red&Gold&Purple",
-          "hex": "F9A799"
-        },
-        {
-          "name": "Red&Green",
-          "hex": "494922"
-        },
-        {
-          "name": "Red&Purple&Green",
-          "hex": "F3DABE"
-        },
-        {
-          "name": "Red&Yellow&Blue",
-          "hex": "F5AAF1"
-        },
-        {
-          "name": "Rose Red & Light Blue",
-          "hex": "543269"
-        },
-        {
-          "name": "Sapphire green & Orange red & Gold",
-          "hex": "F2B7A7"
         },
         {
           "name": "Silver",
@@ -2805,15 +2472,263 @@
           "name": "White",
           "hex": "F0F0EE",
           "sku": ["B0102007"]
-        },
-        {
-          "name": "Yellow&Green",
-          "hex": "74B73C"
         }
       ],
       "country_of_origin": "CN",
       "extruder_temp": 205,
       "bed_temp": 60
+    },
+    {
+      "name": "Silk Dual-Color {color_name}",
+      "material": "PLA",
+      "density": 1.32,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.03,
+      "colors": [
+        {
+          "name": "Black & Dark Gold",
+          "hex": "C5C1A5",
+          "sku": ["B0102058"]
+        },
+        {
+          "name": "Black & Dark Green",
+          "hex": "063B46",
+          "sku": ["B0102055"]
+        },
+        {
+          "name": "Black & Purple",
+          "hex": "4E2971",
+          "sku": ["B0102064"]
+        },
+        {
+          "name": "Black & Red",
+          "hex": "522E38",
+          "sku": ["B0102057"]
+        },
+        {
+          "name": "Black & Rose",
+          "hex": "50254D",
+          "sku": ["B0102056"]
+        },
+        {
+          "name": "Blue & Green",
+          "hex": "2BA7A2",
+          "sku": ["B0102031"]
+        },
+        {
+          "name": "Blue Green & Orange",
+          "hex": "00848E",
+          "sku": ["B0102270"]
+        },
+        {
+          "name": "Blue & Purple",
+          "hex": "1837BA",
+          "sku": ["B0102269"]
+        },
+        {
+          "name": "Gold & Blue",
+          "hex": "00ABD2",
+          "sku": ["B0102267"]
+        },
+        {
+          "name": "Gold & Copper",
+          "hex": "CF7C41",
+          "sku": ["B0102028"]
+        },
+        {
+          "name": "Gold & Purple",
+          "hex": "A73E51",
+          "sku": ["B0102030"]
+        },
+        {
+          "name": "Gold & Silver",
+          "hex": "B09A6A",
+          "sku": ["B0102029"]
+        },
+        {
+          "name": "Midnight Blue & Black",
+          "hex": "193F79",
+          "sku": ["B0102404"]
+        },
+        {
+          "name": "Midnight Blue & Silver",
+          "hex": "242C79",
+          "sku": ["B0102405"]
+        },
+        {
+          "name": "Orange & Blue",
+          "hex": "9189AB",
+          "sku": ["B0102407"]
+        },
+        {
+          "name": "Purple & Green",
+          "hex": "0D5C3F",
+          "sku": ["B0102268"]
+        },
+        {
+          "name": "Purple & Orange",
+          "hex": "862EA7",
+          "sku": ["B0102266"]
+        },
+        {
+          "name": "Red & Blue",
+          "hex": "7E74B0",
+          "sku": ["B0102026"]
+        },
+        {
+          "name": "Red & Gold",
+          "hex": "FE7D7B",
+          "sku": ["B0102025"]
+        },
+        {
+          "name": "Red & Green",
+          "hex": "494922",
+          "sku": ["B0102027"]
+        },
+        {
+          "name": "Rose Red & Light Blue",
+          "hex": "543269",
+          "sku": ["B0102049"]
+        },
+        {
+          "name": "Yellow & Green",
+          "hex": "74B73C",
+          "sku": ["B0102032"]
+        }
+      ],
+      "country_of_origin": "CN",
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [55, 70],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692"
+    },
+    {
+      "name": "Silk Dual-Color {color_name}",
+      "material": "PLA",
+      "density": 1.32,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.03,
+      "colors": [
+        {
+          "name": "Blue & Green",
+          "hex": "2BA7A2",
+          "sku": ["B0102052"]
+        },
+        {
+          "name": "Red & Blue",
+          "hex": "7E74B0",
+          "sku": ["B0102053"]
+        }
+      ],
+      "country_of_origin": "CN",
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [55, 70],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692"
+    },
+    {
+      "name": "Silk Triple-Color {color_name}",
+      "material": "PLA",
+      "density": 1.32,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.03,
+      "colors": [
+        {
+          "name": "Black & Blue & Purple",
+          "hex": "362E7C",
+          "sku": ["B0102065"]
+        },
+        {
+          "name": "Black & Gold & Purple",
+          "multi_color_direction": "coaxial",
+          "hex": ["000000", "D5983E", "5B3378"],
+          "sku": ["B0102063"]
+        },
+        {
+          "name": "Black & Red & Gold",
+          "hex": "963801",
+          "sku": ["B0102062"]
+        },
+        {
+          "name": "Dark Green & Midnight Blue & Black",
+          "hex": "5A825E",
+          "sku": ["B0102408"]
+        },
+        {
+          "name": "Dark Green & Purple & Yellow",
+          "hex": "BA5B7D",
+          "sku": ["B0102233"]
+        },
+        {
+          "name": "Gold & Blue & Purple",
+          "hex": "00479E",
+          "sku": ["B0102241"]
+        },
+        {
+          "name": "Gold & Green & Purple",
+          "hex": "AA821A",
+          "sku": ["B0102238"]
+        },
+        {
+          "name": "Gold & Silver & Copper",
+          "hex": "FDDAB6",
+          "sku": ["B0102041"]
+        },
+        {
+          "name": "Orange & Blue & Green",
+          "hex": "FFFF72",
+          "sku": ["B0102036"]
+        },
+        {
+          "name": "Purple & Teal & Burnt Orange",
+          "hex": "FFB9FF",
+          "sku": ["B0102277"]
+        },
+        {
+          "name": "Red & Blue & Green",
+          "hex": "1AD7CC",
+          "sku": ["B0102039"]
+        },
+        {
+          "name": "Red & Gold & Purple",
+          "hex": "F9A799",
+          "sku": ["B0102038"]
+        },
+        {
+          "name": "Red & Purple & Green",
+          "hex": "F3DABE",
+          "sku": ["B0102234"]
+        },
+        {
+          "name": "Red & Yellow & Blue",
+          "hex": "F5AAF1",
+          "sku": ["B0102037"]
+        },
+        {
+          "name": "Sapphire Green & Orange Red & Gold",
+          "hex": "F2B7A7",
+          "sku": ["B0102276"]
+        }
+      ],
+      "country_of_origin": "CN",
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [55, 70]
     },
     {
       "name": "Silk High-Speed Dual-Color {color_name}",
