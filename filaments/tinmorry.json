@@ -1049,6 +1049,94 @@
       "extruder_temp_range": [210, 240],
       "bed_temp_range": [30, 60],
       "country_of_origin": "CN"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PC-CF",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 200
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "202020",
+          "sku": ["PC-CF-Black8PCT"]
+        }
+      ],
+      "extruder_temp_range": [280, 300],
+      "bed_temp_range": [90, 100],
+      "country_of_origin": "CN",
+      "fill": "carbon fiber",
+      "tds_url": "https://tinmorry.com/wp-content/uploads/2026/11/TINMORRY-PC-CF_TDS-Technology-Data-Sheet_20260819190703.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PC-GF",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.03,
+      "colors": [
+        {
+          "name": "Apricot",
+          "hex": "C5A282",
+          "sku": ["PC-GF-Apricot"]
+        },
+        {
+          "name": "Black",
+          "hex": "222222",
+          "sku": ["PC-GF-Black"]
+        },
+        {
+          "name": "Carter Yellow",
+          "hex": "F5C300",
+          "sku": ["PC-GF-CarterYellow"]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "B9BEB7",
+          "sku": ["PC-GF-LightGrey"]
+        },
+        {
+          "name": "Signal Green",
+          "hex": "258B48",
+          "sku": ["PC-GF-SignalGreen"]
+        },
+        {
+          "name": "Traffic Red",
+          "hex": "E33229",
+          "sku": ["PC-GF-TrafficRed"]
+        },
+        {
+          "name": "Turquoise Blue",
+          "hex": "00958F",
+          "sku": ["PC-GF-TurquoiseBlue"]
+        },
+        {
+          "name": "White",
+          "hex": "F4F4F2",
+          "sku": ["PC-GF-White"]
+        }
+      ],
+      "extruder_temp_range": [270, 300],
+      "bed_temp_range": [90, 110],
+      "country_of_origin": "CN",
+      "fill": "glass fiber",
+      "sds_url": "https://tinmorry.com/wp-content/uploads/2026/11/TINMORRY-PC-GF-SDS.pdf",
+      "tds_url": "https://tinmorry.com/wp-content/uploads/2026/11/TINMORRY-PC-GF_TDS-Technology-Data-Sheet.pdf"
     }
   ]
 }
