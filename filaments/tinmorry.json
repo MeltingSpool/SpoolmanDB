@@ -275,57 +275,134 @@
     {
       "name": "Frosted {color_name}",
       "material": "PETG-GF",
-      "density": 1.27,
+      "density": 1.33,
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 184
+          "spool_type": "plastic",
+          "spool_weight": 200
         }
       ],
       "diameters": [1.75],
+      "tolerance": 0.03,
       "colors": [
         {
+          "name": "Apricot",
+          "hex": "A88E70",
+          "sku": ["PETG-GF-FrostedApricot"]
+        },
+        {
           "name": "Beige",
-          "hex": "D8CF8C"
+          "hex": "C9B886",
+          "sku": ["PETG-GF-Frosted Beige"]
         },
         {
           "name": "Black",
-          "hex": "1D1D1D"
+          "hex": "1C1C1E",
+          "sku": ["PETG-GF-FrostedBlack"]
         },
         {
           "name": "Blue",
-          "hex": "6299DF"
+          "hex": "2675AC",
+          "sku": ["PETG-GF-FrostedBlue"]
+        },
+        {
+          "name": "Brown",
+          "hex": "AA8158",
+          "sku": ["PETG-GF-Brown"]
         },
         {
           "name": "Carter Yellow",
-          "hex": "F8CC00"
+          "hex": "EFBE0C",
+          "sku": ["PETG-GF-FrostedCarterYellow"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "102568",
+          "sku": ["PETG-GF-FrostedDarkBlue"]
+        },
+        {
+          "name": "Dark Green",
+          "hex": "404427",
+          "sku": ["PETG-GF-FrostedDarkGreen"]
         },
         {
           "name": "Green",
-          "hex": "58C91B"
+          "hex": "08B548",
+          "sku": ["PETG-GF-FrostedGreen"]
         },
         {
           "name": "Grey",
-          "hex": "7A838E"
+          "hex": "717477",
+          "sku": ["PETG-GF-FrostedGrey"]
+        },
+        {
+          "name": "Ice Blue",
+          "hex": "83CDD0",
+          "sku": ["PETG-GF-FrostedIceBlue"]
+        },
+        {
+          "name": "Lilac Purple",
+          "hex": "9596D1",
+          "sku": ["PETG-GF-FrostedLilacPurple"]
+        },
+        {
+          "name": "Mint Green",
+          "hex": "5AD4BD",
+          "sku": ["PETG-GF-FrostedMintGreen"]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "29354A",
+          "sku": ["PETG-GF-FrostedNavyBlue"]
         },
         {
           "name": "Orange",
-          "hex": "F78E0E"
+          "hex": "F57A25",
+          "sku": ["PETG-GF-FrostedOrange"]
+        },
+        {
+          "name": "Pine Green",
+          "hex": "02532D",
+          "sku": ["PETG-GF-FrostedPineGreen"]
         },
         {
           "name": "Red",
-          "hex": "D33D3D"
+          "hex": "B01B2C",
+          "sku": ["PETG-GF-FrostedRed"]
+        },
+        {
+          "name": "Ruby Red",
+          "hex": "B2221C",
+          "sku": ["PETG-GF-RubyRed"]
+        },
+        {
+          "name": "Sakura Pink",
+          "hex": "E3A4B5",
+          "sku": ["PETG-GF-FrostedSakuraPink"]
+        },
+        {
+          "name": "Warm Light Grey",
+          "hex": "C2C0BA",
+          "sku": ["PETG-GF-FrostedWarmLightGrey"]
+        },
+        {
+          "name": "Water Blue",
+          "hex": "168B90",
+          "sku": ["PETG-GF-WaterBlue"]
         },
         {
           "name": "White",
-          "hex": "EFEFEF"
+          "hex": "E3E8E7",
+          "sku": ["PETG-GF-FrostedWhite"]
         }
       ],
-      "extruder_temp_range": [220, 250],
-      "bed_temp_range": [70, 90],
+      "extruder_temp_range": [240, 270],
+      "bed_temp_range": [65, 75],
       "country_of_origin": "CN",
-      "fill": "glass fiber"
+      "fill": "glass fiber",
+      "sds_url": "https://tinmorry.com/wp-content/uploads/2026/11/PETG-GF-MSDS.pdf",
+      "tds_url": "https://tinmorry.com/wp-content/uploads/2026/11/TINMORRY-PETG-GF_TDS-Technology-Data-Sheet.pdf"
     },
     {
       "name": "Galaxy {color_name}",
