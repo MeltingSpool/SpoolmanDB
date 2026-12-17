@@ -53,6 +53,11 @@
         "type": "number",
         "minimum": 0
       },
+      "tolerance": {
+        "$comment": "Diameter tolerance in millimetres (± deviation from the nominal diameter), or null when unset.",
+        "type": ["number", "null"],
+        "exclusiveMinimum": 0
+      },
       "color_hex": {
         "type": ["string", "null"],
         "pattern": "^[0-9a-fA-F]{6}([0-9a-fA-F]{2})?$"

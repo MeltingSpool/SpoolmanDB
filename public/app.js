@@ -1460,8 +1460,8 @@
         specs.textContent =
             formatNumber(item.weight) +
             " g · " +
-            formatNumber(item.diameter) +
-            " mm · " +
+            diameterLabel(item) +
+            " · " +
             labelSpool(spoolValue(item));
         const quality = document.createElement("p");
         quality.className = "card-quality";
@@ -1551,7 +1551,7 @@
         row.appendChild(nameCell);
 
         row.appendChild(textCell(item.material));
-        row.appendChild(textCell(formatNumber(item.diameter) + " mm"));
+        row.appendChild(textCell(diameterLabel(item)));
         row.appendChild(textCell(formatNumber(item.weight) + " g"));
         row.appendChild(textCell(labelSpool(spoolValue(item))));
         row.appendChild(textCell(formatTemps(item)));
@@ -1749,6 +1749,14 @@
             return "-";
         }
         return new Intl.NumberFormat("en-US").format(value);
+    }
+
+    function diameterLabel(item) {
+        const diameter = formatNumber(item.diameter) + " mm";
+        if (item.tolerance > 0) {
+            return diameter + " ± " + formatNumber(item.tolerance);
+        }
+        return diameter;
     }
 
     function bindContributorHelper() {

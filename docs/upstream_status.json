@@ -64,6 +64,13 @@
         "Donkie/SpoolmanDB#263",
         "Donkie/Spoolman#789"
       ]
+    },
+    "tolerance": {
+      "feature": "Diameter tolerance (± deviation from the nominal diameter)",
+      "status": "extension",
+      "spoolman_support": "Absent from ExternalFilament schema",
+      "community_status": "Supported as an optional mm value in community source files",
+      "upstream_references": []
     }
   }
 }
