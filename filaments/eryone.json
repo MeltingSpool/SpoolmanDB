@@ -2,44 +2,6 @@
   "manufacturer": "Eryone",
   "filaments": [
     {
-      "name": "Silk {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_weight": 187.0,
-          "spool_type": "cardboard"
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp": 220,
-      "bed_temp": 60,
-      "colors": [
-        {
-          "name": "Gold",
-          "hex": "D5983E",
-          "sku": ["B0102001"]
-        },
-        {
-          "name": "Copper",
-          "hex": "B36A51",
-          "sku": ["B0102003"]
-        },
-        {
-          "name": "Black & Rose Red",
-          "multi_color_direction": "coaxial",
-          "hex": ["000000", "C21E56"]
-        },
-        {
-          "name": "Black & Gold & Purple",
-          "multi_color_direction": "coaxial",
-          "hex": ["000000", "D5983E", "5B3378"]
-        }
-      ],
-      "country_of_origin": "CN"
-    },
-    {
       "name": "{color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -2448,6 +2410,11 @@
           "hex": "063B46"
         },
         {
+          "name": "Black & Gold & Purple",
+          "multi_color_direction": "coaxial",
+          "hex": ["000000", "D5983E", "5B3378"]
+        },
+        {
           "name": "Black&Purple",
           "hex": "4E2971"
         },
@@ -2462,6 +2429,11 @@
         {
           "name": "Black & Rose",
           "hex": "50254D"
+        },
+        {
+          "name": "Black & Rose Red",
+          "multi_color_direction": "coaxial",
+          "hex": ["000000", "C21E56"]
         },
         {
           "name": "Blue",
@@ -2481,6 +2453,11 @@
           "hex": "1837BA"
         },
         {
+          "name": "Copper",
+          "hex": "B36A51",
+          "sku": ["B0102003"]
+        },
+        {
           "name": "Dark Green",
           "hex": "A0C6BB",
           "sku": ["B0102004"]
@@ -2492,6 +2469,11 @@
         {
           "name": "Dark green&Purple&Yellow",
           "hex": "BA5B7D"
+        },
+        {
+          "name": "Gold",
+          "hex": "D5983E",
+          "sku": ["B0102001"]
         },
         {
           "name": "Gold & Blue",
