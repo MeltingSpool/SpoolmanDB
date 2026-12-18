@@ -9,7 +9,7 @@ from scripts.lib.data_semantics import (
     check_multicolor_name,
     check_numbers,
 )
-from scripts.lib.ignored_warnings import compute_warning_hash
+from scripts.lib.ignored_warnings import warning_key
 from scripts.validate import Finding, Report, _file_findings, _make_validator, resolve_fpaths
 
 ROOT = Path(__file__).parent.parent
@@ -263,7 +263,7 @@ def test_report_filters_and_counts_ignored_warnings():
     assert warning_counts["name"] == 1
     assert report.ignored_count == 0
 
-    ignored = Report({compute_warning_hash("name", "warn1")})
+    ignored = Report({warning_key("name", "warn1")})
     ignored.add_many([Finding("warning", "name", "a.json", "warn1")])
     assert ignored.ignored_count == 1
     assert not ignored.warnings

@@ -4,12 +4,12 @@ import json
 import pytest
 
 from scripts.lib.ignored_warnings import (
-    compute_warning_hash,
     load_ignored_ids,
     load_ignored_warnings,
     add_ignored_warning,
     remove_ignored_warning,
     list_ignored_warnings,
+    warning_key,
 )
 
 
@@ -23,30 +23,29 @@ def temp_catalog(tmp_path):
     return root
 
 
-class TestComputeWarningHash:
-    def test_same_warning_same_hash(self):
-        """Same warning message should produce the same hash."""
-        hash1 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
-        hash2 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
-        assert hash1 == hash2
+class TestWarningKey:
+    def test_same_warning_same_key(self):
+        """Same warning message should produce the same key."""
+        key1 = warning_key("gtin", "Duplicate GTIN '123456789' found")
+        key2 = warning_key("gtin", "Duplicate GTIN '123456789' found")
+        assert key1 == key2
 
-    def test_different_warning_different_hash(self):
-        """Different warning messages should produce different hashes."""
-        hash1 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
-        hash2 = compute_warning_hash("gtin", "Duplicate GTIN '987654321' found")
-        assert hash1 != hash2
+    def test_different_warning_different_key(self):
+        """Different warning messages should produce different keys."""
+        key1 = warning_key("gtin", "Duplicate GTIN '123456789' found")
+        key2 = warning_key("gtin", "Duplicate GTIN '987654321' found")
+        assert key1 != key2
 
-    def test_different_warning_type_different_hash(self):
-        """Same message but different warning type should produce different hashes."""
-        hash1 = compute_warning_hash("gtin", "Duplicate GTIN '123456789' found")
-        hash2 = compute_warning_hash("name", "Duplicate GTIN '123456789' found")
-        assert hash1 != hash2
+    def test_different_warning_type_different_key(self):
+        """Same message but different warning type should produce different keys."""
+        key1 = warning_key("gtin", "Duplicate GTIN '123456789' found")
+        key2 = warning_key("name", "Duplicate GTIN '123456789' found")
+        assert key1 != key2
 
-    def test_hash_length(self):
-        """Hash should be a SHA256 hex digest (64 characters)."""
-        hash_value = compute_warning_hash("test", "test message")
-        assert len(hash_value) == 64
-        assert all(c in "0123456789abcdef" for c in hash_value)
+    def test_key_format(self):
+        """Key should be in type:message format."""
+        key_value = warning_key("test", "test message")
+        assert key_value == "test:test message"
 
 
 class TestIgnoredWarningsFile:
@@ -95,7 +94,7 @@ class TestAddIgnoredWarning:
             "Duplicate GTIN '123456789' found",
             "Test reason",
         )
-        assert len(wh) == 64  # SHA256 hash length
+        assert wh == "gtin:Duplicate GTIN '123456789' found"
         assert wh in load_ignored_ids(temp_catalog)
 
     def test_add_warning_creates_file(self, temp_catalog):
@@ -114,11 +113,11 @@ class TestRemoveIgnoredWarning:
     def test_remove_existing_warning(self, temp_catalog):
         """Should remove an existing warning."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({"duplicates": [], "warnings": [{"id": "hash1", "message": "test", "reason": "test"}]})
+            json.dumps({"duplicates": [], "warnings": [{"id": "gtin:test", "message": "test", "reason": "test"}]})
         )
-        result = remove_ignored_warning(temp_catalog, "hash1")
+        result = remove_ignored_warning(temp_catalog, "gtin:test")
         assert result is True
-        assert "hash1" not in load_ignored_ids(temp_catalog)
+        assert "gtin:test" not in load_ignored_ids(temp_catalog)
 
     def test_remove_nonexistent_warning(self, temp_catalog):
         """Should return False for non-existent warning."""
@@ -141,13 +140,13 @@ class TestListIgnoredWarnings:
                 {
                     "duplicates": [],
                     "warnings": [
-                        {"id": "hash1", "message": "test1", "reason": "test1"},
-                        {"id": "hash2", "message": "test2", "reason": "test2"},
+                        {"id": "gtin:test1", "message": "test1", "reason": "test1"},
+                        {"id": "gtin:test2", "message": "test2", "reason": "test2"},
                     ],
                 }
             )
         )
         warnings = list_ignored_warnings(temp_catalog)
         assert len(warnings) == 2
-        assert "hash1" in warnings
-        assert "hash2" in warnings
+        assert "gtin:test1" in warnings
+        assert "gtin:test2" in warnings
