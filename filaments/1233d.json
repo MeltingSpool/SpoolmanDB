@@ -1878,41 +1878,36 @@
       "tolerance": 0.05,
       "extruder_temp_range": [190, 220],
       "bed_temp_range": [0, 50],
+      "translucent": true,
       "colors": [
         {
           "name": "Blue",
           "hex": "1565C0",
-          "translucent": true,
           "sku": ["DHM00079"]
         },
         {
           "name": "Yellow/Green",
           "hex": "749629",
-          "translucent": true,
           "sku": ["DHM00082"]
         },
         {
           "name": "Orange",
           "hex": "F57C00",
-          "translucent": true,
           "sku": ["DHM00083"]
         },
         {
           "name": "Pink",
           "hex": "F16DB4",
-          "translucent": true,
           "sku": ["DHM00081"]
         },
         {
           "name": "Red",
           "hex": "D0021B",
-          "translucent": true,
           "sku": ["DHM00084"]
         },
         {
           "name": "Yellow",
           "hex": "F5C518",
-          "translucent": true,
           "sku": ["DHM00080"]
         }
       ],
