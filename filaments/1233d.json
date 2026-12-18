@@ -1820,10 +1820,11 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "D0021B",
+          "hex": ["EEEEEE", "D0021B"],
           "sku": ["DHM00265"]
         }
       ],
+      "multi_color_direction": "thermal",
       "country_of_origin": "GB"
     },
     {
