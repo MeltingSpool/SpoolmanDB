@@ -13,6 +13,7 @@ from scripts.compile_filaments import (
     Finish,
     MultiColorDirection,
     normalize_spool_type,
+    publish_multi_color_direction,
 )
 from scripts.validate import _make_validator, _schema_findings
 
@@ -114,6 +115,42 @@ def test_expand_filament_data_multicolor_hex():
     assert result["color_hex"] is None
     assert result["color_hexes"] == ["FF0000", "0000FF"]
     assert result["multi_color_direction"] == MultiColorDirection.COAXIAL
+
+
+def test_expand_filament_data_thermal_direction_is_published_as_null():
+    # thermal is source-only: Spoolman's MultiColorDirection enum has no such
+    # value and rejects the whole file on one, so it is published as null.
+    filament_data = {
+        "name": "Thermal {color_name}",
+        "material": "PLA",
+        "density": 1.24,
+        "weights": [{"weight": 1000, "spool_type": SpoolType.PLASTIC}],
+        "diameters": [1.75],
+        "colors": [
+            {
+                "name": "Blue/Black",
+                "hex": ["0000FF", "000000"],
+                "multi_color_direction": MultiColorDirection.THERMAL,
+            }
+        ],
+    }
+    result = list(expand_filament_data("TestBrand", filament_data))[0]
+    assert result["multi_color_direction"] is None
+    # The swatches still carry the multi-color information.
+    assert result["color_hex"] is None
+    assert result["color_hexes"] == ["0000FF", "000000"]
+    jsonschema.validate([result], _compiled_schema())
+
+
+def test_published_directions_match_the_compiled_schema():
+    """Every source direction must compile to a value the compiled schema allows,
+    and the compiled schema must not allow one Spoolman would reject."""
+    allowed = set(_compiled_schema()["items"]["properties"]["multi_color_direction"]["enum"])
+    for direction in MultiColorDirection:
+        published = publish_multi_color_direction(direction)
+        assert published in allowed, f"{direction} publishes {published!r}, which the compiled schema rejects"
+    # thermal is stripped on publish, so it must not appear in the published enum.
+    assert "thermal" not in allowed
 
 
 def test_expand_filament_data_valid():

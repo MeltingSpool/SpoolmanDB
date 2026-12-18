@@ -27,6 +27,7 @@ class Fill(StrEnum):
 class MultiColorDirection(StrEnum):
     COAXIAL = "coaxial"
     LONGITUDINAL = "longitudinal"
+    THERMAL = "thermal"
 
 
 class Pattern(StrEnum):
@@ -120,6 +121,20 @@ def publish_spool_type(spool_type: str | None) -> str | None:
     if spool_type == SpoolType.REFILL:
         return None
     return spool_type
+
+
+def publish_multi_color_direction(direction: str | None) -> str | None:
+    """Return the multi_color_direction value Spoolman accepts in the published catalog.
+
+    Spoolman types this field with its own MultiColorDirection enum, which only
+    holds coaxial and longitudinal, and rejects the whole file on a value outside
+    it. Directions we support but Spoolman does not are published as null; the
+    swatches still travel in color_hexes, so the record stays recognisably
+    multi-color. See docs/upstream_status.json.
+    """
+    if direction == MultiColorDirection.THERMAL:
+        return None
+    return direction
 
 
 def generate_id(
@@ -252,7 +267,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "bed_temp_range": bed_temp_range,
                     "fill": color_fill,
                     "finish": color_finish,
-                    "multi_color_direction": color_multi_color_direction,
+                    "multi_color_direction": publish_multi_color_direction(color_multi_color_direction),
                     "pattern": color_pattern,
                     "translucent": color_translucent,
                     "glow": color_glow,

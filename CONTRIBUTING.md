@@ -115,8 +115,14 @@ transparent filaments. Use the manufacturer's code if they publish one, otherwis
 take it off a product photo. Don't default to `FF0000` for "Red".
 
 Multi-color filaments set `hex` to a list of two or more swatches instead of a
-single swatch, plus `multi_color_direction`: `coaxial` if the colors run side by
-side, `multi_color_direction`: `longitudinal` if the color changes along the spool.
+single swatch, plus a `multi_color_direction` that says how the colors differ:
+`coaxial` if they run side by side, `longitudinal` if the color changes along
+the spool, or `thermal` if the color changes with temperature.
+
+_(Extension)_ `thermal` covers color-changing filament. Spoolman only accepts
+`coaxial` and `longitudinal`, and rejects the whole catalog on a value outside
+them, so we publish these with `multi_color_direction: null`. Their swatches
+still reach Spoolman in `color_hexes`.
 
 ### Spool weight and type
 

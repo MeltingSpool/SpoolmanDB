@@ -107,8 +107,8 @@
             "enum": [null, "matte", "glossy"]
           },
           "multi_color_direction": {
-            "$comment": "Coaxial = the color changes depending on print direction, longitudinal = the color changes along the duration of the print.",
-            "enum": [null, "coaxial", "longitudinal"]
+            "$comment": "Coaxial = the color changes depending on print direction, longitudinal = the color changes along the duration of the print, thermal = the color changes with temperature.",
+            "enum": [null, "coaxial", "longitudinal", "thermal"]
           },
           "pattern": {
             "$comment": "Surface details",
@@ -154,8 +154,8 @@
                   "enum": [null, "matte", "glossy"]
                 },
                 "multi_color_direction": {
-                  "$comment": "Coaxial = the color changes depending on print direction, longitudinal = the color changes along the duration of the print.",
-                  "enum": [null, "coaxial", "longitudinal"]
+                  "$comment": "Coaxial = the color changes depending on print direction, longitudinal = the color changes along the duration of the print, thermal = the color changes with temperature.",
+                  "enum": [null, "coaxial", "longitudinal", "thermal"]
                 },
                 "pattern": {
                   "$comment": "Surface details of this color",
