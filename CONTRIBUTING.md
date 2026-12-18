@@ -121,8 +121,12 @@ the spool, or `thermal` if the color changes with temperature.
 
 _(Extension)_ `thermal` covers color-changing filament. Spoolman only accepts
 `coaxial` and `longitudinal`, and rejects the whole catalog on a value outside
-them, so we publish these with `multi_color_direction: null`. Their swatches
-still reach Spoolman in `color_hexes`.
+them, so we publish these with `multi_color_direction: null`.
+
+The value you set still ships in the published catalog as
+`multi_color_direction_ext`, which Spoolman doesn't know and ignores. Read that
+field, not `multi_color_direction`, if you want the direction we recorded. Their
+swatches reach Spoolman in `color_hexes` either way.
 
 ### Spool weight and type
 

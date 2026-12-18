@@ -115,6 +115,8 @@ def test_expand_filament_data_multicolor_hex():
     assert result["color_hex"] is None
     assert result["color_hexes"] == ["FF0000", "0000FF"]
     assert result["multi_color_direction"] == MultiColorDirection.COAXIAL
+    # A direction Spoolman can express is published in both fields.
+    assert result["multi_color_direction_ext"] == MultiColorDirection.COAXIAL
 
 
 def test_expand_filament_data_thermal_direction_is_published_as_null():
@@ -136,6 +138,8 @@ def test_expand_filament_data_thermal_direction_is_published_as_null():
     }
     result = list(expand_filament_data("TestBrand", filament_data))[0]
     assert result["multi_color_direction"] is None
+    # The value we recorded still ships, in the extension field.
+    assert result["multi_color_direction_ext"] == "thermal"
     # The swatches still carry the multi-color information.
     assert result["color_hex"] is None
     assert result["color_hexes"] == ["0000FF", "000000"]
@@ -144,13 +148,16 @@ def test_expand_filament_data_thermal_direction_is_published_as_null():
 
 def test_published_directions_match_the_compiled_schema():
     """Every source direction must compile to a value the compiled schema allows,
-    and the compiled schema must not allow one Spoolman would reject."""
-    allowed = set(_compiled_schema()["items"]["properties"]["multi_color_direction"]["enum"])
+    and the Spoolman-facing field must not allow one Spoolman would reject."""
+    properties = _compiled_schema()["items"]["properties"]
+    publishable = set(properties["multi_color_direction"]["enum"])
+    extension = set(properties["multi_color_direction_ext"]["enum"])
     for direction in MultiColorDirection:
         published = publish_multi_color_direction(direction)
-        assert published in allowed, f"{direction} publishes {published!r}, which the compiled schema rejects"
-    # thermal is stripped on publish, so it must not appear in the published enum.
-    assert "thermal" not in allowed
+        assert published in publishable, f"{direction} publishes {published!r}, which Spoolman would reject"
+        assert direction in extension, f"{direction} is missing from multi_color_direction_ext"
+    # thermal is stripped from the Spoolman-facing field, so it stays out of it.
+    assert "thermal" not in publishable
 
 
 def test_expand_filament_data_valid():

@@ -100,9 +100,14 @@
         "enum": ["matte", "glossy", null]
       },
       "multi_color_direction": {
-        "$comment": "Directions our sources allow but Spoolman's own enum does not (thermal) are published as null, so they never appear here.",
+        "$comment": "The direction Spoolman can express. Directions it cannot (thermal) are published as null; read multi_color_direction_ext for the value we recorded.",
         "type": ["string", "null"],
         "enum": ["coaxial", "longitudinal", null]
+      },
+      "multi_color_direction_ext": {
+        "$comment": "The direction as recorded in our sources, including the ones Spoolman's own enum cannot express. This is an extension: Spoolman does not know the field and ignores it.",
+        "type": ["string", "null"],
+        "enum": ["coaxial", "longitudinal", "thermal", null]
       },
       "pattern": {
         "type": ["string", "null"],

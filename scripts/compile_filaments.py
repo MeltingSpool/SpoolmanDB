@@ -128,9 +128,9 @@ def publish_multi_color_direction(direction: str | None) -> str | None:
 
     Spoolman types this field with its own MultiColorDirection enum, which only
     holds coaxial and longitudinal, and rejects the whole file on a value outside
-    it. Directions we support but Spoolman does not are published as null; the
-    swatches still travel in color_hexes, so the record stays recognisably
-    multi-color. See docs/upstream_status.json.
+    it. Directions we support but Spoolman does not are published as null, and
+    the value we recorded travels in multi_color_direction_ext instead. See
+    docs/upstream_status.json.
     """
     if direction == MultiColorDirection.THERMAL:
         return None
@@ -268,6 +268,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "fill": color_fill,
                     "finish": color_finish,
                     "multi_color_direction": publish_multi_color_direction(color_multi_color_direction),
+                    "multi_color_direction_ext": color_multi_color_direction,
                     "pattern": color_pattern,
                     "translucent": color_translucent,
                     "glow": color_glow,
