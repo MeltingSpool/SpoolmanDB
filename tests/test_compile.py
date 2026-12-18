@@ -13,6 +13,7 @@ from scripts.compile_filaments import (
     Finish,
     MultiColorDirection,
     normalize_spool_type,
+    publish_multi_color_direction,
 )
 from scripts.validate import _make_validator, _schema_findings
 
@@ -114,6 +115,49 @@ def test_expand_filament_data_multicolor_hex():
     assert result["color_hex"] is None
     assert result["color_hexes"] == ["FF0000", "0000FF"]
     assert result["multi_color_direction"] == MultiColorDirection.COAXIAL
+    # A direction Spoolman can express is published in both fields.
+    assert result["multi_color_direction_ext"] == MultiColorDirection.COAXIAL
+
+
+def test_expand_filament_data_thermal_direction_is_published_as_null():
+    # thermal is source-only: Spoolman's MultiColorDirection enum has no such
+    # value and rejects the whole file on one, so it is published as null.
+    filament_data = {
+        "name": "Thermal {color_name}",
+        "material": "PLA",
+        "density": 1.24,
+        "weights": [{"weight": 1000, "spool_type": SpoolType.PLASTIC}],
+        "diameters": [1.75],
+        "colors": [
+            {
+                "name": "Blue/Black",
+                "hex": ["0000FF", "000000"],
+                "multi_color_direction": MultiColorDirection.THERMAL,
+            }
+        ],
+    }
+    result = list(expand_filament_data("TestBrand", filament_data))[0]
+    assert result["multi_color_direction"] is None
+    # The value we recorded still ships, in the extension field.
+    assert result["multi_color_direction_ext"] == "thermal"
+    # The swatches still carry the multi-color information.
+    assert result["color_hex"] is None
+    assert result["color_hexes"] == ["0000FF", "000000"]
+    jsonschema.validate([result], _compiled_schema())
+
+
+def test_published_directions_match_the_compiled_schema():
+    """Every source direction must compile to a value the compiled schema allows,
+    and the Spoolman-facing field must not allow one Spoolman would reject."""
+    properties = _compiled_schema()["items"]["properties"]
+    publishable = set(properties["multi_color_direction"]["enum"])
+    extension = set(properties["multi_color_direction_ext"]["enum"])
+    for direction in MultiColorDirection:
+        published = publish_multi_color_direction(direction)
+        assert published in publishable, f"{direction} publishes {published!r}, which Spoolman would reject"
+        assert direction in extension, f"{direction} is missing from multi_color_direction_ext"
+    # thermal is stripped from the Spoolman-facing field, so it stays out of it.
+    assert "thermal" not in publishable
 
 
 def test_expand_filament_data_valid():
@@ -202,30 +246,30 @@ def test_spool_type_normalization_and_id_stability():
     results = list(expand_filament_data("TestBrand", filament_data))
     assert len(results) == 5
 
-    # 1. refill is published as spool_type null plus is_refill (Spoolman rejects
-    # "refill"), and keeps the _r suffix.
+    # 1. refill is published as spool_type null (Spoolman rejects "refill") and
+    # keeps the _r suffix; the value we recorded travels in spool_type_ext.
     assert results[0]["spool_type"] is None
-    assert results[0]["is_refill"] is True
+    assert results[0]["spool_type_ext"] == "refill"
     assert results[0]["id"] == "testbrand_pla_redpla_1000_175_r"
 
-    # 2. An omitted spool type uses the _n suffix.
+    # 2. An omitted spool type uses the _n suffix, and stays null in both fields.
     assert results[1]["spool_type"] is None
-    assert results[1]["is_refill"] is False
+    assert results[1]["spool_type_ext"] is None
     assert results[1]["id"] == "testbrand_pla_redpla_900_175_n"
 
     # 3. metal -> kept as metal, ID suffix is _m
     assert results[2]["spool_type"] == "metal"
-    assert results[2]["is_refill"] is False
+    assert results[2]["spool_type_ext"] == "metal"
     assert results[2]["id"] == "testbrand_pla_redpla_1000_175_m"
 
     # 4. plastic -> kept as plastic, ID suffix is _p
     assert results[3]["spool_type"] == "plastic"
-    assert results[3]["is_refill"] is False
+    assert results[3]["spool_type_ext"] == "plastic"
     assert results[3]["id"] == "testbrand_pla_redpla_1000_175_p"
 
     # 5. cardboard -> kept as cardboard, ID suffix is _c
     assert results[4]["spool_type"] == "cardboard"
-    assert results[4]["is_refill"] is False
+    assert results[4]["spool_type_ext"] == "cardboard"
     assert results[4]["id"] == "testbrand_pla_redpla_1000_175_c"
 
     # 6. unexpected invalid spool type -> raises KeyError

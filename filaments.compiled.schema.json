@@ -12,7 +12,7 @@
       "density",
       "weight",
       "spool_type",
-      "is_refill",
+      "spool_type_ext",
       "diameter"
     ],
     "additionalProperties": false,
@@ -46,8 +46,10 @@
         "type": ["string", "null"],
         "enum": ["plastic", "cardboard", "metal", null]
       },
-      "is_refill": {
-        "type": "boolean"
+      "spool_type_ext": {
+        "$comment": "The spool type as recorded in our sources, including 'refill', which Spoolman's own enum cannot express. This is an extension: Spoolman does not know the field and ignores it.",
+        "type": ["string", "null"],
+        "enum": ["plastic", "cardboard", "metal", "refill", null]
       },
       "diameter": {
         "type": "number",
@@ -100,8 +102,14 @@
         "enum": ["matte", "glossy", null]
       },
       "multi_color_direction": {
+        "$comment": "The direction Spoolman can express. Directions it cannot (thermal) are published as null; read multi_color_direction_ext for the value we recorded.",
         "type": ["string", "null"],
         "enum": ["coaxial", "longitudinal", null]
+      },
+      "multi_color_direction_ext": {
+        "$comment": "The direction as recorded in our sources, including the ones Spoolman's own enum cannot express. This is an extension: Spoolman does not know the field and ignores it.",
+        "type": ["string", "null"],
+        "enum": ["coaxial", "longitudinal", "thermal", null]
       },
       "pattern": {
         "type": ["string", "null"],
@@ -141,11 +149,11 @@
       {
         "if": {
           "properties": {
-            "is_refill": {
-              "const": true
+            "spool_type_ext": {
+              "const": "refill"
             }
           },
-          "required": ["is_refill"]
+          "required": ["spool_type_ext"]
         },
         "then": {
           "properties": {
@@ -169,8 +177,8 @@
         },
         "then": {
           "properties": {
-            "is_refill": {
-              "const": true
+            "spool_type_ext": {
+              "const": "refill"
             }
           }
         }

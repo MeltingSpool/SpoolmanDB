@@ -33,8 +33,15 @@
       "feature": "refill packaging sentinel",
       "status": "extension",
       "spoolman_support": "Absent from ExternalFilament schema; current Spoolman ExternalFilament accepts plastic/cardboard/metal or null only.",
-      "community_status": "Supported",
+      "community_status": "Supported; published as spool_type null, with the recorded value in the spool_type_ext extension field",
       "upstream_references": ["Donkie/SpoolmanDB#26"]
+    },
+    "thermal_multi_color_direction": {
+      "feature": "multi_color_direction: thermal (color changes with temperature)",
+      "status": "extension",
+      "spoolman_support": "ExternalFilament types multi_color_direction with its own MultiColorDirection enum (coaxial, longitudinal) and rejects the whole file on another value, so thermal is published as null.",
+      "community_status": "Supported in source files; published as multi_color_direction null, with the recorded value in the multi_color_direction_ext extension field",
+      "upstream_references": []
     },
     "sds_tds_urls": {
       "feature": "Safety Data Sheet (SDS) and Technical Data Sheet (TDS) URLs",

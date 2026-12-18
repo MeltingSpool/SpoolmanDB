@@ -115,8 +115,18 @@ transparent filaments. Use the manufacturer's code if they publish one, otherwis
 take it off a product photo. Don't default to `FF0000` for "Red".
 
 Multi-color filaments set `hex` to a list of two or more swatches instead of a
-single swatch, plus `multi_color_direction`: `coaxial` if the colors run side by
-side, `multi_color_direction`: `longitudinal` if the color changes along the spool.
+single swatch, plus a `multi_color_direction` that says how the colors differ:
+`coaxial` if they run side by side, `longitudinal` if the color changes along
+the spool, or `thermal` if the color changes with temperature.
+
+_(Extension)_ `thermal` covers color-changing filament. Spoolman only accepts
+`coaxial` and `longitudinal`, and rejects the whole catalog on a value outside
+them, so we publish these with `multi_color_direction: null`.
+
+The value you set still ships in the published catalog as
+`multi_color_direction_ext`, which Spoolman doesn't know and ignores. Read that
+field, not `multi_color_direction`, if you want the direction we recorded. Their
+swatches reach Spoolman in `color_hexes` either way.
 
 ### Spool weight and type
 
@@ -128,7 +138,7 @@ The `weights` property takes a list of objects, each containing the following pr
 - **weight**, number, required: The _net_ weight of the filament, without the spool or any cardboard insert
 - **spool_weight**, number: The weight of the empty spool
 - **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
-    - _(Extension)_ `refill` is for refills sold without a spool. It exists to make contributions easier. Spoolman only accepts `plastic`, `cardboard` and `metal`, so we automatically convert it to `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
+    - _(Extension)_ `refill` is for refills sold without a spool. It exists to make contributions easier. Spoolman only accepts `plastic`, `cardboard` and `metal`, so we automatically convert it to `spool_type: null`. Their IDs end in `_r`, and the value you set ships in the published catalog as `spool_type_ext`, which Spoolman doesn't know and ignores.
 
 Every combination of `weights`, `diameters` and `colors` becomes its own database entry, so only group them in one filament if every combination is actually sold. Otherwise, split it into separate filaments.
 

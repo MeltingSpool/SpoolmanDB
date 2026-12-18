@@ -27,6 +27,7 @@ class Fill(StrEnum):
 class MultiColorDirection(StrEnum):
     COAXIAL = "coaxial"
     LONGITUDINAL = "longitudinal"
+    THERMAL = "thermal"
 
 
 class Pattern(StrEnum):
@@ -114,12 +115,26 @@ def publish_spool_type(spool_type: str | None) -> str | None:
     """Return the spool_type value Spoolman accepts in the published catalog.
 
     Spoolman only accepts plastic, cardboard and metal (or null), and rejects the
-    whole file if any record has another value. Refills are published as null and
-    marked with is_refill instead.
+    whole file if any record has another value. Refills are published as null, and
+    the value we recorded travels in spool_type_ext instead.
     """
     if spool_type == SpoolType.REFILL:
         return None
     return spool_type
+
+
+def publish_multi_color_direction(direction: str | None) -> str | None:
+    """Return the multi_color_direction value Spoolman accepts in the published catalog.
+
+    Spoolman types this field with its own MultiColorDirection enum, which only
+    holds coaxial and longitudinal, and rejects the whole file on a value outside
+    it. Directions we support but Spoolman does not are published as null, and
+    the value we recorded travels in multi_color_direction_ext instead. See
+    docs/upstream_status.json.
+    """
+    if direction == MultiColorDirection.THERMAL:
+        return None
+    return direction
 
 
 def generate_id(
@@ -241,7 +256,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "weight": weight,
                     "spool_weight": spool_weight,
                     "spool_type": publish_spool_type(spool_type),
-                    "is_refill": spool_type == SpoolType.REFILL,
+                    "spool_type_ext": spool_type,
                     "diameter": diameter,
                     "tolerance": tolerance,
                     "color_hex": color_hex,
@@ -252,7 +267,8 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "bed_temp_range": bed_temp_range,
                     "fill": color_fill,
                     "finish": color_finish,
-                    "multi_color_direction": color_multi_color_direction,
+                    "multi_color_direction": publish_multi_color_direction(color_multi_color_direction),
+                    "multi_color_direction_ext": color_multi_color_direction,
                     "pattern": color_pattern,
                     "translucent": color_translucent,
                     "glow": color_glow,
