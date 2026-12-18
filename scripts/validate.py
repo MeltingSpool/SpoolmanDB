@@ -53,7 +53,7 @@ from scripts.lib.data_semantics import (  # noqa: E402
     known_materials,
 )
 from scripts.lib.duplicate_guard import check_duplicate_candidates  # noqa: E402
-from scripts.lib.ignored_warnings import warning_key, load_ignored_ids  # noqa: E402
+from scripts.lib.ignored_warnings import is_warning_ignored, load_ignored_warnings  # noqa: E402
 from scripts.lib.schema_messages import plural, schema_error_parts  # noqa: E402
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
@@ -113,8 +113,8 @@ class Finding:
 class Report:
     """Collects findings, filters ignored warnings, and provides counts."""
 
-    def __init__(self, ignored_ids: set | None = None):
-        self.ignored_ids = set(ignored_ids or ())
+    def __init__(self, ignored_warnings: list | None = None):
+        self.ignored_warnings_list = ignored_warnings or []
         self.findings: list[Finding] = []
         self.ignored_count = 0
 
@@ -130,9 +130,9 @@ class Report:
         return kept
 
     def _is_ignored(self, f: Finding) -> bool:
-        if f.severity != "warning" or not self.ignored_ids:
+        if f.severity != "warning":
             return False
-        return warning_key(f.category, f.message) in self.ignored_ids
+        return is_warning_ignored(f.category, f.message, f.file, f.location, self.ignored_warnings_list)
 
     @property
     def errors(self) -> list[Finding]:
@@ -349,7 +349,7 @@ def main():
     filaments_schema_path = ROOT / "filaments.schema.json"
     filaments_dir = ROOT / "filaments"
 
-    report = Report(load_ignored_ids(ROOT))
+    report = Report(load_ignored_warnings(ROOT)["warnings"])
     selected = resolve_fpaths(args.files, filaments_dir) if args.files else None
 
     print(paint("Validating SpoolmanDB catalog", "bold"))

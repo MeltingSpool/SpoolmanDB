@@ -3,7 +3,7 @@
 import json
 
 from scripts.lib.data_semantics import check_duplicate_gtins, check_filament_semantics, known_materials
-from scripts.lib.ignored_warnings import warning_key, load_ignored_ids
+from scripts.lib.ignored_warnings import load_ignored_warnings
 from scripts.validate import Finding, Report
 
 KNOWN = known_materials([{"material": "PLA", "density": 1.24}])
@@ -53,8 +53,13 @@ SOURCES = [
 ]
 
 
-def ignore_duplicate_gtin(tmp_path, message):
-    """Write an ignored_warnings.json that ignores one duplicate-GTIN warning."""
+def test_duplicate_gtin_ignored(tmp_path):
+    """A duplicate GTIN warning listed in ignored_warnings.json is filtered out."""
+    warnings = check_duplicate_gtins(SOURCES)
+    assert len(warnings) == 1
+    assert "Duplicate GTIN" in warnings[0]
+
+    # Create ignored_warnings.json
     (tmp_path / "docs").mkdir()
     (tmp_path / "docs" / "ignored_warnings.json").write_text(
         json.dumps(
@@ -62,25 +67,17 @@ def ignore_duplicate_gtin(tmp_path, message):
                 "duplicates": [],
                 "warnings": [
                     {
-                        "id": warning_key("gtin", message),
-                        "message": message,
+                        "message": warnings[0],
                         "reason": "Test: duplicate GTIN is intentional",
+                        "file": "cross-file checks",
+                        "location": "",
                     }
                 ],
             }
         )
     )
 
-
-def test_duplicate_gtin_ignored(tmp_path):
-    """A duplicate GTIN warning listed in ignored_warnings.json is filtered out."""
-    warnings = check_duplicate_gtins(SOURCES)
-    assert len(warnings) == 1
-    assert "Duplicate GTIN" in warnings[0]
-
-    ignore_duplicate_gtin(tmp_path, warnings[0])
-
-    report = Report(load_ignored_ids(tmp_path))
+    report = Report(load_ignored_warnings(tmp_path)["warnings"])
     report.add_many([Finding("warning", "gtin", "cross-file checks", w) for w in warnings])
     assert report.ignored_count == 1
     assert not report.warnings
@@ -91,9 +88,25 @@ def test_other_warnings_not_ignored(tmp_path):
     warnings = check_duplicate_gtins(SOURCES)
     assert len(warnings) == 1
 
-    ignore_duplicate_gtin(tmp_path, warnings[0])
+    # Create ignored_warnings.json
+    (tmp_path / "docs").mkdir()
+    (tmp_path / "docs" / "ignored_warnings.json").write_text(
+        json.dumps(
+            {
+                "duplicates": [],
+                "warnings": [
+                    {
+                        "message": warnings[0],
+                        "reason": "Test: duplicate GTIN is intentional",
+                        "file": "cross-file checks",
+                        "location": "",
+                    }
+                ],
+            }
+        )
+    )
 
-    report = Report(load_ignored_ids(tmp_path))
+    report = Report(load_ignored_warnings(tmp_path)["warnings"])
     report.add_many([Finding("warning", "gtin", "cross-file checks", w) for w in warnings])
     for _fname, data in SOURCES:
         for filament in data["filaments"]:
