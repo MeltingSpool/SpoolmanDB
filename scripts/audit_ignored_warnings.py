@@ -44,9 +44,9 @@ def main():
     remove_parser = subparsers.add_parser("remove", help="Remove a warning from ignore list")
     remove_parser.add_argument("--root", type=Path, default=ROOT, help="Path to catalog root")
     remove_parser.add_argument(
-        "--hash",
+        "--key",
         required=True,
-        help="Warning hash to remove",
+        help="Warning key to remove (format: type:message)",
     )
 
     args = parser.parse_args()
@@ -64,8 +64,8 @@ def main():
         else:
             print(f"Ignored warnings ({len(warnings)} total):")
             print()
-            for wh, warning in sorted(warnings.items()):
-                print(f"  {wh}")
+            for key, warning in sorted(warnings.items()):
+                print(f"  {key}")
                 print(f"    Message: {warning['message']}")
                 print(f"    Reason: {warning['reason']}")
                 print()
@@ -82,15 +82,15 @@ def main():
     elif args.command == "remove":
         root = args.root
         try:
-            removed = remove_ignored_warning(root, args.hash)
+            removed = remove_ignored_warning(root, args.key)
         except ValueError as e:
             print(f"Error loading ignored warnings: {e}", file=sys.stderr)
             sys.exit(1)
 
         if removed:
-            print(f"Removed ignored warning: {args.hash}")
+            print(f"Removed ignored warning: {args.key}")
         else:
-            print(f"Warning hash not found: {args.hash}", file=sys.stderr)
+            print(f"Warning key not found: {args.key}", file=sys.stderr)
             sys.exit(1)
 
 
