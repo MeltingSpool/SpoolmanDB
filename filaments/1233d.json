@@ -1272,6 +1272,16 @@
           "name": "White",
           "hex": "FFFFFF",
           "sku": ["DHM00181"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00185"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00184"]
         }
       ],
       "country_of_origin": "GB"
@@ -1292,21 +1302,24 @@
       "bed_temp_range": [0, 50],
       "colors": [
         {
-          "name": "Black",
-          "hex": "1A1A1A"
-        },
-        {
-          "name": "Dark Blue",
-          "hex": "0D3F77"
-        },
-        {
           "name": "Red",
           "hex": "D0021B",
           "sku": ["DHM00189"]
         },
         {
           "name": "White",
-          "hex": "FFFFFF"
+          "hex": "FFFFFF",
+          "sku": ["DHM00182"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00186"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0D3F77",
+          "sku": ["DHM00188"]
         }
       ],
       "country_of_origin": "GB"
