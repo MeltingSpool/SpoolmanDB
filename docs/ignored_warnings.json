@@ -2,74 +2,60 @@
   "duplicates": [],
   "warnings": [
     {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
       "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
+      "reason": "Colors pulled from manufacturer's website"
     },
     {
-      "id": "3371bb5dcbc4fd6d297aa53612559364a7a4c42e1bd3a153ab3c5f7d6eb17158",
       "message": "density 1.24 is outside the usual 1.02-1.15 for ASA+FR",
       "reason": "123-3D filament data verified accurate from manufacturer"
     },
     {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
       "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
+      "reason": "Colors pulled from manufacturer's website"
     },
     {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
       "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
+      "reason": "Colors pulled from manufacturer's website"
     },
     {
-      "id": "e5181964aecabb6f896fd9f12440e3294332cabd73d3cf5ef63aa19d38cd2cdb",
       "message": "density 1.35 is outside the usual 1.2-1.32 for PETG",
       "reason": "123-3D filament data verified accurate from manufacturer"
     },
     {
-      "id": "2e41df47c9f6ea8f8acbfdb1821b2eb515b7ac6c3ea8f34e3fda7246eb1437e3",
       "message": "color 'Chameleon Rose Gold' implies multiple colors but only has a single hex swatch",
-      "reason": "123-3D filament data verified accurate from manufacturer"
+      "reason": "Oddly not multi-color as confirmed on the website"
     },
     {
-      "id": "1885630b866951f3b42d907457932c90d1cddee5db14dde9dd47f1a9788843c4",
+      "message": "color 'Light Grey' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website"
+    },
+    {
       "message": "color 'Light Grey' uses the pure CSS value 'C0C0C0'",
       "reason": "123-3D filament data verified accurate from manufacturer"
     },
     {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
-      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
-    },
-    {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
-      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
-    },
-    {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
-      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
-    },
-    {
-      "id": "1885630b866951f3b42d907457932c90d1cddee5db14dde9dd47f1a9788843c4",
       "message": "color 'Light Grey' uses the pure CSS value 'C0C0C0'",
       "reason": "123-3D filament data verified accurate from manufacturer"
     },
     {
-      "id": "1885630b866951f3b42d907457932c90d1cddee5db14dde9dd47f1a9788843c4",
-      "message": "color 'Light Grey' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website"
     },
     {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
       "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
-    },
-    {
-      "id": "7b6071e8cfe190f134a0577644595edff4213a635c53d766b32900d565298d40",
-      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
-      "reason": "123-3D filament data verified accurate from manufacturer"
+      "reason": "Colors pulled from manufacturer's website"
     }
   ]
 }
