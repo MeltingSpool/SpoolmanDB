@@ -33,7 +33,7 @@ test("buildFilamentSearchText makes refill products searchable", function () {
         name: "Black",
         material: "PLA",
         spool_type: null,
-        is_refill: true,
+        spool_type_ext: "refill",
     });
 
     assert.ok(searchText.includes("refill"));

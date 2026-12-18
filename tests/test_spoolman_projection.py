@@ -106,7 +106,7 @@ def test_project_entire_committed_filaments_json_dataset():
     for item in projected_list:
         item_keys = set(item.keys())
         assert item_keys.issubset(native_keys)
-        assert "is_refill" not in item
+        assert "spool_type_ext" not in item
         assert "country_of_origin" not in item
 
 
@@ -150,4 +150,4 @@ class ExternalFilamentsFile(RootModel):
     projected = project_single_record(sample_community_record, future_schema)
     assert projected["sds_url"] == "https://example.com/sds.pdf"
     assert "tds_url" not in projected
-    assert "is_refill" not in projected
+    assert "spool_type_ext" not in projected

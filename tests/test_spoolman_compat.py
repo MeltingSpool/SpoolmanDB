@@ -83,7 +83,7 @@ def compiled_record(**overrides):
         "weight": 1000,
         "spool_weight": None,
         "spool_type": None,
-        "is_refill": True,
+        "spool_type_ext": "refill",
         "diameter": 1.75,
         "color_hex": "000000",
         "color_hexes": None,

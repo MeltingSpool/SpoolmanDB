@@ -128,8 +128,8 @@ def catalog_records(root, ref=None, source_data=None):
 
 
 def source_spool_type(rec):
-    """Spool type as written in the source files: refills compile to null + is_refill."""
-    return "refill" if rec.get("is_refill") else rec["spool_type"]
+    """Spool type as written in the source files: refills compile to null + spool_type_ext."""
+    return rec["spool_type_ext"]
 
 
 def group_id(ids):

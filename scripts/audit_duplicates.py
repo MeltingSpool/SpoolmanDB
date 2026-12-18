@@ -244,7 +244,7 @@ def markdown_report(report):
                 "",
             ]
         lines += [
-            f"- `{record['id']}` — {record['name']} / {record['weight']} g / {record['diameter']} mm / {"refill" if record.get('is_refill') else record['spool_type']} / upstream={record['upstream']}"
+            f"- `{record['id']}` — {record['name']} / {record['weight']} g / {record['diameter']} mm / {record['spool_type_ext']} / upstream={record['upstream']}"
             for record in group["records"]
         ]
         lines += [

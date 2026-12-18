@@ -12,7 +12,7 @@
       "density",
       "weight",
       "spool_type",
-      "is_refill",
+      "spool_type_ext",
       "diameter"
     ],
     "additionalProperties": false,
@@ -46,8 +46,10 @@
         "type": ["string", "null"],
         "enum": ["plastic", "cardboard", "metal", null]
       },
-      "is_refill": {
-        "type": "boolean"
+      "spool_type_ext": {
+        "$comment": "The spool type as recorded in our sources, including 'refill', which Spoolman's own enum cannot express. This is an extension: Spoolman does not know the field and ignores it.",
+        "type": ["string", "null"],
+        "enum": ["plastic", "cardboard", "metal", "refill", null]
       },
       "diameter": {
         "type": "number",
@@ -147,11 +149,11 @@
       {
         "if": {
           "properties": {
-            "is_refill": {
-              "const": true
+            "spool_type_ext": {
+              "const": "refill"
             }
           },
-          "required": ["is_refill"]
+          "required": ["spool_type_ext"]
         },
         "then": {
           "properties": {
@@ -175,8 +177,8 @@
         },
         "then": {
           "properties": {
-            "is_refill": {
-              "const": true
+            "spool_type_ext": {
+              "const": "refill"
             }
           }
         }

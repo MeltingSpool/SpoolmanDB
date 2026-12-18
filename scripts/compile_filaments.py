@@ -115,8 +115,8 @@ def publish_spool_type(spool_type: str | None) -> str | None:
     """Return the spool_type value Spoolman accepts in the published catalog.
 
     Spoolman only accepts plastic, cardboard and metal (or null), and rejects the
-    whole file if any record has another value. Refills are published as null and
-    marked with is_refill instead.
+    whole file if any record has another value. Refills are published as null, and
+    the value we recorded travels in spool_type_ext instead.
     """
     if spool_type == SpoolType.REFILL:
         return None
@@ -256,7 +256,7 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                     "weight": weight,
                     "spool_weight": spool_weight,
                     "spool_type": publish_spool_type(spool_type),
-                    "is_refill": spool_type == SpoolType.REFILL,
+                    "spool_type_ext": spool_type,
                     "diameter": diameter,
                     "tolerance": tolerance,
                     "color_hex": color_hex,

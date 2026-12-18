@@ -138,7 +138,7 @@ The `weights` property takes a list of objects, each containing the following pr
 - **weight**, number, required: The _net_ weight of the filament, without the spool or any cardboard insert
 - **spool_weight**, number: The weight of the empty spool
 - **spool_type**, enum: The material of the spool, one of `plastic`, `cardboard`, `metal` or _(Extension)_ `refill`
-    - _(Extension)_ `refill` is for refills sold without a spool. It exists to make contributions easier. Spoolman only accepts `plastic`, `cardboard` and `metal`, so we automatically convert it to `spool_type: null` and `is_refill: true`. Their IDs end in `_r`.
+    - _(Extension)_ `refill` is for refills sold without a spool. It exists to make contributions easier. Spoolman only accepts `plastic`, `cardboard` and `metal`, so we automatically convert it to `spool_type: null`. Their IDs end in `_r`, and the value you set ships in the published catalog as `spool_type_ext`, which Spoolman doesn't know and ignores.
 
 Every combination of `weights`, `diameters` and `colors` becomes its own database entry, so only group them in one filament if every combination is actually sold. Otherwise, split it into separate filaments.
 
