@@ -39,14 +39,34 @@ def main():
         required=True,
         help="Reason for ignoring this warning",
     )
+    add_parser.add_argument(
+        "--file",
+        required=True,
+        help="File path where the warning occurs (e.g., filaments/brand.json)",
+    )
+    add_parser.add_argument(
+        "--location",
+        default="",
+        help="Location within the file (e.g., filaments[0]); default is file-level",
+    )
 
     # Remove command
     remove_parser = subparsers.add_parser("remove", help="Remove a warning from ignore list")
     remove_parser.add_argument("--root", type=Path, default=ROOT, help="Path to catalog root")
     remove_parser.add_argument(
-        "--key",
+        "--message",
         required=True,
-        help="Warning key to remove (format: type:message)",
+        help="Warning message to remove (exact match)",
+    )
+    remove_parser.add_argument(
+        "--file",
+        required=True,
+        help="File path where the warning occurs",
+    )
+    remove_parser.add_argument(
+        "--location",
+        default="",
+        help="Location within the file; default is file-level",
     )
 
     args = parser.parse_args()
@@ -67,14 +87,17 @@ def main():
             for key, warning in sorted(warnings.items()):
                 print(f"  {key}")
                 print(f"    Message: {warning['message']}")
+                print(f"    File: {warning.get('file', 'unknown')}")
+                if warning.get("location"):
+                    print(f"    Location: {warning['location']}")
                 print(f"    Reason: {warning['reason']}")
                 print()
 
     elif args.command == "add":
         root = args.root
         try:
-            wh = add_ignored_warning(root, args.type, args.message, args.reason)
-            print(f"Added ignored warning: {wh}")
+            add_ignored_warning(root, args.type, args.message, args.file, args.reason, args.location)
+            print(f"Added ignored warning: {args.message}")
         except ValueError as e:
             print(f"Error adding ignored warning: {e}", file=sys.stderr)
             sys.exit(1)
@@ -82,15 +105,15 @@ def main():
     elif args.command == "remove":
         root = args.root
         try:
-            removed = remove_ignored_warning(root, args.key)
+            removed = remove_ignored_warning(root, args.message, args.file, args.location)
         except ValueError as e:
             print(f"Error loading ignored warnings: {e}", file=sys.stderr)
             sys.exit(1)
 
         if removed:
-            print(f"Removed ignored warning: {args.key}")
+            print(f"Removed ignored warning: {args.message}")
         else:
-            print(f"Warning key not found: {args.key}", file=sys.stderr)
+            print(f"Warning not found: {args.message}", file=sys.stderr)
             sys.exit(1)
 
 

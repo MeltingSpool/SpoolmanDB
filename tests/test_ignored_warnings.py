@@ -4,12 +4,12 @@ import json
 import pytest
 
 from scripts.lib.ignored_warnings import (
-    load_ignored_ids,
     load_ignored_warnings,
+    load_ignored_warnings_list,
     add_ignored_warning,
     remove_ignored_warning,
     list_ignored_warnings,
-    warning_key,
+    is_warning_ignored,
 )
 
 
@@ -21,31 +21,6 @@ def temp_catalog(tmp_path):
     (root / "filaments").mkdir()
     (root / "docs").mkdir()
     return root
-
-
-class TestWarningKey:
-    def test_same_warning_same_key(self):
-        """Same warning message should produce the same key."""
-        key1 = warning_key("gtin", "Duplicate GTIN '123456789' found")
-        key2 = warning_key("gtin", "Duplicate GTIN '123456789' found")
-        assert key1 == key2
-
-    def test_different_warning_different_key(self):
-        """Different warning messages should produce different keys."""
-        key1 = warning_key("gtin", "Duplicate GTIN '123456789' found")
-        key2 = warning_key("gtin", "Duplicate GTIN '987654321' found")
-        assert key1 != key2
-
-    def test_different_warning_type_different_key(self):
-        """Same message but different warning type should produce different keys."""
-        key1 = warning_key("gtin", "Duplicate GTIN '123456789' found")
-        key2 = warning_key("name", "Duplicate GTIN '123456789' found")
-        assert key1 != key2
-
-    def test_key_format(self):
-        """Key should be in type:message format."""
-        key_value = warning_key("test", "test message")
-        assert key_value == "test:test message"
 
 
 class TestIgnoredWarningsFile:
@@ -66,64 +41,126 @@ class TestIgnoredWarningsFile:
         with pytest.raises(ValueError, match="Failed to load ignored_warnings.json"):
             load_ignored_warnings(temp_catalog)
 
-    def test_load_ignored_ids(self, temp_catalog):
-        """Should return the set of warning IDs, ignoring a malformed file."""
+    def test_load_ignored_warnings_list(self, temp_catalog):
+        """Should return the list of warning dicts, ignoring a malformed file."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(
             json.dumps(
                 {
                     "duplicates": [],
                     "warnings": [
-                        {"id": "hash1", "message": "test", "reason": "test"},
-                        {"id": "hash2", "message": "test2", "reason": "test2"},
+                        {"message": "test", "reason": "test", "file": "f1.json", "location": ""},
+                        {"message": "test2", "reason": "test2", "file": "f2.json", "location": ""},
                     ],
                 }
             )
         )
-        assert load_ignored_ids(temp_catalog) == {"hash1", "hash2"}
+        assert load_ignored_warnings_list(temp_catalog) == [
+            {"message": "test", "reason": "test", "file": "f1.json", "location": ""},
+            {"message": "test2", "reason": "test2", "file": "f2.json", "location": ""},
+        ]
         (temp_catalog / "docs" / "ignored_warnings.json").write_text("invalid json")
-        assert load_ignored_ids(temp_catalog) == set()
+        assert load_ignored_warnings_list(temp_catalog) == []
 
 
 class TestAddIgnoredWarning:
     def test_add_warning(self, temp_catalog):
         """Should add a warning to the ignore list."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
-        wh = add_ignored_warning(
+        add_ignored_warning(
             temp_catalog,
             "gtin",
             "Duplicate GTIN '123456789' found",
+            "filaments/test.json",
             "Test reason",
         )
-        assert wh == "gtin:Duplicate GTIN '123456789' found"
-        assert wh in load_ignored_ids(temp_catalog)
+        warnings = list_ignored_warnings(temp_catalog)
+        assert len(warnings) == 1
+        warning = list(warnings.values())[0]
+        assert warning["message"] == "Duplicate GTIN '123456789' found"
+        assert warning["file"] == "filaments/test.json"
+        assert warning["reason"] == "Test reason"
 
     def test_add_warning_creates_file(self, temp_catalog):
         """Should create the file if it doesn't exist."""
-        wh = add_ignored_warning(
+        add_ignored_warning(
             temp_catalog,
             "gtin",
             "Duplicate GTIN '123456789' found",
+            "filaments/test.json",
             "Test reason",
         )
         assert (temp_catalog / "docs" / "ignored_warnings.json").exists()
-        assert wh in load_ignored_ids(temp_catalog)
+        warnings = list_ignored_warnings(temp_catalog)
+        assert len(warnings) == 1
+
+    def test_add_warning_duplicate_ignored(self, temp_catalog):
+        """Adding the same warning twice should not create duplicates."""
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
+        add_ignored_warning(
+            temp_catalog,
+            "gtin",
+            "Duplicate GTIN '123456789' found",
+            "filaments/test.json",
+            "Test reason",
+        )
+        add_ignored_warning(
+            temp_catalog,
+            "gtin",
+            "Duplicate GTIN '123456789' found",
+            "filaments/test.json",
+            "Test reason",
+        )
+        warnings = list_ignored_warnings(temp_catalog)
+        assert len(warnings) == 1
 
 
 class TestRemoveIgnoredWarning:
     def test_remove_existing_warning(self, temp_catalog):
         """Should remove an existing warning."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(
-            json.dumps({"duplicates": [], "warnings": [{"id": "gtin:test", "message": "test", "reason": "test"}]})
+            json.dumps(
+                {
+                    "duplicates": [],
+                    "warnings": [
+                        {
+                            "message": "test",
+                            "reason": "test",
+                            "file": "filaments/test.json",
+                            "location": "",
+                        }
+                    ],
+                }
+            )
         )
-        result = remove_ignored_warning(temp_catalog, "gtin:test")
+        result = remove_ignored_warning(temp_catalog, "test", "filaments/test.json", "")
         assert result is True
-        assert "gtin:test" not in load_ignored_ids(temp_catalog)
+        assert len(list_ignored_warnings(temp_catalog)) == 0
 
     def test_remove_nonexistent_warning(self, temp_catalog):
         """Should return False for non-existent warning."""
         (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
-        result = remove_ignored_warning(temp_catalog, "nonexistent")
+        result = remove_ignored_warning(temp_catalog, "nonexistent", "test.json", "")
         assert result is False
+
+    def test_remove_with_location(self, temp_catalog):
+        """Should remove warning with location."""
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
+            json.dumps(
+                {
+                    "duplicates": [],
+                    "warnings": [
+                        {
+                            "message": "test",
+                            "reason": "test",
+                            "file": "filaments/test.json",
+                            "location": "filaments[0]",
+                        }
+                    ],
+                }
+            )
+        )
+        result = remove_ignored_warning(temp_catalog, "test", "filaments/test.json", "filaments[0]")
+        assert result is True
 
 
 class TestListIgnoredWarnings:
@@ -140,13 +177,75 @@ class TestListIgnoredWarnings:
                 {
                     "duplicates": [],
                     "warnings": [
-                        {"id": "gtin:test1", "message": "test1", "reason": "test1"},
-                        {"id": "gtin:test2", "message": "test2", "reason": "test2"},
+                        {
+                            "message": "test1",
+                            "reason": "test1",
+                            "file": "filaments/test.json",
+                            "location": "",
+                        },
+                        {
+                            "message": "test2",
+                            "reason": "test2",
+                            "file": "filaments/test.json",
+                            "location": "",
+                        },
                     ],
                 }
             )
         )
         warnings = list_ignored_warnings(temp_catalog)
         assert len(warnings) == 2
-        assert "gtin:test1" in warnings
-        assert "gtin:test2" in warnings
+
+
+class TestIsWarningIgnored:
+    def test_ignored_warning(self, temp_catalog):
+        """Should return True for ignored warning."""
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
+            json.dumps(
+                {
+                    "duplicates": [],
+                    "warnings": [
+                        {
+                            "message": "test message",
+                            "reason": "test",
+                            "file": "filaments/test.json",
+                            "location": "",
+                        }
+                    ],
+                }
+            )
+        )
+        assert is_warning_ignored(
+            "gtin", "test message", "filaments/test.json", "", load_ignored_warnings_list(temp_catalog)
+        )
+
+    def test_not_ignored_warning(self, temp_catalog):
+        """Should return False for non-ignored warning."""
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(json.dumps({"duplicates": [], "warnings": []}))
+        assert not is_warning_ignored(
+            "gtin", "test message", "filaments/test.json", "", load_ignored_warnings_list(temp_catalog)
+        )
+
+    def test_ignored_warning_with_location(self, temp_catalog):
+        """Should match location when checking ignored warnings."""
+        (temp_catalog / "docs" / "ignored_warnings.json").write_text(
+            json.dumps(
+                {
+                    "duplicates": [],
+                    "warnings": [
+                        {
+                            "message": "test",
+                            "reason": "test",
+                            "file": "filaments/test.json",
+                            "location": "filaments[0]",
+                        }
+                    ],
+                }
+            )
+        )
+        assert is_warning_ignored(
+            "gtin", "test", "filaments/test.json", "filaments[0]", load_ignored_warnings_list(temp_catalog)
+        )
+        assert not is_warning_ignored(
+            "gtin", "test", "filaments/test.json", "filaments[1]", load_ignored_warnings_list(temp_catalog)
+        )
