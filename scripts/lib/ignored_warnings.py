@@ -1,7 +1,6 @@
 """Mechanism to ignore specific validator warnings."""
 
 import json
-import hashlib
 from pathlib import Path
 
 
@@ -37,18 +36,17 @@ def load_ignored_ids(root: Path) -> set:
         return set()
 
 
-def compute_warning_hash(warning_type: str, message: str) -> str:
-    """Compute a stable hash for a warning to use as an ID.
+def warning_key(warning_type: str, message: str) -> str:
+    """Compute a stable key for a warning to use as an ID.
 
     Args:
         warning_type: The warning's category (e.g., 'name', 'colors', 'gtin')
         message: The full warning message text
 
     Returns:
-        SHA256 hash string for the warning
+        Key string for the warning
     """
-    content = f"{warning_type}:{message}"
-    return hashlib.sha256(content.encode("utf-8")).hexdigest()
+    return f"{warning_type}:{message}"
 
 
 def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str) -> str:
@@ -61,28 +59,28 @@ def add_ignored_warning(root: Path, warning_type: str, message: str, reason: str
         reason: Explanation for why this warning is ignored
 
     Returns:
-        The warning hash that was added
+        The warning key that was added
     """
     path = root / "docs" / "ignored_warnings.json"
     ignored = load_ignored_warnings(root)
 
-    warning_hash = compute_warning_hash(warning_type, message)
-    ignored["warnings"].append({"id": warning_hash, "message": message, "reason": reason})
+    key = warning_key(warning_type, message)
+    ignored["warnings"].append({"id": key, "message": message, "reason": reason})
 
     # Write back with proper formatting
     path.write_text(
         json.dumps(ignored, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
-    return warning_hash
+    return key
 
 
-def remove_ignored_warning(root: Path, warning_hash: str) -> bool:
+def remove_ignored_warning(root: Path, warning_key: str) -> bool:
     """Remove a warning from the ignore list.
 
     Args:
         root: Path to the catalog root
-        warning_hash: The hash of the warning to remove
+        warning_key: The key of the warning to remove
 
     Returns:
         True if the warning was removed, False if it wasn't in the list
@@ -91,7 +89,7 @@ def remove_ignored_warning(root: Path, warning_hash: str) -> bool:
     ignored = load_ignored_warnings(root)
 
     for i, w in enumerate(ignored["warnings"]):
-        if w.get("id") == warning_hash:
+        if w.get("id") == warning_key:
             del ignored["warnings"][i]
             path.write_text(
                 json.dumps(ignored, indent=2, ensure_ascii=False) + "\n",

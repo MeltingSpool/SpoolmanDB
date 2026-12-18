@@ -3,7 +3,7 @@
 import json
 
 from scripts.lib.data_semantics import check_duplicate_gtins, check_filament_semantics, known_materials
-from scripts.lib.ignored_warnings import compute_warning_hash, load_ignored_ids
+from scripts.lib.ignored_warnings import warning_key, load_ignored_ids
 from scripts.validate import Finding, Report
 
 KNOWN = known_materials([{"material": "PLA", "density": 1.24}])
@@ -62,7 +62,7 @@ def ignore_duplicate_gtin(tmp_path, message):
                 "duplicates": [],
                 "warnings": [
                     {
-                        "id": compute_warning_hash("gtin", message),
+                        "id": warning_key("gtin", message),
                         "message": message,
                         "reason": "Test: duplicate GTIN is intentional",
                     }

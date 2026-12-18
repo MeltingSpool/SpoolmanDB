@@ -53,7 +53,7 @@ from scripts.lib.data_semantics import (  # noqa: E402
     known_materials,
 )
 from scripts.lib.duplicate_guard import check_duplicate_candidates  # noqa: E402
-from scripts.lib.ignored_warnings import compute_warning_hash, load_ignored_ids  # noqa: E402
+from scripts.lib.ignored_warnings import warning_key, load_ignored_ids  # noqa: E402
 from scripts.lib.schema_messages import plural, schema_error_parts  # noqa: E402
 
 FORMAT_CHECKER = jsonschema.FormatChecker()
@@ -132,7 +132,7 @@ class Report:
     def _is_ignored(self, f: Finding) -> bool:
         if f.severity != "warning" or not self.ignored_ids:
             return False
-        return compute_warning_hash(f.category, f.message) in self.ignored_ids
+        return warning_key(f.category, f.message) in self.ignored_ids
 
     @property
     def errors(self) -> list[Finding]:
