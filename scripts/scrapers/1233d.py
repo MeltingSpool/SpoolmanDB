@@ -126,6 +126,12 @@ class Scrape1233DScraper(BaseScraper):
                 name = self.clean_name(parts[0])
                 diameter = self.normalize_diameter(parts[1])
                 weight = self.normalize_weight(parts[2])
+                if weight is None or diameter is None:
+                    print(
+                        f"Warning: could not parse weight/diameter from variant {title!r}, skipping",
+                        file=sys.stderr,
+                    )
+                    continue
 
                 colors[name].append(
                     {
@@ -215,13 +221,21 @@ class Scrape1233DScraper(BaseScraper):
 
         if changes:
             print(f"\nApplying {len(changes)} SKU updates...", file=sys.stderr)
+            # Index each entry under every (material, name, weight, diameter)
+            # combination it covers, so SKUs land on the right entry even when
+            # several entries share a material and name.
             filaments = {}
             for f in self.existing_data.get("filaments", []):
-                filaments.setdefault((f["material"], f["name"]), f)
+                for weight_obj in f.get("weights", []):
+                    for diameter in f.get("diameters", []):
+                        key = (f["material"], f["name"], float(weight_obj["weight"]), float(diameter))
+                        filaments.setdefault(key, f)
 
+            unplaced = []
             for c in changes:
-                filament = filaments.get((c["material"], c["filament"]))
+                filament = filaments.get((c["material"], c["filament"], c["weight"], c["diameter"]))
                 if filament is None:
+                    unplaced.append((c, "no entry covers this weight/diameter"))
                     continue
                 for color in filament.get("colors", []):
                     if color["name"] == c["color"]:
@@ -230,9 +244,21 @@ class Scrape1233DScraper(BaseScraper):
                             skus.append(c["sku"])
                             print(f"  Added SKU {c['sku']} to {color['name']}", file=sys.stderr)
                         break
+                else:
+                    unplaced.append((c, f"color {c['color']!r} not found"))
+
+            if unplaced:
+                print(f"\n{len(unplaced)} changes could not be applied automatically:", file=sys.stderr)
+                for c, reason in unplaced:
+                    label = f"{c['weight'] / 1000:g}kg {c['diameter']:g}mm {c['color']}"
+                    print(
+                        f"  - {c['material']} {c['filament']} [{label}]: {c['sku']} ({reason})",
+                        file=sys.stderr,
+                    )
 
             self.save_existing()
-            print(f"\nUpdated {self.existing_path} with {len(changes)} new SKUs", file=sys.stderr)
+            applied = len(changes) - len(unplaced)
+            print(f"\nWrote {self.existing_path} - {applied} of {len(changes)} changes applied", file=sys.stderr)
 
         return 0
 
@@ -250,7 +276,8 @@ def run(dry_run: bool = False) -> int:
     if changes:
         print("\nSKUs to add:")
         for c in changes:
-            print(f"  - {c['filament']} [{c['weight']} {c['diameter']} {c['color']}]: {c['sku']}")
+            label = f"{c['weight'] / 1000:g}kg {c['diameter']:g}mm {c['color']}"
+            print(f"  - {c['filament']} [{label}]: {c['sku']}")
 
     if new_items:
         print("\nNew filaments:")

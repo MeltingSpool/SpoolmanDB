@@ -72,8 +72,9 @@ class BaseScraper(ABC):
     def _build_lookup(self) -> Dict:
         """Index existing filaments by (material, name), then weight, diameter and color.
 
-        Weight and diameter are normalized the same way scraped variants are,
-        so lookup keys match the (weight, diameter, color) keys used by scrapers.
+        Weight is in grams and diameter in mm - the same units normalize_weight
+        and normalize_diameter produce from scraped variant titles - so lookup
+        keys match the (weight, diameter, color) keys scrapers build.
         """
         lookup = defaultdict(lambda: defaultdict(set))
         if not self.existing_data:
@@ -82,13 +83,15 @@ class BaseScraper(ABC):
             material = f["material"]
             name = f["name"]
             for weight_entry in f.get("weights", []):
-                weight = self.normalize_weight(f"{weight_entry['weight'] / 1000:g}kg")
+                weight = float(weight_entry["weight"])
                 for diameter in f.get("diameters", []):
-                    diameter_str = self.normalize_diameter(f"{diameter:g} mm")
+                    diameter_mm = float(diameter)
                     for color in f.get("colors", []):
-                        color_name = color["name"]
+                        # Index the combination even when no SKUs are recorded
+                        # yet, so the filament is recognized as existing.
+                        sku_set = lookup[(material, name)][(weight, diameter_mm, color["name"])]
                         for sku in color.get("sku", []):
-                            lookup[(material, name)][(weight, diameter_str, color_name)].add(sku)
+                            sku_set.add(sku)
         return lookup
 
     def get(self, url: str, headers: Optional[Dict] = None, **kwargs) -> Optional[Dict]:
@@ -101,21 +104,26 @@ class BaseScraper(ABC):
             print(f"Error fetching {url}: {e}", file=sys.stderr)
             return None
 
-    def normalize_weight(self, weight_str: str) -> str:
-        """Normalize weight string to '1kg', '3kg', etc."""
-        weight_str = weight_str.lower()
-        if "1kg" in weight_str:
-            return "1kg"
-        elif "3kg" in weight_str:
-            return "3kg"
-        elif "0.75kg" in weight_str:
-            return "0.75kg"
-        return "1kg"
+    def normalize_weight(self, weight_str: str) -> Optional[float]:
+        """Normalize a weight string like '1kg', '2.3 kg' or '1000g' to grams.
 
-    def normalize_diameter(self, diameter_str: str) -> str:
-        """Extract diameter value."""
-        match = re.search(r"(\d+\.\d+)\s*mm", diameter_str)
-        return match.group(1) + "mm" if match else "1.75mm"
+        Returns None when no weight can be parsed. Callers must not guess a
+        default: a wrong weight places SKUs on the wrong filament entry.
+        """
+        match = re.search(r"(\d+(?:\.\d+)?)\s*(kg|g)\b", weight_str.lower())
+        if not match:
+            return None
+        value = float(match.group(1))
+        grams = value if match.group(2) == "g" else value * 1000
+        return round(grams, 3)
+
+    def normalize_diameter(self, diameter_str: str) -> Optional[float]:
+        """Extract a diameter in mm from a string like '1.75mm'.
+
+        Returns None when no diameter can be parsed.
+        """
+        match = re.search(r"(\d+(?:\.\d+)?)\s*mm\b", diameter_str.lower())
+        return float(match.group(1)) if match else None
 
     def clean_name(self, name: str) -> str:
         """Clean up product/filament names."""
