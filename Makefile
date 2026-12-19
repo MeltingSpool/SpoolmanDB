@@ -6,9 +6,11 @@ RUN := uv run --quiet
 PRETTIER := $(RUN) npx --yes prettier@3.10.2
 PORT ?= 8998
 TEST_PORT ?= 8999
+SCRAPER ?=
+DRY_RUN ?=
 
 .DEFAULT_GOAL := help
-.PHONY: help format compile validate validate-data validate-scripts web
+.PHONY: help format compile validate validate-data validate-scripts web scrape
 
 help: ## List the available commands
 	@awk 'BEGIN {FS = ":.*## "} /^[a-z-]+:.*## / {printf "  make %-17s %s\n", $$1, $$2}' $(MAKEFILE_LIST)
@@ -42,3 +44,7 @@ validate-scripts: format compile ## Test the scripts and the web UI
 web: compile ## Run the web UI at http://localhost:8998/public/
 	@echo "Serving the web UI at http://localhost:$(PORT)/public/ (Ctrl+C to stop)"
 	@$(RUN) python -m http.server $(PORT) --bind 127.0.0.1
+
+scrape: ## Run a scraper: make scrape SCRAPER=<name> [DRY_RUN=1]
+	@test -n "$(SCRAPER)" || { echo "Usage: make scrape SCRAPER=<name> [DRY_RUN=1]"; exit 1; }
+	@$(RUN) python scripts/scraper.py $(SCRAPER) $(if $(DRY_RUN),--dry-run)
