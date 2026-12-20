@@ -802,5 +802,13 @@
   {
     "material": "TPU-GF30",
     "density": 1.21
+  },
+  {
+    "material": "ASA+FR",
+    "density": 1.24
+  },
+  {
+    "material": "PLA-CF10",
+    "density": 1.3
   }
 ]

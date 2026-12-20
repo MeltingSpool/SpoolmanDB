@@ -1,4 +1,89 @@
 {
   "duplicates": [],
-  "warnings": []
+  "warnings": [
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[3]"
+    },
+    {
+      "message": "density 1.24 is outside the usual 1.02-1.15 for ASA+FR",
+      "reason": "123-3D filament data verified accurate from manufacturer",
+      "file": "filaments/1233d.json",
+      "location": "filaments[4]"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[6]"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[13]"
+    },
+    {
+      "message": "density 1.35 is outside the usual 1.2-1.32 for PETG",
+      "reason": "123-3D filament data verified accurate from manufacturer",
+      "file": "filaments/1233d.json",
+      "location": "filaments[18]"
+    },
+    {
+      "message": "color 'Chameleon Rose Gold' implies multiple colors but only has a single hex swatch",
+      "reason": "Oddly not multi-color as confirmed on the website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[22]"
+    },
+    {
+      "message": "color 'Light Grey' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[23]"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[23]"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[24]"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[25]"
+    },
+    {
+      "message": "color 'Light Grey' uses the pure CSS value 'C0C0C0'",
+      "reason": "123-3D filament data verified accurate from manufacturer",
+      "file": "filaments/1233d.json",
+      "location": "filaments[29]"
+    },
+    {
+      "message": "color 'Light Grey' uses the pure CSS value 'C0C0C0'",
+      "reason": "123-3D filament data verified accurate from manufacturer",
+      "file": "filaments/1233d.json",
+      "location": "filaments[33]"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[33]"
+    },
+    {
+      "message": "color 'Silver' uses the pure CSS value 'C0C0C0'",
+      "reason": "Colors pulled from manufacturer's website",
+      "file": "filaments/1233d.json",
+      "location": "filaments[34]"
+    }
+  ]
 }

@@ -4,115 +4,260 @@
     {
       "name": "{color_name}",
       "material": "ABS",
-      "density": 1.24,
+      "density": 1.05,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [220, 265],
-      "bed_temp_range": [75, 75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [235, 260],
+      "bed_temp": 110,
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "1A1A1A",
+          "sku": ["DHM00139"]
+        },
+        {
+          "name": "Brown",
+          "hex": "6D4C2F",
+          "sku": ["DHM00145"]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "626262",
+          "sku": ["DHM00148"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00143"]
+        },
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00142"]
         },
         {
           "name": "Neutral",
-          "hex": "fdfdf5"
+          "hex": "D8D2C6",
+          "sku": ["DHM00149"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00146"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00147"]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "8AB2E0",
+          "sku": ["DHM00144"]
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "FFFFFF",
+          "sku": ["DHM00140"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00141"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [75, 100],
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DFA11040"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ASA-CF10",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [240, 260],
+      "bed_temp_range": [95, 110],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00159"]
+        }
+      ],
+      "country_of_origin": "GB"
     },
     {
       "name": "{color_name}",
       "material": "ASA",
-      "density": 1.24,
+      "density": 1.08,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
+      "tolerance": 0.05,
       "extruder_temp_range": [200, 245],
-      "bed_temp_range": [45, 45],
+      "bed_temp_range": [45, 70],
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
+          "hex": "1A1A1A",
+          "sku": ["DHM00152"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00156"]
+        },
+        {
+          "name": "Neutral",
+          "hex": "D8D2C6",
+          "sku": ["DHM00154"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00158"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00157"]
         },
         {
           "name": "White",
-          "hex": "ffffff"
-        }
-      ],
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "Chameleon {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 245],
-      "bed_temp_range": [40, 40],
-      "colors": [
-        {
-          "name": "Green - Blue",
-          "hex": "38a64d"
-        },
-        {
-          "name": "Paars-Roze",
-          "hex": "4c2e78"
-        },
-        {
-          "name": "Red / Yellow",
-          "hex": ["ff0000", "ffff00"],
-          "multi_color_direction": "longitudinal"
+          "hex": "FFFFFF",
+          "sku": ["DHM00153"]
         },
         {
           "name": "Yellow",
-          "hex": "dee10e"
+          "hex": "F5C518",
+          "sku": ["DHM00155"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
-      "name": "Fluorescent {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "ASA+FR",
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [190, 220],
-      "bed_temp_range": [40, 40],
+      "tolerance": 0.05,
+      "extruder_temp_range": [220, 265],
+      "bed_temp_range": [40, 75],
       "colors": [
         {
-          "name": "Green",
-          "hex": "bfff00"
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00212"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Bio {color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [185, 215],
+      "bed_temp_range": [0, 45],
+      "colors": [
+        {
+          "name": "Light Brown/Algae",
+          "hex": "A08B78",
+          "sku": ["DHM00119"]
+        },
+        {
+          "name": "Blonde Beer",
+          "hex": "D9B877",
+          "sku": ["DHM00124"]
+        },
+        {
+          "name": "Brown",
+          "hex": "6D4C2F",
+          "sku": ["DHM00122"]
+        },
+        {
+          "name": "Brown-Green",
+          "hex": "446C31",
+          "sku": ["DHM00123"]
+        },
+        {
+          "name": "Dark Beer",
+          "hex": "C9A36B",
+          "sku": ["DHM00121"]
+        },
+        {
+          "name": "Ebony",
+          "hex": "1B1A19",
+          "sku": ["DHM00125"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00120"]
+        },
+        {
+          "name": "Light Brown/Wood",
+          "hex": "A08B78",
+          "sku": ["DHM00126"]
+        },
+        {
+          "name": "Oak Wood",
+          "hex": "9C6B3F",
+          "sku": ["DHM00127"]
+        }
+      ],
+      "country_of_origin": "GB"
     },
     {
       "name": "Glitter {color_name}",
@@ -120,26 +265,1093 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
+      "tolerance": 0.05,
       "extruder_temp_range": [190, 220],
-      "bed_temp_range": [50, 50],
-      "pattern": "sparkle",
+      "bed_temp_range": [0, 50],
       "colors": [
         {
+          "name": "Antique Gold",
+          "hex": "D0AD49",
+          "sku": ["DHM00057"]
+        },
+        {
+          "name": "Anthracite",
+          "hex": "33373B",
+          "sku": ["DHM00064"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00063"]
+        },
+        {
+          "name": "Champagne Gold",
+          "hex": "DBBC5C",
+          "sku": ["DHM00059"]
+        },
+        {
           "name": "Gold",
-          "hex": "aa9220"
+          "hex": "D4AF37",
+          "sku": ["DHM00058"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00060"]
         },
         {
           "name": "Red",
-          "hex": "9c3c2f"
+          "hex": "D0021B",
+          "sku": ["DHM00061"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00062"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "HIPS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [235, 250],
+      "bed_temp_range": [80, 100],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00160"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00162"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00163"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00161"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PA12-CF15",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [255, 295],
+      "bed_temp_range": [80, 130],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00237"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PA6-CF15",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [260, 295],
+      "bed_temp_range": [50, 80],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00238"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PC-CF",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [270, 295],
+      "bed_temp_range": [85, 135],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00208"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PC",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [250, 295],
+      "bed_temp_range": [90, 135],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00197"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00201"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00206"]
+        },
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00207"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00199"]
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "6096D5",
+          "translucent": true,
+          "sku": ["DHM00205"]
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "F1A558",
+          "translucent": true,
+          "sku": ["DHM00204"]
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "D95669",
+          "translucent": true,
+          "sku": ["DHM00203"]
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "F1D567",
+          "translucent": true,
+          "sku": ["DHM00202"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00198"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00200"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "FR V0 {color_name}",
+      "material": "PC+ABS",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [245, 270],
+      "bed_temp_range": [95, 110],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00150"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00151"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PCTG",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [250, 275],
+      "bed_temp_range": [60, 100],
+      "colors": [
+        {
+          "name": "Transparent Blue",
+          "hex": "6096D5",
+          "translucent": true,
+          "sku": ["DHM00221"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00233"]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "626262",
+          "sku": ["DHM00234"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00228"]
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "17509A",
+          "sku": ["DHM00231"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00229"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00235"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00227"]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "8AB2E0",
+          "sku": ["DHM00230"]
+        },
+        {
+          "name": "Transparent",
+          "hex": "EAF2FB",
+          "translucent": true,
+          "sku": ["DHM00226"]
+        },
+        {
+          "name": "Transparent Green",
+          "hex": "70A678",
+          "translucent": true,
+          "sku": ["DHM00225"]
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "F1A558",
+          "translucent": true,
+          "sku": ["DHM00224"]
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "D95669",
+          "translucent": true,
+          "sku": ["DHM00223"]
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "F1D567",
+          "translucent": true,
+          "sku": ["DHM00222"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00232"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00236"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 85],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00128"]
+        },
+        {
+          "name": "Anthracite",
+          "hex": "33373B",
+          "sku": ["DHM00133"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00130"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00132"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00131"]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "8AB2E0",
+          "sku": ["DHM00134"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00129"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 2300.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 85],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00190"]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "8AB2E0",
+          "sku": ["DHM00193"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00191"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 2300.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [2.85],
+      "tolerance": 0.05,
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 85],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00195"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 2300.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 85],
+      "colors": [
+        {
+          "name": "Transparent",
+          "hex": "EAF2FB",
+          "translucent": true,
+          "sku": ["DHM00192"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PETG",
+      "density": 1.35,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [230, 260],
+      "bed_temp_range": [60, 85],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00241"]
+        },
+        {
+          "name": "Beige",
+          "hex": "D8C7A0",
+          "sku": ["DHM00250"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00249"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00247"]
+        },
+        {
+          "name": "Brown",
+          "hex": "6D4C2F",
+          "sku": ["DHM00242"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00244"]
+        },
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00248"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00245"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00246"]
+        },
+        {
+          "name": "Sand",
+          "hex": "D8C18B",
+          "sku": ["DHM00243"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Transparent {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [235, 260],
+      "bed_temp_range": [60, 85],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "translucent": true,
+          "sku": ["DHM00135"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "translucent": true,
+          "sku": ["DHM00137"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "translucent": true,
+          "sku": ["DHM00136"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Antibacterial {color_name}",
+      "material": "PLA",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [30, 45],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00239"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00240"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA-CF10",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [195, 225],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00112"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Chameleon {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [210, 245],
+      "bed_temp_range": [40, 65],
+      "colors": [
+        {
+          "name": "Red/Green",
+          "hex": ["D0021B", "2E7D32"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00251"]
+        },
+        {
+          "name": "Black/Red",
+          "hex": ["1A1A1A", "D0021B"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00262"]
+        },
+        {
+          "name": "Gold/Purple",
+          "hex": ["D4AF37", "7B1FA2"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00263"]
+        },
+        {
+          "name": "Green/Blue",
+          "hex": ["2E7D32", "1565C0"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00256"]
+        },
+        {
+          "name": "Green/Pink",
+          "hex": ["2E7D32", "E91E8C"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00264"]
+        },
+        {
+          "name": "Pink/Blue",
+          "hex": ["E91E8C", "17509A"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00255"]
+        },
+        {
+          "name": "Pink/Yellow-Green",
+          "hex": ["E91E8C", "749629"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00260"]
+        },
+        {
+          "name": "Purple/Green",
+          "hex": ["7B1FA2", "287569"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00252"]
+        },
+        {
+          "name": "Purple/Pink",
+          "hex": ["7B1FA2", "F4A6C0"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00254"]
+        },
+        {
+          "name": "Red/Blue",
+          "hex": ["D0021B", "1565C0"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00259"]
+        },
+        {
+          "name": "Red/Yellow",
+          "hex": ["E85109", "F5C518"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00257"]
+        },
+        {
+          "name": "Rose Gold",
+          "hex": "DAA15B",
+          "sku": ["DHM00258"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": ["F5C518", "748B2D"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00261"]
+        },
+        {
+          "name": "Yellow-Green/Purple",
+          "hex": ["749629", "7B1FA2"],
+          "multi_color_direction": "longitudinal",
+          "sku": ["DHM00253"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00001"]
+        },
+        {
+          "name": "Light Pink",
+          "hex": "F16DB4",
+          "sku": ["DHM00019"]
+        },
+        {
+          "name": "Brown",
+          "hex": "6D4C2F",
+          "sku": ["DHM00020"]
+        },
+        {
+          "name": "Cream White",
+          "hex": "FFFCF4",
+          "sku": ["DHM00023"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0D3F77",
+          "sku": ["DHM00005"]
+        },
+        {
+          "name": "Gold",
+          "hex": "D4AF37",
+          "sku": ["DHM00012"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00010"]
+        },
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00003"]
+        },
+        {
+          "name": "Khaki Grey",
+          "hex": "9D9782",
+          "sku": ["DHM00014"]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C0C0C0",
+          "sku": ["DHM00017"]
+        },
+        {
+          "name": "Lime Green",
+          "hex": "7FFF24",
+          "sku": ["DHM00022"]
+        },
+        {
+          "name": "Magenta",
+          "hex": "D81B8C",
+          "sku": ["DHM00021"]
+        },
+        {
+          "name": "Neutral",
+          "hex": "D8D2C6",
+          "sku": ["DHM00009"]
+        },
+        {
+          "name": "Nude",
+          "hex": "E6DBBC",
+          "sku": ["DHM00016"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00008"]
+        },
+        {
+          "name": "Purple",
+          "hex": "7B1FA2",
+          "sku": ["DHM00015"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00004"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00011"]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "8AB2E0",
+          "sku": ["DHM00013"]
+        },
+        {
+          "name": "Snow White",
+          "hex": "FEFEFE",
+          "sku": ["DHM00007"]
+        },
+        {
+          "name": "Strawberry Pink",
+          "hex": "E5879E",
+          "sku": ["DHM00018"]
+        },
+        {
+          "name": "Sulphur Yellow",
+          "hex": "EEC92A",
+          "sku": ["DHM00024"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00002"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00006"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [2.85],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00025"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0D3F77",
+          "sku": ["DHM00029"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00036"]
+        },
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00027"]
+        },
+        {
+          "name": "Neutral",
+          "hex": "D8D2C6",
+          "sku": ["DHM00032"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00031"]
+        },
+        {
+          "name": "Purple",
+          "hex": "7B1FA2",
+          "sku": ["DHM00034"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00028"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00033"]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "8AB2E0",
+          "sku": ["DHM00035"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00026"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00030"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 3000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00180"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0D3F77",
+          "sku": ["DHM00187"]
+        },
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00183"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00181"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00185"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00184"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 3000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [2.85],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00189"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00182"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00186"]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0D3F77",
+          "sku": ["DHM00188"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Glow-in-the-Dark {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [0, 50],
+      "glow": true,
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00108"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00109"]
+        }
+      ],
+      "country_of_origin": "GB"
     },
     {
       "name": "High Speed {color_name}",
@@ -147,466 +1359,701 @@
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [215, 240],
-      "bed_temp_range": [55, 55],
-      "colors": [
-        {
-          "name": "Blue",
-          "hex": "0000a4"
-        },
-        {
-          "name": "White",
-          "hex": "ffffff"
-        }
-      ],
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PCTG",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [250, 275],
-      "bed_temp_range": [60, 60],
+      "tolerance": 0.05,
+      "extruder_temp_range": [195, 255],
+      "bed_temp_range": [0, 50],
       "colors": [
         {
           "name": "Black",
-          "hex": "000000"
-        }
-      ],
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "Matte {color_name}",
-      "material": "PETG",
-      "density": 1.27,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [230, 260],
-      "bed_temp_range": [60, 60],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Blue",
-          "hex": "0000ff"
-        },
-        {
-          "name": "White",
-          "hex": "fafafa"
-        }
-      ],
-      "finish": "matte",
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PETG",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [220, 245],
-      "bed_temp_range": [60, 65],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Grey",
-          "hex": "575757"
-        },
-        {
-          "name": "Orange",
-          "hex": "ff9224"
-        },
-        {
-          "name": "Sky Blue",
-          "hex": "0080ff"
-        },
-        {
-          "name": "White",
-          "hex": "ffffff"
-        }
-      ],
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "Matte {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [190, 235],
-      "bed_temp_range": [50, 50],
-      "colors": [
-        {
-          "name": "White",
-          "hex": "ffffff"
-        }
-      ],
-      "finish": "matte",
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "Silk {color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [215, 240],
-      "bed_temp_range": [50, 50],
-      "colors": [
-        {
-          "name": "pink",
-          "hex": "e9a7b4"
-        }
-      ],
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [185, 235],
-      "bed_temp_range": [45, 60],
-      "colors": [
-        {
-          "name": "Jupiter-Silver",
-          "hex": "747576"
-        },
-        {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Brown",
-          "hex": "422d00"
-        },
-        {
-          "name": "Crème Wit",
-          "hex": "f9f0dd"
+          "hex": "1A1A1A",
+          "sku": ["DHM00037"]
         },
         {
           "name": "Dark Blue",
-          "hex": "05158f"
+          "hex": "0D3F77",
+          "sku": ["DHM00042"]
         },
         {
-          "name": "Glow in the Dark Groen",
-          "hex": "e2deb1"
-        },
-        {
-          "name": "Green",
-          "hex": "14525f"
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00040"]
         },
         {
           "name": "Grey",
-          "hex": "4f4f4f"
-        },
-        {
-          "name": "Groen",
-          "hex": "204a23"
-        },
-        {
-          "name": "Jupiter Black",
-          "hex": "000000"
-        },
-        {
-          "name": "Leafy Green",
-          "hex": "325928"
-        },
-        {
-          "name": "Lichtgrijs",
-          "hex": "c7c7c7"
-        },
-        {
-          "name": "Light Pink",
-          "hex": "fc8aec"
-        },
-        {
-          "name": "Lime Green",
-          "hex": "a9f769"
-        },
-        {
-          "name": "Magenta",
-          "hex": "ff00ff"
-        },
-        {
-          "name": "Nude",
-          "hex": "fdc8a5"
-        },
-        {
-          "name": "Orange",
-          "hex": "f99201"
-        },
-        {
-          "name": "Pastel mint-green",
-          "hex": "d3f6ed"
-        },
-        {
-          "name": "Pastel Rose",
-          "hex": "ffbdbd"
-        },
-        {
-          "name": "Pastel Turquoise",
-          "hex": "87cec9"
-        },
-        {
-          "name": "Purple",
-          "hex": "4e028d"
+          "hex": "9E9E9E",
+          "sku": ["DHM00039"]
         },
         {
           "name": "Red",
-          "hex": "e02a25"
-        },
-        {
-          "name": "Satin",
-          "hex": "dfdfdf"
-        },
-        {
-          "name": "sky blue",
-          "hex": "2EC0F8",
-          "sku": ["DHM00013"]
-        },
-        {
-          "name": "Snow white",
-          "hex": "ffffff"
-        },
-        {
-          "name": "Sulfur Yellow",
-          "hex": "f9f568"
-        },
-        {
-          "name": "Transparent",
-          "hex": "ffffff",
-          "translucent": true
+          "hex": "D0021B",
+          "sku": ["DHM00041"]
         },
         {
           "name": "White",
-          "hex": "ffffff"
+          "hex": "FFFFFF",
+          "sku": ["DHM00038"]
         },
         {
           "name": "Yellow",
-          "hex": "ffff00"
+          "hex": "F5C518",
+          "sku": ["DHM00043"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
-      "name": "Silk Rainbow {color_name}",
+      "name": "Lightweight {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [220, 240],
-      "bed_temp_range": [55, 55],
+      "tolerance": 0.05,
+      "extruder_temp_range": [200, 280],
+      "bed_temp_range": [0, 50],
       "colors": [
         {
-          "name": "Rose Red + Sky Blue + Green",
-          "hex": ["00ffff", "008000"],
-          "multi_color_direction": "longitudinal"
+          "name": "Dark Grey",
+          "hex": "626262",
+          "sku": ["DHM00085"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00091"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00088"]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C0C0C0",
+          "sku": ["DHM00086"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00087"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00089"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00090"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Marble {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 230],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00110"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00111"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Matte {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 235],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00100"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00102"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00105"]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "626262",
+          "sku": ["DHM00101"]
+        },
+        {
+          "name": "Lime Green",
+          "hex": "7FFF24",
+          "sku": ["DHM00103"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00104"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00106"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00107"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Pastel {color_name}",
+      "material": "PLA",
+      "density": 1.3,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 60],
+      "colors": [
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00048"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00049"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00051"]
+        },
+        {
+          "name": "Ice Blue",
+          "hex": "5995D3",
+          "sku": ["DHM00056"]
+        },
+        {
+          "name": "Light Pink",
+          "hex": "F16DB4",
+          "sku": ["DHM00055"]
+        },
+        {
+          "name": "Pink",
+          "hex": "F16DB4",
+          "sku": ["DHM00050"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00052"]
+        },
+        {
+          "name": "Salmon",
+          "hex": "F08070",
+          "sku": ["DHM00054"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00053"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Pro {color_name}",
+      "material": "PLA",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 235],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00092"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00096"]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "626262",
+          "sku": ["DHM00095"]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C0C0C0",
+          "sku": ["DHM00097"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00094"]
+        },
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00099"]
+        },
+        {
+          "name": "Snow White",
+          "hex": "FEFEFE",
+          "sku": ["DHM00098"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00093"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Satin {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [215, 240],
+      "bed_temp_range": [50, 60],
+      "colors": [
+        {
+          "name": "Silver",
+          "hex": "C0C0C0",
+          "sku": ["DHM00065"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00070"]
+        },
+        {
+          "name": "Bronze",
+          "hex": "CD7F32",
+          "sku": ["DHM00068"]
+        },
+        {
+          "name": "Copper",
+          "hex": "B87333",
+          "sku": ["DHM00073"]
+        },
+        {
+          "name": "Dark Green",
+          "hex": "1D4E1F",
+          "sku": ["DHM00077"]
+        },
+        {
+          "name": "Gold",
+          "hex": "D4AF37",
+          "sku": ["DHM00069"]
+        },
+        {
+          "name": "Grey",
+          "hex": "9E9E9E",
+          "sku": ["DHM00074"]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "00B7D4",
+          "sku": ["DHM00067"]
+        },
+        {
+          "name": "Lime Green",
+          "hex": "7FFF24",
+          "sku": ["DHM00075"]
+        },
+        {
+          "name": "Pink",
+          "hex": "F16DB4",
+          "sku": ["DHM00076"]
+        },
+        {
+          "name": "Purple",
+          "hex": "7B1FA2",
+          "sku": ["DHM00066"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00072"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00071"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00078"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Satin Rainbow {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [210, 240],
+      "bed_temp_range": [0, 50],
+      "multi_color_direction": "longitudinal",
+      "colors": [
+        {
+          "name": "Green/Blue",
+          "hex": ["2E7D32", "1565C0"],
+          "sku": ["DHM00113"]
+        },
+        {
+          "name": "Blue/Green/Grey",
+          "hex": ["1565C0", "2E7D32", "9E9E9E"],
+          "sku": ["DHM00117"]
+        },
+        {
+          "name": "Brown/Grey",
+          "hex": ["6D4C2F", "9E9E9E"],
+          "sku": ["DHM00114"]
+        },
+        {
+          "name": "Brown/Yellow",
+          "hex": ["6D4C2F", "F5C518"],
+          "sku": ["DHM00115"]
+        },
+        {
+          "name": "Red/Grey",
+          "hex": ["D0021B", "9E9E9E"],
+          "sku": ["DHM00118"]
+        },
+        {
+          "name": "Red/Orange",
+          "hex": ["D0021B", "F57C00"],
+          "sku": ["DHM00116"]
+        }
+      ],
+      "country_of_origin": "GB"
+    },
+    {
+      "name": "Thermoactive {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [1.75],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 225],
+      "bed_temp_range": [0, 50],
+      "colors": [
+        {
+          "name": "Red",
+          "hex": ["EEEEEE", "D0021B"],
+          "sku": ["DHM00265"]
+        }
+      ],
+      "multi_color_direction": "thermal",
+      "country_of_origin": "GB"
     },
     {
       "name": "Tough {color_name}",
       "material": "PLA",
-      "density": 1.24,
+      "density": 1.2,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
+      "tolerance": 0.05,
       "extruder_temp_range": [195, 235],
-      "bed_temp_range": [50, 50],
+      "bed_temp_range": [0, 50],
       "colors": [
         {
+          "name": "Dark Grey",
+          "hex": "626262",
+          "sku": ["DHM00044"]
+        },
+        {
           "name": "Black",
-          "hex": "000000"
+          "hex": "1A1A1A",
+          "sku": ["DHM00045"]
+        },
+        {
+          "name": "Neutral",
+          "hex": "D8D2C6",
+          "sku": ["DHM00046"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00047"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
-      "name": "Translucent {color_name}",
+      "name": "Transparent {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [195, 235],
-      "bed_temp_range": [55, 55],
+      "tolerance": 0.05,
+      "extruder_temp_range": [190, 220],
+      "bed_temp_range": [0, 50],
+      "translucent": true,
       "colors": [
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00079"]
+        },
+        {
+          "name": "Yellow/Green",
+          "hex": "749629",
+          "sku": ["DHM00082"]
+        },
+        {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00083"]
+        },
+        {
+          "name": "Pink",
+          "hex": "F16DB4",
+          "sku": ["DHM00081"]
+        },
         {
           "name": "Red",
-          "hex": "f0f0f0",
-          "translucent": true
+          "hex": "D0021B",
+          "sku": ["DHM00084"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00080"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
-      "name": "Translucent {color_name}",
-      "material": "PETG",
+      "name": "FR {color_name}",
+      "material": "PLA",
       "density": 1.24,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 1000.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [225, 240],
-      "bed_temp_range": [65, 65],
-      "colors": [
-        {
-          "name": "Translucent",
-          "hex": "ffffff",
-          "translucent": true
-        }
-      ],
-      "country_of_origin": "NL"
-    },
-    {
-      "name": "Transparent {color_name}",
-      "material": "PETG",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
-        }
-      ],
-      "diameters": [1.75],
-      "extruder_temp_range": [225, 245],
-      "bed_temp_range": [65, 65],
+      "tolerance": 0.05,
+      "extruder_temp_range": [210, 245],
+      "bed_temp_range": [40, 65],
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "translucent": true
-        },
-        {
-          "name": "Red",
-          "hex": "ff0000",
-          "translucent": true
+          "hex": "1A1A1A",
+          "sku": ["DHM00220"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
-      "name": "Transparent {color_name}",
-      "material": "PCTG",
-      "density": 1.23,
+      "name": "{color_name}",
+      "material": "TPU-85A",
+      "density": 1.16,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 500.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [250, 275],
-      "bed_temp_range": [60, 60],
+      "tolerance": 0.05,
+      "extruder_temp_range": [200, 235],
+      "bed_temp_range": [50, 75],
       "colors": [
         {
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00172"]
+        },
+        {
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00175"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00177"]
+        },
+        {
+          "name": "Lime Green",
+          "hex": "7FFF24",
+          "sku": ["DHM00176"]
+        },
+        {
           "name": "Red",
-          "hex": "b80011",
-          "translucent": true
+          "hex": "D0021B",
+          "sku": ["DHM00173"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00178"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00174"]
+        },
+        {
+          "name": "Glow in the Dark",
+          "hex": "7FFF24",
+          "glow": true,
+          "sku": ["DHM00179"]
         }
       ],
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     },
     {
-      "name": "Wood {color_name}",
-      "material": "PLA",
-      "density": 1.19,
+      "name": "{color_name}",
+      "material": "TPU-98A",
+      "density": 1.16,
       "weights": [
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 220
+          "weight": 500.0,
+          "spool_type": "plastic"
         }
       ],
       "diameters": [1.75],
-      "extruder_temp_range": [190, 225],
-      "bed_temp_range": [50, 50],
+      "tolerance": 0.05,
+      "extruder_temp_range": [200, 235],
+      "bed_temp_range": [50, 75],
       "colors": [
         {
-          "name": "Bio Oak",
-          "hex": "f9e59f"
+          "name": "Orange",
+          "hex": "F57C00",
+          "sku": ["DHM00164"]
         },
         {
-          "name": "Dennen",
-          "hex": "9d8568"
+          "name": "Black",
+          "hex": "1A1A1A",
+          "sku": ["DHM00167"]
+        },
+        {
+          "name": "Blue",
+          "hex": "1565C0",
+          "sku": ["DHM00169"]
+        },
+        {
+          "name": "Lime Green",
+          "hex": "7FFF24",
+          "sku": ["DHM00168"]
+        },
+        {
+          "name": "Red",
+          "hex": "D0021B",
+          "sku": ["DHM00165"]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "sku": ["DHM00170"]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F5C518",
+          "sku": ["DHM00166"]
+        },
+        {
+          "name": "Glow in the Dark",
+          "hex": "7FFF24",
+          "glow": true,
+          "sku": ["DHM00171"]
         }
       ],
-      "fill": "wood",
-      "country_of_origin": "NL"
+      "country_of_origin": "GB"
     }
   ]
 }
