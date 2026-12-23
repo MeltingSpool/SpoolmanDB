@@ -52,28 +52,54 @@ def _extract_base_name(name: str) -> str:
     return base.strip() or "{color_name}"
 
 
-def _generate_filament_key(material: str, name: str, weights: list | None = None) -> tuple:
+def _generate_filament_key(
+    material: str,
+    name: str,
+    weights: list | None = None,
+    diameters: list | None = None,
+    tolerance: float | None = None,
+    extruder_temp_range: list | None = None,
+    bed_temp_range: list | None = None,
+) -> tuple:
     """Generate a key for filament grouping based on material + base_name + weights.
 
     This key is used to group filaments that should be merged together.
-    The key is (material, base_name, weights_tuple) where:
+    The key is (material, base_name, weights_tuple, diameters_tuple, tolerance) where:
     - material: material name (case preserved as-is)
     - base_name: the template name without color (e.g., "{color_name}" or "Bio {color_name}")
     - weights_tuple: sorted tuple of weights for grouping
+    - diameters_tuple: sorted tuple of diameters (so different diameters prevent merging)
+    - tolerance: tolerance value
+
+    Note: temperatures are NOT included in the key because they should be preserved
+    from existing data when merging with scraped data, not used to prevent merging.
 
     Args:
         material: The material name
         name: The filament name (may contain {color_name} placeholder)
         weights: Optional list of weight values for grouping
+        diameters: Optional list of diameter values
+        tolerance: Optional tolerance value
+        extruder_temp_range: Optional extruder temperature range (ignored for grouping)
+        bed_temp_range: Optional bed temperature range (ignored for grouping)
 
     Returns:
-        Tuple of (material, base_name, weights_tuple)
+        Tuple of key components for grouping
     """
     base_name = _extract_base_name(name)
+    parts = [material, base_name]
     if weights is not None:
         weights_tuple = tuple(sorted(_extract_weight(w) for w in weights))
-        return (material, base_name, weights_tuple)
-    return (material, base_name)
+        parts.append(weights_tuple)
+    else:
+        parts.append(())
+    if diameters is not None:
+        diameters_tuple = tuple(sorted(diameters))
+        parts.append(diameters_tuple)
+    else:
+        parts.append(())
+    parts.append(tolerance)
+    return tuple(parts)
 
 
 def load_existing_data(manufacturer: str) -> dict:
@@ -245,14 +271,18 @@ def update_local_data(
     """
     existing_filaments = existing_data.get("filaments", [])
 
-    # Create lookup for scraped entries using material + base name + weights
-    # This allows grouping colors under the same base entry with same weights
+    # Create lookup for scraped entries using material + base name + weights + diameters
+    # This allows grouping colors under the same base entry with same weights/diameters
     scraped_lookup = {}
     for entry in scraped_entries:
         name = entry.get("name", "")
         base_name = _extract_base_name(name)
         weights = tuple(sorted(_extract_weight(w) for w in entry.get("weights", [])))
-        key = _generate_filament_key(entry.get("material", ""), name, list(weights))
+        diameters = tuple(sorted(d for d in entry.get("diameters", [])))
+        tolerance = entry.get("tolerance")
+        key = _generate_filament_key(
+            entry.get("material", ""), name, list(weights), list(diameters), tolerance, None, None
+        )
         if key not in scraped_lookup:
             scraped_lookup[key] = []
         scraped_lookup[key].append(entry)
@@ -260,15 +290,15 @@ def update_local_data(
     # Combine scraped entries for each key
     combined_scraped_lookup = {}
     for key, entries in scraped_lookup.items():
-        # Extract components from key: (material, base_name, weights_tuple)
-        material, base_name, weights_tuple = key
+        # Extract components from key: (material, base_name, weights_tuple, diameters_tuple, tolerance)
+        material, base_name, weights_tuple, diameters_tuple, tolerance = key
         combined = {
             "name": entries[0].get("name", ""),
             "material": material,
             "weights": [{"weight": w, "spool_type": "plastic"} for w in weights_tuple],
-            "diameters": [],
+            "diameters": list(diameters_tuple) if diameters_tuple else [],
             "colors": [],
-            "tolerance": 0.05,
+            "tolerance": tolerance,
         }
         # Only add non-null temperature fields from scraped entries
         for entry in entries:
@@ -295,13 +325,17 @@ def update_local_data(
                     combined["colors"].append(c)
         combined_scraped_lookup[key] = combined
 
-    # Group existing filaments by their key (material + base_name + weights)
+    # Group existing filaments by their key (material + base_name + weights + diameters)
     existing_groups = {}
     for filament in existing_filaments:
         name = filament.get("name", "")
         base_name = _extract_base_name(name)
         weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
-        key = _generate_filament_key(filament.get("material", ""), name, list(weights))
+        diameters = tuple(sorted(d for d in filament.get("diameters", [])))
+        tolerance = filament.get("tolerance")
+        key = _generate_filament_key(
+            filament.get("material", ""), name, list(weights), list(diameters), tolerance, None, None
+        )
         if key not in existing_groups:
             existing_groups[key] = []
         existing_groups[key].append(filament)
@@ -314,7 +348,11 @@ def update_local_data(
         name = filament.get("name", "")
         base_name = _extract_base_name(name)
         weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
-        key = _generate_filament_key(filament.get("material", ""), name, list(weights))
+        diameters = tuple(sorted(d for d in filament.get("diameters", [])))
+        tolerance = filament.get("tolerance")
+        key = _generate_filament_key(
+            filament.get("material", ""), name, list(weights), list(diameters), tolerance, None, None
+        )
 
         if key in processed_keys:
             # Skip - this entry was already combined with a previous entry
