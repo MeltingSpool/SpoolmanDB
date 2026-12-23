@@ -17,6 +17,9 @@ from scripts.scraper.scrapers import (
     ROOT,
 )
 
+from scripts.scraper.lib.update import load_existing_data
+from scripts.scraper.lib.update import update_local_data
+
 
 class _123DScraper(BaseScraper):
     """Scraper for 123-3D (https://www.123-3d.co.uk).
@@ -91,8 +94,6 @@ class _123DScraper(BaseScraper):
         2. Material mentioned in description (secondary)
         3. Default to PLA
         """
-        import re
-
         name_lower = name.lower()
         desc_lower = description.lower() if description else ""
 
@@ -382,7 +383,6 @@ class _123DScraper(BaseScraper):
 
             # Extract Shore hardness from product name for TPU products
             # e.g., "TPU 85A Filament" -> material = "TPU-85A"
-            import re
             shore_match = re.search(self.SHORE_PATTERN, product_title)
             if shore_match and material.upper() == "TPU":
                 shore_hardness = shore_match.group(1)
@@ -632,8 +632,6 @@ class _123DScraper(BaseScraper):
             scraped_products: Pre-scraped products to use. If None, scrapes again.
         """
         # Load existing data
-        from scripts.scraper.lib.update import load_existing_data
-
         existing_data = load_existing_data(self.manufacturer_name)
         existing_filaments = existing_data.get("filaments", [])
 
@@ -645,8 +643,6 @@ class _123DScraper(BaseScraper):
         new_entries = self.expand_to_filament_entries(scraped_products, existing_filaments=existing_filaments)
 
         # Use the framework's update function
-        from scripts.scraper.lib.update import update_local_data
-
         return update_local_data(new_entries, existing_data)
 
 
