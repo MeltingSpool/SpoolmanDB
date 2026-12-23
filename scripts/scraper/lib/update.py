@@ -130,7 +130,7 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
     1. Update weights, diameters from scraped data
     2. Merge colors (preserve existing colors not scraped)
     3. Update SKU, eans from scraped data
-    4. Keep existing density, temperatures unless scraped has them
+    4. Keep existing density, temperatures (never overwrite)
     5. Do NOT delete existing filaments/colors
 
     Args:
@@ -155,12 +155,9 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         result["colors"] = merge_colors(scraped_entry["colors"], existing_filament.get("colors", []))
 
     # Update other fields from scraped data (only if scraped has non-null values)
+    # Exclude temperatures and density - always preserve existing values
     for field in [
         "tolerance",
-        "extruder_temp",
-        "extruder_temp_range",
-        "bed_temp",
-        "bed_temp_range",
         "country_of_origin",
         "sds_url",
         "tds_url",
@@ -168,6 +165,20 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         scraped_value = scraped_entry.get(field)
         if scraped_value is not None:
             result[field] = scraped_value
+
+    # Always preserve existing temperatures (never overwrite with scraped data)
+    if "extruder_temp_range" not in result:
+        result["extruder_temp_range"] = scraped_entry.get("extruder_temp_range")
+    if "bed_temp_range" not in result:
+        result["bed_temp_range"] = scraped_entry.get("bed_temp_range")
+    if "extruder_temp" not in result:
+        result["extruder_temp"] = scraped_entry.get("extruder_temp")
+    if "bed_temp" not in result:
+        result["bed_temp"] = scraped_entry.get("bed_temp")
+
+    # Always preserve existing density
+    if "density" not in result:
+        result["density"] = scraped_entry.get("density")
 
     # Update SKU if available
     if scraped_entry.get("sku"):
@@ -198,35 +209,103 @@ def update_local_data(
     """
     existing_filaments = existing_data.get("filaments", [])
 
-    # Create lookup for scraped entries
+    # Create lookup for scraped entries using material + base name (without color)
+    # This allows grouping colors under the same base entry
     scraped_lookup = {}
     for entry in scraped_entries:
-        key = (entry.get("material", "").lower(), entry.get("name", ""))
-        scraped_lookup[key] = entry
+        name = entry.get("name", "")
+        # Use the template name (e.g., "{color_name}" or "Bio {color_name}")
+        if "{color_name}" in name:
+            base_name = name
+        else:
+            # Extract base name by removing the color part
+            base_name = name.replace("Black", "").replace("Blue", "").replace("Red", "").replace("Green", "")\
+                .replace("White", "").replace("Yellow", "").replace("Grey", "").replace("Black", "").strip()
+            base_name = base_name or "{color_name}"
+        key = (entry.get("material", "").lower(), base_name)
+        if key not in scraped_lookup:
+            scraped_lookup[key] = []
+        scraped_lookup[key].append(entry)
+
+    # Combine scraped entries for each key
+    combined_scraped_lookup = {}
+    for key, entries in scraped_lookup.items():
+        combined = {
+            "name": entries[0].get("name", ""),
+            "material": entries[0].get("material"),
+            "weights": [],
+            "diameters": [],
+            "colors": [],
+            "tolerance": 0.05,
+            "extruder_temp": None,
+            "extruder_temp_range": None,
+            "bed_temp": None,
+            "bed_temp_range": None,
+            "country_of_origin": None,
+            "sds_url": None,
+            "tds_url": None,
+        }
+        for entry in entries:
+            for w in entry.get("weights", []):
+                if w not in combined["weights"]:
+                    combined["weights"].append(w)
+            for d in entry.get("diameters", []):
+                if d not in combined["diameters"]:
+                    combined["diameters"].append(d)
+            for c in entry.get("colors", []):
+                if not any(c.get("name", "").lower() == existing.get("name", "").lower() for existing in combined["colors"]):
+                    combined["colors"].append(c)
+        combined_scraped_lookup[key] = combined
+
+    # Group existing filaments by their key
+    existing_groups = {}
+    for filament in existing_filaments:
+        name = filament.get("name", "")
+        if "{color_name}" in name:
+            base_name = name
+        else:
+            base_name = name.replace("Black", "").replace("Blue", "").replace("Red", "").replace("Green", "")\
+                .replace("White", "").replace("Yellow", "").replace("Grey", "").replace("Black", "").strip()
+            base_name = base_name or "{color_name}"
+        key = (filament.get("material", "").lower(), base_name)
+        if key not in existing_groups:
+            existing_groups[key] = []
+        existing_groups[key].append(filament)
 
     updated_filaments = []
-    seen_keys = set()  # Track keys that have been processed
-    scraped_keys_seen = set()  # Track which scraped keys have been used
+    processed_keys = set()
 
-    for filament in existing_filaments:
-        key = (filament.get("material", "").lower(), filament.get("name", ""))
-        if key in scraped_lookup and key not in seen_keys:
-            # First occurrence - merge with scraped data
-            updated_filaments.append(merge_filament_data(scraped_lookup[key], filament))
-            seen_keys.add(key)
-            scraped_keys_seen.add(key)
-        elif key not in scraped_lookup:
-            # This existing filament doesn't exist in scraped data - keep it unchanged
-            updated_filaments.append(filament)
+    # Merge scraped data with existing filaments
+    for key, combined_scraped in combined_scraped_lookup.items():
+        if key in existing_groups:
+            # Combine all existing filaments for this key into one entry
+            combined_existing = existing_groups[key][0].copy()
+            for filament in existing_groups[key][1:]:
+                # Merge colors from other existing entries
+                for filament_entry in existing_groups[key]:
+                    for color in filament_entry.get("colors", []):
+                        if not any(color.get("name", "").lower() == c.get("name", "").lower() for c in combined_existing["colors"]):
+                            combined_existing["colors"].append(color.copy())
+                # Merge weights from other existing entries
+                for filament_entry in existing_groups[key]:
+                    for weight in filament_entry.get("weights", []):
+                        if weight not in combined_existing["weights"]:
+                            combined_existing["weights"].append(weight)
+                break  # Only process once
+            # Merge scraped data into combined existing
+            merged = merge_filament_data(combined_scraped, combined_existing)
+            # Preserve temperatures from existing entry
+            merged["extruder_temp_range"] = combined_existing.get("extruder_temp_range")
+            merged["bed_temp_range"] = combined_existing.get("bed_temp_range")
+            updated_filaments.append(merged)
         else:
-            # Key is in scraped_lookup but already seen (duplicate in existing)
-            # Keep the existing entry unchanged (don't delete it)
-            updated_filaments.append(filament)
+            # No existing filaments for this key - use combined scraped data
+            updated_filaments.append(combined_scraped)
 
-    # Add any scraped entries that weren't matched to existing filaments
-    for entry in scraped_entries:
-        key = (entry.get("material", "").lower(), entry.get("name", ""))
-        if key not in scraped_keys_seen:
-            updated_filaments.append(entry)
+    # Add any existing filaments that weren't matched to scraped data
+    for key, filaments in existing_groups.items():
+        if key not in combined_scraped_lookup:
+            for filament in filaments:
+                updated_filaments.append(filament)
 
     return {"manufacturer": existing_data.get("manufacturer", "Unknown"), "filaments": updated_filaments}
