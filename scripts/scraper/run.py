@@ -32,15 +32,10 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 
-def slugify(manufacturer: str) -> str:
-    """Convert a manufacturer name or slug to a standard slug format."""
-    # Remove common separators and normalize
-    return manufacturer.lower().strip().replace("-", "").replace(" ", "")
-
-
 def get_scraper(manufacturer: str) -> Any:
     """Get the appropriate scraper for a manufacturer."""
     # Import here to allow the module to be loaded
+    from scripts.scraper.lib.naming import slugify
     from scripts.scraper.lib.scraper_list import get_available_scrapers
 
     scrapers = get_available_scrapers()

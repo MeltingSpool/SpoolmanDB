@@ -7,8 +7,10 @@ This module provides functionality to:
 """
 
 import json
+import re
 from pathlib import Path
 from typing import Any
+from unidecode import unidecode
 
 # ROOT should point to the project root (SpoolmanDB directory)
 # The script is in scripts/scraper/lib/ so we need to go up 4 levels
@@ -16,18 +18,15 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent.parent.parent.parent
 
 
-# Mapping for manufacturers where filename doesn't match the manufacturer name exactly
-MANUFACTURER_FILENAME_MAP = {
-    "1233d": "1233d",  # slug for 123-3D
-    "123-3d": "1233d",
-    "123-3d.co.uk": "1233d",
-}
-
-
 def _get_filename_for_manufacturer(manufacturer: str) -> str:
-    """Get the filename stem for a manufacturer."""
-    manufacturer_lower = manufacturer.lower().replace(" ", "")
-    return MANUFACTURER_FILENAME_MAP.get(manufacturer_lower, manufacturer_lower)
+    """Get the filename stem for a manufacturer.
+
+    Uses the same normalization as the validator:
+    - Transliterate to ASCII
+    - Remove non-alphanumeric characters
+    - Convert to lowercase
+    """
+    return re.sub(r"[^a-z0-9]", "", unidecode((manufacturer or "").lower()))
 
 
 def load_existing_data(manufacturer: str) -> dict:

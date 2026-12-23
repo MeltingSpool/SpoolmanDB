@@ -11,6 +11,9 @@ from typing import Protocol, TypedDict, Any
 # parent: scrapers -> parent: scraper -> parent: scripts -> parent: project root
 ROOT = Path(__file__).resolve().parent.parent.parent.parent
 
+# Import shared utilities from update.py
+from scripts.scraper.lib.update import load_existing_data, save_filament_data, _get_filename_for_manufacturer  # noqa: F401
+
 
 class FilamentEntry(TypedDict):
     """Represents a single filament entry from a manufacturer."""
@@ -64,55 +67,6 @@ class BaseScraper(Protocol):
     ) -> list[FilamentEntry]:
         """Convert scraped products to SpoolmanDB filament entries."""
         ...
-
-
-# Mapping for manufacturers where filename doesn't match the manufacturer name exactly
-MANUFACTURER_FILENAME_MAP = {
-    "1233d": "1233d",  # slug for 123-3D
-    "123-3d": "1233d",
-    "123-3d.co.uk": "1233d",
-}
-
-
-def _get_filename_for_manufacturer(manufacturer: str) -> str:
-    """Get the filename stem for a manufacturer."""
-    manufacturer_lower = manufacturer.lower().replace(" ", "")
-    return MANUFACTURER_FILENAME_MAP.get(manufacturer_lower, manufacturer_lower)
-
-
-def load_existing_data(manufacturer: str) -> dict:
-    """Load existing filament data for a manufacturer from the filaments directory.
-
-    Args:
-        manufacturer: The manufacturer name
-
-    Returns:
-        Dictionary with manufacturer name and filaments list
-    """
-    filename = _get_filename_for_manufacturer(manufacturer)
-    data_file = ROOT / "filaments" / f"{filename}.json"
-    if data_file.exists():
-        with data_file.open("r", encoding="utf-8") as f:
-            return json.load(f)
-    return {"manufacturer": manufacturer, "filaments": []}
-
-
-def save_filament_data(manufacturer: str, data: dict) -> None:
-    """Save filament data to the filaments directory.
-
-    Args:
-        manufacturer: The manufacturer name
-        data: The filament data dictionary to save
-    """
-    import json
-
-    filename = _get_filename_for_manufacturer(manufacturer)
-    data_file = ROOT / "filaments" / f"{filename}.json"
-
-    # Write JSON with proper formatting
-    with data_file.open("w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2, ensure_ascii=False)
-        f.write("\n")  # Ensure trailing newline
 
 
 def normalize_name(name: str) -> str:
