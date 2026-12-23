@@ -150,7 +150,8 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     1. If scraped color name matches existing color name, update the existing color
     2. If scraped color name is new, add it
     3. Preserve SKU from existing colors; do NOT merge scraped SKUs
-    4. Preserve colors from existing that weren't scraped (no data loss)
+    4. Preserve hex values from existing colors; do NOT use scraped hex
+    5. Preserve colors from existing that weren't scraped (no data loss)
 
     Args:
         scraped_colors: List of scraped color dictionaries
@@ -177,9 +178,13 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
             if "sku" in existing_color:
                 merged_color["sku"] = existing_color["sku"]
 
-            # Update other fields with scraped data (except SKU)
+            # Preserve existing hex values - do NOT use scraped hex
+            if "hex" in existing_color:
+                merged_color["hex"] = existing_color["hex"]
+
+            # Update other fields with scraped data (except SKU and hex)
             for key, value in scraped_color.items():
-                if value is not None and key != "sku":
+                if value is not None and key not in ("sku", "hex"):
                     merged_color[key] = value
             merged_colors.append(merged_color)
         else:
@@ -195,7 +200,7 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
     Rules:
     1. Update weights, diameters from scraped data
     2. Merge colors (preserve existing colors not scraped)
-    3. Update SKU, eans from scraped data
+    3. Preserve SKU from existing data; scraped SKU only used as fallback
     4. Keep existing density, temperatures (never overwrite with scraped data)
     5. Only include temperature fields if they have non-null values
     6. Do NOT delete existing filaments/colors
@@ -242,8 +247,8 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         if field not in result and scraped_entry.get(field) is not None:
             result[field] = scraped_entry[field]
 
-    # Update SKU if available
-    if scraped_entry.get("sku"):
+    # Update SKU if available (scraped SKU is used as a fallback if existing doesn't have one)
+    if scraped_entry.get("sku") and "sku" not in result:
         result["sku"] = scraped_entry["sku"]
 
     return result
