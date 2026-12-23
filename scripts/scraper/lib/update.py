@@ -309,41 +309,49 @@ def update_local_data(
     updated_filaments = []
     processed_keys = set()
 
-    # Merge scraped data with existing filaments
-    for key, combined_scraped in combined_scraped_lookup.items():
-        if key in existing_groups:
-            # Combine all existing filaments for this key into one entry
-            # Start with the first entry
+    # Process entries in the order they appear in existing filaments
+    for filament in existing_filaments:
+        name = filament.get("name", "")
+        base_name = _extract_base_name(name)
+        weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
+        key = _generate_filament_key(filament.get("material", ""), name, list(weights))
+
+        if key in processed_keys:
+            # Skip - this entry was already combined with a previous entry
+            continue
+
+        if key in combined_scraped_lookup:
+            # Found a match - combine all existing entries for this key
             combined_existing = existing_groups[key][0].copy()
-            # Merge colors, weights, and temperatures from remaining entries
-            for filament_entry in existing_groups[key][1:]:
-                for color in filament_entry.get("colors", []):
+            for other_filament in existing_groups[key][1:]:
+                for color in other_filament.get("colors", []):
                     if not any(
                         color.get("name", "").lower() == c.get("name", "").lower() for c in combined_existing["colors"]
                     ):
                         combined_existing["colors"].append(color.copy())
-                for weight in filament_entry.get("weights", []):
+                for weight in other_filament.get("weights", []):
                     if weight not in combined_existing["weights"]:
                         combined_existing["weights"].append(weight)
                 for field in ["extruder_temp_range", "bed_temp_range", "extruder_temp", "bed_temp", "density"]:
-                    if field not in combined_existing and filament_entry.get(field) is not None:
-                        combined_existing[field] = filament_entry[field]
-            # Merge scraped data into combined existing
-            merged = merge_filament_data(combined_scraped, combined_existing)
-            # Preserve temperatures from combined existing if they're non-null
+                    if field not in combined_existing and other_filament.get(field) is not None:
+                        combined_existing[field] = other_filament[field]
+            # Merge scraped data
+            merged = merge_filament_data(combined_scraped_lookup[key], combined_existing)
+            # Preserve temperatures
             if combined_existing.get("extruder_temp_range") is not None:
                 merged["extruder_temp_range"] = combined_existing["extruder_temp_range"]
             if combined_existing.get("bed_temp_range") is not None:
                 merged["bed_temp_range"] = combined_existing["bed_temp_range"]
             updated_filaments.append(merged)
+            processed_keys.add(key)
         else:
-            # No existing filaments for this key - use combined scraped data
-            updated_filaments.append(combined_scraped)
+            # No match - keep original entry
+            updated_filaments.append(filament)
+            processed_keys.add(key)
 
-    # Add any existing filaments that weren't matched to scraped data
-    for key, filaments in existing_groups.items():
-        if key not in combined_scraped_lookup:
-            for filament in filaments:
-                updated_filaments.append(filament)
+    # Add any scraped entries that weren't matched to existing
+    for key, combined_scraped in combined_scraped_lookup.items():
+        if key not in processed_keys:
+            updated_filaments.append(combined_scraped)
 
     return {"manufacturer": existing_data.get("manufacturer", "Unknown"), "filaments": updated_filaments}
