@@ -62,6 +62,16 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
         json.dump(data, f, indent=2, ensure_ascii=False)
         f.write("\n")  # Ensure trailing newline
 
+    # Run Prettier to format the file
+    import subprocess
+
+    subprocess.run(
+        ["npx", "--yes", "prettier@3.10.2", "--write", str(data_file)],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+
 
 def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> list[dict]:
     """Merge scraped colors with existing colors, preserving existing data.
