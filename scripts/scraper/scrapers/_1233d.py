@@ -33,11 +33,13 @@ class _123DScraper(BaseScraper):
     PRODUCT_DETAILS_URL = "https://www.123-3d.co.uk/products/{}.json"
 
     # Material name mappings from website to SpoolmanDB format
+    # Order matters - materials mentioned first in description should be checked first
+    # to avoid false matches (e.g., "pla" matching inside "PLA and PHA")
     MATERIAL_MAPPINGS = {
+        "asa": "ASA",
         "pla": "PLA",
         "petg": "PETG",
         "abs": "ABS",
-        "asa": "ASA",
         "tpu": "TPU",
         "nylon": "Nylon",
         "nylon/pa": "Nylon",
@@ -77,16 +79,26 @@ class _123DScraper(BaseScraper):
         self.catalog_url = f"{self.base_url}/collections/filament"
 
     def _parse_material(self, name: str, description: str = "") -> str:
-        """Parse material type from product name and description."""
-        text = (name + " " + description).lower()
+        """Parse material type from product name and description.
 
+        Priority order:
+        1. Material mentioned in the product name (most reliable)
+        2. Material mentioned in description (secondary)
+        3. Default to PLA
+        """
+        import re
+
+        name_lower = name.lower()
+        desc_lower = description.lower() if description else ""
+
+        # First, try to match in the product name only
+        # Use word boundary matching for MATERIAL_MAPPINGS
         for pattern, material in self.MATERIAL_MAPPINGS.items():
-            if pattern in text:
+            word_pattern = r"\b" + re.escape(pattern) + r"\b"
+            if re.search(word_pattern, name_lower):
                 return material
 
-        # Try to match known materials
-        # Order matters - longer/more specific materials should come first
-        # to avoid substring matches (e.g., "ABS" matching inside "ASA")
+        # Try known materials in the product name
         known_materials = [
             "PLA+PHA",
             "PLA-PHA",
@@ -99,25 +111,56 @@ class _123DScraper(BaseScraper):
             "PA6-GF",
             "PC-ABS",
             "PC/ABS",
+            "PCTG",
+            "HIPS",
+            "ASA",
             "PLA",
             "PETG",
             "ABS",
-            "ASA",
             "TPU",
             "Nylon",
             "PC",
-            "HIPS",
             "PET",
             "PMMA",
             "ePLA",
         ]
 
-        # Use word boundary matching to avoid substring matches
         for material in known_materials:
-            import re
+            word_pattern = r"\b" + re.escape(material.lower()) + r"\b"
+            if re.search(word_pattern, name_lower):
+                return material
 
-            pattern = r"\b" + re.escape(material.lower()) + r"\b"
-            if re.search(pattern, text):
+        # If not found in name, try description (but this is less reliable)
+        # Re-order so ABS comes AFTER HIPS to avoid false matches
+        # when HIPS is described as "support material for ABS prints"
+        desc_known_materials = [
+            "PLA+PHA",
+            "PLA-PHA",
+            "PLA-C",
+            "PLA-CF",
+            "PETG-C",
+            "ABS-CF",
+            "ASA-CF",
+            "PA6-CF",
+            "PA6-GF",
+            "PC-ABS",
+            "PC/ABS",
+            "HIPS",
+            "ASA",
+            "TPU",
+            "Nylon",
+            "PC",
+            "PET",
+            "PMMA",
+            "ePLA",
+            "PLA",
+            "PETG",
+            "ABS",  # ABS last in description to avoid false matches
+        ]
+
+        for material in desc_known_materials:
+            word_pattern = r"\b" + re.escape(material.lower()) + r"\b"
+            if re.search(word_pattern, desc_lower):
                 return material
 
         # Default to first capitalized word that looks like a material

@@ -182,6 +182,7 @@ def update_local_data(
     2. Adds new filaments from scraped data
     3. Preserves existing filaments/colors that weren't scraped
     4. Does NOT delete anything
+    5. Deduplicates filaments with identical keys
 
     Args:
         scraped_entries: List of scraped filament entries
@@ -199,13 +200,16 @@ def update_local_data(
         scraped_lookup[key] = entry
 
     updated_filaments = []
+    seen_keys = set()  # Track keys that have been updated
 
     for filament in existing_filaments:
         key = (filament.get("material", "").lower(), filament.get("name", ""))
-        if key in scraped_lookup:
+        if key in scraped_lookup and key not in seen_keys:
+            # First occurrence - merge with scraped data
             updated_filaments.append(merge_filament_data(scraped_lookup[key], filament))
-        else:
-            updated_filaments.append(filament)
+            seen_keys.add(key)
+        # If key is in scraped_lookup but already seen, skip this filament (it's a duplicate)
+        # If key is not in scraped_lookup, keep the existing filament unchanged
 
     # Add any new filaments that don't exist locally
     for entry in scraped_entries:
