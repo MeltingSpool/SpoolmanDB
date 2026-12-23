@@ -130,8 +130,9 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
     1. Update weights, diameters from scraped data
     2. Merge colors (preserve existing colors not scraped)
     3. Update SKU, eans from scraped data
-    4. Keep existing density, temperatures (never overwrite)
-    5. Do NOT delete existing filaments/colors
+    4. Keep existing density, temperatures (never overwrite with scraped data)
+    5. Only include temperature fields if they have non-null values
+    6. Do NOT delete existing filaments/colors
 
     Args:
         scraped_entry: Scraped filament entry
@@ -140,7 +141,11 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
     Returns:
         Merged filament entry
     """
-    result = existing_filament.copy()
+    # Start with a copy of existing, but only include non-null values
+    result = {}
+    for key, value in existing_filament.items():
+        if value is not None:
+            result[key] = value
 
     # Update weights from scraped data
     if scraped_entry.get("weights"):
@@ -155,7 +160,6 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         result["colors"] = merge_colors(scraped_entry["colors"], existing_filament.get("colors", []))
 
     # Update other fields from scraped data (only if scraped has non-null values)
-    # Exclude temperatures and density - always preserve existing values
     for field in [
         "tolerance",
         "country_of_origin",
@@ -166,19 +170,20 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         if scraped_value is not None:
             result[field] = scraped_value
 
-    # Always preserve existing temperatures (never overwrite with scraped data)
-    if "extruder_temp_range" not in result:
-        result["extruder_temp_range"] = scraped_entry.get("extruder_temp_range")
-    if "bed_temp_range" not in result:
-        result["bed_temp_range"] = scraped_entry.get("bed_temp_range")
-    if "extruder_temp" not in result:
-        result["extruder_temp"] = scraped_entry.get("extruder_temp")
-    if "bed_temp" not in result:
-        result["bed_temp"] = scraped_entry.get("bed_temp")
+    # Only add temperature fields from scraped if they exist AND result doesn't have them
+    # and scraped value is not None
+    if "extruder_temp_range" not in result and scraped_entry.get("extruder_temp_range") is not None:
+        result["extruder_temp_range"] = scraped_entry["extruder_temp_range"]
+    if "bed_temp_range" not in result and scraped_entry.get("bed_temp_range") is not None:
+        result["bed_temp_range"] = scraped_entry["bed_temp_range"]
+    if "extruder_temp" not in result and scraped_entry.get("extruder_temp") is not None:
+        result["extruder_temp"] = scraped_entry["extruder_temp"]
+    if "bed_temp" not in result and scraped_entry.get("bed_temp") is not None:
+        result["bed_temp"] = scraped_entry["bed_temp"]
 
-    # Always preserve existing density
-    if "density" not in result:
-        result["density"] = scraped_entry.get("density")
+    # Only add density from scraped if it exists AND result doesn't have it
+    if "density" not in result and scraped_entry.get("density") is not None:
+        result["density"] = scraped_entry["density"]
 
     # Update SKU if available
     if scraped_entry.get("sku"):
@@ -219,8 +224,17 @@ def update_local_data(
             base_name = name
         else:
             # Extract base name by removing the color part
-            base_name = name.replace("Black", "").replace("Blue", "").replace("Red", "").replace("Green", "")\
-                .replace("White", "").replace("Yellow", "").replace("Grey", "").replace("Black", "").strip()
+            base_name = (
+                name.replace("Black", "")
+                .replace("Blue", "")
+                .replace("Red", "")
+                .replace("Green", "")
+                .replace("White", "")
+                .replace("Yellow", "")
+                .replace("Grey", "")
+                .replace("Black", "")
+                .strip()
+            )
             base_name = base_name or "{color_name}"
         key = (entry.get("material", "").lower(), base_name)
         if key not in scraped_lookup:
@@ -237,15 +251,26 @@ def update_local_data(
             "diameters": [],
             "colors": [],
             "tolerance": 0.05,
-            "extruder_temp": None,
-            "extruder_temp_range": None,
-            "bed_temp": None,
-            "bed_temp_range": None,
-            "country_of_origin": None,
-            "sds_url": None,
-            "tds_url": None,
         }
+        # Only add non-null temperature fields from scraped entries
         for entry in entries:
+            if entry.get("extruder_temp_range") is not None:
+                combined["extruder_temp_range"] = entry["extruder_temp_range"]
+            if entry.get("bed_temp_range") is not None:
+                combined["bed_temp_range"] = entry["bed_temp_range"]
+            if entry.get("extruder_temp") is not None:
+                combined["extruder_temp"] = entry["extruder_temp"]
+            if entry.get("bed_temp") is not None:
+                combined["bed_temp"] = entry["bed_temp"]
+            if entry.get("country_of_origin") is not None:
+                combined["country_of_origin"] = entry["country_of_origin"]
+            if entry.get("sds_url") is not None:
+                combined["sds_url"] = entry["sds_url"]
+            if entry.get("tds_url") is not None:
+                combined["tds_url"] = entry["tds_url"]
+            if entry.get("density") is not None:
+                combined["density"] = entry["density"]
+
             for w in entry.get("weights", []):
                 if w not in combined["weights"]:
                     combined["weights"].append(w)
@@ -253,7 +278,9 @@ def update_local_data(
                 if d not in combined["diameters"]:
                     combined["diameters"].append(d)
             for c in entry.get("colors", []):
-                if not any(c.get("name", "").lower() == existing.get("name", "").lower() for existing in combined["colors"]):
+                if not any(
+                    c.get("name", "").lower() == existing.get("name", "").lower() for existing in combined["colors"]
+                ):
                     combined["colors"].append(c)
         combined_scraped_lookup[key] = combined
 
@@ -264,8 +291,17 @@ def update_local_data(
         if "{color_name}" in name:
             base_name = name
         else:
-            base_name = name.replace("Black", "").replace("Blue", "").replace("Red", "").replace("Green", "")\
-                .replace("White", "").replace("Yellow", "").replace("Grey", "").replace("Black", "").strip()
+            base_name = (
+                name.replace("Black", "")
+                .replace("Blue", "")
+                .replace("Red", "")
+                .replace("Green", "")
+                .replace("White", "")
+                .replace("Yellow", "")
+                .replace("Grey", "")
+                .replace("Black", "")
+                .strip()
+            )
             base_name = base_name or "{color_name}"
         key = (filament.get("material", "").lower(), base_name)
         if key not in existing_groups:
@@ -284,19 +320,34 @@ def update_local_data(
                 # Merge colors from other existing entries
                 for filament_entry in existing_groups[key]:
                     for color in filament_entry.get("colors", []):
-                        if not any(color.get("name", "").lower() == c.get("name", "").lower() for c in combined_existing["colors"]):
+                        if not any(
+                            color.get("name", "").lower() == c.get("name", "").lower()
+                            for c in combined_existing["colors"]
+                        ):
                             combined_existing["colors"].append(color.copy())
                 # Merge weights from other existing entries
                 for filament_entry in existing_groups[key]:
                     for weight in filament_entry.get("weights", []):
                         if weight not in combined_existing["weights"]:
                             combined_existing["weights"].append(weight)
+                # Merge temperatures from other existing entries
+                # For each field, use the first non-null value found
+                for field in ["extruder_temp_range", "bed_temp_range", "extruder_temp", "bed_temp", "density"]:
+                    val = combined_existing.get(field)
+                    if val is None:
+                        for filament_entry in existing_groups[key]:
+                            val2 = filament_entry.get(field)
+                            if val2 is not None:
+                                combined_existing[field] = val2
+                                break
                 break  # Only process once
             # Merge scraped data into combined existing
             merged = merge_filament_data(combined_scraped, combined_existing)
-            # Preserve temperatures from existing entry
-            merged["extruder_temp_range"] = combined_existing.get("extruder_temp_range")
-            merged["bed_temp_range"] = combined_existing.get("bed_temp_range")
+            # Preserve temperatures from combined existing if they're non-null
+            if combined_existing.get("extruder_temp_range") is not None:
+                merged["extruder_temp_range"] = combined_existing["extruder_temp_range"]
+            if combined_existing.get("bed_temp_range") is not None:
+                merged["bed_temp_range"] = combined_existing["bed_temp_range"]
             updated_filaments.append(merged)
         else:
             # No existing filaments for this key - use combined scraped data
