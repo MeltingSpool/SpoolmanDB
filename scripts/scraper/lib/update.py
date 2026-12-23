@@ -77,7 +77,7 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     Rules:
     1. If scraped color name matches existing color name, update the existing color
     2. If scraped color name is new, add it
-    3. Preserve SKU, eans, and other fields from existing colors if not overwritten
+    3. Preserve SKU from existing colors; do NOT merge scraped SKUs
     4. Preserve colors from existing that weren't scraped (no data loss)
 
     Args:
@@ -97,12 +97,17 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
         color_name_lower = existing_color.get("name", "").lower()
 
         if color_name_lower in scraped_lookup:
-            # Color exists in both - merge
+            # Color exists in both - update with scraped data but preserve existing SKU
             scraped_color = scraped_lookup[color_name_lower]
             merged_color = existing_color.copy()
-            # Update with scraped data, but preserve existing-specific fields
+
+            # Preserve existing SKU - do NOT merge scraped SKUs
+            if "sku" in existing_color:
+                merged_color["sku"] = existing_color["sku"]
+
+            # Update other fields with scraped data (except SKU)
             for key, value in scraped_color.items():
-                if value is not None:  # Only update with non-null scraped values
+                if value is not None and key != "sku":
                     merged_color[key] = value
             merged_colors.append(merged_color)
         else:

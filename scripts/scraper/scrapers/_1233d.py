@@ -532,11 +532,20 @@ class _123DScraper(BaseScraper):
         for material, product_line in sorted_keys:
             material_products = material_line_products[(material, product_line)]
             # Combine colors from all products for this material+line
+            # For colors with the same name, keep the scraped SKU (but avoid merging)
+            # The scraper will preserve existing SKUs via merge_colors
             all_colors: list[dict[str, str]] = []
+            seen_color_names: set[str] = set()
             for product in material_products:
                 for color in product["colors"]:
-                    if not any(c["name"].lower() == color["name"].lower() for c in all_colors):
-                        all_colors.append(color)
+                    color_name_lower = color["name"].lower()
+                    if color_name_lower in seen_color_names:
+                        continue
+                    seen_color_names.add(color_name_lower)
+                    # Copy the color with its scraped SKUs
+                    # merge_colors will handle preserving/excluding these
+                    new_color = color.copy()
+                    all_colors.append(new_color)
 
             # Combine weights from all products
             all_weights: list[float] = []
