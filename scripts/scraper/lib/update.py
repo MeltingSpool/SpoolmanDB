@@ -218,7 +218,10 @@ def update_local_data(
         elif key not in scraped_lookup:
             # This existing filament doesn't exist in scraped data - keep it unchanged
             updated_filaments.append(filament)
-        # If key is in scraped_lookup but already seen, skip (it's a duplicate)
+        else:
+            # Key is in scraped_lookup but already seen (duplicate in existing)
+            # Keep the existing entry unchanged (don't delete it)
+            updated_filaments.append(filament)
 
     # Add any scraped entries that weren't matched to existing filaments
     for entry in scraped_entries:
