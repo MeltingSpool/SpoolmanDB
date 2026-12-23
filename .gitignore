@@ -1,6 +1,9 @@
 # Generated files
 /filaments.json
 
+# Scrapers
+.scrapers_cache/
+
 # Misc
 .venv
 .DS_Store

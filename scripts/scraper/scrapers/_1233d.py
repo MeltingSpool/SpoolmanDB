@@ -1,0 +1,619 @@
+"""123-3D scraper for filament data.
+
+This scraper demonstrates the framework by scraping data from 123-3D's website.
+"""
+
+import re
+from typing import Any
+
+# Import from lib (helper modules)
+from scripts.scraper.lib.http_client import CachedSession, ScrapingError, normalize_url
+
+# Import from scrapers package
+from scripts.scraper import (
+    BaseScraper,
+    FilamentEntry,
+    ScrapedProduct,
+    ROOT,
+)
+
+
+class _123DScraper(BaseScraper):
+    """Scraper for 123-3D (https://www.123-3d.co.uk).
+
+    Uses the Shopify Storefront API to scrape product data.
+    """
+
+    manufacturer_name = "123-3D"
+    base_url = "https://www.123-3d.co.uk"
+
+    # API endpoints
+    COLLECTION_PRODUCTS_URL = "https://www.123-3d.co.uk/collections/filament/products.json"
+    VENDOR_NAME = "123-3D"
+    PRODUCT_DETAILS_URL = "https://www.123-3d.co.uk/products/{}.json"
+
+    # Material name mappings from website to SpoolmanDB format
+    MATERIAL_MAPPINGS = {
+        "pla": "PLA",
+        "petg": "PETG",
+        "abs": "ABS",
+        "asa": "ASA",
+        "tpu": "TPU",
+        "nylon": "Nylon",
+        "nylon/pa": "Nylon",
+        "polycarbonate": "PC",
+        "pc": "PC",
+        "hips": "HIPS",
+        "pet": "PET",
+        "pmma": "PMMA",
+        "blends": "Blend",
+        "ecopla": "ePLA",
+        "bio": "Bio",
+        "biopla": "BioPLA",
+        "carbon fiber": "Carbon Fiber",
+        "cf": "CF",
+        "glass fiber": "Glass Fiber",
+        "gf": "GF",
+        "wood": "Wood",
+        "metal": "Metal",
+        "copper": "Copper",
+        "bronze": "Bronze",
+        "steel": "Steel",
+        "uv resin": "UV Resin",
+        "resin": "Resin",
+    }
+
+    # Weight patterns to identify weight from product names/strings
+    WEIGHT_PATTERNS = [
+        r"(\d+)\s*g\b",
+        r"(\d+)\s*gram",
+        r"(\d+)\s*kg\b",
+        r"(\d+)\s*x\s*(\d+)\s*g",  # e.g., "2 x 250g"
+    ]
+
+    def __init__(self):
+        """Initialize the scraper."""
+        self.session = CachedSession()
+        self.catalog_url = f"{self.base_url}/collections/filament"
+
+    def _parse_material(self, name: str, description: str = "") -> str:
+        """Parse material type from product name and description."""
+        text = (name + " " + description).lower()
+
+        for pattern, material in self.MATERIAL_MAPPINGS.items():
+            if pattern in text:
+                return material
+
+        # Try to match known materials
+        # Order matters - longer/more specific materials should come first
+        # to avoid substring matches (e.g., "ABS" matching inside "ASA")
+        known_materials = [
+            "PLA+PHA",
+            "PLA-PHA",
+            "PLA-C",
+            "PLA-CF",
+            "PETG-C",
+            "ABS-CF",
+            "ASA-CF",
+            "PA6-CF",
+            "PA6-GF",
+            "PC-ABS",
+            "PC/ABS",
+            "PLA",
+            "PETG",
+            "ABS",
+            "ASA",
+            "TPU",
+            "Nylon",
+            "PC",
+            "HIPS",
+            "PET",
+            "PMMA",
+            "ePLA",
+        ]
+
+        # Use word boundary matching to avoid substring matches
+        for material in known_materials:
+            import re
+
+            pattern = r"\b" + re.escape(material.lower()) + r"\b"
+            if re.search(pattern, text):
+                return material
+
+        # Default to first capitalized word that looks like a material
+        return "PLA"  # Default fallback
+
+    def _parse_weight(self, name: str, description: str = "") -> float | None:
+        """Parse weight from product name or description."""
+        text = name + " " + description
+
+        # Check for patterns like "250g", "1kg", etc.
+        for pattern in self.WEIGHT_PATTERNS:
+            match = re.search(pattern, text, re.IGNORECASE)
+            if match:
+                grams = float(match.group(1))
+                if "kg" in text.lower():
+                    grams *= 1000
+                return grams
+
+        return None
+
+    def _parse_weights_from_options(self, options: list[dict]) -> list[float]:
+        """Parse weights from product options/variants."""
+        weights = set()
+
+        for option in options:
+            option_name = option.get("name", "")
+            option_value = option.get("value", "")
+
+            # Try to extract weight from option name/value
+            for pattern in self.WEIGHT_PATTERNS:
+                match = re.search(pattern, option_value, re.IGNORECASE)
+                if match:
+                    grams = float(match.group(1))
+                    if "kg" in option_value.lower():
+                        grams *= 1000
+                    weights.add(grams)
+
+        return sorted(list(weights))
+
+    def _parse_colors(self, name: str, description: str = "") -> list[dict]:
+        """Parse color information from product name and description."""
+        # Common color mappings
+        color_keywords = {
+            "black": ("Black", "1A1A1A"),
+            "white": ("White", "FFFFFF"),
+            "red": ("Red", "D0021B"),
+            "blue": ("Blue", "1565C0"),
+            "green": ("Green", "008000"),
+            "yellow": ("Yellow", "F5C518"),
+            "orange": ("Orange", "F57C00"),
+            "purple": ("Purple", "800080"),
+            "pink": ("Pink", "FF69B4"),
+            "gray": ("Grey", "808080"),
+            "grey": ("Grey", "808080"),
+            "silver": ("Silver", "C0C0C0"),
+            "gold": ("Gold", "D4AF37"),
+            "bronze": ("Bronze", "CD7F32"),
+            "copper": ("Copper", "B87333"),
+            "transparent": ("Transparent", "E0F7FA"),
+            "clear": ("Clear", "E0F7FA"),
+            "translucent": ("Translucent", "E0F7FA"),
+        }
+
+        text = (name + " " + description).lower()
+        colors = []
+
+        for keyword, (color_name, color_hex) in color_keywords.items():
+            if keyword in text:
+                # Avoid duplicates
+                if not any(c["name"].lower() == color_name.lower() for c in colors):
+                    colors.append({"name": color_name, "hex": color_hex})
+
+        return colors
+
+    def _parse_price(self, price_text: str) -> float | None:
+        """Parse price from text like '£24.99'."""
+        if not price_text:
+            return None
+
+        # Remove currency symbols and commas
+        cleaned = re.sub(r"[^\d.]", "", price_text)
+
+        try:
+            return float(cleaned)
+        except ValueError:
+            return None
+
+    def scrape_catalog(self) -> list[ScrapedProduct]:
+        """Scrape all products from 123-3D filament catalog using Shopify API.
+
+        Uses the Shopify Storefront API endpoint to fetch product data.
+        Handles pagination to collect all products.
+
+        Returns empty list if products cannot be scraped.
+        """
+        products: list[ScrapedProduct] = []
+
+        try:
+            # Fetch products with pagination, filtered by vendor
+            page = 1
+            while True:
+                url = f"{self.COLLECTION_PRODUCTS_URL}?vendor={self.VENDOR_NAME}&page={page}&limit=50"
+                print(f"Fetching page {page}: {url}...")
+
+                data = self.session.get_json(url)
+                products_list = data.get("products", [])
+
+                if not products_list:
+                    break
+
+                for product in products_list:
+                    # Skip products from other vendors
+                    if product.get("vendor", "").lower() != self.VENDOR_NAME.lower():
+                        continue
+
+                    scraped_product = self._parse_product(product)
+                    if scraped_product:
+                        products.append(scraped_product)
+
+                print(f"  Fetched {len(products_list)} products (total: {len(products)})")
+
+                # Check if there are more pages
+                if len(products_list) < 50:
+                    break
+
+                page += 1
+
+        except ScrapingError as e:
+            print(f"Error fetching catalog: {e}")
+        except Exception as e:
+            print(f"Error during scraping: {e}")
+
+        return products
+
+    def _parse_product(self, product: dict) -> ScrapedProduct | None:
+        """Parse a single product from Shopify API response."""
+        try:
+            product_id = product.get("id", "")
+            product_handle = product.get("handle", "")
+            product_title = product.get("title", "Unknown")
+            vendor = product.get("vendor", "Unknown")
+            product_type = product.get("product_type", "")
+
+            # Get product URL
+            product_url = normalize_url(self.base_url, f"/products/{product_handle}")
+
+            # Get variants (weights and prices)
+            variants = product.get("variants", [])
+            prices = {}
+            available_weights = []
+            colors = []
+
+            for variant in variants:
+                variant_id = variant.get("id", "")
+                variant_title = variant.get("title", "")
+                price = variant.get("price", "0")
+                available = variant.get("available", False)
+                sku = variant.get("sku", "")
+
+                # Extract color from option1 (e.g., "Black" from "Black / 1.75 mm / 1 kg")
+                option1 = variant.get("option1", "")
+                if option1 and option1.lower() != "default":
+                    # Add color with hex if not already in list
+                    color_dict = self._parse_colors(option1, "")
+                    if color_dict:
+                        color = color_dict[0].copy()
+                        # Add SKU if available
+                        if sku:
+                            color["sku"] = [sku]
+                        # Check if this color is already in the list (by name)
+                        existing_color = None
+                        for c in colors:
+                            if c["name"].lower() == color["name"].lower():
+                                existing_color = c
+                                break
+                        if existing_color:
+                            # Merge SKU if not already present
+                            if sku and "sku" not in existing_color:
+                                existing_color["sku"] = [sku]
+                            elif sku and sku not in existing_color.get("sku", []):
+                                existing_color.setdefault("sku", []).append(sku)
+                        else:
+                            colors.append(color)
+
+                # Parse weight from variant title (e.g., "250g", "1kg", "500g")
+                weight = self._parse_weight(variant_title)
+
+                if weight and weight not in available_weights:
+                    available_weights.append(weight)
+                    # Use first available variant for price
+                    if price and float(price) > 0 and "1000" not in prices:
+                        prices["1000"] = self._parse_price(price)
+
+            # Default weight if not found
+            if not available_weights:
+                available_weights = [1000.0]
+
+            # If no colors found, use default
+            if not colors:
+                colors = [{"name": "Multi", "hex": "808080"}]
+
+            # Get material from product type or description
+            description = product.get("body_html", "")
+            material = self._parse_material(product_title, description)
+
+            # Get diameters (default to 1.75mm if not specified)
+            diameter_attr = product.get("diameter", "")
+            if isinstance(diameter_attr, list):
+                diameter_attr = ", ".join(str(d) for d in diameter_attr)
+            if diameter_attr:
+                try:
+                    diameters = [float(d) for d in str(diameter_attr).split(",")]
+                except ValueError:
+                    diameters = [1.75]
+            else:
+                diameters = [1.75]
+
+            # Determine stock status
+            in_stock = any(v.get("available", False) for v in variants)
+            stock_status = "in_stock" if in_stock else "out_of_stock"
+
+            return ScrapedProduct(
+                product_name=product_title,
+                product_url=product_url,
+                material=material,
+                prices=prices if prices else {},
+                available_weights=sorted(available_weights),
+                available_diameters=diameters,
+                colors=colors,
+                stock_status=stock_status,
+                manufacturer_sku=sku if sku else None,
+            )
+
+        except Exception as e:
+            print(f"Warning: Failed to parse product {product.get('id', 'unknown')}: {e}")
+            return None
+
+    def scrape_product_details(self, product_url: str) -> ScrapedProduct:
+        """Scrape detailed information for a single product using Shopify API."""
+        try:
+            # Extract product handle from URL
+            # e.g., /products/prusa-trapezoid-nut -> prusa-trapezoid-nut
+            handle = product_url.split("/products/")[-1].split("?")[0].split("#")[0]
+
+            url = self.PRODUCT_DETAILS_URL.format(handle)
+            print(f"Fetching product details: {url}...")
+
+            data = self.session.get_json(url)
+            product = data.get("product", {})
+
+            product_id = product.get("id", "")
+            product_title = product.get("title", "Unknown")
+            vendor = product.get("vendor", "Unknown")
+            product_type = product.get("product_type", "")
+            description = product.get("body_html", "")
+
+            # Get material from product type or description
+            material = self._parse_material(product_title, description)
+
+            # Get diameters
+            diameter_attr = product.get("diameter", "")
+            if diameter_attr:
+                try:
+                    diameters = [float(d) for d in str(diameter_attr).split(",")]
+                except ValueError:
+                    diameters = [1.75]
+            else:
+                diameters = [1.75]
+
+            # Get variants
+            variants = product.get("variants", [])
+            available_weights = []
+            prices = {}
+            stock_status = "out_of_stock"
+
+            for variant in variants:
+                variant_title = variant.get("title", "")
+                price = variant.get("price", "0")
+                available = variant.get("available", False)
+                sku = variant.get("sku", "")
+
+                weight = self._parse_weight(variant_title)
+                if weight:
+                    available_weights.append(weight)
+
+                if price and float(price) > 0 and "1000" not in prices:
+                    prices["1000"] = self._parse_price(price)
+
+                if available:
+                    stock_status = "in_stock"
+
+            if not available_weights:
+                available_weights = [1000.0]
+
+            # Get colors
+            colors = self._parse_colors(product_title)
+            if not colors:
+                colors = [{"name": "Multi", "hex": "808080"}]
+
+            return ScrapedProduct(
+                product_name=product_title,
+                product_url=normalize_url(self.base_url, f"/products/{handle}"),
+                material=material,
+                prices=prices if prices else {},
+                available_weights=sorted(available_weights),
+                available_diameters=diameters,
+                colors=colors,
+                stock_status=stock_status,
+                manufacturer_sku=sku if sku else None,
+            )
+
+        except ScrapingError as e:
+            raise ScrapingError(f"Failed to scrape product details: {e}") from e
+
+    def _extract_product_line(self, product_name: str) -> str:
+        """Extract product line name from product name.
+
+        Examples:
+            "123-3D Bio PLA Filament 1.75mm 1kg" -> "Bio"
+            "123-3D ABS Pro Filament Orange 1.75mm 1kg" -> "Pro"
+            "123-3D ABS Filament 1.75mm 1kg" -> ""
+            "123-3D PLA Glitter 1.75mm 1kg" -> "Glitter"
+        """
+        # Remove manufacturer prefix
+        name = product_name.strip()
+        if name.startswith("123-3D "):
+            name = name[7:].strip()
+
+        # Remove "Filament" and anything after weight/diameter info
+        name = name.split("Filament")[0].strip()
+
+        # Extract product line
+        # Product lines appear BEFORE material in the name
+        # e.g., "Bio PLA", "Pro ABS", "Glitter PLA"
+        parts = name.split()
+
+        # Single word product lines that come before material
+        product_lines = ["Bio", "Glitter", "PLA+", "PLA-C", "PLA-CF", "Pro"]
+        for line in product_lines:
+            if line in parts:
+                idx = parts.index(line)
+                # The next word should be material - return only the product line
+                return line
+
+        return ""
+
+    def expand_to_filament_entries(
+        self, products: list[ScrapedProduct], existing_filaments: list[dict] | None = None
+    ) -> list[FilamentEntry]:
+        """Convert scraped products to SpoolmanDB filament entries.
+
+        Groups products by material AND product line pattern to match existing filaments.
+        Updates existing filaments with new colors/weights instead of replacing them.
+        """
+        from collections import defaultdict
+
+        # Group products by material AND product line
+        material_line_products: dict[tuple[str, str], list[ScrapedProduct]] = defaultdict(list)
+        for product in products:
+            material = product["material"]
+            product_line = self._extract_product_line(product["product_name"])
+            material_line_products[(material, product_line)].append(product)
+
+        # Sort by material, then product_line for deterministic output
+        sorted_keys = sorted(material_line_products.keys(), key=lambda x: (x[0], x[1]))
+
+        entries: list[FilamentEntry] = []
+
+        for material, product_line in sorted_keys:
+            material_products = material_line_products[(material, product_line)]
+            # Combine colors from all products for this material+line
+            all_colors: list[dict[str, str]] = []
+            for product in material_products:
+                for color in product["colors"]:
+                    if not any(c["name"].lower() == color["name"].lower() for c in all_colors):
+                        all_colors.append(color)
+
+            # Combine weights from all products
+            all_weights: list[float] = []
+            for product in material_products:
+                for weight in product["available_weights"]:
+                    if weight not in all_weights:
+                        all_weights.append(weight)
+
+            # Combine diameters from all products
+            all_diameters: list[float] = []
+            for product in material_products:
+                for diameter in product["available_diameters"]:
+                    if diameter not in all_diameters:
+                        all_diameters.append(diameter)
+
+            # Sort colors by name for consistent output
+            all_colors.sort(key=lambda c: c["name"].lower())
+            all_weights.sort()
+
+            # Determine filament name pattern
+            if product_line:
+                name_pattern = f"{product_line} {{color_name}}"
+            else:
+                name_pattern = "{color_name}"
+
+            # Create filament entry
+            filament: FilamentEntry = {
+                "name": name_pattern,
+                "material": material,
+                "density": self._guess_density(material),
+                "weights": [{"weight": weight, "spool_type": "plastic"} for weight in all_weights],
+                "diameters": all_diameters if all_diameters else [1.75],
+                "colors": all_colors,
+                "tolerance": 0.05,
+                "extruder_temp": None,
+                "extruder_temp_range": self._guess_temp_range(material, "extruder"),
+                "bed_temp": None,
+                "bed_temp_range": self._guess_temp_range(material, "bed"),
+                "country_of_origin": None,
+                "sds_url": None,
+                "tds_url": None,
+            }
+
+            entries.append(filament)
+
+        return entries
+
+    def _guess_density(self, material: str) -> float:
+        """Guess density based on material type."""
+        densities = {
+            "PLA": 1.24,
+            "PETG": 1.27,
+            "ABS": 1.04,
+            "ASA": 1.06,
+            "TPU": 1.20,
+            "Nylon": 1.14,
+            "PC": 1.22,
+            "HIPS": 1.05,
+            "PLA-CF": 1.28,
+            "ABS-CF": 1.10,
+            "PETG-CF": 1.30,
+        }
+
+        material_upper = material.upper()
+        for mat, density in densities.items():
+            if mat in material_upper:
+                return density
+
+        return 1.24  # Default PLA-like density
+
+    def _guess_temp_range(self, material: str, temp_type: str) -> list[int] | None:
+        """Guess temperature range based on material type."""
+        ranges = {
+            "PLA": {"extruder": [190, 230], "bed": [0, 60]},
+            "PETG": {"extruder": [230, 250], "bed": [70, 80]},
+            "ABS": {"extruder": [230, 250], "bed": [90, 110]},
+            "ASA": {"extruder": [240, 260], "bed": [80, 100]},
+            "TPU": {"extruder": [210, 240], "bed": [0, 40]},
+            "Nylon": {"extruder": [240, 260], "bed": [80, 90]},
+            "PC": {"extruder": [260, 300], "bed": [100, 120]},
+            "HIPS": {"extruder": [220, 240], "bed": [90, 100]},
+        }
+
+        material_upper = material.upper()
+        for mat, temps in ranges.items():
+            if mat in material_upper:
+                return temps.get(temp_type, None)
+
+        return None
+
+    def update_local_data(self, scraped_products: list[ScrapedProduct] | None = None) -> dict:
+        """Update local filament data with scraped information.
+
+        This method demonstrates the framework's update functionality:
+        - Updates existing filaments with scraped data
+        - Adds new filaments from scraped data
+        - Preserves existing filaments/colors that weren't scraped
+        - Does NOT delete anything
+
+        Args:
+            scraped_products: Pre-scraped products to use. If None, scrapes again.
+        """
+        # Load existing data
+        from scripts.scraper.lib.update import load_existing_data
+
+        existing_data = load_existing_data(self.manufacturer_name)
+        existing_filaments = existing_data.get("filaments", [])
+
+        # Use provided scraped products or scrape again if not provided
+        if scraped_products is None:
+            scraped_products = self.scrape_catalog()
+
+        # Expand to filament entries
+        new_entries = self.expand_to_filament_entries(scraped_products, existing_filaments=existing_filaments)
+
+        # Use the framework's update function
+        from scripts.scraper.lib.update import update_local_data
+
+        return update_local_data(new_entries, existing_data)
+
+
+# Export the scraper class
+Scraper = _123DScraper
