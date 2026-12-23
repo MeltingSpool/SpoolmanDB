@@ -73,6 +73,10 @@ class _123DScraper(BaseScraper):
         r"(\d+)\s*x\s*(\d+)\s*g",  # e.g., "2 x 250g"
     ]
 
+    # Pattern to extract Shore hardness from product name
+    # Matches patterns like "85A", "98A" after "TPU" (e.g., "TPU 85A", "TPU-85A")
+    SHORE_PATTERN = r"TPU[-\s](\d+[AD])"
+
     def __init__(self):
         """Initialize the scraper."""
         self.session = CachedSession()
@@ -358,13 +362,22 @@ class _123DScraper(BaseScraper):
             if not available_weights:
                 available_weights = [1000.0]
 
-            # If no colors found, use default
+            # If no colors found, skip this product (pellets, pen refills, bundles, etc.)
+            # These don't have real color data
             if not colors:
-                colors = [{"name": "Multi", "hex": "808080"}]
+                return None
 
             # Get material from product type or description
             description = product.get("body_html", "")
             material = self._parse_material(product_title, description)
+
+            # Extract Shore hardness from product name for TPU products
+            # e.g., "TPU 85A Filament" -> material = "TPU-85A"
+            import re
+            shore_match = re.search(self.SHORE_PATTERN, product_title)
+            if shore_match and material.upper() == "TPU":
+                shore_hardness = shore_match.group(1)
+                material = f"TPU-{shore_hardness}"
 
             # Get diameters (default to 1.75mm if not specified)
             diameter_attr = product.get("diameter", "")
@@ -507,6 +520,10 @@ class _123DScraper(BaseScraper):
 
         return ""
 
+    def _remove_null_fields(self, entry: dict) -> dict:
+        """Remove null/None fields from a filament entry."""
+        return {k: v for k, v in entry.items() if v is not None}
+
     def expand_to_filament_entries(
         self, products: list[ScrapedProduct], existing_filaments: list[dict] | None = None
     ) -> list[FilamentEntry]:
@@ -545,7 +562,8 @@ class _123DScraper(BaseScraper):
                 "tds_url": None,
             }
 
-            entries.append(filament)
+            # Remove null fields
+            entries.append(self._remove_null_fields(filament))
 
         return entries
 
