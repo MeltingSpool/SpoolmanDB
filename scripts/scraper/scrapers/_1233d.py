@@ -512,58 +512,14 @@ class _123DScraper(BaseScraper):
     ) -> list[FilamentEntry]:
         """Convert scraped products to SpoolmanDB filament entries.
 
-        Groups products by material AND product line pattern to match existing filaments.
-        Updates existing filaments with new colors/weights instead of replacing them.
+        Each scraped product becomes its own filament entry.
+        Do NOT group or merge products together - each product is unique.
         """
-        from collections import defaultdict
+        entries: list[FilamentEntry] = []
 
-        # Group products by material AND product line
-        material_line_products: dict[tuple[str, str], list[ScrapedProduct]] = defaultdict(list)
         for product in products:
             material = product["material"]
             product_line = self._extract_product_line(product["product_name"])
-            material_line_products[(material, product_line)].append(product)
-
-        # Sort by material, then product_line for deterministic output
-        sorted_keys = sorted(material_line_products.keys(), key=lambda x: (x[0], x[1]))
-
-        entries: list[FilamentEntry] = []
-
-        for material, product_line in sorted_keys:
-            material_products = material_line_products[(material, product_line)]
-            # Combine colors from all products for this material+line
-            # For colors with the same name, keep the scraped SKU (but avoid merging)
-            # The scraper will preserve existing SKUs via merge_colors
-            all_colors: list[dict[str, str]] = []
-            seen_color_names: set[str] = set()
-            for product in material_products:
-                for color in product["colors"]:
-                    color_name_lower = color["name"].lower()
-                    if color_name_lower in seen_color_names:
-                        continue
-                    seen_color_names.add(color_name_lower)
-                    # Copy the color with its scraped SKUs
-                    # merge_colors will handle preserving/excluding these
-                    new_color = color.copy()
-                    all_colors.append(new_color)
-
-            # Combine weights from all products
-            all_weights: list[float] = []
-            for product in material_products:
-                for weight in product["available_weights"]:
-                    if weight not in all_weights:
-                        all_weights.append(weight)
-
-            # Combine diameters from all products
-            all_diameters: list[float] = []
-            for product in material_products:
-                for diameter in product["available_diameters"]:
-                    if diameter not in all_diameters:
-                        all_diameters.append(diameter)
-
-            # Sort colors by name for consistent output
-            all_colors.sort(key=lambda c: c["name"].lower())
-            all_weights.sort()
 
             # Determine filament name pattern
             if product_line:
@@ -571,14 +527,14 @@ class _123DScraper(BaseScraper):
             else:
                 name_pattern = "{color_name}"
 
-            # Create filament entry
+            # Create filament entry for this product
             filament: FilamentEntry = {
                 "name": name_pattern,
                 "material": material,
                 "density": self._guess_density(material),
-                "weights": [{"weight": weight, "spool_type": "plastic"} for weight in all_weights],
-                "diameters": all_diameters if all_diameters else [1.75],
-                "colors": all_colors,
+                "weights": [{"weight": weight, "spool_type": "plastic"} for weight in product["available_weights"]],
+                "diameters": product["available_diameters"] if product["available_diameters"] else [1.75],
+                "colors": product["colors"],
                 "tolerance": 0.05,
                 "extruder_temp": None,
                 "extruder_temp_range": self._guess_temp_range(material, "extruder"),
