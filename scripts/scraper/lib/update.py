@@ -8,6 +8,7 @@ This module provides functionality to:
 
 import json
 import re
+import subprocess
 from pathlib import Path
 from typing import Any
 from unidecode import unidecode
@@ -62,8 +63,6 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
         f.write("\n")  # Ensure trailing newline
 
     # Run Prettier to format the file
-    import subprocess
-
     subprocess.run(
         ["npx", "--yes", "prettier@3.10.2", "--write", str(data_file)],
         check=True,

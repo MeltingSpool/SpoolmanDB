@@ -56,8 +56,6 @@ def normalize_for_matching(name: str) -> str:
 
 def slugify(manufacturer: str) -> str:
     """Convert manufacturer name to a standard slug format."""
-    import re
-
     return re.sub(r"[^a-z0-9]", "", manufacturer.lower().strip())
 
 
