@@ -218,15 +218,15 @@ class _123DScraper(BaseScraper):
             "orange": ("Orange", "F57C00"),
             "purple": ("Purple", "800080"),
             "pink": ("Pink", "FF69B4"),
-            "gray": ("Grey", "808080"),
-            "grey": ("Grey", "808080"),
+            "gray": ("Grey", "9E9E9E"),
+            "grey": ("Grey", "9E9E9E"),
             "silver": ("Silver", "C0C0C0"),
             "gold": ("Gold", "D4AF37"),
             "bronze": ("Bronze", "CD7F32"),
             "copper": ("Copper", "B87333"),
-            "transparent": ("Transparent", "E0F7FA"),
-            "clear": ("Clear", "E0F7FA"),
-            "translucent": ("Translucent", "E0F7FA"),
+            "transparent": ("Transparent", "EAF2FB"),
+            "clear": ("Clear", "EAF2FB"),
+            "translucent": ("Translucent", "EAF2FB"),
         }
 
         text = (name + " " + description).lower()
