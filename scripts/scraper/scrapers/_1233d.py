@@ -343,11 +343,9 @@ class _123DScraper(BaseScraper):
                                 existing_color = c
                                 break
                         if existing_color:
-                            # Merge SKU if not already present
-                            if sku and "sku" not in existing_color:
-                                existing_color["sku"] = [sku]
-                            elif sku and sku not in existing_color.get("sku", []):
-                                existing_color.setdefault("sku", []).append(sku)
+                            # Keep existing SKU - do NOT merge SKUs from other variants
+                            # Each color should only have the SKU from its specific variant
+                            pass
                         else:
                             colors.append(color)
 
@@ -538,8 +536,8 @@ class _123DScraper(BaseScraper):
     ) -> list[FilamentEntry]:
         """Convert scraped products to SpoolmanDB filament entries.
 
-        Each scraped product becomes its own filament entry.
-        Do NOT group or merge products together - each product is unique.
+        Each color-weight combination becomes its own filament entry.
+        This ensures each entry has exactly one color and one weight combination.
         """
         entries: list[FilamentEntry] = []
 
@@ -553,26 +551,31 @@ class _123DScraper(BaseScraper):
             else:
                 name_pattern = "{color_name}"
 
-            # Create filament entry for this product
-            # Only include temperature fields if scraped data has them (not guessed)
-            filament: FilamentEntry = {
-                "name": name_pattern,
-                "material": material,
-                "density": self._guess_density(material),
-                "weights": [{"weight": weight, "spool_type": "plastic"} for weight in product["available_weights"]],
-                "diameters": product["available_diameters"] if product["available_diameters"] else [1.75],
-                "colors": product["colors"],
-                "tolerance": 0.05,
-                "country_of_origin": None,
-                "sds_url": None,
-                "tds_url": None,
-            }
+            # Create ONE entry per color-weight combination
+            # Each entry has exactly one color and one weight
+            for color in product["colors"]:
+                for weight_obj in product["available_weights"]:
+                    weight = weight_obj if isinstance(weight_obj, (int, float)) else weight_obj.get("weight", 1000)
 
-            # Only add temperature ranges if scraped data has them (not generic guesses)
-            # This preserves the curated values in the existing file
+                    # Create filament entry for this color-weight combination
+                    filament: FilamentEntry = {
+                        "name": name_pattern,
+                        "material": material,
+                        "density": self._guess_density(material),
+                        "weights": [{"weight": weight, "spool_type": "plastic"}],
+                        "diameters": product["available_diameters"] if product["available_diameters"] else [1.75],
+                        "colors": [color],
+                        "tolerance": 0.05,
+                        "country_of_origin": None,
+                        "sds_url": None,
+                        "tds_url": None,
+                    }
 
-            # Remove null fields
-            entries.append(self._remove_null_fields(filament))
+                    # Only add temperature ranges if scraped data has them (not generic guesses)
+                    # This preserves the curated values in the existing file
+
+                    # Remove null fields
+                    entries.append(self._remove_null_fields(filament))
 
         return entries
 
