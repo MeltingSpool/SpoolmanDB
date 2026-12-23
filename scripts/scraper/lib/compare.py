@@ -11,6 +11,44 @@ from scripts.scraper.scrapers import FilamentEntry, ScrapedProduct
 from scripts.scraper.lib.naming import match_color_names, normalize_name
 
 
+def match_filaments(scraped: list[ScrapedProduct], existing: list[dict]) -> dict[str, list[dict]]:
+    """Match scraped products to existing filament entries.
+
+    Returns a dict with keys:
+        - 'matched': products that matched existing entries
+        - 'new': products not found in existing data
+        - 'missing': existing entries not found in scraped data
+    """
+    matched = []
+    new = []
+    existing_matched = set()
+
+    for product in scraped:
+        product_key = (
+            normalize_name(product["product_name"]),
+            product["material"].lower(),
+        )
+
+        product_match = None
+        for idx, existing_entry in enumerate(existing):
+            existing_name = existing_entry.get("name", "")
+            existing_material = existing_entry.get("material", "").lower()
+
+            if product_key == (normalize_name(existing_name), existing_material):
+                product_match = idx
+                break
+
+        if product_match is not None:
+            matched.append({"product": product, "existing_index": product_match})
+            existing_matched.add(product_match)
+        else:
+            new.append(product)
+
+    missing = [entry for idx, entry in enumerate(existing) if idx not in existing_matched]
+
+    return {"matched": matched, "new": new, "missing": missing}
+
+
 def generate_comparison_report(
     scraped: list[ScrapedProduct],
     existing_data: dict,
@@ -85,44 +123,6 @@ def generate_comparison_report(
         report["missing"].append(missing_entry)
 
     return report
-
-
-def match_filaments(scraped: list[ScrapedProduct], existing: list[dict]) -> dict[str, list[dict]]:
-    """Match scraped products to existing filament entries.
-
-    Returns a dict with keys:
-        - 'matched': products that matched existing entries
-        - 'new': products not found in existing data
-        - 'missing': existing entries not found in scraped data
-    """
-    matched = []
-    new = []
-    existing_matched = set()
-
-    for product in scraped:
-        product_key = (
-            normalize_name(product["product_name"]),
-            product["material"].lower(),
-        )
-
-        product_match = None
-        for idx, existing_entry in enumerate(existing):
-            existing_name = existing_entry.get("name", "")
-            existing_material = existing_entry.get("material", "").lower()
-
-            if product_key == (normalize_name(existing_name), existing_material):
-                product_match = idx
-                break
-
-        if product_match is not None:
-            matched.append({"product": product, "existing_index": product_match})
-            existing_matched.add(product_match)
-        else:
-            new.append(product)
-
-    missing = [entry for idx, entry in enumerate(existing) if idx not in existing_matched]
-
-    return {"matched": matched, "new": new, "missing": missing}
 
 
 def find_differences(scraped_product: ScrapedProduct, existing_filament: dict) -> dict:

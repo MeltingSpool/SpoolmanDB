@@ -412,6 +412,7 @@ class _123DScraper(BaseScraper):
                 colors=colors,
                 stock_status=stock_status,
                 manufacturer_sku=sku if sku else None,
+                body_html=description,
             )
 
         except Exception as e:
@@ -449,6 +450,10 @@ class _123DScraper(BaseScraper):
                     diameters = [1.75]
             else:
                 diameters = [1.75]
+
+            # Get temperature ranges from product description
+            extruder_temp_range = self._extract_temp_range(description, "extruder")
+            bed_temp_range = self._extract_temp_range(description, "bed")
 
             # Get variants
             variants = product.get("variants", [])
@@ -490,6 +495,8 @@ class _123DScraper(BaseScraper):
                 colors=colors,
                 stock_status=stock_status,
                 manufacturer_sku=sku if sku else None,
+                extruder_temp_range=extruder_temp_range,
+                bed_temp_range=bed_temp_range,
             )
 
         except ScrapingError as e:
@@ -551,6 +558,21 @@ class _123DScraper(BaseScraper):
             else:
                 name_pattern = "{color_name}"
 
+            # Get temperature data from product details (if available)
+            product_url = product.get("product_url")
+            extruder_temp_range = product.get("extruder_temp_range")
+            bed_temp_range = product.get("bed_temp_range")
+
+            # If temperatures not in product data, try to fetch from product details
+            if not extruder_temp_range and product_url:
+                try:
+                    detail_product = self.scrape_product_details(product_url)
+                    extruder_temp_range = detail_product.get("extruder_temp_range")
+                    bed_temp_range = detail_product.get("bed_temp_range")
+                except Exception:
+                    # If fetching fails, use None (will be handled by update logic)
+                    pass
+
             # Create ONE entry per color-weight combination
             # Each entry has exactly one color and one weight
             for color in product["colors"]:
@@ -569,8 +591,8 @@ class _123DScraper(BaseScraper):
                         "country_of_origin": None,
                         "sds_url": None,
                         "tds_url": None,
-                        "extruder_temp_range": None,
-                        "bed_temp_range": None,
+                        "extruder_temp_range": extruder_temp_range,
+                        "bed_temp_range": bed_temp_range,
                     }
 
                     # Remove null fields but keep temperature fields (for update logic)
@@ -605,6 +627,41 @@ class _123DScraper(BaseScraper):
                 return density
 
         return 1.24  # Default PLA-like density
+
+    def _extract_temp_range(self, description: str, temp_type: str) -> list[int] | None:
+        """Extract temperature range from product description.
+
+        Looks for patterns like "Extruder Temp: 190-220C" or "Bed Temp: 0-50C"
+        Returns a list of two integers [min, max] or None if not found.
+        """
+        if not description:
+            return None
+
+        # Patterns to match temperature ranges
+        patterns = {
+            "extruder": [
+                r"extruder\s*temp(?:\s*range)?[:\s]*(\d+)\s*[-–]\s*(\d+)\s*[cC]?",
+                r"(\d+)\s*[-–]\s*(\d+)\s*[cC]\s*extruder",
+                r"print\s*temp(?:erature)?[:\s]*(\d+)\s*[-–]\s*(\d+)\s*[cC]?",
+            ],
+            "bed": [
+                r"bed\s*temp(?:\s*range)?[:\s]*(\d+)\s*[-–]\s*(\d+)\s*[cC]?",
+                r"(\d+)\s*[-–]\s*(\d+)\s*[cC]\s*bed",
+            ],
+        }
+
+        import re
+
+        temp_type_patterns = patterns.get(temp_type, [])
+        for pattern in temp_type_patterns:
+            match = re.search(pattern, description, re.IGNORECASE)
+            if match:
+                try:
+                    return [int(match.group(1)), int(match.group(2))]
+                except (ValueError, IndexError):
+                    continue
+
+        return None
 
     def _guess_temp_range(self, material: str, temp_type: str) -> list[int] | None:
         """Guess temperature range based on material type."""

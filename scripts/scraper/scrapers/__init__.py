@@ -28,7 +28,7 @@ class FilamentEntry(TypedDict):
     tds_url: str | None
 
 
-class ScrapedProduct(TypedDict):
+class ScrapedProduct(TypedDict, total=False):
     """Represents a product scraped from a manufacturer's website."""
 
     product_name: str
@@ -40,6 +40,9 @@ class ScrapedProduct(TypedDict):
     colors: list[dict[str, Any]]  # name, hex, sku, etc.
     stock_status: str  # "in_stock", "out_of_stock", "discontinued"
     manufacturer_sku: str | None
+    extruder_temp_range: list[int] | None
+    bed_temp_range: list[int] | None
+    body_html: str  # Product description (for extracting temp ranges)
 
 
 class BaseScraper(Protocol):
@@ -64,7 +67,6 @@ class BaseScraper(Protocol):
 
 
 # Import shared utilities from lib modules
-from scripts.scraper.lib.compare import match_filaments  # noqa: F401
 from scripts.scraper.lib.naming import normalize_name  # noqa: F401
 from scripts.scraper.lib.update import (
     load_existing_data,
