@@ -66,4 +66,8 @@ class BaseScraper(Protocol):
 # Import shared utilities from lib modules
 from scripts.scraper.lib.compare import match_filaments  # noqa: F401
 from scripts.scraper.lib.naming import normalize_name  # noqa: F401
-from scripts.scraper.lib.update import load_existing_data, save_filament_data, _get_filename_for_manufacturer  # noqa: F401
+from scripts.scraper.lib.update import (
+    load_existing_data,
+    save_filament_data,
+    _get_filename_for_manufacturer,
+)  # noqa: F401
