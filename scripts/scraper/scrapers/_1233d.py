@@ -66,11 +66,12 @@ class _123DScraper(BaseScraper):
     }
 
     # Weight patterns to identify weight from product names/strings
+    # Supports both integer and decimal weights (e.g., "0.5kg", "1.5kg", "250g")
     WEIGHT_PATTERNS = [
-        r"(\d+)\s*g\b",
-        r"(\d+)\s*gram",
-        r"(\d+)\s*kg\b",
-        r"(\d+)\s*x\s*(\d+)\s*g",  # e.g., "2 x 250g"
+        r"(\d+(?:\.\d+)?)\s*g\b",
+        r"(\d+(?:\.\d+)?)\s*gram",
+        r"(\d+(?:\.\d+)?)\s*kg\b",
+        r"(\d+(?:\.\d+)?)\s*x\s*(\d+(?:\.\d+)?)\s*g",  # e.g., "2 x 250g"
     ]
 
     # Pattern to extract Shore hardness from product name
