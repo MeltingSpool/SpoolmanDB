@@ -214,8 +214,8 @@ def update_local_data(
     """
     existing_filaments = existing_data.get("filaments", [])
 
-    # Create lookup for scraped entries using material + base name (without color)
-    # This allows grouping colors under the same base entry
+    # Create lookup for scraped entries using material + base name + weights
+    # This allows grouping colors under the same base entry with same weights
     scraped_lookup = {}
     for entry in scraped_entries:
         name = entry.get("name", "")
@@ -236,7 +236,9 @@ def update_local_data(
                 .strip()
             )
             base_name = base_name or "{color_name}"
-        key = (entry.get("material", "").lower(), base_name)
+        # Get sorted tuple of weights for grouping
+        weights = tuple(sorted(w.get("weight", 1000) if isinstance(w, dict) else w for w in entry.get("weights", [])))
+        key = (entry.get("material", "").lower(), base_name, weights)
         if key not in scraped_lookup:
             scraped_lookup[key] = []
         scraped_lookup[key].append(entry)
@@ -244,10 +246,12 @@ def update_local_data(
     # Combine scraped entries for each key
     combined_scraped_lookup = {}
     for key, entries in scraped_lookup.items():
+        # Key is (material, base_name, weights_tuple)
+        weights = key[2]  # Extract weights from the key
         combined = {
             "name": entries[0].get("name", ""),
             "material": entries[0].get("material"),
-            "weights": [],
+            "weights": [{"weight": w, "spool_type": "plastic"} for w in weights],
             "diameters": [],
             "colors": [],
             "tolerance": 0.05,
@@ -271,9 +275,6 @@ def update_local_data(
             if entry.get("density") is not None:
                 combined["density"] = entry["density"]
 
-            for w in entry.get("weights", []):
-                if w not in combined["weights"]:
-                    combined["weights"].append(w)
             for d in entry.get("diameters", []):
                 if d not in combined["diameters"]:
                     combined["diameters"].append(d)
@@ -284,7 +285,7 @@ def update_local_data(
                     combined["colors"].append(c)
         combined_scraped_lookup[key] = combined
 
-    # Group existing filaments by their key
+    # Group existing filaments by their key (material + base_name + weights)
     existing_groups = {}
     for filament in existing_filaments:
         name = filament.get("name", "")
@@ -303,7 +304,11 @@ def update_local_data(
                 .strip()
             )
             base_name = base_name or "{color_name}"
-        key = (filament.get("material", "").lower(), base_name)
+        # Get sorted tuple of weights
+        weights = tuple(
+            sorted(w.get("weight", 1000) if isinstance(w, dict) else w for w in filament.get("weights", []))
+        )
+        key = (filament.get("material", "").lower(), base_name, weights)
         if key not in existing_groups:
             existing_groups[key] = []
         existing_groups[key].append(filament)
