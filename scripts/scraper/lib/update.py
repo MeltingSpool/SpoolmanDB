@@ -200,7 +200,8 @@ def update_local_data(
         scraped_lookup[key] = entry
 
     updated_filaments = []
-    seen_keys = set()  # Track keys that have been updated
+    seen_keys = set()  # Track keys that have been processed
+    scraped_keys_seen = set()  # Track which scraped keys have been used
 
     for filament in existing_filaments:
         key = (filament.get("material", "").lower(), filament.get("name", ""))
@@ -208,13 +209,16 @@ def update_local_data(
             # First occurrence - merge with scraped data
             updated_filaments.append(merge_filament_data(scraped_lookup[key], filament))
             seen_keys.add(key)
-        # If key is in scraped_lookup but already seen, skip this filament (it's a duplicate)
-        # If key is not in scraped_lookup, keep the existing filament unchanged
+            scraped_keys_seen.add(key)
+        elif key not in scraped_lookup:
+            # This existing filament doesn't exist in scraped data - keep it unchanged
+            updated_filaments.append(filament)
+        # If key is in scraped_lookup but already seen, skip (it's a duplicate)
 
-    # Add any new filaments that don't exist locally
+    # Add any scraped entries that weren't matched to existing filaments
     for entry in scraped_entries:
         key = (entry.get("material", "").lower(), entry.get("name", ""))
-        if key not in scraped_lookup:
+        if key not in scraped_keys_seen:
             updated_filaments.append(entry)
 
     return {"manufacturer": existing_data.get("manufacturer", "Unknown"), "filaments": updated_filaments}
