@@ -7,7 +7,7 @@ with existing filament entries and generate a report of differences.
 from pathlib import Path
 from typing import Any
 
-from scripts.scraper import FilamentEntry, ScrapedProduct
+from scripts.scraper.scrapers import FilamentEntry, ScrapedProduct
 from scripts.scraper.lib.naming import match_color_names, normalize_name
 
 

@@ -88,9 +88,6 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     Returns:
         Merged list of color dictionaries
     """
-    # Create lookup for existing colors
-    existing_lookup = {c.get("name", "").lower(): c for c in existing_colors}
-
     # Create lookup for scraped colors
     scraped_lookup = {c.get("name", "").lower(): c for c in scraped_colors}
 
@@ -116,7 +113,7 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     # Add any new colors from scraped data that weren't in existing
     for scraped_color in scraped_colors:
         color_name_lower = scraped_color.get("name", "").lower()
-        if color_name_lower not in existing_lookup:
+        if color_name_lower not in scraped_lookup:
             merged_colors.append(scraped_color)
 
     return merged_colors
@@ -196,48 +193,25 @@ def update_local_data(
     """
     existing_filaments = existing_data.get("filaments", [])
 
-    # Create lookup for scraped entries by (material, name_pattern)
+    # Create lookup for scraped entries
     scraped_lookup = {}
     for entry in scraped_entries:
-        material = entry.get("material", "").lower()
-        name_pattern = entry.get("name", "")
-        key = (material, name_pattern)
+        key = (entry.get("material", "").lower(), entry.get("name", ""))
         scraped_lookup[key] = entry
 
-    # Create lookup for existing filaments by (material, name_pattern)
-    existing_lookup = {}
-    for filament in existing_filaments:
-        material = filament.get("material", "").lower()
-        name_pattern = filament.get("name", "")
-        key = (material, name_pattern)
-        existing_lookup[key] = filament
-
-    # Build updated filaments list
     updated_filaments = []
-    seen_keys = set()
 
-    # Process existing filaments
     for filament in existing_filaments:
-        material = filament.get("material", "").lower()
-        name_pattern = filament.get("name", "")
-        key = (material, name_pattern)
-
+        key = (filament.get("material", "").lower(), filament.get("name", ""))
         if key in scraped_lookup:
-            # Update with scraped data
-            updated_filament = merge_filament_data(scraped_lookup[key], filament)
-            updated_filaments.append(updated_filament)
+            updated_filaments.append(merge_filament_data(scraped_lookup[key], filament))
         else:
-            # Keep existing filament unchanged (no deletion)
             updated_filaments.append(filament)
-
-        seen_keys.add(key)
 
     # Add any new filaments that don't exist locally
     for entry in scraped_entries:
-        material = entry.get("material", "").lower()
-        name_pattern = entry.get("name", "")
-        key = (material, name_pattern)
-        if key not in seen_keys:
+        key = (entry.get("material", "").lower(), entry.get("name", ""))
+        if key not in scraped_lookup:
             updated_filaments.append(entry)
 
     return {"manufacturer": existing_data.get("manufacturer", "Unknown"), "filaments": updated_filaments}

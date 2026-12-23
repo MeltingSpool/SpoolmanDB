@@ -55,16 +55,10 @@ def normalize_for_matching(name: str) -> str:
 
 
 def slugify(manufacturer: str) -> str:
-    """Convert a manufacturer name or slug to a standard slug format.
+    """Convert manufacturer name to a standard slug format."""
+    import re
 
-    Args:
-        manufacturer: The manufacturer name
-
-    Returns:
-        Lowercase, hyphen-free slug
-    """
-    # Remove common separators and normalize
-    return manufacturer.lower().strip().replace("-", "").replace(" ", "")
+    return re.sub(r"[^a-z0-9]", "", manufacturer.lower().strip())
 
 
 def extract_product_line(product_name: str) -> str:

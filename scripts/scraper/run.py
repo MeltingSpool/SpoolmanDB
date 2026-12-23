@@ -20,21 +20,23 @@ Options:
 """
 
 import argparse
-import json
+import subprocess
 import sys
 from pathlib import Path
 from typing import Any
 
 # Add parent directory to path for imports
-# For scripts/scraper/run.py: parent.parent.parent.parent = project root
+# For scripts/scraper/run.py: parent.parent.parent = project root
 ROOT = Path(__file__).resolve().parent.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+# Import shared path constants from lib
+from scripts.scraper.lib.path import ROOT as PATH_ROOT  # noqa: F401
+
 
 def get_scraper(manufacturer: str) -> Any:
     """Get the appropriate scraper for a manufacturer."""
-    # Import here to allow the module to be loaded
     from scripts.scraper.lib.naming import slugify
     from scripts.scraper.lib.scraper_list import get_available_scrapers
 
@@ -63,6 +65,16 @@ def get_scraper_output_dir(manufacturer_slug: str) -> Path:
     Scraped data is saved to .scrapers_cache/ for consistency with HTTP caching.
     """
     return ROOT / ".scrapers_cache" / manufacturer_slug
+
+
+def run_prettier(file_paths: list[str]) -> None:
+    """Run Prettier on a list of file paths."""
+    subprocess.run(
+        ["npx", "--yes", "prettier@3.10.2", "--write", *file_paths],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
 
 
 def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
@@ -117,14 +129,7 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
                 print(f"  - Saved {path.name} to {path}")
 
         # Run Prettier on scraped data files
-        import subprocess
-
-        subprocess.run(
-            ["npx", "--yes", "prettier@3.10.2", "--write", str(scraped_data_path), str(scraped_products_path)],
-            check=True,
-            capture_output=True,
-            text=True,
-        )
+        run_prettier([str(scraped_data_path), str(scraped_products_path)])
 
     return {
         "products": products,

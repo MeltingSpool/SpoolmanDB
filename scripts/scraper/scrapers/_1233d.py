@@ -9,8 +9,8 @@ from typing import Any
 # Import from lib (helper modules)
 from scripts.scraper.lib.http_client import CachedSession, ScrapingError, normalize_url
 
-# Import from scrapers package
-from scripts.scraper import (
+# Import from scrapers package (types defined here to avoid circular imports)
+from scripts.scraper.scrapers import (
     BaseScraper,
     FilamentEntry,
     ScrapedProduct,
