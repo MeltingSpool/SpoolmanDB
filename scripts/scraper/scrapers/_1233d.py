@@ -359,14 +359,22 @@ class _123DScraper(BaseScraper):
                     if price and float(price) > 0 and "1000" not in prices:
                         prices["1000"] = self._parse_price(price)
 
-            # Default weight if not found
+            # Parse weight from product title if no variants have weight info
+            # Some products don't have variant weight info in the Shopify API
             if not available_weights:
-                available_weights = [1000.0]
+                product_weight = self._parse_weight(product_title)
+                if product_weight:
+                    available_weights.append(product_weight)
 
             # If no colors found, skip this product (pellets, pen refills, bundles, etc.)
             # These don't have real color data
             if not colors:
                 return None
+
+            # If still no weights, we have missing data - don't make up a weight
+            # This indicates the scraper couldn't find weight information
+            if not available_weights:
+                available_weights = []
 
             # Get material from product type or description
             description = product.get("body_html", "")
