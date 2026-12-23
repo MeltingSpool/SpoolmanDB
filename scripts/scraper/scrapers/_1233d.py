@@ -569,13 +569,17 @@ class _123DScraper(BaseScraper):
                         "country_of_origin": None,
                         "sds_url": None,
                         "tds_url": None,
+                        "extruder_temp_range": None,
+                        "bed_temp_range": None,
                     }
 
-                    # Only add temperature ranges if scraped data has them (not generic guesses)
-                    # This preserves the curated values in the existing file
-
-                    # Remove null fields
-                    entries.append(self._remove_null_fields(filament))
+                    # Remove null fields but keep temperature fields (for update logic)
+                    # The update_local_data function preserves existing temperatures when scraped are None
+                    filtered = {k: v for k, v in filament.items() if v is not None}
+                    # Always include temperature fields (even if None) for update logic
+                    filtered["extruder_temp_range"] = filament["extruder_temp_range"]
+                    filtered["bed_temp_range"] = filament["bed_temp_range"]
+                    entries.append(filtered)
 
         return entries
 
