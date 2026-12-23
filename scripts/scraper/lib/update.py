@@ -57,7 +57,7 @@ def _generate_filament_key(material: str, name: str, weights: list | None = None
 
     This key is used to group filaments that should be merged together.
     The key is (material, base_name, weights_tuple) where:
-    - material: lowercase material name
+    - material: material name (case preserved as-is)
     - base_name: the template name without color (e.g., "{color_name}" or "Bio {color_name}")
     - weights_tuple: sorted tuple of weights for grouping
 
@@ -67,13 +67,13 @@ def _generate_filament_key(material: str, name: str, weights: list | None = None
         weights: Optional list of weight values for grouping
 
     Returns:
-        Tuple of (material_lower, base_name, weights_tuple)
+        Tuple of (material, base_name, weights_tuple)
     """
     base_name = _extract_base_name(name)
     if weights is not None:
         weights_tuple = tuple(sorted(_extract_weight(w) for w in weights))
-        return (material.lower(), base_name, weights_tuple)
-    return (material.lower(), base_name)
+        return (material, base_name, weights_tuple)
+    return (material, base_name)
 
 
 def load_existing_data(manufacturer: str) -> dict:
