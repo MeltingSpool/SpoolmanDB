@@ -545,6 +545,7 @@ class _123DScraper(BaseScraper):
                 name_pattern = "{color_name}"
 
             # Create filament entry for this product
+            # Only include temperature fields if scraped data has them (not guessed)
             filament: FilamentEntry = {
                 "name": name_pattern,
                 "material": material,
@@ -553,14 +554,13 @@ class _123DScraper(BaseScraper):
                 "diameters": product["available_diameters"] if product["available_diameters"] else [1.75],
                 "colors": product["colors"],
                 "tolerance": 0.05,
-                "extruder_temp": None,
-                "extruder_temp_range": self._guess_temp_range(material, "extruder"),
-                "bed_temp": None,
-                "bed_temp_range": self._guess_temp_range(material, "bed"),
                 "country_of_origin": None,
                 "sds_url": None,
                 "tds_url": None,
             }
+
+            # Only add temperature ranges if scraped data has them (not generic guesses)
+            # This preserves the curated values in the existing file
 
             # Remove null fields
             entries.append(self._remove_null_fields(filament))
