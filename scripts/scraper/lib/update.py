@@ -11,9 +11,9 @@ from pathlib import Path
 from typing import Any
 
 # ROOT should point to the project root (SpoolmanDB directory)
-# The script is in scripts/scraper/ so we need to go up 2 levels
-# parent: scraper -> parent: scripts -> parent: project root
-ROOT = Path(__file__).resolve().parent.parent
+# The script is in scripts/scraper/lib/ so we need to go up 4 levels
+# parent: lib -> parent: scraper -> parent: scripts -> parent: project root
+ROOT = Path(__file__).resolve().parent.parent.parent.parent
 
 
 # Mapping for manufacturers where filename doesn't match the manufacturer name exactly

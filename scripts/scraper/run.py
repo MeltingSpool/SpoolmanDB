@@ -26,7 +26,7 @@ from pathlib import Path
 from typing import Any
 
 # Add parent directory to path for imports
-# For scripts/scraper/run.py: parent.parent.parent = project root
+# For scripts/scraper/run.py: parent.parent.parent.parent = project root
 ROOT = Path(__file__).resolve().parent.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))

@@ -16,9 +16,9 @@ from pathlib import Path
 from typing import Protocol, TypedDict, Any
 
 # ROOT should point to the project root (SpoolmanDB directory)
-# The script is in scripts/scraper/ so we need to go up 2 levels
+# The script is in scripts/scraper/ so we need to go up 3 levels
 # parent: scraper -> parent: scripts -> parent: project root
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 
 class FilamentEntry(TypedDict):
