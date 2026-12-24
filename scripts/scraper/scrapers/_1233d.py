@@ -688,7 +688,7 @@ class _123DScraper(BaseScraper):
             # use just {color_name} to avoid materials appearing in the name
             # Compare after normalizing hyphens to spaces for comparison
             material_normalized = material.replace("-", " ").lower()
-            product_line_normalized = product_line.lower() if product_line else ""
+            product_line_normalized = product_line.replace("-", " ").lower() if product_line else ""
             if product_line and material_normalized != product_line_normalized:
                 name_pattern = f"{product_line} {{color_name}}"
             else:
