@@ -31,6 +31,21 @@ Run `make` on its own to list the available commands.
 3. Make sure to follow all [data rules](#data-rules).
 4. Do not guess missing tare, identifiers, spool type, or temperature. If you can't find the data, skip it. Density is the exception: see below.
 
+### Use the scraper
+
+To use the scraper framework to scrape a manufacturer's website for data, simply run the following:
+
+```bash
+# Run a scraper for a manufacturer
+uv run python scripts/scraper/run.py <manufacturer>
+
+# Run in dry-run mode (no changes)
+uv run python scripts/scraper/run.py <manufacturer> --dry-run
+
+# Show detailed output
+uv run python scripts/scraper/run.py <manufacturer> --verbose
+```
+
 ## Data rules
 
 ### Data sources
