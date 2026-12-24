@@ -297,6 +297,10 @@ class _123DScraper(BaseScraper):
                     break
 
                 for product in products_list:
+                    # Skip products with missing required fields
+                    if not product.get("title"):
+                        continue
+
                     # Skip products from other vendors
                     if product.get("vendor", "").lower() != self.VENDOR_NAME.lower():
                         continue
@@ -578,10 +582,26 @@ class _123DScraper(BaseScraper):
 
         # Single word product lines that come before material
         product_lines = [
-            "Bio", "Glitter", "PLA+", "PLA-C", "PLA-CF", "PLA-FR", "Pro",
-            "Antibacterial", "Chameleon", "Glow-in-the-Dark",
-            "High Speed", "Lightweight", "Marble", "Matte", "Pastel",
-            "Satin", "Satin Rainbow", "Thermoactive", "Tough", "Transparent"
+            "Bio",
+            "Glitter",
+            "PLA+",
+            "PLA-C",
+            "PLA-CF",
+            "PLA-FR",
+            "Pro",
+            "Antibacterial",
+            "Chameleon",
+            "Glow-in-the-Dark",
+            "High Speed",
+            "Lightweight",
+            "Marble",
+            "Matte",
+            "Pastel",
+            "Satin",
+            "Satin Rainbow",
+            "Thermoactive",
+            "Tough",
+            "Transparent",
         ]
         for line in product_lines:
             if line in parts:
@@ -590,12 +610,26 @@ class _123DScraper(BaseScraper):
                 return line
 
         # Multi-word product lines (must check before single-word to avoid partial matches)
-        # "FR V0" needs to be checked as a multi-word product line
+        # Check for "FR V0"
         if "FR" in parts and "V0" in parts:
             fr_idx = parts.index("FR")
             v0_idx = parts.index("V0")
             if v0_idx == fr_idx + 1:
                 return "FR V0"
+
+        # Check for "High Speed"
+        if "High" in parts and "Speed" in parts:
+            high_idx = parts.index("High")
+            speed_idx = parts.index("Speed")
+            if speed_idx == high_idx + 1:
+                return "High Speed"
+
+        # Check for "Satin Rainbow"
+        if "Satin" in parts and "Rainbow" in parts:
+            satin_idx = parts.index("Satin")
+            rainbow_idx = parts.index("Rainbow")
+            if rainbow_idx == satin_idx + 1:
+                return "Satin Rainbow"
 
         return ""
 
