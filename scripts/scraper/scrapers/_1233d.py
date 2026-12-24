@@ -473,14 +473,10 @@ class _123DScraper(BaseScraper):
                 diameters = [1.75]
 
             # Get temperature ranges from product description
+            # Only include temperatures if they're actually in the product description
+            # We don't "make things up" with guessed values
             extruder_temp_range = self._extract_temp_range(description, "extruder")
             bed_temp_range = self._extract_temp_range(description, "bed")
-
-            # If no temperatures found in description, use defaults based on material
-            if not extruder_temp_range:
-                extruder_temp_range = self._guess_temp_range(material, "extruder")
-            if not bed_temp_range:
-                bed_temp_range = self._guess_temp_range(material, "bed")
 
             # Determine stock status
             in_stock = any(v.get("available", False) for v in variants)
@@ -538,14 +534,10 @@ class _123DScraper(BaseScraper):
                 diameters = [1.75]
 
             # Get temperature ranges from product description
+            # Only include temperatures if they're actually in the product description
+            # We don't "make things up" with guessed values
             extruder_temp_range = self._extract_temp_range(description, "extruder")
             bed_temp_range = self._extract_temp_range(description, "bed")
-
-            # If no temperatures found in description, use defaults based on material
-            if not extruder_temp_range:
-                extruder_temp_range = self._guess_temp_range(material, "extruder")
-            if not bed_temp_range:
-                bed_temp_range = self._guess_temp_range(material, "bed")
 
             # Get variants
             variants = product.get("variants", [])
@@ -574,8 +566,7 @@ class _123DScraper(BaseScraper):
 
             # Get colors
             colors = self._parse_colors(product_title)
-            if not colors:
-                colors = [{"name": "Multi", "hex": "808080"}]
+            # Don't make up colors - return empty list if none found
 
             return ScrapedProduct(
                 product_name=product_title,
@@ -695,7 +686,10 @@ class _123DScraper(BaseScraper):
             # Determine filament name pattern
             # If product_line IS the material name (e.g., PLA-CF, PLA-FR, PLA-CF10),
             # use just {color_name} to avoid materials appearing in the name
-            if product_line and product_line != material:
+            # Compare after normalizing hyphens to spaces for comparison
+            material_normalized = material.replace("-", " ").lower()
+            product_line_normalized = product_line.lower() if product_line else ""
+            if product_line and material_normalized != product_line_normalized:
                 name_pattern = f"{product_line} {{color_name}}"
             else:
                 name_pattern = "{color_name}"
