@@ -75,9 +75,6 @@ class CachedSession:
 
     def get(self, url: str, params: dict | None = None) -> str:
         """Fetch a URL with rate limiting and caching."""
-        # Apply rate limiting
-        self.rate_limiter.wait()
-
         # Fetch from network (uses cache if available)
         try:
             response = self.session.get(
@@ -87,6 +84,11 @@ class CachedSession:
                 headers={"User-Agent": "Mozilla/5.0 (SpoolmanDB Scraper; +https://github.com/spoolmandb/spoolmandb)"},
             )
             response.raise_for_status()
+
+            # Only apply rate limiting for actual network requests, not cached responses
+            if not getattr(response, 'from_cache', False):
+                self.rate_limiter.wait()
+
             return response.text
 
         except requests.RequestException as e:
