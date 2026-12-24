@@ -216,10 +216,7 @@ Examples:
     python scripts/scraper/run.py sunlu --verbose
 
 Available scrapers:
-  """
-        + "\n  ".join(list_available_scrapers())
-        if list_available_scrapers()
-        else "None available",
+  """ + "\n  ".join(list_available_scrapers()) if list_available_scrapers() else "None available",
     )
     parser.add_argument(
         "manufacturers",
