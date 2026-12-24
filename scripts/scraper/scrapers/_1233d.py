@@ -7,7 +7,7 @@ import re
 from typing import Any
 
 # Import from lib (helper modules)
-from scripts.scraper.lib.http_client import CachedSession, ScrapingError, normalize_url
+from scripts.scraper.lib.http_client import HTTPSession, ScrapingError, normalize_url
 
 # Import from scrapers package (types defined here to avoid circular imports)
 from scripts.scraper.scrapers import (
@@ -83,7 +83,7 @@ class _123DScraper(BaseScraper):
 
     def __init__(self):
         """Initialize the scraper."""
-        self.session = CachedSession()
+        self.session = HTTPSession()
         self.catalog_url = f"{self.base_url}/collections/filament"
 
     def _parse_material(self, name: str, description: str = "") -> str:

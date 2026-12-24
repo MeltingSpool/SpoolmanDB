@@ -34,7 +34,7 @@ class RateLimiter:
         self._last_request_time = time.time()
 
 
-class CachedSession:
+class HTTPSession:
     """HTTP session with caching support using requests_cache."""
 
     def __init__(
@@ -86,7 +86,7 @@ class CachedSession:
             response.raise_for_status()
 
             # Only apply rate limiting for actual network requests, not cached responses
-            if not getattr(response, 'from_cache', False):
+            if not getattr(response, "from_cache", False):
                 self.rate_limiter.wait()
 
             return response.text
