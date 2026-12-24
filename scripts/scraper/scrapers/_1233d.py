@@ -454,6 +454,16 @@ class _123DScraper(BaseScraper):
             else:
                 diameters = [1.75]
 
+            # Get temperature ranges from product description
+            extruder_temp_range = self._extract_temp_range(description, "extruder")
+            bed_temp_range = self._extract_temp_range(description, "bed")
+
+            # If no temperatures found in description, use defaults based on material
+            if not extruder_temp_range:
+                extruder_temp_range = self._guess_temp_range(material, "extruder")
+            if not bed_temp_range:
+                bed_temp_range = self._guess_temp_range(material, "bed")
+
             # Determine stock status
             in_stock = any(v.get("available", False) for v in variants)
             stock_status = "in_stock" if in_stock else "out_of_stock"
@@ -469,6 +479,8 @@ class _123DScraper(BaseScraper):
                 stock_status=stock_status,
                 manufacturer_sku=sku if sku else None,
                 body_html=description,
+                extruder_temp_range=extruder_temp_range,
+                bed_temp_range=bed_temp_range,
             )
 
         except Exception as e:
@@ -510,6 +522,12 @@ class _123DScraper(BaseScraper):
             # Get temperature ranges from product description
             extruder_temp_range = self._extract_temp_range(description, "extruder")
             bed_temp_range = self._extract_temp_range(description, "bed")
+
+            # If no temperatures found in description, use defaults based on material
+            if not extruder_temp_range:
+                extruder_temp_range = self._guess_temp_range(material, "extruder")
+            if not bed_temp_range:
+                bed_temp_range = self._guess_temp_range(material, "bed")
 
             # Get variants
             variants = product.get("variants", [])
