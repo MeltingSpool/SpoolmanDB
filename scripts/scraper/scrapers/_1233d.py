@@ -327,7 +327,12 @@ class _123DScraper(BaseScraper):
                         continue
 
                     # These don't represent real filament entries
-                    if "bundle" in product_name or "pellet" in product_name or "pen" in product_name:
+                    if (
+                        "bundle" in product_name
+                        or "pellet" in product_name
+                        or "pen" in product_name
+                        or "starterpack" in product_name
+                    ):
                         continue
 
                     scraped_product = self._parse_product(product)
