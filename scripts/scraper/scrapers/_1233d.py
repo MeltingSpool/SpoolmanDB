@@ -38,14 +38,23 @@ class _123DScraper(BaseScraper):
     # Material name mappings from website to SpoolmanDB format
     # Order matters - materials mentioned first in description should be checked first
     # to avoid false matches (e.g., "pla" matching inside "PLA and PHA")
+    # Compound materials should come before base materials (PA12-CF15 before PA12)
     MATERIAL_MAPPINGS = {
         "asa": "ASA",
         "pla": "PLA",
         "petg": "PETG",
         "abs": "ABS",
         "tpu": "TPU",
-        "pa6": "PA6",
+        "pa12 cf15": "PA12-CF15",
+        "pa6 cf15": "PA6-CF15",
+        "pa12-cf15": "PA12-CF15",
+        "pa6-cf15": "PA6-CF15",
+        "pa12 cf": "PA12-CF",
+        "pa6 cf": "PA6-CF",
+        "pa12-cf": "PA12-CF",
+        "pa6-cf": "PA6-CF",
         "pa12": "PA12",
+        "pa6": "PA6",
         "polycarbonate": "PC",
         "pc": "PC",
         "hips": "HIPS",
@@ -124,6 +133,8 @@ class _123DScraper(BaseScraper):
             "PETG",
             "ABS",
             "TPU",
+            "PA6-CF15",
+            "PA12-CF15",
             "PA6",
             "PA12",
             "PC",
@@ -155,6 +166,8 @@ class _123DScraper(BaseScraper):
             "HIPS",
             "ASA",
             "TPU",
+            "PA6-CF15",
+            "PA12-CF15",
             "PA6",
             "PA12",
             "PC",
