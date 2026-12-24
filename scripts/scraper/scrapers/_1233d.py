@@ -580,6 +580,35 @@ class _123DScraper(BaseScraper):
         # e.g., "Bio PLA", "Pro ABS", "Glitter PLA"
         parts = name.split()
 
+        # Multi-word product lines (must check before single-word to avoid partial matches)
+        # Check for "PLA CF10"
+        if "PLA" in parts and "CF10" in parts:
+            pla_idx = parts.index("PLA")
+            cf10_idx = parts.index("CF10")
+            if cf10_idx == pla_idx + 1:
+                return "PLA CF10"
+        # Check for "PLA-CF10"
+        if "PLA-CF10" in parts:
+            return "PLA-CF10"
+        # Check for "FR V0"
+        if "FR" in parts and "V0" in parts:
+            fr_idx = parts.index("FR")
+            v0_idx = parts.index("V0")
+            if v0_idx == fr_idx + 1:
+                return "FR V0"
+        # Check for "High Speed"
+        if "High" in parts and "Speed" in parts:
+            high_idx = parts.index("High")
+            speed_idx = parts.index("Speed")
+            if speed_idx == high_idx + 1:
+                return "High Speed"
+        # Check for "Satin Rainbow"
+        if "Satin" in parts and "Rainbow" in parts:
+            satin_idx = parts.index("Satin")
+            rainbow_idx = parts.index("Rainbow")
+            if rainbow_idx == satin_idx + 1:
+                return "Satin Rainbow"
+
         # Single word product lines that come before material
         product_lines = [
             "Bio",
@@ -592,13 +621,11 @@ class _123DScraper(BaseScraper):
             "Antibacterial",
             "Chameleon",
             "Glow-in-the-Dark",
-            "High Speed",
             "Lightweight",
             "Marble",
             "Matte",
             "Pastel",
             "Satin",
-            "Satin Rainbow",
             "Thermoactive",
             "Tough",
             "Transparent",
@@ -608,28 +635,6 @@ class _123DScraper(BaseScraper):
                 idx = parts.index(line)
                 # The next word should be material - return only the product line
                 return line
-
-        # Multi-word product lines (must check before single-word to avoid partial matches)
-        # Check for "FR V0"
-        if "FR" in parts and "V0" in parts:
-            fr_idx = parts.index("FR")
-            v0_idx = parts.index("V0")
-            if v0_idx == fr_idx + 1:
-                return "FR V0"
-
-        # Check for "High Speed"
-        if "High" in parts and "Speed" in parts:
-            high_idx = parts.index("High")
-            speed_idx = parts.index("Speed")
-            if speed_idx == high_idx + 1:
-                return "High Speed"
-
-        # Check for "Satin Rainbow"
-        if "Satin" in parts and "Rainbow" in parts:
-            satin_idx = parts.index("Satin")
-            rainbow_idx = parts.index("Rainbow")
-            if rainbow_idx == satin_idx + 1:
-                return "Satin Rainbow"
 
         return ""
 
