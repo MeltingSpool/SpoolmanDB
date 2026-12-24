@@ -125,6 +125,7 @@ class _123DScraper(BaseScraper):
             "ASA-CF",
             "PA6-CF",
             "PA6-GF",
+            "PC+ABS",
             "PC-ABS",
             "PC/ABS",
         ]
@@ -742,7 +743,12 @@ class _123DScraper(BaseScraper):
         return entries
 
     def _guess_density(self, material: str) -> float:
-        """Guess density based on material type."""
+        """Guess density based on material type.
+
+        Compares the material name against known materials and returns the
+        appropriate density. Handles compound materials like "PLA-CF" and
+        "PC+ABS" correctly by using exact or boundary-based matching.
+        """
         densities = {
             "PLA": 1.24,
             "PETG": 1.27,
@@ -755,12 +761,55 @@ class _123DScraper(BaseScraper):
             "PLA-CF": 1.28,
             "ABS-CF": 1.10,
             "PETG-CF": 1.30,
+            "PC+ABS": 1.08,
+            "PC-ABS": 1.08,
+            "PC/ABS": 1.08,
         }
 
         material_upper = material.upper()
         for mat, density in densities.items():
-            if mat in material_upper:
+            mat_upper = mat.upper()
+            # Try exact match first
+            if material_upper == mat_upper:
                 return density
+
+        # For compound materials (contain special chars), check if the material
+        # name ends with or starts with the compound (with appropriate delimiter)
+        compound_materials = [(m, d) for m, d in densities.items() if any(c in m.upper() for c in "-+/")]
+        for mat, density in compound_materials:
+            mat_upper = mat.upper()
+            # Check if material ends with the compound (preceded by delimiter)
+            for delimiter in ["-", "+", "/", " "]:
+                if material_upper.endswith(delimiter + mat_upper):
+                    return density
+                # Or starts with the compound (followed by delimiter)
+                if material_upper.startswith(mat_upper + delimiter):
+                    return density
+
+        # For base materials (no special chars), use word boundary matching
+        # but also allow matching at start/end of string (for compounds like "PC+ABS")
+        base_materials = [(m, d) for m, d in densities.items() if not any(c in m.upper() for c in "-+/")]
+        for mat, density in base_materials:
+            mat_upper = mat.upper()
+            # Check if material contains the base material
+            idx = material_upper.find(mat_upper)
+            if idx != -1:
+                end_idx = idx + len(mat_upper)
+                # Valid match if:
+                # - At start and no compound delimiter after
+                # - At end and no compound delimiter before
+                # - In middle with whitespace boundaries
+                valid = True
+                if idx > 0:
+                    prev_char = material_upper[idx - 1]
+                    if prev_char in "-+/":  # Compound delimiter before
+                        valid = False
+                if valid and end_idx < len(material_upper):
+                    next_char = material_upper[end_idx]
+                    if next_char in "-+/":  # Compound delimiter after
+                        valid = False
+                if valid:
+                    return density
 
         return 1.24  # Default PLA-like density
 
