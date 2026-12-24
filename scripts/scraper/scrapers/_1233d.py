@@ -39,12 +39,13 @@ class _123DScraper(BaseScraper):
     # Order matters - materials mentioned first in description should be checked first
     # to avoid false matches (e.g., "pla" matching inside "PLA and PHA")
     # Compound materials should come before base materials (PC-ABS before ABS)
+    # Note: PLA, PETG, ABS, TPU are intentionally NOT here - they are in known_materials
+    # to allow compound materials like PLA-CF10 and PLA-FR to match first
     MATERIAL_MAPPINGS = {
         "pc-abs": "PC+ABS",
         "pc/abs": "PC+ABS",
         "pc+abs": "PC+ABS",
         "asa": "ASA",
-        "pla": "PLA",
         "petg": "PETG",
         "abs": "ABS",
         "tpu": "TPU",
@@ -109,19 +110,17 @@ class _123DScraper(BaseScraper):
         name_lower = name.lower()
         desc_lower = description.lower() if description else ""
 
-        # First, try to match in the product name only
-        # Use word boundary matching for MATERIAL_MAPPINGS
-        for pattern, material in self.MATERIAL_MAPPINGS.items():
-            word_pattern = r"\b" + re.escape(pattern) + r"\b"
-            if re.search(word_pattern, name_lower):
-                return material
-
-        # Try known materials in the product name
-        known_materials = [
+        # First, try to match compound materials in the product name
+        # Compound materials should be checked before base materials to avoid
+        # false matches (e.g., "PLA" matching inside "PLA CF10")
+        # Use flexible pattern that allows both spaces and hyphens in compound names
+        compound_materials = [
             "PLA+PHA",
             "PLA-PHA",
             "PLA-C",
             "PLA-CF",
+            "PLA-CF10",
+            "PLA-FR",
             "PETG-C",
             "ABS-CF",
             "ASA-CF",
@@ -129,24 +128,42 @@ class _123DScraper(BaseScraper):
             "PA6-GF",
             "PC-ABS",
             "PC/ABS",
-            "PCTG",
-            "HIPS",
-            "ASA",
+        ]
+
+        for material in compound_materials:
+            # Convert material to pattern allowing spaces or hyphens between parts
+            # e.g., "PLA-CF10" becomes r"\bpla[ -]cf10\b"
+            parts = re.split(r"[-+\/]", material)
+            if len(parts) > 1:
+                pattern = r"\b" + r"[ -]".join(re.escape(p.lower()) for p in parts) + r"\b"
+            else:
+                pattern = r"\b" + re.escape(material.lower()) + r"\b"
+            if re.search(pattern, name_lower):
+                return material
+
+        # Then, try single-word materials from MATERIAL_MAPPINGS
+        for pattern, material in self.MATERIAL_MAPPINGS.items():
+            word_pattern = r"\b" + re.escape(pattern) + r"\b"
+            if re.search(word_pattern, name_lower):
+                return material
+
+        # Try base materials in the product name (after compounds to avoid false matches)
+        base_materials = [
             "PLA",
             "PETG",
             "ABS",
             "TPU",
-            "PA6-CF15",
-            "PA12-CF15",
+            "ASA",
+            "PC",
             "PA6",
             "PA12",
-            "PC",
+            "HIPS",
             "PET",
             "PMMA",
             "ePLA",
         ]
 
-        for material in known_materials:
+        for material in base_materials:
             word_pattern = r"\b" + re.escape(material.lower()) + r"\b"
             if re.search(word_pattern, name_lower):
                 return material
@@ -159,6 +176,8 @@ class _123DScraper(BaseScraper):
             "PLA-PHA",
             "PLA-C",
             "PLA-CF",
+            "PLA-CF10",
+            "PLA-FR",
             "PETG-C",
             "ABS-CF",
             "ASA-CF",
