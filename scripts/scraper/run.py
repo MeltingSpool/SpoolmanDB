@@ -7,11 +7,10 @@ Usage:
     python scripts/scraper/run.py <manufacturer>... [options]
 
 Examples:
-    python scripts/scraper/run.py 123-3d
     python scripts/scraper/run.py 1233d
-    python scripts/scraper/run.py 123-3d --dry-run
-    python scripts/scraper/run.py 123-3d --verbose
-    python scripts/scraper/run.py 1233d 3d4makers
+    python scripts/scraper/run.py elegoo giantarm
+    python scripts/scraper/run.py 3d4makers --dry-run
+    python scripts/scraper/run.py sunlu --verbose
 
 Options:
     --dry-run       Run without saving any files or making changes
@@ -211,19 +210,21 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  python scripts/scraper/run.py 123-3d
-  python scripts/scraper/run.py 1233d
-  python scripts/scraper/run.py 123-3d --dry-run
-  python scripts/scraper/run.py 123-3d --verbose
-  python scripts/scraper/run.py 1233d 3d4makers
+    python scripts/scraper/run.py 1233d
+    python scripts/scraper/run.py elegoo giantarm
+    python scripts/scraper/run.py 3d4makers --dry-run
+    python scripts/scraper/run.py sunlu --verbose
 
 Available scrapers:
-  """ + "\n  ".join(list_available_scrapers()) if list_available_scrapers() else "None available",
+  """
+        + "\n  ".join(list_available_scrapers())
+        if list_available_scrapers()
+        else "None available",
     )
     parser.add_argument(
         "manufacturers",
         nargs="+",
-        help="Manufacturer(s) to scrape (e.g., 123-3d, 3d4makers, or slugs like 1233d)",
+        help="Manufacturer(s) to scrape",
     )
     parser.add_argument(
         "--dry-run",
