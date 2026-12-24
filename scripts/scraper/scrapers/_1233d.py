@@ -326,15 +326,6 @@ class _123DScraper(BaseScraper):
                     if product.get("vendor", "").lower() != self.VENDOR_NAME.lower():
                         continue
 
-                    # These don't represent real filament entries
-                    if (
-                        "bundle" in product_name
-                        or "pellet" in product_name
-                        or "pen" in product_name
-                        or "starterpack" in product_name
-                    ):
-                        continue
-
                     scraped_product = self._parse_product(product)
                     if scraped_product:
                         products.append(scraped_product)
@@ -379,6 +370,16 @@ class _123DScraper(BaseScraper):
             product_title = product.get("title", "Unknown")
             vendor = product.get("vendor", "Unknown")
             product_type = product.get("product_type", "")
+
+            # Skip products that aren't actual filament (based on product type)
+            if product_type:
+                product_type_lower = product_type.lower()
+                if "bundle" in product_type_lower or "pen" in product_type_lower:
+                    return None
+
+            # Also check product name for pellets (catalog sometimes has None product_type)
+            if "pellet" in product_title.lower():
+                return None
 
             # Get product URL
             product_url = normalize_url(self.base_url, f"/products/{product_handle}")
@@ -485,6 +486,13 @@ class _123DScraper(BaseScraper):
             in_stock = any(v.get("available", False) for v in variants)
             stock_status = "in_stock" if in_stock else "out_of_stock"
 
+            # Get SKU from first variant if available
+            sku_value = None
+            for variant in variants:
+                sku_value = variant.get("sku", "")
+                if sku_value:
+                    break
+
             return ScrapedProduct(
                 product_name=product_title,
                 product_url=product_url,
@@ -494,7 +502,7 @@ class _123DScraper(BaseScraper):
                 available_diameters=diameters,
                 colors=colors,
                 stock_status=stock_status,
-                manufacturer_sku=sku if sku else None,
+                manufacturer_sku=sku_value,
                 body_html=description,
                 extruder_temp_range=extruder_temp_range,
                 bed_temp_range=bed_temp_range,
