@@ -316,25 +316,18 @@ class _123DScraper(BaseScraper):
                     break
 
                 for product in products_list:
+                    product_name = product.get("title", "").lower()
+
                     # Skip products with missing required fields
-                    if not product.get("title"):
+                    if not product_name:
                         continue
 
                     # Skip products from other vendors
                     if product.get("vendor", "").lower() != self.VENDOR_NAME.lower():
                         continue
 
-                    # Skip bundle products - they don't represent real filament entries
-                    product_name = product.get("title", "")
-                    if "bundle" in product_name.lower():
-                        continue
-
-                    # Skip pellet products - these are not filament
-                    if "pellet" in product_name.lower():
-                        continue
-
-                    # Skip 3D pen products - they are not filament
-                    if "pen" in product_name.lower():
+                    # These don't represent real filament entries
+                    if "bundle" in product_name or "pellet" in product_name or "pen" in product_name:
                         continue
 
                     scraped_product = self._parse_product(product)
