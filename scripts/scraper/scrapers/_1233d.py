@@ -38,8 +38,11 @@ class _123DScraper(BaseScraper):
     # Material name mappings from website to SpoolmanDB format
     # Order matters - materials mentioned first in description should be checked first
     # to avoid false matches (e.g., "pla" matching inside "PLA and PHA")
-    # Compound materials should come before base materials (PA12-CF15 before PA12)
+    # Compound materials should come before base materials (PC-ABS before ABS)
     MATERIAL_MAPPINGS = {
+        "pc-abs": "PC+ABS",
+        "pc/abs": "PC+ABS",
+        "pc+abs": "PC+ABS",
         "asa": "ASA",
         "pla": "PLA",
         "petg": "PETG",
@@ -574,12 +577,25 @@ class _123DScraper(BaseScraper):
         parts = name.split()
 
         # Single word product lines that come before material
-        product_lines = ["Bio", "Glitter", "PLA+", "PLA-C", "PLA-CF", "Pro"]
+        product_lines = [
+            "Bio", "Glitter", "PLA+", "PLA-C", "PLA-CF", "PLA-FR", "Pro",
+            "Antibacterial", "Chameleon", "Glow-in-the-Dark",
+            "High Speed", "Lightweight", "Marble", "Matte", "Pastel",
+            "Satin", "Satin Rainbow", "Thermoactive", "Tough", "Transparent"
+        ]
         for line in product_lines:
             if line in parts:
                 idx = parts.index(line)
                 # The next word should be material - return only the product line
                 return line
+
+        # Multi-word product lines (must check before single-word to avoid partial matches)
+        # "FR V0" needs to be checked as a multi-word product line
+        if "FR" in parts and "V0" in parts:
+            fr_idx = parts.index("FR")
+            v0_idx = parts.index("V0")
+            if v0_idx == fr_idx + 1:
+                return "FR V0"
 
         return ""
 
