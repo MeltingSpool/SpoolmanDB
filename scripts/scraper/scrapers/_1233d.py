@@ -44,8 +44,8 @@ class _123DScraper(BaseScraper):
         "petg": "PETG",
         "abs": "ABS",
         "tpu": "TPU",
-        "nylon": "Nylon",
-        "nylon/pa": "Nylon",
+        "pa6": "PA6",
+        "pa12": "PA12",
         "polycarbonate": "PC",
         "pc": "PC",
         "hips": "HIPS",
@@ -124,7 +124,8 @@ class _123DScraper(BaseScraper):
             "PETG",
             "ABS",
             "TPU",
-            "Nylon",
+            "PA6",
+            "PA12",
             "PC",
             "PET",
             "PMMA",
@@ -154,7 +155,8 @@ class _123DScraper(BaseScraper):
             "HIPS",
             "ASA",
             "TPU",
-            "Nylon",
+            "PA6",
+            "PA12",
             "PC",
             "PET",
             "PMMA",
@@ -265,10 +267,11 @@ class _123DScraper(BaseScraper):
         products: list[ScrapedProduct] = []
 
         try:
-            # Fetch products with pagination, filtered by vendor
+            # Fetch all products from the filament collection and filter by vendor locally
+            # (the API's vendor query parameter doesn't work correctly)
             page = 1
             while True:
-                url = f"{self.COLLECTION_PRODUCTS_URL}?vendor={self.VENDOR_NAME}&page={page}&limit=50"
+                url = f"{self.COLLECTION_PRODUCTS_URL}?page={page}&limit=50"
                 print(f"Fetching page {page}: {url}...")
 
                 data = self.session.get_json(url)
@@ -286,11 +289,28 @@ class _123DScraper(BaseScraper):
                     if scraped_product:
                         products.append(scraped_product)
 
-                print(f"  Fetched {len(products_list)} products (total: {len(products)})")
+                print(f"  Fetched {len(products_list)} products ({len(products)} total from {self.VENDOR_NAME})")
 
-                # Check if there are more pages
-                if len(products_list) < 50:
+                # Stop if we got fewer than the limit AND no 123-3D products on this page
+                # This handles the case where the API returns <50 products because there are no more pages
+                filtered_count = sum(
+                    1 for p in products_list if p.get("vendor", "").lower() == self.VENDOR_NAME.lower()
+                )
+                if len(products_list) < 50 and filtered_count == 0:
                     break
+
+                # Also stop if we got fewer than the limit and the page has no more products
+                # (this handles the last page which may have fewer than 50 products total)
+                if len(products_list) < 50 and filtered_count > 0:
+                    # Check the next page to see if there are more products
+                    next_url = f"{self.COLLECTION_PRODUCTS_URL}?page={page + 1}&limit=50"
+                    next_data = self.session.get_json(next_url)
+                    next_products = next_data.get("products", [])
+                    next_filtered = [
+                        p for p in next_products if p.get("vendor", "").lower() == self.VENDOR_NAME.lower()
+                    ]
+                    if len(next_filtered) == 0:
+                        break
 
                 page += 1
 
@@ -365,7 +385,14 @@ class _123DScraper(BaseScraper):
                 if product_weight:
                     available_weights.append(product_weight)
 
-            # If no colors found, skip this product (pellets, pen refills, bundles, etc.)
+            # If no colors found from variants, try the product title
+            # This handles products like 3D Pen filaments that have color info in title
+            if not colors:
+                product_colors = self._parse_colors(product_title, "")
+                if product_colors:
+                    colors = product_colors
+
+            # If still no colors found, skip this product (pellets, pen refills, bundles, etc.)
             # These don't have real color data
             if not colors:
                 return None
