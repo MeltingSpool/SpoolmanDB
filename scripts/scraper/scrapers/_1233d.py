@@ -693,7 +693,9 @@ class _123DScraper(BaseScraper):
             product_line = self._extract_product_line(product["product_name"])
 
             # Determine filament name pattern
-            if product_line:
+            # If product_line IS the material name (e.g., PLA-CF, PLA-FR, PLA-CF10),
+            # use just {color_name} to avoid materials appearing in the name
+            if product_line and product_line != material:
                 name_pattern = f"{product_line} {{color_name}}"
             else:
                 name_pattern = "{color_name}"
