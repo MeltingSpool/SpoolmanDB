@@ -298,6 +298,15 @@ class _123DScraper(BaseScraper):
                     if product.get("vendor", "").lower() != self.VENDOR_NAME.lower():
                         continue
 
+                    # Skip bundle products - they don't represent real filament entries
+                    product_name = product.get("title", "")
+                    if "bundle" in product_name.lower():
+                        continue
+
+                    # Skip pellet products - these are not filament
+                    if "pellet" in product_name.lower():
+                        continue
+
                     scraped_product = self._parse_product(product)
                     if scraped_product:
                         products.append(scraped_product)
