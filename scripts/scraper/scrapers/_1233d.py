@@ -66,7 +66,6 @@ class _123DScraper(BaseScraper):
         "pmma": "PMMA",
         "blends": "Blend",
         "ecopla": "ePLA",
-        "bio": "Bio",
         "biopla": "BioPLA",
         "carbon fiber": "Carbon Fiber",
         "cf": "CF",
