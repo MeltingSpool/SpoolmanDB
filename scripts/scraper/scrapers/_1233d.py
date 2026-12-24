@@ -333,6 +333,10 @@ class _123DScraper(BaseScraper):
                     if "pellet" in product_name.lower():
                         continue
 
+                    # Skip 3D pen products - they are not filament
+                    if "pen" in product_name.lower():
+                        continue
+
                     scraped_product = self._parse_product(product)
                     if scraped_product:
                         products.append(scraped_product)
@@ -701,14 +705,20 @@ class _123DScraper(BaseScraper):
             bed_temp_range = product.get("bed_temp_range")
 
             # If temperatures not in product data, try to fetch from product details
+            # Skip fetching for non-filament products (pen refills, etc.)
             if not extruder_temp_range and product_url:
-                try:
-                    detail_product = self.scrape_product_details(product_url)
-                    extruder_temp_range = detail_product.get("extruder_temp_range")
-                    bed_temp_range = detail_product.get("bed_temp_range")
-                except Exception:
-                    # If fetching fails, use None (will be handled by update logic)
-                    pass
+                # Skip pen-related products - they don't need temperature data
+                if "pen" in product["product_name"].lower() or "pen" in product.get("product_type", "").lower():
+                    extruder_temp_range = None
+                    bed_temp_range = None
+                else:
+                    try:
+                        detail_product = self.scrape_product_details(product_url)
+                        extruder_temp_range = detail_product.get("extruder_temp_range")
+                        bed_temp_range = detail_product.get("bed_temp_range")
+                    except Exception:
+                        # If fetching fails, use None (will be handled by update logic)
+                        pass
 
             # Create ONE entry per color-weight combination
             # Each entry has exactly one color and one weight
