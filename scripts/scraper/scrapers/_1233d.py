@@ -169,6 +169,15 @@ class _123DScraper(BaseScraper):
         "123-3d-filament-pla-thermoactive-red-1-75-mm-1-kg": {"multi_color_direction": "thermal"},
     }
 
+    # The same, for a product's colours rather than for the product itself.
+    # Chameleon is sold as fixed pairs of colours, and it is each pair that
+    # changes along the length of the print. These apply only to the paired
+    # colourways: the direction says nothing about a single-colour option, and
+    # Chameleon's "Rose Gold" is sold on its own.
+    PRODUCT_COLOR_ATTRIBUTES = {
+        "123-3d-filament-pla-chameleon": {"multi_color_direction": "longitudinal"},
+    }
+
     # The same, for a single colour within an otherwise ordinary product. A
     # colour named after transparency is marked as such; the rest are carried
     # over because the manufacturer marks some but not all of them.
@@ -362,7 +371,10 @@ class _123DScraper(BaseScraper):
 
     def _color_attributes(self, handle: str, name: str) -> dict:
         """Return the attributes that apply to a single colour of a product."""
-        attributes = dict(self.COLOR_ATTRIBUTES.get((handle, name), {}))
+        attributes = {}
+        if "/" in name:
+            attributes.update(self.PRODUCT_COLOR_ATTRIBUTES.get(handle, {}))
+        attributes.update(self.COLOR_ATTRIBUTES.get((handle, name), {}))
         if self._is_translucent_color(name):
             attributes.setdefault("translucent", True)
         return attributes
