@@ -34,7 +34,6 @@ class ScrapedProduct(TypedDict, total=False):
     product_name: str
     product_url: str
     material: str
-    prices: dict[str, float]  # weight -> price
     available_weights: list[float]
     available_diameters: list[float]
     colors: list[dict[str, Any]]  # name, hex, sku, etc.
@@ -53,10 +52,6 @@ class BaseScraper(Protocol):
 
     def scrape_catalog(self) -> list[ScrapedProduct]:
         """Scrape all products from the manufacturer's website."""
-        ...
-
-    def scrape_product_details(self, product_url: str) -> ScrapedProduct:
-        """Scrape detailed information for a single product."""
         ...
 
     def expand_to_filament_entries(

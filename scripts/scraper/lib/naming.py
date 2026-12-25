@@ -59,42 +59,6 @@ def slugify(manufacturer: str) -> str:
     return re.sub(r"[^a-z0-9]", "", manufacturer.lower().strip())
 
 
-def extract_product_line(product_name: str) -> str:
-    """Extract product line name from product name.
-
-    Product lines are often prefixes or descriptors before the material name.
-
-    Examples:
-        "123-3D Bio PLA Filament 1.75mm 1kg" -> "Bio"
-        "123-3D ABS Pro Filament Orange 1.75mm 1kg" -> "Pro"
-        "123-3D ABS Filament 1.75mm 1kg" -> ""
-
-    Args:
-        product_name: The full product name
-
-    Returns:
-        The product line name, or empty string if none found
-    """
-    # Remove manufacturer prefix
-    name = product_name.strip()
-    if name.startswith("123-3D "):
-        name = name[7:].strip()
-
-    # Remove "Filament" and anything after weight/diameter info
-    name = name.split("Filament")[0].strip()
-
-    # Try to extract product line patterns
-    # Product lines often appear before material names
-    # Common patterns: "Bio", "Pro", "Glitter", "Super", "Hyper", etc.
-
-    # Remove weight and diameter info at the end
-    # Pattern: number + unit (g/kg) and/or diameter info
-    name = re.sub(r"\d+(\.\d+)?\s*(g|kg|mm).*", "", name, flags=re.IGNORECASE)
-    name = name.strip()
-
-    return name
-
-
 def match_color_names(scraped_color: str, existing_colors: list[str]) -> str | None:
     """Find a matching existing color name for a scraped color.
 
