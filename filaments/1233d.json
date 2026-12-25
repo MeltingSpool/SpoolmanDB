@@ -2036,28 +2036,6 @@
         }
       ],
       "country_of_origin": "GB"
-    },
-    {
-      "name": "{color_name}",
-      "material": "PLA-FR",
-      "density": 1.24,
-      "weights": [
-        {
-          "weight": 1000.0,
-          "spool_type": "plastic"
-        }
-      ],
-      "diameters": [1.75],
-      "tolerance": 0.05,
-      "extruder_temp_range": [210, 245],
-      "bed_temp_range": [40, 65],
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "1A1A1A",
-          "sku": ["DHM00220"]
-        }
-      ]
     }
   ]
 }
