@@ -26,6 +26,21 @@ class FilamentEntry(TypedDict):
     country_of_origin: str | None
     sds_url: str | None
     tds_url: str | None
+    fill: str | None
+    finish: str | None
+    pattern: str | None
+    translucent: bool | None
+    glow: bool | None
+    multi_color_direction: str | None
+
+
+class ScrapedVariant(TypedDict):
+    """One purchasable colour/size combination of a scraped product."""
+
+    color: str
+    weight: float | None
+    diameter: float | None
+    sku: str | None
 
 
 class ScrapedProduct(TypedDict, total=False):
@@ -33,7 +48,11 @@ class ScrapedProduct(TypedDict, total=False):
 
     product_name: str
     product_url: str
+    handle: str
     material: str
+    product_line: str
+    variants: list[ScrapedVariant]
+    specs: dict[str, str]  # The manufacturer's own specification table
     available_weights: list[float]
     available_diameters: list[float]
     colors: list[dict[str, Any]]  # name, hex, sku, etc.

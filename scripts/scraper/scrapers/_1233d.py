@@ -1,12 +1,17 @@
 """123-3D scraper for filament data.
 
-This scraper demonstrates the framework by scraping data from 123-3D's website.
+Product data (titles, variants, SKUs, colours, diameters and weights) comes from
+123-3D's Shopify ``products.json`` feed. The physical properties — density,
+temperature ranges and diameter tolerance — are not published in that feed, so
+they are read from the "Product Specifications" table on each product page.
 """
 
+import json
 import re
 
 # Import from lib (helper modules)
 from scripts.scraper.lib.http_client import HTTPSession, ScrapingError, normalize_url
+from scripts.scraper.lib.path import ROOT
 
 # Import from scrapers package (types defined here to avoid circular imports)
 from scripts.scraper.scrapers import BaseScraper, FilamentEntry, ScrapedProduct
@@ -25,245 +30,393 @@ class _123DScraper(BaseScraper):
     COLLECTION_PRODUCTS_URL = "https://www.123-3d.co.uk/collections/filament/products.json"
     VENDOR_NAME = "123-3D"
 
-    # Material name mappings from website to SpoolmanDB format
-    # Order matters - materials mentioned first in description should be checked first
-    # to avoid false matches (e.g., "pla" matching inside "PLA and PHA")
-    # Compound materials should come before base materials (PC-ABS before ABS)
-    # Note: PLA, PETG, ABS, TPU are intentionally NOT here - they are in
-    # BASE_MATERIALS / DESC_MATERIALS to allow compound materials like
-    # PLA-CF10 and PLA-FR to match first
-    MATERIAL_MAPPINGS = {
-        "pc-abs": "PC+ABS",
-        "pc/abs": "PC+ABS",
-        "pc+abs": "PC+ABS",
-        "asa": "ASA",
-        "petg": "PETG",
-        "abs": "ABS",
-        "tpu": "TPU",
-        "pa12 cf15": "PA12-CF15",
-        "pa6 cf15": "PA6-CF15",
-        "pa12-cf15": "PA12-CF15",
-        "pa6-cf15": "PA6-CF15",
-        "pa12 cf": "PA12-CF",
-        "pa6 cf": "PA6-CF",
-        "pa12-cf": "PA12-CF",
-        "pa6-cf": "PA6-CF",
-        "pa12": "PA12",
-        "pa6": "PA6",
-        "polycarbonate": "PC",
-        "pc": "PC",
-        "hips": "HIPS",
-        "pet": "PET",
-        "pmma": "PMMA",
-        "blends": "Blend",
-        "ecopla": "ePLA",
-        "biopla": "BioPLA",
-        "carbon fiber": "Carbon Fiber",
-        "cf": "CF",
-        "glass fiber": "Glass Fiber",
-        "gf": "GF",
-        "wood": "Wood",
-        "metal": "Metal",
-        "copper": "Copper",
-        "bronze": "Bronze",
-        "steel": "Steel",
-        "uv resin": "UV Resin",
-        "resin": "Resin",
+    # 123-3D is a UK manufacturer and every filament it sells is made there.
+    COUNTRY_OF_ORIGIN = "GB"
+
+    # Base materials, longest first so "PCTG" is not read as "PETG" and "PA12"
+    # is not read as "PA".
+    BASE_MATERIALS = [
+        "PCTG",
+        "PETG",
+        "PLA",
+        "ABS",
+        "ASA",
+        "TPU",
+        "HIPS",
+        "PA12",
+        "PA6",
+        "PC",
+        "PET",
+        "PA",
+    ]
+
+    # Materials that are blends rather than a base plus an additive.
+    BLEND_MATERIALS = {
+        "PC-ABS": "PC+ABS",
+        "PC/ABS": "PC+ABS",
+        "PC+ABS": "PC+ABS",
     }
 
-    # Compound materials checked first in the product name, before base materials,
-    # to avoid false matches (e.g., "PLA" matching inside "PLA CF10").
-    # Order matters: more specific compounds first.
-    COMPOUND_MATERIALS = [
-        "PLA+PHA",
-        "PLA-PHA",
-        "PLA-C",
-        "PLA-CF",
-        "PLA-CF10",
-        "PLA-FR",
-        "PETG-C",
-        "ABS-CF",
-        "ASA-CF",
-        "PA6-CF",
-        "PA6-GF",
-        "PC+ABS",
-        "PC-ABS",
-        "PC/ABS",
-    ]
+    # Modifiers that are part of the material rather than the product line:
+    # fibre additives and TPU shore hardness are spelled with a hyphen,
+    # flame-retardant and anti-static grades with a plus.
+    HYPHEN_MODIFIERS = ("CF", "GF")
+    PLUS_MODIFIERS = ("FR", "ESD")
+    MODIFIER_PATTERN = re.compile(r"^(CF\d*|GF\d*|FR|ESD|\d+[AD])$")
 
-    # Base materials checked in the product name after compounds and mappings
-    BASE_MATERIALS = [
-        "PLA",
-        "PETG",
-        "ABS",
-        "TPU",
-        "ASA",
-        "PC",
-        "PA6",
-        "PA12",
-        "HIPS",
-        "PET",
-        "PMMA",
-        "ePLA",
-    ]
-
-    # Materials checked in the product description (less reliable than the name).
-    # Order matters: ABS is last to avoid false matches when HIPS is described
-    # as a "support material for ABS prints".
-    DESC_MATERIALS = [
-        "PLA+PHA",
-        "PLA-PHA",
-        "PLA-C",
-        "PLA-CF",
-        "PLA-CF10",
-        "PLA-FR",
-        "PETG-C",
-        "ABS-CF",
-        "ASA-CF",
-        "PA6-CF",
-        "PA6-GF",
-        "PC-ABS",
-        "PC/ABS",
-        "HIPS",
-        "ASA",
-        "TPU",
-        "PA6-CF15",
-        "PA12-CF15",
-        "PA6",
-        "PA12",
-        "PC",
-        "PET",
-        "PMMA",
-        "ePLA",
-        "PLA",
-        "PETG",
-        "ABS",
-    ]
-
-    # Weight patterns to identify weight from product names/strings
-    # Supports both integer and decimal weights (e.g., "0.5kg", "1.5kg", "250g")
-    WEIGHT_PATTERNS = [
-        r"(\d+(?:\.\d+)?)\s*g\b",
-        r"(\d+(?:\.\d+)?)\s*gram",
-        r"(\d+(?:\.\d+)?)\s*kg\b",
-        r"(\d+(?:\.\d+)?)\s*x\s*(\d+(?:\.\d+)?)\s*g",  # e.g., "2 x 250g"
-    ]
-
-    # Pattern to extract Shore hardness from product name
-    # Matches patterns like "85A", "98A" after "TPU" (e.g., "TPU 85A", "TPU-85A")
-    SHORE_PATTERN = r"TPU[-\s](\d+[AD])"
+    # The "Product Specifications" table on a product page.
+    SPEC_TABLE_PATTERN = re.compile(r"(?s)<table[^>]*>(.*?)</table>")
+    SPEC_ROW_PATTERN = re.compile(r"(?s)<tr[^>]*>(.*?)</tr>")
+    SPEC_CELL_PATTERN = re.compile(r"(?s)<t[dh][^>]*>(.*?)</t[dh]>")
+    SPEC_TAG_PATTERN = re.compile(r"(?s)<[^>]+>")
 
     def __init__(self):
         """Initialize the scraper."""
         self.session = HTTPSession()
 
-    def _match_material_word(self, text: str, material: str) -> bool:
-        """Return True if `material` appears in `text` as a whole word (case-insensitive)."""
-        return re.search(r"\b" + re.escape(material.lower()) + r"\b", text) is not None
+    # ------------------------------------------------------------------
+    # Colours
+    # ------------------------------------------------------------------
 
-    def _match_compound_material(self, text: str, material: str) -> bool:
-        """Return True if a compound material matches `text`.
+    # Manufacturer colour swatches. 123-3D does not publish HEX values, so
+    # these are carried over from the catalog's existing 123-3D entries.
+    COLOR_SWATCHES = {
+        "Anthracite": "33373B",
+        "Antique Gold": "D0AD49",
+        "Beige": "D8C7A0",
+        "Black": "1A1A1A",
+        "Blonde Beer": "D9B877",
+        "Blue": "1565C0",
+        "Bronze": "CD7F32",
+        "Brown": "6D4C2F",
+        "Brown-Green": "446C31",
+        "Champagne Gold": "DBBC5C",
+        "Copper": "B87333",
+        "Cream White": "FFFCF4",
+        "Dark Beer": "C9A36B",
+        "Dark Blue": "0D3F77",
+        "Dark Green": "1D4E1F",
+        "Dark Grey": "626262",
+        "Ebony": "1B1A19",
+        "Gold": "D4AF37",
+        "Glow in the Dark": "7FFF24",
+        "Green": "2E7D32",
+        "Grey": "9E9E9E",
+        "Ice Blue": "5995D3",
+        "Khaki Grey": "9D9782",
+        "Light Blue": "00B7D4",
+        "Light Brown": "A08B78",
+        "Light Brown/Algae": "A08B78",
+        "Light Brown/Wood": "A08B78",
+        "Light Grey": "C0C0C0",
+        "Light Pink": "F16DB4",
+        "Lime Green": "7FFF24",
+        "Magenta": "D81B8C",
+        "Navy Blue": "17509A",
+        "Neutral": "D8D2C6",
+        "Nude": "E6DBBC",
+        "Oak Wood": "9C6B3F",
+        "Orange": "F57C00",
+        "Pink": "F16DB4",
+        "Purple": "7B1FA2",
+        "Red": "D0021B",
+        "Rose Gold": "DAA15B",
+        "Salmon": "F08070",
+        "Sand": "D8C18B",
+        "Silver": "C0C0C0",
+        "Sky Blue": "8AB2E0",
+        "Snow White": "FEFEFE",
+        "Strawberry Pink": "E5879E",
+        "Sulphur Yellow": "EEC92A",
+        "Transparent": "EAF2FB",
+        "Transparent Blue": "6096D5",
+        "Transparent Green": "70A678",
+        "Transparent Orange": "F1A558",
+        "Transparent Red": "D95669",
+        "Transparent Yellow": "F1D567",
+        "White": "FFFFFF",
+        "Yellow": "F5C518",
+        "Yellow-Green": "749629",
+        "Yellow/Green": "749629",
+    }
 
-        Allows spaces or hyphens between the compound's parts, so e.g.
-        "PLA-CF10" matches "PLA CF10" as well as "PLA-CF10".
+    # Swatches the lookup above cannot reproduce, because the manufacturer
+    # reuses one colour name for different shades: Chameleon's "Pink" is a
+    # brighter pink than the standalone "Pink", and "Yellow / Green" is one
+    # colour where "Yellow green" is two. Keyed by product handle so the
+    # ambiguity is resolved the way the manufacturer meant it.
+    COLOR_SWATCH_OVERRIDES = {
+        ("123-3d-filament-pla-chameleon", "Green/Pink"): ["2E7D32", "E91E8C"],
+        ("123-3d-filament-pla-chameleon", "Pink/Blue"): ["E91E8C", "17509A"],
+        ("123-3d-filament-pla-chameleon", "Pink/Yellow-Green"): ["E91E8C", "749629"],
+        ("123-3d-filament-pla-chameleon", "Purple/Green"): ["7B1FA2", "287569"],
+        ("123-3d-filament-pla-chameleon", "Purple/Pink"): ["7B1FA2", "F4A6C0"],
+        ("123-3d-filament-pla-chameleon", "Red/Yellow"): ["E85109", "F5C518"],
+        ("123-3d-filament-pla-chameleon", "Yellow/Green"): ["F5C518", "748B2D"],
+        ("123-3d-filament-pla-thermoactive-red-1-75-mm-1-kg", "Red"): ["EEEEEE", "D0021B"],
+    }
+
+    # ------------------------------------------------------------------
+    # Editorial attributes
+    # ------------------------------------------------------------------
+
+    # Attributes the website publishes as prose rather than as data. Keyed by
+    # product handle and carried over from the catalog's existing entries.
+    PRODUCT_ATTRIBUTES = {
+        "123-3d-pla-glow-in-the-dark": {"glow": True},
+        "123-3d-pla-transparent": {"translucent": True},
+        "123-3d-pla-satin-rainbow": {"multi_color_direction": "longitudinal"},
+        "123-3d-filament-pla-thermoactive-red-1-75-mm-1-kg": {"multi_color_direction": "thermal"},
+    }
+
+    # The same, for a single colour within an otherwise ordinary product. A
+    # colour named after transparency is marked as such; the rest are carried
+    # over because the manufacturer marks some but not all of them.
+    COLOR_ATTRIBUTES = {
+        ("123-3d-filament-petg-transparent", "Blue"): {"translucent": True},
+        ("123-3d-filament-petg-transparent", "Red"): {"translucent": True},
+        ("123-3d-filament-petg-transparent", "Yellow"): {"translucent": True},
+        ("123-3d-tpu-85a-glow-in-the-dark", "Glow in the Dark"): {"glow": True},
+        ("123-3d-tpu-98a-glow-in-the-dark", "Glow in the Dark"): {"glow": True},
+    }
+
+    # Colour names that mean the filament is at least partly see-through.
+    TRANSLUCENT_COLOR_PREFIXES = ("transparent", "clear")
+
+    # ------------------------------------------------------------------
+    # Specification table
+    # ------------------------------------------------------------------
+
+    def _fetch_product_specs(self, handle: str) -> dict[str, str]:
+        """Read the "Product Specifications" table from a product page.
+
+        Returns a mapping of label to value, empty when the page cannot be
+        fetched or publishes no table.
         """
-        parts = re.split(r"[-+\/]", material)
-        if len(parts) > 1:
-            pattern = r"\b" + r"[ -]".join(re.escape(p.lower()) for p in parts) + r"\b"
-        else:
-            pattern = r"\b" + re.escape(material.lower()) + r"\b"
-        return re.search(pattern, text) is not None
+        url = normalize_url(self.base_url, f"/products/{handle}")
+        try:
+            html = self.session.get(url)
+        except ScrapingError as e:
+            print(f"  Warning: could not fetch specifications for {handle}: {e}")
+            return {}
 
-    def _parse_material(self, name: str, description: str = "") -> str:
-        """Parse material type from product name and description.
+        specs: dict[str, str] = {}
+        for table in self.SPEC_TABLE_PATTERN.finditer(html):
+            for row in self.SPEC_ROW_PATTERN.finditer(table.group(1)):
+                cells = [
+                    re.sub(r"\s+", " ", self.SPEC_TAG_PATTERN.sub("", cell)).strip()
+                    for cell in self.SPEC_CELL_PATTERN.findall(row.group(1))
+                ]
+                if len(cells) >= 2 and cells[0]:
+                    specs.setdefault(cells[0], cells[1])
+        return specs
 
-        Priority order:
-        1. Compound material in the product name (most reliable)
-        2. Mapped material in the product name
-        3. Base material in the product name
-        4. Material in the description (secondary)
-        5. Default to PLA
+    @staticmethod
+    def _parse_number(value: str) -> float | None:
+        """Read the first number out of a specification value."""
+        match = re.search(r"\d+(?:\.\d+)?", value or "")
+        return float(match.group(0)) if match else None
+
+    @staticmethod
+    def _parse_weight_grams(value: str) -> float | None:
+        """Read a filament weight out of a string such as "2.3 kg" or "500g"."""
+        match = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|kgs|kilograms?|g|grams?)\b", value or "", re.IGNORECASE)
+        if not match:
+            return None
+        weight = float(match.group(1).replace(",", "."))
+        return weight * 1000 if match.group(2).lower().startswith("k") else weight
+
+    @staticmethod
+    def _parse_diameter(value: str) -> float | None:
+        """Read a filament diameter out of a string such as "2.85 mm"."""
+        match = re.search(r"(\d+(?:\.\d+)?)\s*mm\b", value or "", re.IGNORECASE)
+        if match:
+            return float(match.group(1))
+        # The specification table publishes a bare number ("1.75").
+        if re.fullmatch(r"\d+(?:\.\d+)?", (value or "").strip()):
+            return float(value.strip())
+        return None
+
+    @staticmethod
+    def _parse_temp_range(value: str) -> list[int] | None:
+        """Read a temperature range out of a string such as "190 - 220 °C"."""
+        match = re.search(r"(\d+)\s*[-–]\s*(\d+)", value or "")
+        return [int(match.group(1)), int(match.group(2))] if match else None
+
+    @staticmethod
+    def _parse_single_temp(value: str) -> int | None:
+        """Read a single temperature out of a string such as "110 °C"."""
+        match = re.search(r"(\d+)", value or "")
+        return int(match.group(1)) if match else None
+
+    @staticmethod
+    def _parse_tolerance(value: str) -> float | None:
+        """Read a diameter tolerance out of a string such as "+/- 0.05 mm"."""
+        match = re.search(r"(\d+(?:\.\d+)?)", value or "")
+        return float(match.group(1)) if match else None
+
+    # ------------------------------------------------------------------
+    # Material and product line
+    # ------------------------------------------------------------------
+
+    def _parse_material(self, spec_material: str) -> tuple[str, list[str]]:
+        """Determine the material and the words that name it.
+
+        The published material is the plastic plus any additive that is part of
+        the material — a fibre, a flame-retardant grade or a shore hardness.
+        Anything else ("Satin", "Pro", "FR V0") is a product line.
+
+        Returns the material and the words that should be removed from the
+        product title to leave the product line behind.
         """
-        name_lower = name.lower()
-        desc_lower = description.lower() if description else ""
+        tokens = re.findall(r"[A-Za-z0-9]+(?:[-/][A-Za-z0-9]+)*", (spec_material or "").strip())
 
-        # Compound materials first, so "PLA CF10" doesn't match as plain "PLA"
-        for material in self.COMPOUND_MATERIALS:
-            if self._match_compound_material(name_lower, material):
-                return material
+        # A blend is its own material, and whatever follows it is a product line.
+        for token in tokens:
+            if token.upper() in self.BLEND_MATERIALS:
+                return self.BLEND_MATERIALS[token.upper()], [token]
 
-        # Mapped materials (e.g. "polycarbonate" -> "PC")
-        for pattern, material in self.MATERIAL_MAPPINGS.items():
-            if self._match_material_word(name_lower, pattern):
-                return material
+        material: str | None = None
+        phrase: list[str] = []
+        for token in tokens:
+            upper = token.upper()
+            if material is None:
+                # "ASA-FR" names the base and the additive in a single word
+                base, separator, suffix = token.partition("-")
+                if base.upper() in self.BASE_MATERIALS:
+                    material = base.upper()
+                    phrase.append(token)
+                    if separator and suffix.upper() in self.PLUS_MODIFIERS:
+                        material += f"+{suffix.upper()}"
+                    continue
+                if upper in self.BASE_MATERIALS:
+                    material = upper
+                    phrase.append(token)
+                continue
 
-        # Base materials in the product name
-        for material in self.BASE_MATERIALS:
-            if self._match_material_word(name_lower, material):
-                return material
+            if self.MODIFIER_PATTERN.match(upper):
+                joiner = "+" if upper.startswith(self.PLUS_MODIFIERS) else "-"
+                material += joiner + upper
+                phrase.append(token)
 
-        # Fall back to the description (less reliable than the name)
-        for material in self.DESC_MATERIALS:
-            if self._match_material_word(desc_lower, material):
-                return material
+        return material or "PLA", phrase
 
-        return "PLA"
+    def _title_fragments(self, title: str, material_phrase: list[str]) -> list[str]:
+        """Strip the manufacturer, material, sizes and the word "Filament"
+        from a product title, leaving the product line and colour words."""
+        text = title.strip()
+        if text.upper().startswith(f"{self.VENDOR_NAME} "):
+            text = text[len(self.VENDOR_NAME) + 1 :]
+        text = re.sub(r"\bFilament\b", " ", text, flags=re.IGNORECASE)
+        text = re.sub(r"\d+(?:[.,]\d+)?\s*(?:mm|kg|kgs|g|m|metres?|meters?)\b", " ", text, flags=re.IGNORECASE)
+        for word in material_phrase:
+            text = re.sub(rf"\b{re.escape(word)}\b", " ", text, flags=re.IGNORECASE)
+        return text.split()
 
-    def _parse_weight(self, name: str, description: str = "") -> float | None:
-        """Parse weight from product name or description."""
-        text = name + " " + description
+    def _split_color_from_line(self, fragments: list[str]) -> tuple[str, str | None]:
+        """Split title fragments into a product line and a colour name.
 
-        # Check for patterns like "250g", "1kg", etc.
-        for pattern in self.WEIGHT_PATTERNS:
-            match = re.search(pattern, text, re.IGNORECASE)
+        The colour is the longest known colour name among the fragments and the
+        product line is everything before it, so "Thermoactive Red" leaves
+        "Thermoactive" behind and "Transparent Clear" leaves nothing.
+        """
+        joined = " ".join(fragments)
+        for name in sorted(self.COLOR_SWATCHES, key=len, reverse=True):
+            # The catalog may hyphenate a colour the manufacturer spaces
+            # ("Glow in the Dark" vs "Glow-in-the-Dark").
+            match = re.search(r"\b" + re.escape(name).replace(r"\ ", r"[-\s]") + r"\b", joined, re.IGNORECASE)
             if match:
-                grams = float(match.group(1))
-                if "kg" in text.lower():
-                    grams *= 1000
-                return grams
+                start = len(joined[: match.start()].split())
+                return " ".join(fragments[:start]), name
+        return joined, None
+
+    @staticmethod
+    def _title_case(text: str) -> str:
+        """Upper-case the first letter of every word, leaving acronyms alone."""
+        return re.sub(
+            r"[A-Za-z]+",
+            lambda word: (
+                word.group(0) if word.group(0).isupper() else word.group(0)[:1].upper() + word.group(0)[1:].lower()
+            ),
+            text,
+        )
+
+    def _format_color_name(self, raw: str) -> str:
+        """Format a manufacturer colour name for the catalog.
+
+        "Dark grey" becomes "Dark Grey". A name the manufacturer already
+        publishes as one colour keeps its spelling — "Rose gold" is a single
+        colour — while two published colours spelled out in full become a
+        multi-colour name, so "Red orange" becomes "Red/Orange".
+        """
+        formatted = "/".join(self._title_case(segment.strip()) for segment in raw.split("/"))
+
+        if formatted in self.COLOR_SWATCHES:
+            return formatted
+
+        words = formatted.split()
+        if len(words) > 1 and all(word in self.COLOR_SWATCHES for word in words):
+            return "/".join(words)
+
+        return formatted
+
+    def _color_attributes(self, handle: str, name: str) -> dict:
+        """Return the attributes that apply to a single colour of a product."""
+        attributes = dict(self.COLOR_ATTRIBUTES.get((handle, name), {}))
+        if self._is_translucent_color(name):
+            attributes.setdefault("translucent", True)
+        return attributes
+
+    def _is_translucent_color(self, name: str) -> bool:
+        """Return True when a colour name says the filament is see-through."""
+        return name.lower().startswith(self.TRANSLUCENT_COLOR_PREFIXES)
+
+    def _color_swatch(self, handle: str, name: str) -> str | list[str] | None:
+        """Look up the swatch for a formatted colour name.
+
+        A multi-colour name is split and each part looked up, so
+        "Green/Blue" becomes two swatches.
+        """
+        override = self.COLOR_SWATCH_OVERRIDES.get((handle, name))
+        if override:
+            return override
+
+        if name in self.COLOR_SWATCHES:
+            return self.COLOR_SWATCHES[name]
+
+        parts = name.split("/")
+        if len(parts) > 1 and all(part in self.COLOR_SWATCHES for part in parts):
+            return [self.COLOR_SWATCHES[part] for part in parts]
 
         return None
 
-    def _parse_colors(self, name: str, description: str = "") -> list[dict]:
-        """Parse color information from product name and description."""
-        # Common color mappings
-        color_keywords = {
-            "black": ("Black", "1A1A1A"),
-            "white": ("White", "FFFFFF"),
-            "red": ("Red", "D0021B"),
-            "blue": ("Blue", "1565C0"),
-            "green": ("Green", "008000"),
-            "yellow": ("Yellow", "F5C518"),
-            "orange": ("Orange", "F57C00"),
-            "purple": ("Purple", "800080"),
-            "pink": ("Pink", "FF69B4"),
-            "gray": ("Grey", "9E9E9E"),
-            "grey": ("Grey", "9E9E9E"),
-            "silver": ("Silver", "C0C0C0"),
-            "gold": ("Gold", "D4AF37"),
-            "bronze": ("Bronze", "CD7F32"),
-            "copper": ("Copper", "B87333"),
-            "transparent": ("Transparent", "EAF2FB"),
-            "clear": ("Clear", "EAF2FB"),
-            "translucent": ("Translucent", "EAF2FB"),
-        }
+    def _default_density(self, material: str) -> float | None:
+        """Look up a material's default density in materials.json.
 
-        text = (name + " " + description).lower()
-        colors = []
+        Used when the manufacturer does not publish a density, as the
+        contributing guide asks for.
+        """
+        try:
+            with (ROOT / "materials.json").open("r", encoding="utf-8") as f:
+                materials = json.load(f)
+        except (OSError, ValueError):
+            return None
 
-        for keyword, (color_name, color_hex) in color_keywords.items():
-            if keyword in text:
-                # Avoid duplicates
-                if not any(c["name"].lower() == color_name.lower() for c in colors):
-                    colors.append({"name": color_name, "hex": color_hex})
+        densities = {entry["material"]: entry["density"] for entry in materials if "density" in entry}
+        for candidate in (material, material.split("+")[0], material.split("-")[0]):
+            if candidate in densities:
+                return densities[candidate]
+        return None
 
-        return colors
+    # ------------------------------------------------------------------
+    # Catalog
+    # ------------------------------------------------------------------
 
     def scrape_catalog(self) -> list[ScrapedProduct]:
         """Scrape all products from 123-3D filament catalog using Shopify API.
 
-        Uses the Shopify Storefront API endpoint to fetch product data.
-        Handles pagination to collect all products.
+        Uses the Shopify Storefront API endpoint to fetch product data, then
+        reads the physical properties of each product from its own page.
 
         Returns empty list if products cannot be scraped.
         """
@@ -272,6 +425,7 @@ class _123DScraper(BaseScraper):
         try:
             # Fetch all products from the filament collection and filter by vendor locally
             # (the API's vendor query parameter doesn't work correctly)
+            candidates: list[dict] = []
             page = 1
             while True:
                 url = f"{self.COLLECTION_PRODUCTS_URL}?page={page}&limit=50"
@@ -284,26 +438,26 @@ class _123DScraper(BaseScraper):
                 if not products_list:
                     break
 
-                for product in products_list:
-                    # Skip products with a missing title
-                    if not product.get("title"):
-                        continue
+                candidates.extend(
+                    product
+                    for product in products_list
+                    if product.get("vendor", "").lower() == self.VENDOR_NAME.lower() and self._is_filament(product)
+                )
 
-                    # Skip products from other vendors
-                    if product.get("vendor", "").lower() != self.VENDOR_NAME.lower():
-                        continue
-
-                    scraped_product = self._parse_product(product)
-                    if scraped_product:
-                        products.append(scraped_product)
-
-                print(f"  Fetched {len(products_list)} products ({len(products)} total from {self.VENDOR_NAME})")
+                print(f"  Fetched {len(products_list)} products ({len(candidates)} filament products so far)")
 
                 # A partial page (fewer than the limit) is always the last page
                 if len(products_list) < 50:
                     break
 
                 page += 1
+
+            # The specification table lives on the product page, not in the feed
+            for product in candidates:
+                specs = self._fetch_product_specs(product.get("handle", ""))
+                scraped_product = self._parse_product(product, specs)
+                if scraped_product:
+                    products.append(scraped_product)
 
         except ScrapingError as e:
             print(f"Error fetching catalog: {e}")
@@ -312,355 +466,222 @@ class _123DScraper(BaseScraper):
 
         return products
 
-    def _parse_product(self, product: dict) -> ScrapedProduct | None:
-        """Parse a single product from Shopify API response."""
+    @staticmethod
+    def _is_filament(product: dict) -> bool:
+        """Return False for products that aren't a spool of filament."""
+        product_type = (product.get("product_type") or "").lower()
+        if "bundle" in product_type or "pen" in product_type:
+            return False
+        # The catalog sometimes has pellets with no product type
+        return "pellet" not in (product.get("title") or "").lower()
+
+    def _parse_product(self, product: dict, specs: dict[str, str]) -> ScrapedProduct | None:
+        """Parse a single product from the Shopify API response."""
         try:
-            product_handle = product.get("handle", "")
-            product_title = product.get("title", "Unknown")
-            product_type = product.get("product_type", "")
-
-            # Skip products that aren't actual filament (based on product type)
-            if product_type:
-                product_type_lower = product_type.lower()
-                if "bundle" in product_type_lower or "pen" in product_type_lower:
-                    return None
-
-            # Also check product name for pellets (catalog sometimes has None product_type)
-            if "pellet" in product_title.lower():
+            handle = product.get("handle", "")
+            title = product.get("title", "")
+            if not title:
                 return None
 
-            # Get product URL
-            product_url = normalize_url(self.base_url, f"/products/{product_handle}")
+            # Not every product publishes a material in its specification table;
+            # those that don't name it in the title instead.
+            material, material_phrase = self._parse_material(specs.get("Material") or title)
+            fragments = self._title_fragments(title, material_phrase)
 
-            # Collect available weights and colors from the variants
-            variants = product.get("variants", [])
-            available_weights = []
+            # The feed describes its variant options by name, so read them by
+            # name rather than assuming a position.
+            option_positions = {
+                (option.get("name") or "").lower(): option.get("position") for option in product.get("options", [])
+            }
+            color_position = option_positions.get("colour")
+            diameter_position = option_positions.get("filament diameter")
+            weight_position = option_positions.get("amount")
+
+            # A product that publishes its colours as options keeps its whole
+            # title as the product line; one that does not names the colour in
+            # the title instead.
+            product_line, title_color = (
+                (" ".join(fragments), None) if color_position else self._split_color_from_line(fragments)
+            )
+
+            variants = []
+            for variant in product.get("variants", []):
+                raw_color = ""
+                if color_position:
+                    raw_color = self._format_color_name(variant.get(f"option{color_position}", ""))
+                if not raw_color or raw_color.lower() == "default title":
+                    # Already formatted: it came from the color name table
+                    raw_color = title_color or ""
+                if not raw_color:
+                    continue
+
+                weight = None
+                if weight_position:
+                    weight = self._parse_weight_grams(variant.get(f"option{weight_position}", ""))
+                if weight is None:
+                    weight = self._parse_weight_grams(specs.get("Amount", "")) or self._parse_weight_grams(title)
+
+                diameter = None
+                if diameter_position:
+                    diameter = self._parse_diameter(variant.get(f"option{diameter_position}", ""))
+                if diameter is None:
+                    diameter = self._parse_diameter(specs.get("Filament Diameter", "")) or self._parse_diameter(title)
+
+                variants.append(
+                    {
+                        "color": raw_color,
+                        "weight": weight,
+                        "diameter": diameter,
+                        "sku": variant.get("sku") or None,
+                    }
+                )
+
+            if not variants:
+                return None
+
             colors = []
-
+            seen = set()
             for variant in variants:
-                variant_title = variant.get("title", "")
-                sku = variant.get("sku", "")
-
-                # Extract color from option1 (e.g., "Black" from "Black / 1.75 mm / 1 kg")
-                option1 = variant.get("option1", "")
-                if option1 and option1.lower() != "default":
-                    color_dict = self._parse_colors(option1, "")
-                    if color_dict:
-                        color = color_dict[0].copy()
-                        if sku:
-                            color["sku"] = [sku]
-                        # Keep the first variant's SKU for each color name;
-                        # do NOT merge SKUs from other variants
-                        if not any(c["name"].lower() == color["name"].lower() for c in colors):
-                            colors.append(color)
-
-                # Parse weight from variant title (e.g., "250g", "1kg", "500g")
-                weight = self._parse_weight(variant_title)
-                if weight and weight not in available_weights:
-                    available_weights.append(weight)
-
-            # Parse weight from product title if no variants have weight info
-            # Some products don't have variant weight info in the Shopify API
-            if not available_weights:
-                product_weight = self._parse_weight(product_title)
-                if product_weight:
-                    available_weights.append(product_weight)
-
-            # If no colors found from variants, try the product title
-            # This handles products like 3D Pen filaments that have color info in title
-            if not colors:
-                product_colors = self._parse_colors(product_title, "")
-                if product_colors:
-                    colors = product_colors
-
-            # Skip products with no real color data (pellets, pen refills, bundles, etc.)
-            if not colors:
-                return None
-
-            # Get material from product name and description
-            description = product.get("body_html", "")
-            material = self._parse_material(product_title, description)
-
-            # Extract Shore hardness from product name for TPU products
-            # e.g., "TPU 85A Filament" -> material = "TPU-85A"
-            shore_match = re.search(self.SHORE_PATTERN, product_title)
-            if shore_match and material.upper() == "TPU":
-                shore_hardness = shore_match.group(1)
-                material = f"TPU-{shore_hardness}"
-
-            # Diameters are not exposed as a product field; default to 1.75mm
-            diameters = [1.75]
-
-            # Get temperature ranges from product description
-            # Only include temperatures if they're actually in the product description
-            # We don't "make things up" with guessed values
-            extruder_temp_range = self._extract_temp_range(description, "extruder")
-            bed_temp_range = self._extract_temp_range(description, "bed")
-
-            # Determine stock status
-            in_stock = any(v.get("available", False) for v in variants)
-            stock_status = "in_stock" if in_stock else "out_of_stock"
-
-            # Get SKU from first variant if available
-            sku_value = None
-            for variant in variants:
-                sku_value = variant.get("sku", "")
-                if sku_value:
-                    break
+                if variant["color"].lower() in seen:
+                    continue
+                seen.add(variant["color"].lower())
+                color = {"name": variant["color"]}
+                swatch = self._color_swatch(handle, variant["color"])
+                if swatch:
+                    color["hex"] = swatch
+                color.update(self._color_attributes(handle, variant["color"]))
+                if variant["sku"]:
+                    color["sku"] = [variant["sku"]]
+                colors.append(color)
 
             return ScrapedProduct(
-                product_name=product_title,
-                product_url=product_url,
+                product_name=title,
+                handle=handle,
+                product_url=normalize_url(self.base_url, f"/products/{handle}"),
                 material=material,
-                available_weights=sorted(available_weights),
-                available_diameters=diameters,
+                product_line=product_line,
+                variants=variants,
+                available_weights=sorted({v["weight"] for v in variants if v["weight"] is not None}),
+                available_diameters=sorted({v["diameter"] for v in variants if v["diameter"] is not None}),
                 colors=colors,
-                stock_status=stock_status,
-                manufacturer_sku=sku_value,
-                body_html=description,
-                extruder_temp_range=extruder_temp_range,
-                bed_temp_range=bed_temp_range,
+                stock_status=(
+                    "in_stock" if any(v.get("available") for v in product.get("variants", [])) else "out_of_stock"
+                ),
+                manufacturer_sku=next((v.get("sku") for v in product.get("variants", []) if v.get("sku")), None),
+                body_html=product.get("body_html", ""),
+                specs=specs,
             )
 
         except Exception as e:
             print(f"Warning: Failed to parse product {product.get('id', 'unknown')}: {e}")
             return None
 
-    def _extract_product_line(self, product_name: str) -> str:
-        """Extract product line name from product name.
-
-        Examples:
-            "123-3D Bio PLA Filament 1.75mm 1kg" -> "Bio"
-            "123-3D ABS Pro Filament Orange 1.75mm 1kg" -> "Pro"
-            "123-3D ABS Filament 1.75mm 1kg" -> ""
-            "123-3D PLA Glitter 1.75mm 1kg" -> "Glitter"
-        """
-        # Remove manufacturer prefix
-        name = product_name.strip()
-        if name.startswith("123-3D "):
-            name = name[7:].strip()
-
-        # Remove "Filament" and anything after weight/diameter info
-        name = name.split("Filament")[0].strip()
-
-        # Extract product line
-        # Product lines appear BEFORE material in the name
-        # e.g., "Bio PLA", "Pro ABS", "Glitter PLA"
-        parts = name.split()
-
-        # Multi-word product lines (must check before single-word to avoid partial matches)
-        # Check for "PLA CF10"
-        if "PLA" in parts and "CF10" in parts:
-            pla_idx = parts.index("PLA")
-            cf10_idx = parts.index("CF10")
-            if cf10_idx == pla_idx + 1:
-                return "PLA CF10"
-        # Check for "PLA-CF10"
-        if "PLA-CF10" in parts:
-            return "PLA-CF10"
-        # Check for "FR V0"
-        if "FR" in parts and "V0" in parts:
-            fr_idx = parts.index("FR")
-            v0_idx = parts.index("V0")
-            if v0_idx == fr_idx + 1:
-                return "FR V0"
-        # Check for "High Speed"
-        if "High" in parts and "Speed" in parts:
-            high_idx = parts.index("High")
-            speed_idx = parts.index("Speed")
-            if speed_idx == high_idx + 1:
-                return "High Speed"
-        # Check for "Satin Rainbow"
-        if "Satin" in parts and "Rainbow" in parts:
-            satin_idx = parts.index("Satin")
-            rainbow_idx = parts.index("Rainbow")
-            if rainbow_idx == satin_idx + 1:
-                return "Satin Rainbow"
-
-        # Single word product lines that come before material
-        product_lines = [
-            "Bio",
-            "Glitter",
-            "PLA+",
-            "PLA-C",
-            "PLA-CF",
-            "PLA-FR",
-            "Pro",
-            "Antibacterial",
-            "Chameleon",
-            "Glow-in-the-Dark",
-            "Lightweight",
-            "Marble",
-            "Matte",
-            "Pastel",
-            "Satin",
-            "Thermoactive",
-            "Tough",
-            "Transparent",
-        ]
-        for line in product_lines:
-            if line in parts:
-                idx = parts.index(line)
-                # The next word should be material - return only the product line
-                return line
-
-        return ""
+    # ------------------------------------------------------------------
+    # Filament entries
+    # ------------------------------------------------------------------
 
     def expand_to_filament_entries(
         self, products: list[ScrapedProduct], existing_filaments: list[dict] | None = None
     ) -> list[FilamentEntry]:
         """Convert scraped products to SpoolmanDB filament entries.
 
-        Each color-weight combination becomes its own filament entry.
-        This ensures each entry has exactly one color and one weight combination.
+        Everything that shares a material, name, weight and diameter belongs in
+        one entry, so the manufacturer's own product splits — a glow-in-the-dark
+        TPU sold beside the plain one, a transparent PETG beside the ordinary
+        one — collapse back into a single entry holding every colour.
         """
-        entries: list[FilamentEntry] = []
+        groups: dict[tuple, dict] = {}
 
         for product in products:
+            handle = product.get("handle", "")
+            specs = product.get("specs") or {}
             material = product["material"]
-            product_line = self._extract_product_line(product["product_name"])
+            product_line = product.get("product_line") or ""
+            name_pattern = f"{product_line} {{color_name}}" if product_line else "{color_name}"
 
-            # Determine filament name pattern
-            # If product_line IS the material name (e.g., PLA-CF, PLA-FR, PLA-CF10),
-            # use just {color_name} to avoid materials appearing in the name
-            # Compare after normalizing hyphens to spaces for comparison
-            material_normalized = material.replace("-", " ").lower()
-            product_line_normalized = product_line.replace("-", " ").lower() if product_line else ""
-            if product_line and material_normalized != product_line_normalized:
-                name_pattern = f"{product_line} {{color_name}}"
-            else:
-                name_pattern = "{color_name}"
+            density = self._parse_number(specs.get("Density", ""))
+            tolerance = self._parse_tolerance(specs.get("Max Deviation", ""))
+            extruder_temp_range = self._parse_temp_range(specs.get("Nozzle Temp Range", ""))
+            bed_temp_range = self._parse_temp_range(specs.get("Heated Bed Temp", ""))
+            bed_temp = None if bed_temp_range else self._parse_single_temp(specs.get("Heated Bed Temp", ""))
+            attributes = self.PRODUCT_ATTRIBUTES.get(handle, {})
 
-            # Temperature ranges were already extracted from the product
-            # description during scraping. Keep them (even when None) so the
-            # update logic preserves existing values instead of overwriting them.
-            extruder_temp_range = product.get("extruder_temp_range")
-            bed_temp_range = product.get("bed_temp_range")
-
-            # Create ONE entry per color-weight combination
-            for color in product["colors"]:
-                for weight_obj in product["available_weights"]:
-                    weight = weight_obj if isinstance(weight_obj, (int, float)) else weight_obj.get("weight", 1000)
-
-                    entries.append(
-                        {
-                            "name": name_pattern,
-                            "material": material,
-                            "density": self._guess_density(material),
-                            "weights": [{"weight": weight, "spool_type": "plastic"}],
-                            "diameters": product["available_diameters"] or [1.75],
-                            "colors": [color],
-                            "tolerance": 0.05,
-                            "extruder_temp_range": extruder_temp_range,
-                            "bed_temp_range": bed_temp_range,
-                        }
-                    )
-
-        return entries
-
-    def _guess_density(self, material: str) -> float:
-        """Guess density based on material type.
-
-        Compares the material name against known materials and returns the
-        appropriate density. Handles compound materials like "PLA-CF" and
-        "PC+ABS" correctly by using exact or boundary-based matching.
-        """
-        densities = {
-            "PLA": 1.24,
-            "PETG": 1.27,
-            "ABS": 1.04,
-            "ASA": 1.06,
-            "TPU": 1.20,
-            "Nylon": 1.14,
-            "PC": 1.22,
-            "HIPS": 1.05,
-            "PLA-CF": 1.28,
-            "ABS-CF": 1.10,
-            "PETG-CF": 1.30,
-            "PC+ABS": 1.08,
-            "PC-ABS": 1.08,
-            "PC/ABS": 1.08,
-        }
-
-        material_upper = material.upper()
-        for mat, density in densities.items():
-            mat_upper = mat.upper()
-            # Try exact match first
-            if material_upper == mat_upper:
-                return density
-
-        # For compound materials (contain special chars), check if the material
-        # name ends with or starts with the compound (with appropriate delimiter)
-        compound_materials = [(m, d) for m, d in densities.items() if any(c in m.upper() for c in "-+/")]
-        for mat, density in compound_materials:
-            mat_upper = mat.upper()
-            # Check if material ends with the compound (preceded by delimiter)
-            for delimiter in ["-", "+", "/", " "]:
-                if material_upper.endswith(delimiter + mat_upper):
-                    return density
-                # Or starts with the compound (followed by delimiter)
-                if material_upper.startswith(mat_upper + delimiter):
-                    return density
-
-        # For base materials (no special chars), use word boundary matching
-        # but also allow matching at start/end of string (for compounds like "PC+ABS")
-        base_materials = [(m, d) for m, d in densities.items() if not any(c in m.upper() for c in "-+/")]
-        for mat, density in base_materials:
-            mat_upper = mat.upper()
-            # Check if material contains the base material
-            idx = material_upper.find(mat_upper)
-            if idx != -1:
-                end_idx = idx + len(mat_upper)
-                # Valid match if:
-                # - At start and no compound delimiter after
-                # - At end and no compound delimiter before
-                # - In middle with whitespace boundaries
-                valid = True
-                if idx > 0:
-                    prev_char = material_upper[idx - 1]
-                    if prev_char in "-+/":  # Compound delimiter before
-                        valid = False
-                if valid and end_idx < len(material_upper):
-                    next_char = material_upper[end_idx]
-                    if next_char in "-+/":  # Compound delimiter after
-                        valid = False
-                if valid:
-                    return density
-
-        return 1.24  # Default PLA-like density
-
-    def _extract_temp_range(self, description: str, temp_type: str) -> list[int] | None:
-        """Extract temperature range from product description.
-
-        Looks for patterns like "Extruder Temp: 190-220C" or "Bed Temp: 0-50C"
-        Returns a list of two integers [min, max] or None if not found.
-        """
-        if not description:
-            return None
-
-        # Patterns to match temperature ranges
-        patterns = {
-            "extruder": [
-                r"extruder\s*temp(?:\s*range)?[:\s]*(\d+)\s*[-–]\s*(\d+)\s*[cC]?",
-                r"(\d+)\s*[-–]\s*(\d+)\s*[cC]\s*extruder",
-                r"print\s*temp(?:erature)?[:\s]*(\d+)\s*[-–]\s*(\d+)\s*[cC]?",
-            ],
-            "bed": [
-                r"bed\s*temp(?:\s*range)?[:\s]*(\d+)\s*[-–]\s*(\d+)\s*[cC]?",
-                r"(\d+)\s*[-–]\s*(\d+)\s*[cC]\s*bed",
-            ],
-        }
-
-        temp_type_patterns = patterns.get(temp_type, [])
-        for pattern in temp_type_patterns:
-            match = re.search(pattern, description, re.IGNORECASE)
-            if match:
-                try:
-                    return [int(match.group(1)), int(match.group(2))]
-                except (ValueError, IndexError):
+            for variant in product.get("variants", []):
+                if variant["weight"] is None or variant["diameter"] is None:
                     continue
 
-        return None
+                key = (material, name_pattern, variant["weight"], variant["diameter"])
+                group = groups.setdefault(
+                    key,
+                    {
+                        "colors": [],
+                        "seen": set(),
+                        "density": density,
+                        "tolerance": tolerance,
+                        "extruder_temp_range": extruder_temp_range,
+                        "bed_temp_range": bed_temp_range,
+                        "bed_temp": bed_temp,
+                        "attributes": dict(attributes),
+                    },
+                )
+
+                # A product that publishes less than its neighbours contributes
+                # nothing rather than blanking out what the others found.
+                for field, value in (
+                    ("density", density),
+                    ("tolerance", tolerance),
+                    ("extruder_temp_range", extruder_temp_range),
+                    ("bed_temp_range", bed_temp_range),
+                    ("bed_temp", bed_temp),
+                ):
+                    if group[field] is None and value is not None:
+                        group[field] = value
+                for field, value in attributes.items():
+                    group["attributes"].setdefault(field, value)
+
+                name = variant["color"]
+                if name.lower() in group["seen"]:
+                    continue
+                group["seen"].add(name.lower())
+
+                color = {"name": name}
+                swatch = self._color_swatch(handle, name)
+                if swatch:
+                    color["hex"] = swatch
+                color.update(self._color_attributes(handle, name))
+                if variant["sku"]:
+                    color["sku"] = [variant["sku"]]
+                group["colors"].append(color)
+
+        # A product that does not publish a density is covered by whatever the
+        # manufacturer publishes for the same material elsewhere in the catalog;
+        # materials.json is the last resort.
+        published_densities: dict[str, float] = {}
+        for product in products:
+            density = self._parse_number((product.get("specs") or {}).get("Density", ""))
+            if density is not None:
+                published_densities.setdefault(product["material"], density)
+
+        entries: list[FilamentEntry] = []
+        for (material, name_pattern, weight, diameter), group in groups.items():
+            entries.append(
+                {
+                    "name": name_pattern,
+                    "material": material,
+                    "density": group["density"] or published_densities.get(material) or self._default_density(material),
+                    "weights": [{"weight": weight, "spool_type": "plastic"}],
+                    "diameters": [diameter],
+                    "colors": group["colors"],
+                    "tolerance": group["tolerance"],
+                    "extruder_temp_range": group["extruder_temp_range"],
+                    "bed_temp_range": group["bed_temp_range"],
+                    "bed_temp": group["bed_temp"],
+                    "country_of_origin": self.COUNTRY_OF_ORIGIN,
+                    **group["attributes"],
+                }
+            )
+
+        return entries
 
 
 # Export the scraper class

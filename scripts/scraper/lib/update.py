@@ -236,6 +236,12 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         "country_of_origin",
         "sds_url",
         "tds_url",
+        "fill",
+        "finish",
+        "pattern",
+        "translucent",
+        "glow",
+        "multi_color_direction",
     ]:
         scraped_value = scraped_entry.get(field)
         if scraped_value is not None:
@@ -316,6 +322,12 @@ def update_local_data(
                 "sds_url",
                 "tds_url",
                 "density",
+                "fill",
+                "finish",
+                "pattern",
+                "translucent",
+                "glow",
+                "multi_color_direction",
             ]:
                 if entry.get(field) is not None:
                     combined[field] = entry[field]
