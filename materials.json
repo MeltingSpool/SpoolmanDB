@@ -810,5 +810,11 @@
   {
     "material": "PLA-CF10",
     "density": 1.3
+  },
+  {
+    "material": "PLA+FR",
+    "density": 1.24,
+    "extruder_temp": 210,
+    "bed_temp": 50
   }
 ]
