@@ -1897,8 +1897,8 @@
       "country_of_origin": "GB"
     },
     {
-      "name": "FR {color_name}",
-      "material": "PLA",
+      "name": "{color_name}",
+      "material": "PLA+FR",
       "density": 1.24,
       "weights": [
         {
