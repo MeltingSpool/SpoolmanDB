@@ -1,0 +1,130 @@
+"""HTTP client utilities for scraping with caching and rate limiting.
+
+Uses requests_cache for persistent caching.
+"""
+
+import time
+from pathlib import Path
+from typing import Any
+from urllib.parse import urljoin
+
+import requests
+import requests_cache
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+# Default cache location
+DEFAULT_CACHE_DIR = Path(__file__).resolve().parent.parent.parent / ".scrapers_cache"
+DEFAULT_CACHE_DIR.mkdir(exist_ok=True)
+DEFAULT_CACHE_NAME = DEFAULT_CACHE_DIR / "scraping_cache"
+
+
+class RateLimiter:
+    """Simple rate limiter to avoid hitting API limits."""
+
+    def __init__(self, requests_per_second: float = 1.0):
+        self.min_interval = 1.0 / requests_per_second
+        self._last_request_time = 0.0
+
+    def wait(self) -> None:
+        """Wait if necessary to respect the rate limit."""
+        elapsed = time.time() - self._last_request_time
+        if elapsed < self.min_interval:
+            time.sleep(self.min_interval - elapsed)
+        self._last_request_time = time.time()
+
+
+class HTTPSession:
+    """HTTP session with caching support using requests_cache."""
+
+    def __init__(
+        self,
+        cache_name: Path | None = None,
+        rate_limiter: RateLimiter | None = None,
+        timeout: int = 30,
+        expire_after: int = 3600,
+    ):
+        """Initialize the cached session.
+
+        Args:
+            cache_name: Path to the cache file (without extension). Defaults to .scrapers_cache/scraping_cache.
+            rate_limiter: Rate limiter instance. Uses default if not provided.
+            timeout: Request timeout in seconds.
+            expire_after: Cache expiration time in seconds (default: 1 hour).
+        """
+        cache_path = cache_name or DEFAULT_CACHE_NAME
+        self.cache_name = str(cache_path)
+        self.rate_limiter = rate_limiter or RateLimiter()
+        self.timeout = timeout
+        self.expire_after = expire_after
+
+        # Create session with caching and retry strategy
+        self.session = requests_cache.CachedSession(
+            cache_name=self.cache_name,
+            backend="sqlite",
+            expire_after=expire_after,
+        )
+        retry_strategy = Retry(
+            total=3,
+            backoff_factor=1,
+            status_forcelist=[429, 500, 502, 503, 504],
+        )
+        adapter = HTTPAdapter(max_retries=retry_strategy)
+        self.session.mount("http://", adapter)
+        self.session.mount("https://", adapter)
+
+    def get(self, url: str, params: dict | None = None) -> str:
+        """Fetch a URL with rate limiting and caching."""
+        # Fetch from network (uses cache if available)
+        try:
+            response = self.session.get(
+                url,
+                params=params,
+                timeout=self.timeout,
+                headers={"User-Agent": "Mozilla/5.0 (SpoolmanDB Scraper; +https://github.com/spoolmandb/spoolmandb)"},
+            )
+            response.raise_for_status()
+
+            # Only apply rate limiting for actual network requests, not cached responses
+            if not getattr(response, "from_cache", False):
+                self.rate_limiter.wait()
+
+            return response.text
+
+        except requests.RequestException as e:
+            raise ScrapingError(f"Failed to fetch {url}: {e}") from e
+
+    def get_json(self, url: str, params: dict | None = None) -> dict:
+        """Fetch a URL and parse JSON response."""
+        content = self.get(url, params)
+        try:
+            import json
+
+            return json.loads(content)
+        except Exception as e:
+            raise ScrapingError(f"Failed to parse JSON from {url}: {e}") from e
+
+    def get_soup(self, url: str, params: dict | None = None) -> Any:
+        """Fetch a URL and return BeautifulSoup parsed HTML."""
+        from bs4 import BeautifulSoup
+
+        content = self.get(url, params)
+        return BeautifulSoup(content, "html.parser")
+
+
+class ScrapingError(Exception):
+    """Exception raised for scraping errors."""
+
+    pass
+
+
+def normalize_url(base_url: str, relative_url: str) -> str:
+    """Normalize a relative URL to absolute."""
+    return urljoin(base_url, relative_url)
+
+
+def extract_text(element: Any, default: str = "") -> str:
+    """Safely extract text from a BeautifulSoup element."""
+    if element is None:
+        return default
+    return element.get_text(strip=True)
