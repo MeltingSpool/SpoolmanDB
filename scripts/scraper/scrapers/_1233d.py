@@ -192,6 +192,18 @@ class _123DScraper(BaseScraper):
     # Colour names that mean the filament is at least partly see-through.
     TRANSLUCENT_COLOR_PREFIXES = ("transparent", "clear")
 
+    # Surface properties the manufacturer states in its product descriptions
+    # rather than in the specification table, which has no row for any of them.
+    # The contributing guide asks for `finish` only where the manufacturer
+    # states it, so each value is matched against the product's own words.
+    # A "semi-matte" finish is not a matte one, so the qualifier is excluded;
+    # "low-gloss" describes a matte finish and is kept away from `glossy`.
+    SURFACE_PROPERTIES = {
+        "fill": {"carbon fiber": r"carbon fib", "glass fiber": r"glass fib", "wood": r"\bwood\b"},
+        "finish": {"matte": r"(?<!semi-)\bmatte\b|non-reflective", "glossy": r"\bglossy\b|gloss finish"},
+        "pattern": {"marble": r"\bmarble\b|natural stone", "sparkle": r"\bsparkle\b|\bglitter\b"},
+    }
+
     # ------------------------------------------------------------------
     # Specification table
     # ------------------------------------------------------------------
@@ -382,6 +394,20 @@ class _123DScraper(BaseScraper):
     def _is_translucent_color(self, name: str) -> bool:
         """Return True when a colour name says the filament is see-through."""
         return name.lower().startswith(self.TRANSLUCENT_COLOR_PREFIXES)
+
+    def _surface_properties(self, description: str) -> dict:
+        """Return the surface properties stated in a product description.
+
+        Each field takes the first value the manufacturer's words match, since
+        the catalog records one per filament.
+        """
+        properties: dict = {}
+        for field, values in self.SURFACE_PROPERTIES.items():
+            for value, pattern in values.items():
+                if re.search(pattern, description or "", re.IGNORECASE):
+                    properties[field] = value
+                    break
+        return properties
 
     def _color_swatch(self, handle: str, name: str) -> str | list[str] | None:
         """Look up the swatch for a formatted colour name.
@@ -616,7 +642,12 @@ class _123DScraper(BaseScraper):
             extruder_temp_range = self._parse_temp_range(specs.get("Nozzle Temp Range", ""))
             bed_temp_range = self._parse_temp_range(specs.get("Heated Bed Temp", ""))
             bed_temp = None if bed_temp_range else self._parse_single_temp(specs.get("Heated Bed Temp", ""))
-            attributes = self.PRODUCT_ATTRIBUTES.get(handle, {})
+            # The attributes the product line carries, plus whichever surface
+            # properties the description states.
+            attributes = {
+                **self.PRODUCT_ATTRIBUTES.get(handle, {}),
+                **self._surface_properties(product.get("body_html", "")),
+            }
 
             for variant in product.get("variants", []):
                 if variant["weight"] is None or variant["diameter"] is None:
