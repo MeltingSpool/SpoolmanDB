@@ -118,7 +118,9 @@
           "sku": ["DHM00159"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "fill": "carbon fiber",
+      "finish": "matte"
     },
     {
       "name": "{color_name}",
@@ -315,7 +317,8 @@
           "sku": ["DHM00062"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "pattern": "sparkle"
     },
     {
       "name": "{color_name}",
@@ -376,7 +379,8 @@
           "sku": ["DHM00237"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "fill": "carbon fiber"
     },
     {
       "name": "{color_name}",
@@ -399,7 +403,8 @@
           "sku": ["DHM00238"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "fill": "carbon fiber"
     },
     {
       "name": "{color_name}",
@@ -422,7 +427,8 @@
           "sku": ["DHM00208"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "fill": "carbon fiber"
     },
     {
       "name": "{color_name}",
@@ -814,7 +820,8 @@
           "sku": ["DHM00243"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "matte"
     },
     {
       "name": "Transparent {color_name}",
@@ -901,7 +908,9 @@
           "sku": ["DHM00112"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "fill": "carbon fiber",
+      "finish": "matte"
     },
     {
       "name": "Chameleon {color_name}",
@@ -1002,7 +1011,8 @@
           "sku": ["DHM00253"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "glossy"
     },
     {
       "name": "{color_name}",
@@ -1140,7 +1150,8 @@
           "sku": ["DHM00006"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "glossy"
     },
     {
       "name": "{color_name}",
@@ -1218,7 +1229,8 @@
           "sku": ["DHM00030"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "glossy"
     },
     {
       "name": "{color_name}",
@@ -1266,7 +1278,8 @@
           "sku": ["DHM00184"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "glossy"
     },
     {
       "name": "{color_name}",
@@ -1304,7 +1317,8 @@
           "sku": ["DHM00188"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "glossy"
     },
     {
       "name": "Glow-in-the-Dark {color_name}",
@@ -1439,7 +1453,8 @@
           "sku": ["DHM00090"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "matte"
     },
     {
       "name": "Marble {color_name}",
@@ -1467,7 +1482,8 @@
           "sku": ["DHM00111"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "pattern": "marble"
     },
     {
       "name": "Matte {color_name}",
@@ -1525,7 +1541,8 @@
           "sku": ["DHM00107"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "matte"
     },
     {
       "name": "Pastel {color_name}",
@@ -1588,7 +1605,8 @@
           "sku": ["DHM00053"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "matte"
     },
     {
       "name": "Pro {color_name}",
@@ -1734,7 +1752,8 @@
           "sku": ["DHM00078"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "glossy"
     },
     {
       "name": "Satin Rainbow {color_name}",
@@ -1783,7 +1802,8 @@
           "sku": ["DHM00116"]
         }
       ],
-      "country_of_origin": "GB"
+      "country_of_origin": "GB",
+      "finish": "glossy"
     },
     {
       "name": "Thermoactive {color_name}",
