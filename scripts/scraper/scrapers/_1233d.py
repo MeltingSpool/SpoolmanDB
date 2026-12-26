@@ -73,87 +73,26 @@ class _123DScraper(BaseScraper):
     def __init__(self):
         """Initialize the scraper."""
         self.session = HTTPSession()
+        self._swatches: dict[str, tuple[str, str | list[str]]] | None = None
 
-    # ------------------------------------------------------------------
-    # Colours
-    # ------------------------------------------------------------------
+    # The manufacturer publishes a colour swatch for every colour it sells, in
+    # a stylesheet its product pages load. That sheet is the manufacturer's own
+    # colour code, which is what the contributing guide asks for, so the colours
+    # are read from there rather than carried in a table here.
+    SWATCH_STYLESHEET_URL = "https://www.123-3d.co.uk/cdn/shop/t/7/assets/swatches.css"
 
-    # Manufacturer colour swatches. 123-3D does not publish HEX values, so
-    # these are carried over from the catalog's existing 123-3D entries.
-    COLOR_SWATCHES = {
-        "Anthracite": "33373B",
-        "Antique Gold": "D0AD49",
-        "Beige": "D8C7A0",
-        "Black": "1A1A1A",
-        "Blonde Beer": "D9B877",
-        "Blue": "1565C0",
-        "Bronze": "CD7F32",
-        "Brown": "6D4C2F",
-        "Brown-Green": "446C31",
-        "Champagne Gold": "DBBC5C",
-        "Copper": "B87333",
-        "Cream White": "FFFCF4",
-        "Dark Beer": "C9A36B",
-        "Dark Blue": "0D3F77",
-        "Dark Green": "1D4E1F",
-        "Dark Grey": "626262",
-        "Ebony": "1B1A19",
-        "Gold": "D4AF37",
+    SWATCH_RULE_PATTERN = re.compile(r"((?:\[data-swatch[^]]*\]\s*,?\s*)+)\{([^}]*)\}")
+    SWATCH_COLOR_PATTERN = re.compile(r"--swatch-color\s*:\s*#([0-9A-Fa-f]{6})")
+    SWATCH_IMAGE_PATTERN = re.compile(r"--swatch-image\s*:\s*linear-gradient\(([^)]*)\)")
+    SWATCH_KEY_PATTERN = re.compile(r"\[data-swatch\s*=\s*[\"']?([^\"'\]]+?)[\"']?\s*\]")
+
+    # Two colours the stylesheet does not define under the name the catalog
+    # uses. "Blonde beer" is spelled "blonde bear" in the sheet, and the
+    # glow-in-the-dark TPU products carry no swatch markup at all; both take
+    # the swatch the manufacturer publishes for the same colour elsewhere.
+    COLOR_SWATCH_FALLBACKS = {
+        "Blonde beer": "D9B877",
         "Glow in the Dark": "7FFF24",
-        "Green": "2E7D32",
-        "Grey": "9E9E9E",
-        "Ice Blue": "5995D3",
-        "Khaki Grey": "9D9782",
-        "Light Blue": "00B7D4",
-        "Light Brown": "A08B78",
-        "Light Brown/Algae": "A08B78",
-        "Light Brown/Wood": "A08B78",
-        "Light Grey": "C0C0C0",
-        "Light Pink": "F16DB4",
-        "Lime Green": "7FFF24",
-        "Magenta": "D81B8C",
-        "Navy Blue": "17509A",
-        "Neutral": "D8D2C6",
-        "Nude": "E6DBBC",
-        "Oak Wood": "9C6B3F",
-        "Orange": "F57C00",
-        "Pink": "F16DB4",
-        "Purple": "7B1FA2",
-        "Red": "D0021B",
-        "Rose Gold": "DAA15B",
-        "Salmon": "F08070",
-        "Sand": "D8C18B",
-        "Silver": "C0C0C0",
-        "Sky Blue": "8AB2E0",
-        "Snow White": "FEFEFE",
-        "Strawberry Pink": "E5879E",
-        "Sulphur Yellow": "EEC92A",
-        "Transparent": "EAF2FB",
-        "Transparent Blue": "6096D5",
-        "Transparent Green": "70A678",
-        "Transparent Orange": "F1A558",
-        "Transparent Red": "D95669",
-        "Transparent Yellow": "F1D567",
-        "White": "FFFFFF",
-        "Yellow": "F5C518",
-        "Yellow-Green": "749629",
-        "Yellow/Green": "749629",
-    }
-
-    # Swatches the lookup above cannot reproduce, because the manufacturer
-    # reuses one colour name for different shades: Chameleon's "Pink" is a
-    # brighter pink than the standalone "Pink", and "Yellow / Green" is one
-    # colour where "Yellow green" is two. Keyed by product handle so the
-    # ambiguity is resolved the way the manufacturer meant it.
-    COLOR_SWATCH_OVERRIDES = {
-        ("123-3d-filament-pla-chameleon", "Green/Pink"): ["2E7D32", "E91E8C"],
-        ("123-3d-filament-pla-chameleon", "Pink/Blue"): ["E91E8C", "17509A"],
-        ("123-3d-filament-pla-chameleon", "Pink/Yellow-Green"): ["E91E8C", "749629"],
-        ("123-3d-filament-pla-chameleon", "Purple/Green"): ["7B1FA2", "287569"],
-        ("123-3d-filament-pla-chameleon", "Purple/Pink"): ["7B1FA2", "F4A6C0"],
-        ("123-3d-filament-pla-chameleon", "Red/Yellow"): ["E85109", "F5C518"],
-        ("123-3d-filament-pla-chameleon", "Yellow/Green"): ["F5C518", "748B2D"],
-        ("123-3d-filament-pla-thermoactive-red-1-75-mm-1-kg", "Red"): ["EEEEEE", "D0021B"],
     }
 
     # ------------------------------------------------------------------
@@ -324,13 +263,15 @@ class _123DScraper(BaseScraper):
         "Thermoactive" behind and "Transparent Clear" leaves nothing.
         """
         joined = " ".join(fragments)
-        for name in sorted(self.COLOR_SWATCHES, key=len, reverse=True):
+        for name in self._color_names():
             # The catalog may hyphenate a colour the manufacturer spaces
-            # ("Glow in the Dark" vs "Glow-in-the-Dark").
+            # ("Glow in the Dark" vs "Glow-in-the-Dark"). The match is taken
+            # from the title rather than from the stylesheet's spelling, since
+            # the title is what the manufacturer wrote about this product.
             match = re.search(r"\b" + re.escape(name).replace(r"\ ", r"[-\s]") + r"\b", joined, re.IGNORECASE)
             if match:
                 start = len(joined[: match.start()].split())
-                return " ".join(fragments[:start]), name
+                return " ".join(fragments[:start]), match.group(0)
         return joined, None
 
     @staticmethod
@@ -347,21 +288,15 @@ class _123DScraper(BaseScraper):
     def _format_color_name(self, raw: str) -> str:
         """Format a manufacturer colour name for the catalog.
 
-        "Dark grey" becomes "Dark Grey". A name the manufacturer already
-        publishes as one colour keeps its spelling — "Rose gold" is a single
-        colour — while two published colours spelled out in full become a
-        multi-colour name, so "Red orange" becomes "Red/Orange".
+        "Dark grey" becomes "Dark Grey". The swatch says how many colours the
+        name covers: a name the manufacturer publishes as one colour keeps its
+        spelling, so "Rose gold" is "Rose Gold", while a name published as a
+        gradient covers several, and they are joined the way the catalog writes
+        a multi-colour name, so "Red / green" becomes "Red/Green".
         """
-        formatted = "/".join(self._title_case(segment.strip()) for segment in raw.split("/"))
-
-        if formatted in self.COLOR_SWATCHES:
-            return formatted
-
-        words = formatted.split()
-        if len(words) > 1 and all(word in self.COLOR_SWATCHES for word in words):
-            return "/".join(words)
-
-        return formatted
+        if isinstance(self._color_swatch(raw), list):
+            return "/".join(self._title_case(segment.strip()) for segment in raw.split("/"))
+        return self._title_case(raw.strip())
 
     def _name_attributes(self, text: str) -> dict:
         """Return the attributes implied by the words in a product line or a colour name."""
@@ -386,24 +321,75 @@ class _123DScraper(BaseScraper):
                     break
         return properties
 
-    def _color_swatch(self, handle: str, name: str) -> str | list[str] | None:
-        """Look up the swatch for a formatted colour name.
+    def _color_swatch(self, name: str) -> str | list[str] | None:
+        """Look up the swatch the manufacturer publishes for a colour name.
 
-        A multi-colour name is split and each part looked up, so
-        "Green/Blue" becomes two swatches.
+        The name is the one the manufacturer writes in its own product option,
+        which is how the stylesheet is keyed.
         """
-        override = self.COLOR_SWATCH_OVERRIDES.get((handle, name))
-        if override:
-            return override
+        swatch = self._load_swatches().get(name.strip().casefold())
+        return swatch[1] if swatch else None
 
-        if name in self.COLOR_SWATCHES:
-            return self.COLOR_SWATCHES[name]
+    def _load_swatches(self) -> dict[str, tuple[str, str | list[str]]]:
+        """Read the manufacturer's colour swatches from its stylesheet.
 
-        parts = name.split("/")
-        if len(parts) > 1 and all(part in self.COLOR_SWATCHES for part in parts):
-            return [self.COLOR_SWATCHES[part] for part in parts]
+        Returns a mapping from a lower-cased colour name to the name as the
+        manufacturer writes it and its swatch: one HEX where the name is a
+        single colour, and a list of them where the name is a gradient of
+        several. The colors the stylesheet does not define are carried through
+        from the catalog.
+        """
+        if self._swatches is not None:
+            return self._swatches
+
+        swatches: dict[str, tuple[str, str | list[str]]] = {
+            name.casefold(): (name, hex) for name, hex in self.COLOR_SWATCH_FALLBACKS.items()
+        }
+        try:
+            stylesheet = self.session.get(self.SWATCH_STYLESHEET_URL)
+        except ScrapingError as e:
+            print(f"  Warning: could not fetch the colour stylesheet: {e}")
+            self._swatches = swatches
+            return swatches
+
+        for selectors, declaration in self.SWATCH_RULE_PATTERN.findall(stylesheet):
+            swatch = self._parse_swatch(declaration)
+            if not swatch:
+                continue
+            # One declaration can serve several spellings of the same colour,
+            # so each selector it is written against is recorded.
+            for key in self.SWATCH_KEY_PATTERN.findall(selectors):
+                swatches[key.strip().casefold()] = (key.strip(), swatch)
+
+        self._swatches = swatches
+        return swatches
+
+    @staticmethod
+    def _parse_swatch(declaration: str) -> str | list[str] | None:
+        """Read one swatch declaration into a HEX, or a list of them."""
+        single = _123DScraper.SWATCH_COLOR_PATTERN.search(declaration)
+        if single:
+            return single.group(1).upper()
+
+        gradient = _123DScraper.SWATCH_IMAGE_PATTERN.search(declaration)
+        if gradient:
+            # A gradient repeats each colour as it stops, so the same HEX
+            # appears twice per band; keep each colour once, in order.
+            colours: list[str] = []
+            for digit in re.findall(r"#([0-9A-Fa-f]{6})", gradient.group(1)):
+                if digit.upper() not in colours:
+                    colours.append(digit.upper())
+            return colours or None
 
         return None
+
+    def _color_names(self) -> list[str]:
+        """Every colour name the manufacturer publishes, longest first.
+
+        The longest name is checked first so that a compound colour wins over
+        one of the names inside it, and the name is not cut short.
+        """
+        return sorted((name.casefold() for name in self._load_swatches()), key=len, reverse=True)
 
     def _default_density(self, material: str) -> float | None:
         """Look up a material's default density in materials.json.
@@ -520,15 +506,23 @@ class _123DScraper(BaseScraper):
             )
 
             variants = []
+            swatches: dict[str, str | list[str]] = {}
             for variant in product.get("variants", []):
-                raw_color = ""
-                if color_position:
-                    raw_color = self._format_color_name(variant.get(f"option{color_position}", ""))
-                if not raw_color or raw_color.lower() == "default title":
-                    # Already formatted: it came from the color name table
-                    raw_color = title_color or ""
-                if not raw_color:
+                # The colour is an option value where the product publishes one,
+                # and the colour words in the title where it does not. The
+                # stylesheet is keyed by the manufacturer's own wording, so the
+                # swatch is read against that wording rather than the formatted
+                # name the catalog records.
+                option_color = variant.get(f"option{color_position}", "") if color_position else ""
+                if option_color and option_color.lower() != "default title":
+                    color = self._format_color_name(option_color)
+                    published = option_color
+                else:
+                    color, published = title_color or "", title_color or ""
+                if not color:
                     continue
+
+                swatches.setdefault(color, self._color_swatch(published))
 
                 weight = None
                 if weight_position:
@@ -544,7 +538,7 @@ class _123DScraper(BaseScraper):
 
                 variants.append(
                     {
-                        "color": raw_color,
+                        "color": color,
                         "weight": weight,
                         "diameter": diameter,
                         "sku": variant.get("sku") or None,
@@ -561,9 +555,8 @@ class _123DScraper(BaseScraper):
                     continue
                 seen.add(variant["color"].lower())
                 color = {"name": variant["color"]}
-                swatch = self._color_swatch(handle, variant["color"])
-                if swatch:
-                    color["hex"] = swatch
+                if swatches.get(variant["color"]):
+                    color["hex"] = swatches[variant["color"]]
                 color.update(self._name_attributes(variant["color"]))
                 if variant["sku"]:
                     color["sku"] = [variant["sku"]]
@@ -608,8 +601,10 @@ class _123DScraper(BaseScraper):
         groups: dict[tuple, dict] = {}
 
         for product in products:
-            handle = product.get("handle", "")
             specs = product.get("specs") or {}
+            # The swatches were resolved while the product was parsed, against
+            # the manufacturer's own wording; read them back from there.
+            swatches = {color["name"]: color.get("hex") for color in product.get("colors", [])}
             material = product["material"]
             product_line = product.get("product_line") or ""
             name_pattern = f"{product_line} {{color_name}}" if product_line else "{color_name}"
@@ -665,9 +660,8 @@ class _123DScraper(BaseScraper):
                 group["seen"].add(name.lower())
 
                 color = {"name": name}
-                swatch = self._color_swatch(handle, name)
-                if swatch:
-                    color["hex"] = swatch
+                if swatches.get(name):
+                    color["hex"] = swatches[name]
                 color.update(self._name_attributes(name))
                 if variant["sku"]:
                     color["sku"] = [variant["sku"]]
