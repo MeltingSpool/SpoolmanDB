@@ -160,37 +160,19 @@ class _123DScraper(BaseScraper):
     # Editorial attributes
     # ------------------------------------------------------------------
 
-    # Attributes the website publishes as prose rather than as data. Keyed by
-    # product handle and carried over from the catalog's existing entries.
-    PRODUCT_ATTRIBUTES = {
-        "123-3d-pla-glow-in-the-dark": {"glow": True},
-        "123-3d-pla-transparent": {"translucent": True},
-        "123-3d-pla-satin-rainbow": {"multi_color_direction": "longitudinal"},
-        "123-3d-filament-pla-thermoactive-red-1-75-mm-1-kg": {"multi_color_direction": "thermal"},
+    # Attributes implied by a word in the product line or in a colour name.
+    # The manufacturer names its product lines after what they do, so these are
+    # read off the name rather than keyed by product handle: "Glow-in-the-Dark",
+    # "Transparent", "Satin Rainbow", "Thermoactive" and "Chameleon" each say
+    # what the filament is.
+    NAME_ATTRIBUTES = {
+        "glow": {"glow": True},
+        "transparent": {"translucent": True},
+        "clear": {"translucent": True},
+        "rainbow": {"multi_color_direction": "longitudinal"},
+        "chameleon": {"multi_color_direction": "longitudinal"},
+        "thermoactive": {"multi_color_direction": "thermal"},
     }
-
-    # The same, for a product's colours rather than for the product itself.
-    # Chameleon is sold as fixed pairs of colours, and it is each pair that
-    # changes along the length of the print. These apply only to the paired
-    # colourways: the direction says nothing about a single-colour option, and
-    # Chameleon's "Rose Gold" is sold on its own.
-    PRODUCT_COLOR_ATTRIBUTES = {
-        "123-3d-filament-pla-chameleon": {"multi_color_direction": "longitudinal"},
-    }
-
-    # The same, for a single colour within an otherwise ordinary product. A
-    # colour named after transparency is marked as such; the rest are carried
-    # over because the manufacturer marks some but not all of them.
-    COLOR_ATTRIBUTES = {
-        ("123-3d-filament-petg-transparent", "Blue"): {"translucent": True},
-        ("123-3d-filament-petg-transparent", "Red"): {"translucent": True},
-        ("123-3d-filament-petg-transparent", "Yellow"): {"translucent": True},
-        ("123-3d-tpu-85a-glow-in-the-dark", "Glow in the Dark"): {"glow": True},
-        ("123-3d-tpu-98a-glow-in-the-dark", "Glow in the Dark"): {"glow": True},
-    }
-
-    # Colour names that mean the filament is at least partly see-through.
-    TRANSLUCENT_COLOR_PREFIXES = ("transparent", "clear")
 
     # Surface properties the manufacturer states in its product descriptions
     # rather than in the specification table, which has no row for any of them.
@@ -381,19 +363,14 @@ class _123DScraper(BaseScraper):
 
         return formatted
 
-    def _color_attributes(self, handle: str, name: str) -> dict:
-        """Return the attributes that apply to a single colour of a product."""
-        attributes = {}
-        if "/" in name:
-            attributes.update(self.PRODUCT_COLOR_ATTRIBUTES.get(handle, {}))
-        attributes.update(self.COLOR_ATTRIBUTES.get((handle, name), {}))
-        if self._is_translucent_color(name):
-            attributes.setdefault("translucent", True)
+    def _name_attributes(self, text: str) -> dict:
+        """Return the attributes implied by the words in a product line or a colour name."""
+        lowered = (text or "").lower()
+        attributes: dict = {}
+        for word, implied in self.NAME_ATTRIBUTES.items():
+            if word in lowered:
+                attributes.update(implied)
         return attributes
-
-    def _is_translucent_color(self, name: str) -> bool:
-        """Return True when a colour name says the filament is see-through."""
-        return name.lower().startswith(self.TRANSLUCENT_COLOR_PREFIXES)
 
     def _surface_properties(self, description: str) -> dict:
         """Return the surface properties stated in a product description.
@@ -587,7 +564,7 @@ class _123DScraper(BaseScraper):
                 swatch = self._color_swatch(handle, variant["color"])
                 if swatch:
                     color["hex"] = swatch
-                color.update(self._color_attributes(handle, variant["color"]))
+                color.update(self._name_attributes(variant["color"]))
                 if variant["sku"]:
                     color["sku"] = [variant["sku"]]
                 colors.append(color)
@@ -642,10 +619,10 @@ class _123DScraper(BaseScraper):
             extruder_temp_range = self._parse_temp_range(specs.get("Nozzle Temp Range", ""))
             bed_temp_range = self._parse_temp_range(specs.get("Heated Bed Temp", ""))
             bed_temp = None if bed_temp_range else self._parse_single_temp(specs.get("Heated Bed Temp", ""))
-            # The attributes the product line carries, plus whichever surface
-            # properties the description states.
+            # The attributes the product line's own name implies, plus whichever
+            # surface properties the description states.
             attributes = {
-                **self.PRODUCT_ATTRIBUTES.get(handle, {}),
+                **self._name_attributes(product_line),
                 **self._surface_properties(product.get("body_html", "")),
             }
 
@@ -691,7 +668,7 @@ class _123DScraper(BaseScraper):
                 swatch = self._color_swatch(handle, name)
                 if swatch:
                     color["hex"] = swatch
-                color.update(self._color_attributes(handle, name))
+                color.update(self._name_attributes(name))
                 if variant["sku"]:
                     color["sku"] = [variant["sku"]]
                 group["colors"].append(color)
