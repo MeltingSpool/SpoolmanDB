@@ -33,8 +33,8 @@ class _123DScraper(BaseScraper):
     # 123-3D is a UK manufacturer and every filament it sells is made there.
     COUNTRY_OF_ORIGIN = "GB"
 
-    # Base materials, longest first so "PCTG" is not read as "PETG" and "PA12"
-    # is not read as "PA".
+    # Base materials. The longest names come first so that "PCTG" is not read
+    # as "PETG" and "PA12" as "PA".
     BASE_MATERIALS = [
         "PCTG",
         "PETG",
@@ -58,9 +58,8 @@ class _123DScraper(BaseScraper):
     }
 
     # Modifiers that are part of the material rather than the product line:
-    # fibre additives and TPU shore hardness are spelled with a hyphen,
+    # fibre additives and TPU shore hardness join with a hyphen,
     # flame-retardant and anti-static grades with a plus.
-    HYPHEN_MODIFIERS = ("CF", "GF")
     PLUS_MODIFIERS = ("FR", "ESD")
     MODIFIER_PATTERN = re.compile(r"^(CF\d*|GF\d*|FR|ESD|\d+[AD])$")
 
@@ -190,12 +189,6 @@ class _123DScraper(BaseScraper):
         """Read a single temperature out of a string such as "110 °C"."""
         match = re.search(r"(\d+)", value or "")
         return int(match.group(1)) if match else None
-
-    @staticmethod
-    def _parse_tolerance(value: str) -> float | None:
-        """Read a diameter tolerance out of a string such as "+/- 0.05 mm"."""
-        match = re.search(r"(\d+(?:\.\d+)?)", value or "")
-        return float(match.group(1)) if match else None
 
     # ------------------------------------------------------------------
     # Material and product line
@@ -610,7 +603,9 @@ class _123DScraper(BaseScraper):
             name_pattern = f"{product_line} {{color_name}}" if product_line else "{color_name}"
 
             density = self._parse_number(specs.get("Density", ""))
-            tolerance = self._parse_tolerance(specs.get("Max Deviation", ""))
+            # The tolerance is published as "+/- 0.05 mm", so the number is the
+            # same reading as any other specification value.
+            tolerance = self._parse_number(specs.get("Max Deviation", ""))
             extruder_temp_range = self._parse_temp_range(specs.get("Nozzle Temp Range", ""))
             bed_temp_range = self._parse_temp_range(specs.get("Heated Bed Temp", ""))
             bed_temp = None if bed_temp_range else self._parse_single_temp(specs.get("Heated Bed Temp", ""))
