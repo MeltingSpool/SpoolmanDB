@@ -73,6 +73,7 @@ class _123DScraper(BaseScraper):
         """Initialize the scraper."""
         self.session = HTTPSession()
         self._swatches: dict[str, tuple[str, str | list[str]]] | None = None
+        self._densities: dict[str, float] | None = None
 
     # The manufacturer publishes a colour swatch for every colour it sells, in
     # a stylesheet its product pages load. That sheet is the manufacturer's own
@@ -384,20 +385,35 @@ class _123DScraper(BaseScraper):
         """
         return sorted((name.casefold() for name in self._load_swatches()), key=len, reverse=True)
 
-    def _default_density(self, material: str) -> float | None:
-        """Look up a material's default density in materials.json.
+    def _default_densities(self) -> dict[str, float]:
+        """Read the default densities from materials.json.
 
         Used when the manufacturer does not publish a density, as the
-        contributing guide asks for.
+        contributing guide asks for. The file is read once per run.
         """
+        if self._densities is not None:
+            return self._densities
+
         try:
             with (ROOT / "materials.json").open("r", encoding="utf-8") as f:
                 materials = json.load(f)
         except (OSError, ValueError):
-            return None
+            self._densities = {}
+            return self._densities
 
-        densities = {entry["material"]: entry["density"] for entry in materials if "density" in entry}
-        for candidate in (material, material.split("+")[0], material.split("-")[0]):
+        self._densities = {
+            entry["material"]: entry["density"] for entry in materials if "material" in entry and "density" in entry
+        }
+        return self._densities
+
+    def _default_density(self, material: str) -> float | None:
+        """Look up a material's default density in materials.json.
+
+        A blend or an additive grade falls back to the density of the plastic
+        it is made from, so "PLA-CF10" is covered by "PLA".
+        """
+        densities = self._default_densities()
+        for candidate in (material, re.split(r"[-+]", material)[0]):
             if candidate in densities:
                 return densities[candidate]
         return None
