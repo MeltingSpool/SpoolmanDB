@@ -28,7 +28,7 @@ from scripts.scraper.lib.scraper_list import get_scraper, list_scrapers  # noqa:
 from scripts.scraper.lib.update import (  # noqa: E402
     load_existing_data,
     save_filament_data,
-    update_local_data as merge_filament_data,
+    update_local_data,
 )
 
 
@@ -104,8 +104,12 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False, verbose: 
     }
 
 
-def update_local_data(scraper: Any, results: dict, dry_run: bool = False) -> dict:
-    """Update local filament data with scraped information.
+def update_local_catalog(scraper: Any, results: dict, dry_run: bool = False) -> dict:
+    """Update the catalog on disk with scraped information.
+
+    This is the step that touches the filesystem: it loads the manufacturer's
+    file, merges into it with ``lib.update.update_local_data``, and saves the
+    result. The merge itself is a pure function and does no I/O.
 
     Args:
         scraper: Scraper instance
@@ -117,7 +121,7 @@ def update_local_data(scraper: Any, results: dict, dry_run: bool = False) -> dic
     """
     print("Updating local data...")
 
-    updated_data = merge_filament_data(results["filament_entries"], load_existing_data(scraper.manufacturer_name))
+    updated_data = update_local_data(results["filament_entries"], load_existing_data(scraper.manufacturer_name))
 
     if dry_run:
         print("  - Dry run: not saving changes")
@@ -205,7 +209,7 @@ Available scrapers:
 
             # Update local data (default behavior unless --dry-run)
             if not args.dry_run:
-                updated_data = update_local_data(scraper, results, dry_run=False)
+                updated_data = update_local_catalog(scraper, results, dry_run=False)
             else:
                 updated_data = None
 
