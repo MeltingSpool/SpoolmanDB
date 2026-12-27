@@ -6,29 +6,38 @@ temperature ranges and diameter tolerance — are not published in that feed, so
 they are read from the "Product Specifications" table on each product page.
 """
 
-import json
 import re
 
-# Import from lib (helper modules)
-from scripts.scraper.lib.http_client import HTTPSession, ScrapingError, normalize_url
-from scripts.scraper.lib.path import ROOT
+from scripts.scraper.lib.Base import FilamentEntry, ScrapedProduct
+from scripts.scraper.lib.http_client import ScrapingError
+from scripts.scraper.lib.materials import default_density
+from scripts.scraper.lib.parse import (
+    parse_diameter,
+    parse_number,
+    parse_spec_table,
+    parse_temp_range,
+    parse_temperature,
+    parse_weight_grams,
+)
+from scripts.scraper.lib.ShopifyBase import ShopifyScraperBase
 
-# Import from scrapers package (types defined here to avoid circular imports)
-from scripts.scraper.scrapers import BaseScraper, FilamentEntry, ScrapedProduct
 
-
-class _123DScraper(BaseScraper):
+class _123DScraper(ShopifyScraperBase):
     """Scraper for 123-3D (https://www.123-3d.co.uk).
 
-    Uses the Shopify Storefront API to scrape product data.
+    The storefront is Shopify, so the product catalogue comes from the base
+    class's ``products.json`` reader and only the parts that are specific to
+    this manufacturer — which products are filament, and where the physical
+    properties are published — are implemented here.
     """
 
     manufacturer_name = "123-3D"
     base_url = "https://www.123-3d.co.uk"
 
-    # API endpoints
-    COLLECTION_PRODUCTS_URL = "https://www.123-3d.co.uk/collections/filament/products.json"
-    VENDOR_NAME = "123-3D"
+    # The manufacturer's filament collection, filtered down to its own products
+    # (the collection also lists accessories from other manufacturers).
+    COLLECTION = "filament"
+    shopify_vendor = "123-3D"
 
     # 123-3D is a UK manufacturer and every filament it sells is made there.
     COUNTRY_OF_ORIGIN = "GB"
@@ -63,17 +72,9 @@ class _123DScraper(BaseScraper):
     PLUS_MODIFIERS = ("FR", "ESD")
     MODIFIER_PATTERN = re.compile(r"^(CF\d*|GF\d*|FR|ESD|\d+[AD])$")
 
-    # The "Product Specifications" table on a product page.
-    SPEC_TABLE_PATTERN = re.compile(r"(?s)<table[^>]*>(.*?)</table>")
-    SPEC_ROW_PATTERN = re.compile(r"(?s)<tr[^>]*>(.*?)</tr>")
-    SPEC_CELL_PATTERN = re.compile(r"(?s)<t[dh][^>]*>(.*?)</t[dh]>")
-    SPEC_TAG_PATTERN = re.compile(r"(?s)<[^>]+>")
-
-    def __init__(self):
-        """Initialize the scraper."""
-        self.session = HTTPSession()
-        self._swatches: dict[str, tuple[str, str | list[str]]] | None = None
-        self._densities: dict[str, float] | None = None
+    # ------------------------------------------------------------------
+    # Colour swatches
+    # ------------------------------------------------------------------
 
     # The manufacturer publishes a colour swatch for every colour it sells, in
     # a stylesheet its product pages load. That sheet is the manufacturer's own
@@ -85,6 +86,9 @@ class _123DScraper(BaseScraper):
     SWATCH_COLOR_PATTERN = re.compile(r"--swatch-color\s*:\s*#([0-9A-Fa-f]{6})")
     SWATCH_IMAGE_PATTERN = re.compile(r"--swatch-image\s*:\s*linear-gradient\(([^)]*)\)")
     SWATCH_KEY_PATTERN = re.compile(r"\[data-swatch\s*=\s*[\"']?([^\"'\]]+?)[\"']?\s*\]")
+
+    # The stylesheet is fetched and parsed once, then kept for the rest of the run.
+    _swatches: dict[str, tuple[str, str | list[str]]] | None = None
 
     # Two colours the stylesheet does not define under the name the catalog
     # uses. "Blonde beer" is spelled "blonde bear" in the sheet, and the
@@ -133,63 +137,16 @@ class _123DScraper(BaseScraper):
         """Read the "Product Specifications" table from a product page.
 
         Returns a mapping of label to value, empty when the page cannot be
-        fetched or publishes no table.
+        fetched or publishes no table. A product page that will not load is not
+        a reason to drop the product: its colours and sizes are still known.
         """
-        url = normalize_url(self.base_url, f"/products/{handle}")
         try:
-            html = self.session.get(url)
+            html = self.fetch_product_html(handle)
         except ScrapingError as e:
             print(f"  Warning: could not fetch specifications for {handle}: {e}")
             return {}
 
-        specs: dict[str, str] = {}
-        for table in self.SPEC_TABLE_PATTERN.finditer(html):
-            for row in self.SPEC_ROW_PATTERN.finditer(table.group(1)):
-                cells = [
-                    re.sub(r"\s+", " ", self.SPEC_TAG_PATTERN.sub("", cell)).strip()
-                    for cell in self.SPEC_CELL_PATTERN.findall(row.group(1))
-                ]
-                if len(cells) >= 2 and cells[0]:
-                    specs.setdefault(cells[0], cells[1])
-        return specs
-
-    @staticmethod
-    def _parse_number(value: str) -> float | None:
-        """Read the first number out of a specification value."""
-        match = re.search(r"\d+(?:\.\d+)?", value or "")
-        return float(match.group(0)) if match else None
-
-    @staticmethod
-    def _parse_weight_grams(value: str) -> float | None:
-        """Read a filament weight out of a string such as "2.3 kg" or "500g"."""
-        match = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|kgs|kilograms?|g|grams?)\b", value or "", re.IGNORECASE)
-        if not match:
-            return None
-        weight = float(match.group(1).replace(",", "."))
-        return weight * 1000 if match.group(2).lower().startswith("k") else weight
-
-    @staticmethod
-    def _parse_diameter(value: str) -> float | None:
-        """Read a filament diameter out of a string such as "2.85 mm"."""
-        match = re.search(r"(\d+(?:\.\d+)?)\s*mm\b", value or "", re.IGNORECASE)
-        if match:
-            return float(match.group(1))
-        # The specification table publishes a bare number ("1.75").
-        if re.fullmatch(r"\d+(?:\.\d+)?", (value or "").strip()):
-            return float(value.strip())
-        return None
-
-    @staticmethod
-    def _parse_temp_range(value: str) -> list[int] | None:
-        """Read a temperature range out of a string such as "190 - 220 °C"."""
-        match = re.search(r"(\d+)\s*[-–]\s*(\d+)", value or "")
-        return [int(match.group(1)), int(match.group(2))] if match else None
-
-    @staticmethod
-    def _parse_single_temp(value: str) -> int | None:
-        """Read a single temperature out of a string such as "110 °C"."""
-        match = re.search(r"(\d+)", value or "")
-        return int(match.group(1)) if match else None
+        return parse_spec_table(html)
 
     # ------------------------------------------------------------------
     # Material and product line
@@ -241,8 +198,8 @@ class _123DScraper(BaseScraper):
         """Strip the manufacturer, material, sizes and the word "Filament"
         from a product title, leaving the product line and colour words."""
         text = title.strip()
-        if text.upper().startswith(f"{self.VENDOR_NAME} "):
-            text = text[len(self.VENDOR_NAME) + 1 :]
+        if text.upper().startswith(f"{self.shopify_vendor} "):
+            text = text[len(self.shopify_vendor) + 1 :]
         text = re.sub(r"\bFilament\b", " ", text, flags=re.IGNORECASE)
         text = re.sub(r"\d+(?:[.,]\d+)?\s*(?:mm|kg|kgs|g|m|metres?|meters?)\b", " ", text, flags=re.IGNORECASE)
         for word in material_phrase:
@@ -385,39 +342,6 @@ class _123DScraper(BaseScraper):
         """
         return sorted((name.casefold() for name in self._load_swatches()), key=len, reverse=True)
 
-    def _default_densities(self) -> dict[str, float]:
-        """Read the default densities from materials.json.
-
-        Used when the manufacturer does not publish a density, as the
-        contributing guide asks for. The file is read once per run.
-        """
-        if self._densities is not None:
-            return self._densities
-
-        try:
-            with (ROOT / "materials.json").open("r", encoding="utf-8") as f:
-                materials = json.load(f)
-        except (OSError, ValueError):
-            self._densities = {}
-            return self._densities
-
-        self._densities = {
-            entry["material"]: entry["density"] for entry in materials if "material" in entry and "density" in entry
-        }
-        return self._densities
-
-    def _default_density(self, material: str) -> float | None:
-        """Look up a material's default density in materials.json.
-
-        A blend or an additive grade falls back to the density of the plastic
-        it is made from, so "PLA-CF10" is covered by "PLA".
-        """
-        densities = self._default_densities()
-        for candidate in (material, re.split(r"[-+]", material)[0]):
-            if candidate in densities:
-                return densities[candidate]
-        return None
-
     # ------------------------------------------------------------------
     # Catalog
     # ------------------------------------------------------------------
@@ -425,46 +349,21 @@ class _123DScraper(BaseScraper):
     def scrape_catalog(self) -> list[ScrapedProduct]:
         """Scrape all products from 123-3D filament catalog using Shopify API.
 
-        Uses the Shopify Storefront API endpoint to fetch product data, then
-        reads the physical properties of each product from its own page.
+        Uses the Shopify products feed to fetch product data, then reads the
+        physical properties of each product from its own page.
 
         Returns empty list if products cannot be scraped.
         """
         products: list[ScrapedProduct] = []
 
         try:
-            # Fetch all products from the filament collection and filter by vendor locally
-            # (the API's vendor query parameter doesn't work correctly)
-            candidates: list[dict] = []
-            page = 1
-            while True:
-                url = f"{self.COLLECTION_PRODUCTS_URL}?page={page}&limit=50"
-                print(f"Fetching page {page}: {url}...")
-
-                data = self.session.get_json(url)
-                products_list = data.get("products", [])
-
-                # An empty page means we've reached the end of the catalog
-                if not products_list:
-                    break
-
-                candidates.extend(
-                    product
-                    for product in products_list
-                    if product.get("vendor", "").lower() == self.VENDOR_NAME.lower() and self._is_filament(product)
-                )
-
-                print(f"  Fetched {len(products_list)} products ({len(candidates)} filament products so far)")
-
-                # A partial page (fewer than the limit) is always the last page
-                if len(products_list) < 50:
-                    break
-
-                page += 1
+            candidates = [product for product in self.iter_products(self.COLLECTION) if self._is_filament(product)]
+            print(f"  Fetched {len(candidates)} filament products")
 
             # The specification table lives on the product page, not in the feed
             for product in candidates:
-                specs = self._fetch_product_specs(product.get("handle", ""))
+                handle = product.get("handle", "")
+                specs = self._fetch_product_specs(handle)
                 scraped_product = self._parse_product(product, specs)
                 if scraped_product:
                     products.append(scraped_product)
@@ -500,18 +399,13 @@ class _123DScraper(BaseScraper):
 
             # The feed describes its variant options by name, so read them by
             # name rather than assuming a position.
-            option_positions = {
-                (option.get("name") or "").lower(): option.get("position") for option in product.get("options", [])
-            }
-            color_position = option_positions.get("colour")
-            diameter_position = option_positions.get("filament diameter")
-            weight_position = option_positions.get("amount")
+            positions = self.option_positions(product)
 
             # A product that publishes its colours as options keeps its whole
             # title as the product line; one that does not names the colour in
             # the title instead.
             product_line, title_color = (
-                (" ".join(fragments), None) if color_position else self._split_color_from_line(fragments)
+                (" ".join(fragments), None) if "colour" in positions else self._split_color_from_line(fragments)
             )
 
             variants = []
@@ -522,7 +416,7 @@ class _123DScraper(BaseScraper):
                 # stylesheet is keyed by the manufacturer's own wording, so the
                 # swatch is read against that wording rather than the formatted
                 # name the catalog records.
-                option_color = variant.get(f"option{color_position}", "") if color_position else ""
+                option_color = self.option_value(variant, positions, "colour")
                 if option_color and option_color.lower() != "default title":
                     color = self._format_color_name(option_color)
                     published = option_color
@@ -533,17 +427,13 @@ class _123DScraper(BaseScraper):
 
                 swatches.setdefault(color, self._color_swatch(published))
 
-                weight = None
-                if weight_position:
-                    weight = self._parse_weight_grams(variant.get(f"option{weight_position}", ""))
+                weight = parse_weight_grams(self.option_value(variant, positions, "amount"))
                 if weight is None:
-                    weight = self._parse_weight_grams(specs.get("Amount", "")) or self._parse_weight_grams(title)
+                    weight = parse_weight_grams(specs.get("Amount", "")) or parse_weight_grams(title)
 
-                diameter = None
-                if diameter_position:
-                    diameter = self._parse_diameter(variant.get(f"option{diameter_position}", ""))
+                diameter = parse_diameter(self.option_value(variant, positions, "filament diameter"))
                 if diameter is None:
-                    diameter = self._parse_diameter(specs.get("Filament Diameter", "")) or self._parse_diameter(title)
+                    diameter = parse_diameter(specs.get("Filament Diameter", "")) or parse_diameter(title)
 
                 variants.append(
                     {
@@ -574,7 +464,7 @@ class _123DScraper(BaseScraper):
             return ScrapedProduct(
                 product_name=title,
                 handle=handle,
-                product_url=normalize_url(self.base_url, f"/products/{handle}"),
+                product_url=self.product_url(handle),
                 material=material,
                 product_line=product_line,
                 variants=variants,
@@ -618,13 +508,13 @@ class _123DScraper(BaseScraper):
             product_line = product.get("product_line") or ""
             name_pattern = f"{product_line} {{color_name}}" if product_line else "{color_name}"
 
-            density = self._parse_number(specs.get("Density", ""))
+            density = parse_number(specs.get("Density", ""))
             # The tolerance is published as "+/- 0.05 mm", so the number is the
             # same reading as any other specification value.
-            tolerance = self._parse_number(specs.get("Max Deviation", ""))
-            extruder_temp_range = self._parse_temp_range(specs.get("Nozzle Temp Range", ""))
-            bed_temp_range = self._parse_temp_range(specs.get("Heated Bed Temp", ""))
-            bed_temp = None if bed_temp_range else self._parse_single_temp(specs.get("Heated Bed Temp", ""))
+            tolerance = parse_number(specs.get("Max Deviation", ""))
+            extruder_temp_range = parse_temp_range(specs.get("Nozzle Temp Range", ""))
+            bed_temp_range = parse_temp_range(specs.get("Heated Bed Temp", ""))
+            bed_temp = None if bed_temp_range else parse_temperature(specs.get("Heated Bed Temp", ""))
             # The attributes the product line's own name implies, plus whichever
             # surface properties the description states.
             attributes = {
@@ -683,7 +573,7 @@ class _123DScraper(BaseScraper):
         # materials.json is the last resort.
         published_densities: dict[str, float] = {}
         for product in products:
-            density = self._parse_number((product.get("specs") or {}).get("Density", ""))
+            density = parse_number((product.get("specs") or {}).get("Density", ""))
             if density is not None:
                 published_densities.setdefault(product["material"], density)
 
@@ -693,7 +583,7 @@ class _123DScraper(BaseScraper):
                 {
                     "name": name_pattern,
                     "material": material,
-                    "density": group["density"] or published_densities.get(material) or self._default_density(material),
+                    "density": group["density"] or published_densities.get(material) or default_density(material),
                     "weights": [{"weight": weight, "spool_type": "plastic"}],
                     "diameters": [diameter],
                     "colors": group["colors"],
