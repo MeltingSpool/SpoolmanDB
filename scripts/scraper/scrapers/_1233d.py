@@ -10,7 +10,7 @@ import re
 
 from scripts.scraper.lib.Base import FilamentEntry, ScrapedProduct
 from scripts.scraper.lib.http_client import ScrapingError
-from scripts.scraper.lib.materials import default_density
+from scripts.scraper.lib.materials import default_density, parse_material
 from scripts.scraper.lib.parse import (
     parse_diameter,
     parse_number,
@@ -41,36 +41,6 @@ class _123DScraper(ShopifyScraperBase):
 
     # 123-3D is a UK manufacturer and every filament it sells is made there.
     COUNTRY_OF_ORIGIN = "GB"
-
-    # Base materials. The longest names come first so that "PCTG" is not read
-    # as "PETG" and "PA12" as "PA".
-    BASE_MATERIALS = [
-        "PCTG",
-        "PETG",
-        "PLA",
-        "ABS",
-        "ASA",
-        "TPU",
-        "HIPS",
-        "PA12",
-        "PA6",
-        "PC",
-        "PET",
-        "PA",
-    ]
-
-    # Materials that are blends rather than a base plus an additive.
-    BLEND_MATERIALS = {
-        "PC-ABS": "PC+ABS",
-        "PC/ABS": "PC+ABS",
-        "PC+ABS": "PC+ABS",
-    }
-
-    # Modifiers that are part of the material rather than the product line:
-    # fibre additives and TPU shore hardness join with a hyphen,
-    # flame-retardant and anti-static grades with a plus.
-    PLUS_MODIFIERS = ("FR", "ESD")
-    MODIFIER_PATTERN = re.compile(r"^(CF\d*|GF\d*|FR|ESD|\d+[AD])$")
 
     # ------------------------------------------------------------------
     # Colour swatches
@@ -149,50 +119,8 @@ class _123DScraper(ShopifyScraperBase):
         return parse_spec_table(html)
 
     # ------------------------------------------------------------------
-    # Material and product line
+    # Product line
     # ------------------------------------------------------------------
-
-    def _parse_material(self, spec_material: str) -> tuple[str, list[str]]:
-        """Determine the material and the words that name it.
-
-        The published material is the plastic plus any additive that is part of
-        the material — a fibre, a flame-retardant grade or a shore hardness.
-        Anything else ("Satin", "Pro", "FR V0") is a product line.
-
-        Returns the material and the words that should be removed from the
-        product title to leave the product line behind.
-        """
-        tokens = re.findall(r"[A-Za-z0-9]+(?:[-/][A-Za-z0-9]+)*", (spec_material or "").strip())
-
-        # A blend is its own material, and whatever follows it is a product line.
-        for token in tokens:
-            if token.upper() in self.BLEND_MATERIALS:
-                return self.BLEND_MATERIALS[token.upper()], [token]
-
-        material: str | None = None
-        phrase: list[str] = []
-        for token in tokens:
-            upper = token.upper()
-            if material is None:
-                # "ASA-FR" names the base and the additive in a single word
-                base, separator, suffix = token.partition("-")
-                if base.upper() in self.BASE_MATERIALS:
-                    material = base.upper()
-                    phrase.append(token)
-                    if separator and suffix.upper() in self.PLUS_MODIFIERS:
-                        material += f"+{suffix.upper()}"
-                    continue
-                if upper in self.BASE_MATERIALS:
-                    material = upper
-                    phrase.append(token)
-                continue
-
-            if self.MODIFIER_PATTERN.match(upper):
-                joiner = "+" if upper.startswith(self.PLUS_MODIFIERS) else "-"
-                material += joiner + upper
-                phrase.append(token)
-
-        return material or "PLA", phrase
 
     def _title_fragments(self, title: str, material_phrase: list[str]) -> list[str]:
         """Strip the manufacturer, material, sizes and the word "Filament"
@@ -394,7 +322,7 @@ class _123DScraper(ShopifyScraperBase):
 
             # Not every product publishes a material in its specification table;
             # those that don't name it in the title instead.
-            material, material_phrase = self._parse_material(specs.get("Material") or title)
+            material, material_phrase = parse_material(specs.get("Material") or title)
             fragments = self._title_fragments(title, material_phrase)
 
             # The feed describes its variant options by name, so read them by
