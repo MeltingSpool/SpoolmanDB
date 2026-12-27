@@ -6,22 +6,14 @@ This script orchestrates the scraping process for one or more manufacturers.
 Usage:
     python scripts/scraper/run.py <manufacturer>... [options]
 
-Examples:
-    python scripts/scraper/run.py 1233d
-    python scripts/scraper/run.py elegoo giantarm
-    python scripts/scraper/run.py 3d4makers --dry-run
-    python scripts/scraper/run.py sunlu --verbose
-
 Options:
     --dry-run       Run without saving any files or making changes
     --verbose       Show detailed output
-    --compare       Show comparison report without scraping
 """
 
 import argparse
-import subprocess
-import sys
 import json
+import sys
 from pathlib import Path
 from typing import Any
 
@@ -31,59 +23,34 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-# Import shared path constants from lib
-from scripts.scraper.lib.path import ROOT as PATH_ROOT  # noqa: F401
+from scripts.scraper.lib.format import run_prettier  # noqa: E402
+from scripts.scraper.lib.scraper_list import get_scraper, list_scrapers  # noqa: E402
+from scripts.scraper.lib.update import (  # noqa: E402
+    load_existing_data,
+    save_filament_data,
+    update_local_data as merge_filament_data,
+)
 
 
-def get_scraper(manufacturer: str) -> Any:
-    """Get the appropriate scraper for a manufacturer."""
-    from scripts.scraper.lib.naming import slugify
-    from scripts.scraper.lib.scraper_list import get_available_scrapers
-
-    scrapers = get_available_scrapers()
-
-    # Try exact match first
-    for name, scraper_class in scrapers.items():
-        if name.lower() == manufacturer.lower():
-            return scraper_class()
-        if slugify(name) == slugify(manufacturer):
-            return scraper_class()
-
-    raise ValueError(f"Unknown manufacturer: {manufacturer}. Available: {list(scrapers.keys())}")
-
-
-def list_available_scrapers() -> list[str]:
-    """Get a list of available scraper manufacturer names."""
-    from scripts.scraper.lib.scraper_list import list_scrapers
-
-    return list_scrapers()
-
-
-def get_scraper_output_dir(manufacturer_slug: str) -> Path:
+def get_scraper_output_dir(manufacturer_name: str) -> Path:
     """Get the output directory for a specific manufacturer.
 
     Scraped data is saved to .scrapers_cache/ for consistency with HTTP caching.
+    The directory is spelled exactly as the scraper spells its own
+    ``manufacturer_name``, so "123-3D" writes to .scrapers_cache/123-3D/.
     """
-    return ROOT / ".scrapers_cache" / manufacturer_slug
+    return ROOT / ".scrapers_cache" / manufacturer_name
 
 
-def run_prettier(file_paths: list[str]) -> None:
-    """Run Prettier on a list of file paths."""
-    subprocess.run(
-        ["npx", "--yes", "prettier@3.10.2", "--write", *file_paths],
-        check=True,
-        capture_output=True,
-        text=True,
-    )
-
-
-def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
+def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False, verbose: bool = False) -> dict:
     """Run the scraper and return results.
 
     Args:
         scraper: Scraper instance
         output_dir: Directory to save outputs
         dry_run: If True, don't save files
+        verbose: If True, print progress for each step; otherwise only the
+            headline and the saved paths are reported
 
     Returns:
         Results dictionary
@@ -91,14 +58,12 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
     print(f"Scraping {scraper.manufacturer_name}...")
 
     # Scrape the catalog
-    print("  - Scraping catalog...")
     products = scraper.scrape_catalog()
-    print(f"  - Found {len(products)} products")
-
-    # Expand to filament entries
-    print("  - Expanding to filament entries...")
     entries = scraper.expand_to_filament_entries(products)
-    print(f"  - Generated {len(entries)} filament entries")
+
+    if verbose:
+        print(f"  - Found {len(products)} products")
+        print(f"  - Generated {len(entries)} filament entries")
 
     # Save scraped data
     scraped_data_path = output_dir / "scraped_data.json"
@@ -139,19 +104,12 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
     }
 
 
-def load_existing_data(scraper: Any) -> dict:
-    """Load existing data for a manufacturer."""
-    from scripts.scraper.lib.update import load_existing_data as load_data
-
-    return load_data(scraper.manufacturer_name)
-
-
 def update_local_data(scraper: Any, results: dict, dry_run: bool = False) -> dict:
     """Update local filament data with scraped information.
 
     Args:
         scraper: Scraper instance
-        results: Results from run_scraper (contains 'products')
+        results: Results from run_scraper (contains 'filament_entries')
         dry_run: If True, don't save changes
 
     Returns:
@@ -159,18 +117,12 @@ def update_local_data(scraper: Any, results: dict, dry_run: bool = False) -> dic
     """
     print("Updating local data...")
 
-    # Get the updated data using the framework's update function
-    from scripts.scraper.lib.update import update_local_data
-
-    updated_data = update_local_data(results["filament_entries"], load_existing_data(scraper))
+    updated_data = merge_filament_data(results["filament_entries"], load_existing_data(scraper.manufacturer_name))
 
     if dry_run:
         print("  - Dry run: not saving changes")
         print(f"  - Would update {len(updated_data['filaments'])} entries")
     else:
-        # Save the updated data
-        from scripts.scraper.lib.update import save_filament_data
-
         save_filament_data(scraper.manufacturer_name, updated_data)
         print(f"  - Updated {len(updated_data['filaments'])} entries")
 
@@ -195,28 +147,23 @@ def print_summary(results: dict, updated_data: dict | None) -> None:
         print()
 
 
-def print_comparison_report(scraped: list, existing_data: dict) -> None:
-    """Print a comparison report between scraped and existing data."""
-    from scripts.scraper.lib.compare import generate_comparison_report, print_comparison_report
-
-    report = generate_comparison_report(scraped, existing_data, include_details=False)
-    print_comparison_report(report, verbose=False)
-
-
 def main():
     """Main entry point."""
+    available = list_scrapers()
+    available_list = "\n  ".join(available) if available else "None available"
+
     parser = argparse.ArgumentParser(
         description="Run the scraping framework for one or more manufacturers",
         formatter_class=argparse.RawDescriptionHelpFormatter,
-        epilog="""
+        epilog=f"""
 Examples:
-    python scripts/scraper/run.py 1233d
-    python scripts/scraper/run.py elegoo giantarm
-    python scripts/scraper/run.py 3d4makers --dry-run
-    python scripts/scraper/run.py sunlu --verbose
+    python scripts/scraper/run.py 123-3d
+    python scripts/scraper/run.py 123-3d --dry-run
+    python scripts/scraper/run.py 123-3d --verbose
 
 Available scrapers:
-  """ + "\n  ".join(list_available_scrapers()) if list_available_scrapers() else "None available",
+  {available_list}
+""",
     )
     parser.add_argument(
         "manufacturers",
@@ -236,24 +183,24 @@ Available scrapers:
 
     args = parser.parse_args()
 
-    # Output directory is always project root / scraped_data
-    output_dir = ROOT / "scraped_data"
-
     try:
         for manufacturer in args.manufacturers:
             print(f"Initializing scraper for {manufacturer}...")
-            scraper = get_scraper(manufacturer)
-            print(f"  - Manufacturer: {scraper.manufacturer_name}")
-            print(f"  - Base URL: {scraper.base_url}")
-            print()
+            scraper = get_scraper(manufacturer)()
+            if args.verbose:
+                print(f"  - Manufacturer: {scraper.manufacturer_name}")
+                print(f"  - Base URL: {scraper.base_url}")
 
             # Load existing data
-            existing_data = load_existing_data(scraper)
-            print(f"  - Found {len(existing_data.get('filaments', []))} existing entries")
+            existing_data = load_existing_data(scraper.manufacturer_name)
+            if args.verbose:
+                print(f"  - Found {len(existing_data.get('filaments', []))} existing entries")
             print()
 
             # Run the scraper
-            results = run_scraper(scraper, get_scraper_output_dir(scraper.manufacturer_name), args.dry_run)
+            results = run_scraper(
+                scraper, get_scraper_output_dir(scraper.manufacturer_name), args.dry_run, verbose=args.verbose
+            )
             print()
 
             # Update local data (default behavior unless --dry-run)

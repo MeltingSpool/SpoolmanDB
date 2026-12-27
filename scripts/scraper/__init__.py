@@ -1,15 +1,15 @@
 """Scraping framework for 3D printing filament data.
 
 This framework provides tools to scrape filament data from manufacturer websites
-and compare/update the local SpoolmanDB catalog.
+and update the local SpoolmanDB catalog.
 
 Usage:
     python scripts/scraper/run.py <manufacturer> [options]
 
 Examples:
     python scripts/scraper/run.py 123-3d
-    python scripts/scraper/run.py 123-3d --compare
-    python scripts/scraper/run.py 123-3d --update
+    python scripts/scraper/run.py 123-3d --dry-run
+    python scripts/scraper/run.py 123-3d --verbose
 """
 
 from pathlib import Path

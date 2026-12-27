@@ -3,9 +3,9 @@
 Uses requests_cache for persistent caching.
 """
 
+import json
 import time
 from pathlib import Path
-from typing import Any
 from urllib.parse import urljoin
 
 import requests
@@ -13,10 +13,16 @@ import requests_cache
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-# Default cache location
-DEFAULT_CACHE_DIR = Path(__file__).resolve().parent.parent.parent / ".scrapers_cache"
-DEFAULT_CACHE_DIR.mkdir(exist_ok=True)
-DEFAULT_CACHE_NAME = DEFAULT_CACHE_DIR / "scraping_cache"
+from scripts.scraper.lib.path import CACHE_DIR
+
+CACHE_DIR.mkdir(exist_ok=True)
+DEFAULT_CACHE_NAME = CACHE_DIR / "scraping_cache"
+
+
+class ScrapingError(Exception):
+    """Exception raised for scraping errors."""
+
+    pass
 
 
 class RateLimiter:
@@ -74,8 +80,15 @@ class HTTPSession:
         self.session.mount("https://", adapter)
 
     def get(self, url: str, params: dict | None = None) -> str:
-        """Fetch a URL with rate limiting and caching."""
-        # Fetch from network (uses cache if available)
+        """Fetch a URL with rate limiting and caching.
+
+        The rate limiter has to wait *before* the request goes out, or it never
+        spaces requests out at all. A response that is already cached is free,
+        so the cache is consulted first to decide whether to wait.
+        """
+        if not self._is_cached(url, params):
+            self.rate_limiter.wait()
+
         try:
             response = self.session.get(
                 url,
@@ -84,10 +97,6 @@ class HTTPSession:
                 headers={"User-Agent": "Mozilla/5.0 (SpoolmanDB Scraper; +https://github.com/spoolmandb/spoolmandb)"},
             )
             response.raise_for_status()
-
-            # Only apply rate limiting for actual network requests, not cached responses
-            if not getattr(response, "from_cache", False):
-                self.rate_limiter.wait()
 
             return response.text
 
@@ -98,33 +107,24 @@ class HTTPSession:
         """Fetch a URL and parse JSON response."""
         content = self.get(url, params)
         try:
-            import json
-
             return json.loads(content)
         except Exception as e:
             raise ScrapingError(f"Failed to parse JSON from {url}: {e}") from e
 
-    def get_soup(self, url: str, params: dict | None = None) -> Any:
-        """Fetch a URL and return BeautifulSoup parsed HTML."""
-        from bs4 import BeautifulSoup
+    def _is_cached(self, url: str, params: dict | None) -> bool:
+        """Whether the session already holds a fresh response for this request.
 
-        content = self.get(url, params)
-        return BeautifulSoup(content, "html.parser")
-
-
-class ScrapingError(Exception):
-    """Exception raised for scraping errors."""
-
-    pass
+        The key comes from a prepared request so that it is the same key the
+        upcoming ``session.get`` looks up, query string included. A probe we
+        cannot make counts as a miss, which only costs a delay.
+        """
+        try:
+            prepared = requests.Request("GET", url, params=params).prepare()
+            return bool(self.session.cache.contains(request=prepared))
+        except Exception:
+            return False
 
 
 def normalize_url(base_url: str, relative_url: str) -> str:
     """Normalize a relative URL to absolute."""
     return urljoin(base_url, relative_url)
-
-
-def extract_text(element: Any, default: str = "") -> str:
-    """Safely extract text from a BeautifulSoup element."""
-    if element is None:
-        return default
-    return element.get_text(strip=True)

@@ -4,6 +4,8 @@ import importlib
 import sys
 from pathlib import Path
 
+from scripts.scraper.lib.naming import slugify
+
 
 def get_available_scrapers() -> dict[str, type]:
     """Get a dictionary of available scrapers loaded from the scrapers directory.
@@ -14,11 +16,8 @@ def get_available_scrapers() -> dict[str, type]:
     scrapers_dir = Path(__file__).resolve().parent.parent / "scrapers"
     scrapers = {}
 
-    # Skip this module itself and base files
-    skip_files = {"__init__.py", "scraper_list.py"}
-
     for scraper_file in sorted(scrapers_dir.glob("_*.py")):
-        if scraper_file.name in skip_files:
+        if scraper_file.name == "__init__.py":
             continue
 
         # Import the module
@@ -41,17 +40,28 @@ def get_available_scrapers() -> dict[str, type]:
     return scrapers
 
 
-def get_scraper(manufacturer: str):
+def get_scraper(manufacturer: str) -> type:
     """Get the scraper class for a manufacturer.
 
+    Matching is deliberately loose — case and punctuation are ignored — so that
+    ``1233d``, ``123-3D`` and ``123 3d`` all reach the same scraper.
+
     Args:
-        manufacturer: Name of the manufacturer (e.g., "123-3D")
+        manufacturer: Name of the manufacturer, in any casing or punctuation
 
     Returns:
-        Scraper class or None if not found
+        The scraper class for that manufacturer
+
+    Raises:
+        ValueError: If no scraper matches the name
     """
     scrapers = get_available_scrapers()
-    return scrapers.get(manufacturer)
+
+    for name, scraper_class in scrapers.items():
+        if name.lower() == manufacturer.lower() or slugify(name) == slugify(manufacturer):
+            return scraper_class
+
+    raise ValueError(f"Unknown manufacturer: {manufacturer}. Available: {list(scrapers.keys())}")
 
 
 def list_scrapers() -> list[str]:
