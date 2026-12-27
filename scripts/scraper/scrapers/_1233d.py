@@ -291,6 +291,7 @@ class _123DScraper(ShopifyScraperBase):
             # The specification table lives on the product page, not in the feed
             for product in candidates:
                 handle = product.get("handle", "")
+                self.log(f"  - Reading {product.get('title', handle)}")
                 specs = self._fetch_product_specs(handle)
                 scraped_product = self._parse_product(product, specs)
                 if scraped_product:

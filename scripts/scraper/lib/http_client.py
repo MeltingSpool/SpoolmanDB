@@ -49,6 +49,7 @@ class HTTPSession:
         rate_limiter: RateLimiter | None = None,
         timeout: int = 30,
         expire_after: int = 3600,
+        verbose: bool = False,
     ):
         """Initialize the cached session.
 
@@ -57,12 +58,16 @@ class HTTPSession:
             rate_limiter: Rate limiter instance. Uses default if not provided.
             timeout: Request timeout in seconds.
             expire_after: Cache expiration time in seconds (default: 1 hour).
+            verbose: Name every URL the session is asked for. Every request in
+                the framework goes through here, so this is the one place that
+                sees the whole of what a run checks.
         """
         cache_path = cache_name or DEFAULT_CACHE_NAME
         self.cache_name = str(cache_path)
         self.rate_limiter = rate_limiter or RateLimiter()
         self.timeout = timeout
         self.expire_after = expire_after
+        self.verbose = verbose
 
         # Create session with caching and retry strategy
         self.session = requests_cache.CachedSession(
@@ -86,7 +91,14 @@ class HTTPSession:
         spaces requests out at all. A response that is already cached is free,
         so the cache is consulted first to decide whether to wait.
         """
-        if not self._is_cached(url, params):
+        cached = self._is_cached(url, params)
+
+        # Reported before the request goes out, so a slow or retrying fetch is
+        # still visible as the URL being worked on.
+        if self.verbose:
+            print(f"  Fetching {url}" + (" (cached)" if cached else ""))
+
+        if not cached:
             self.rate_limiter.wait()
 
         try:

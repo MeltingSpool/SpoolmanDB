@@ -42,15 +42,16 @@ def get_scraper_output_dir(manufacturer_name: str) -> Path:
     return ROOT / ".scrapers_cache" / manufacturer_name
 
 
-def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False, verbose: bool = False) -> dict:
+def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
     """Run the scraper and return results.
+
+    Progress is narrated through ``scraper.log``, so the runner does not carry
+    its own idea of how loud to be: ``--verbose`` sets it once, on the scraper.
 
     Args:
         scraper: Scraper instance
         output_dir: Directory to save outputs
         dry_run: If True, don't save files
-        verbose: If True, print progress for each step; otherwise only the
-            headline and the saved paths are reported
 
     Returns:
         Results dictionary
@@ -61,9 +62,8 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False, verbose: 
     products = scraper.scrape_catalog()
     entries = scraper.expand_to_filament_entries(products)
 
-    if verbose:
-        print(f"  - Found {len(products)} products")
-        print(f"  - Generated {len(entries)} filament entries")
+    scraper.log(f"  - Found {len(products)} products")
+    scraper.log(f"  - Generated {len(entries)} filament entries")
 
     # Save scraped data
     scraped_data_path = output_dir / "scraped_data.json"
@@ -190,21 +190,17 @@ Available scrapers:
     try:
         for manufacturer in args.manufacturers:
             print(f"Initializing scraper for {manufacturer}...")
-            scraper = get_scraper(manufacturer)()
-            if args.verbose:
-                print(f"  - Manufacturer: {scraper.manufacturer_name}")
-                print(f"  - Base URL: {scraper.base_url}")
+            scraper = get_scraper(manufacturer)(verbose=args.verbose)
+            scraper.log(f"  - Manufacturer: {scraper.manufacturer_name}")
+            scraper.log(f"  - Base URL: {scraper.base_url}")
 
             # Load existing data
             existing_data = load_existing_data(scraper.manufacturer_name)
-            if args.verbose:
-                print(f"  - Found {len(existing_data.get('filaments', []))} existing entries")
+            scraper.log(f"  - Found {len(existing_data.get('filaments', []))} existing entries")
             print()
 
             # Run the scraper
-            results = run_scraper(
-                scraper, get_scraper_output_dir(scraper.manufacturer_name), args.dry_run, verbose=args.verbose
-            )
+            results = run_scraper(scraper, get_scraper_output_dir(scraper.manufacturer_name), args.dry_run)
             print()
 
             # Update local data (default behavior unless --dry-run)

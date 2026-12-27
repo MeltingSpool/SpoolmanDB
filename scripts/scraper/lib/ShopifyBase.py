@@ -26,9 +26,19 @@ class ShopifyScraperBase(BaseScraper):
     # is the manufacturer's and every product is wanted.
     shopify_vendor: str | None = None
 
-    def __init__(self, session: HTTPSession | None = None) -> None:
-        """Take the session to scrape through, or open one of our own."""
-        self.session = session or HTTPSession()
+    def __init__(self, session: HTTPSession | None = None, verbose: bool = False) -> None:
+        """Take the session to scrape through, or open one of our own.
+
+        Args:
+            session: A session to scrape through. Its own verbosity is left
+                alone, since the caller may be sharing it.
+            verbose: Name every URL fetched, and report each step.
+        """
+        self.verbose = verbose
+        if session is not None:
+            self.session = session
+        else:
+            self.session = HTTPSession(verbose=verbose)
 
     def iter_products(
         self,
@@ -59,9 +69,14 @@ class ShopifyScraperBase(BaseScraper):
             url = f"{normalize_url(self.base_url, feed)}?page={page}&limit={page_size}"
             products: list[dict] = self.session.get_json(url).get("products", [])
 
+            page_matches = 0
             for product in products:
                 if wanted is None or (product.get("vendor") or "").lower() == wanted.lower():
+                    page_matches += 1
                     yield product
+
+            scope = f"vendor {wanted}" if wanted else "any vendor"
+            self.log(f"  - Page {page}: {len(products)} products, {page_matches} from {scope}")
 
             # An empty page, or one that came back short of what was asked for,
             # is the last page; there is nothing further to ask for.

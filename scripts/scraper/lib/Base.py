@@ -80,6 +80,20 @@ class BaseScraper(abc.ABC):
     manufacturer_name: str
     base_url: str
 
+    # Set by the runner before scraping. A subclass with its own ``__init__``
+    # should accept this and pass it on to any session it opens.
+    verbose: bool = False
+
+    def log(self, message: str) -> None:
+        """Print a progress line, but only when ``verbose`` is on.
+
+        Detail a run produces a line per product belongs here rather than in a
+        bare ``print``, so that a default run stays short without the detail
+        having to be written twice.
+        """
+        if self.verbose:
+            print(message)
+
     @abc.abstractmethod
     def scrape_catalog(self) -> list[ScrapedProduct]:
         """Scrape all products from the manufacturer's website."""
