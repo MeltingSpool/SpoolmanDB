@@ -13,13 +13,18 @@ from pathlib import Path
 PRETTIER = ("npx", "--yes", "prettier@3.10.2")
 
 
-def run_prettier(paths: Sequence[str] | Sequence[Path]) -> None:
+def run_prettier(paths: str | Path | Sequence[str] | Sequence[Path]) -> None:
     """Format the given files with Prettier.
 
     Args:
-        paths: Files to format. Paths that do not exist are skipped, so a
-            caller can pass a list it is not sure was written.
+        paths: One file, or several. A path that does not exist is skipped, so
+            a caller can pass a list it is not sure was written.
     """
+    # A bare str or Path is one file, not a sequence of them: iterating a str
+    # would yield its characters, so it is wrapped before anything else runs.
+    if isinstance(paths, (str, Path)):
+        paths = [paths]
+
     existing = [str(path) for path in paths if Path(path).exists()]
     if not existing:
         return
