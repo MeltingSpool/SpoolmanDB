@@ -13,16 +13,20 @@ from typing import Any
 from unidecode import unidecode
 
 from scripts.scraper.lib.format import run_prettier
+from scripts.scraper.lib.naming import normalize_for_matching
 from scripts.scraper.lib.path import ROOT
 
-# The catalog fields a scrape can carry, split by what a merge does with them.
-# They are three separate lists rather than one shared vocabulary because the
-# order each field is written in is part of the output: the merged dictionary is
-# serialized straight to the catalog, so reordering a field reorders the keys of
-# every filament it touches.
+# The fields the catalog and a scrape each know about. They are separate lists
+# rather than one shared vocabulary because the order each field is written in
+# is part of the output: the merged dictionary is serialized straight to the
+# catalog, so reordering a field reorders the keys of every filament it touches.
 
-# Fields a scraped value replaces wholesale, wherever the scrape states one.
-SCRAPED_OVERRIDE_FIELDS: tuple[str, ...] = (
+# Every field a merge fills in from a scrape, and only where the catalog has
+# nothing there yet. The catalog is preferred wherever the two disagree: a value
+# a contributor researched is likelier to be right than the manufacturer's page,
+# which can carry a mistake. The order is part of the output — the merged
+# dictionary is serialized straight to the catalog — so it is kept as written.
+SCRAPED_FILL_FIELDS: tuple[str, ...] = (
     "tolerance",
     "country_of_origin",
     "sds_url",
@@ -33,11 +37,17 @@ SCRAPED_OVERRIDE_FIELDS: tuple[str, ...] = (
     "translucent",
     "glow",
     "multi_color_direction",
+    "extruder_temp_range",
+    "bed_temp_range",
+    "extruder_temp",
+    "bed_temp",
+    "density",
 )
 
-# Physical properties filled in only where nothing is there yet, so that a scrape
-# publishing less than the catalog never blanks out what it knows.
-SCRAPED_FALLBACK_FIELDS: tuple[str, ...] = (
+# The physical properties two catalog entries that share a key carry between
+# each other, so that an entry split across two files does not lose what the
+# other one already knew.
+CATALOG_PHYSICAL_FIELDS: tuple[str, ...] = (
     "extruder_temp_range",
     "bed_temp_range",
     "extruder_temp",
@@ -183,15 +193,27 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
     run_prettier(data_file)
 
 
+# The fields a color keeps from the catalog when a scrape finds the same one.
+# A name, a SKU and a swatch are what a contributor researched; the manufacturer's
+# page can disagree with any of them and be wrong.
+PRESERVED_COLOR_FIELDS: tuple[str, ...] = ("name", "sku", "hex")
+
+
 def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> list[dict]:
     """Merge scraped colors with existing colors, preserving existing data.
 
+    Where the two disagree the catalog wins: a color a contributor researched is
+    likelier to be right than the manufacturer's page, so the name, SKU and
+    swatch an existing color already has are kept and a scrape only fills in
+    what is missing.
+
     Rules:
-    1. If scraped color name matches existing color name, update the existing color
-    2. If scraped color name is new, add it
-    3. Preserve SKU from existing colors; do NOT merge scraped SKUs
-    4. Preserve hex values from existing colors; do NOT use scraped hex
-    5. Preserve colors from existing that weren't scraped (no data loss)
+    1. A scraped color matching an existing one fills in the fields the catalog
+       leaves blank
+    2. A scraped color the catalog does not have is added, but only when the
+       manufacturer published a swatch for it
+    3. Existing colors the scrape did not find are kept
+    4. A color that cannot be added is reported rather than dropped in silence
 
     Args:
         scraped_colors: List of scraped color dictionaries
@@ -200,36 +222,40 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     Returns:
         Merged list of color dictionaries
     """
-    # Create lookup for scraped colors by name
-    scraped_by_name = {c.get("name", "").lower(): c for c in scraped_colors}
+    # Names are matched ignoring punctuation and spacing, so that a color the
+    # manufacturer spells "Yellow green" is recognised as the catalog's
+    # "Yellow/Green" instead of being added beside it as a second color.
+    scraped_by_name = {normalize_for_matching(c.get("name", "")): c for c in scraped_colors}
+    existing_names = {normalize_for_matching(c.get("name", "")) for c in existing_colors}
 
-    # Result: start with all existing colors
     merged_colors = []
 
     for existing_color in existing_colors:
-        color_name_lower = existing_color.get("name", "").lower()
+        scraped_color = scraped_by_name.get(normalize_for_matching(existing_color.get("name", "")))
 
-        if color_name_lower in scraped_by_name:
-            # Color exists in both - update with scraped data but preserve existing SKU
-            scraped_color = scraped_by_name[color_name_lower]
-            merged_color = existing_color.copy()
-
-            # Preserve existing SKU - do NOT merge scraped SKUs
-            if "sku" in existing_color:
-                merged_color["sku"] = existing_color["sku"]
-
-            # Preserve existing hex values - do NOT use scraped hex
-            if "hex" in existing_color:
-                merged_color["hex"] = existing_color["hex"]
-
-            # Update other fields with scraped data (except SKU and hex)
-            for key, value in scraped_color.items():
-                if value is not None and key not in ("sku", "hex"):
-                    merged_color[key] = value
-            merged_colors.append(merged_color)
-        else:
+        if scraped_color is None:
             # Color only exists in existing - keep it unchanged
             merged_colors.append(existing_color)
+            continue
+
+        # Color exists in both. The copy keeps the catalog's name, SKU and swatch;
+        # everything else the scrape found is filled in around them.
+        merged_color = existing_color.copy()
+        for field, value in scraped_color.items():
+            if value is not None and field not in PRESERVED_COLOR_FIELDS:
+                merged_color[field] = value
+        merged_colors.append(merged_color)
+
+    # A color the catalog does not have at all is new. It is only added when the
+    # manufacturer published a swatch: the schema requires a hex on every color,
+    # so one without it would make the catalog invalid rather than richer.
+    for scraped_color in scraped_colors:
+        if normalize_for_matching(scraped_color.get("name", "")) in existing_names:
+            continue
+        if scraped_color.get("hex"):
+            merged_colors.append(scraped_color)
+        else:
+            print(f"  Warning: skipped color {scraped_color.get('name', '?')!r} - the manufacturer publishes no swatch")
 
     return merged_colors
 
@@ -239,11 +265,9 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
 
     Rules:
     1. Update weights, diameters from scraped data
-    2. Merge colors (preserve existing colors not scraped)
-    3. Preserve SKU from existing data; scraped SKU only used as fallback
-    4. Keep existing density, temperatures (never overwrite with scraped data)
-    5. Only include temperature fields if they have non-null values
-    6. Do NOT delete existing filaments/colors
+    2. Merge colors (the catalog's name, SKU and swatch win; see merge_colors)
+    3. Fill in everything else only where the catalog has nothing yet
+    4. Do NOT delete existing filaments/colors
 
     Args:
         scraped_entry: Scraped filament entry
@@ -270,15 +294,8 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
     if scraped_entry.get("colors"):
         result["colors"] = merge_colors(scraped_entry["colors"], existing_filament.get("colors", []))
 
-    # Update other fields from scraped data (only if scraped has non-null values)
-    for field in SCRAPED_OVERRIDE_FIELDS:
-        scraped_value = scraped_entry.get(field)
-        if scraped_value is not None:
-            result[field] = scraped_value
-
-    # Only add temperature/density fields from scraped if they exist AND result doesn't have them
-    # and scraped value is not None
-    for field in SCRAPED_FALLBACK_FIELDS:
+    # Everything else is filled in only where the catalog leaves it blank
+    for field in SCRAPED_FILL_FIELDS:
         if field not in result and scraped_entry.get(field) is not None:
             result[field] = scraped_entry[field]
 
@@ -392,7 +409,7 @@ def update_local_data(
                 for weight in other_filament.get("weights", []):
                     if weight not in combined_existing["weights"]:
                         combined_existing["weights"].append(weight)
-                for field in SCRAPED_FALLBACK_FIELDS:
+                for field in CATALOG_PHYSICAL_FIELDS:
                     if field not in combined_existing and other_filament.get(field) is not None:
                         combined_existing[field] = other_filament[field]
             # Merge scraped data
