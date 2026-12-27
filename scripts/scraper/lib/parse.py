@@ -1,0 +1,74 @@
+"""Parsing helpers for the values a manufacturer publishes about a filament.
+
+Manufacturers state a filament's physical properties in their own words — in a
+Shopify feed field or in an HTML table — rather than in the shape the catalog
+records, so the numbers are read back out of that text here. Every function is
+pure: it takes the manufacturer's own string and returns the value, or ``None``
+when the string states none. Nothing here fetches anything; a caller that reads
+a page decides for itself what a page that cannot be fetched means.
+"""
+
+import re
+
+# The structure of the "Product Specifications" table on a product page: the
+# tables in a page, the rows of one table, the cells of one row, and a tag to
+# strip from a cell before its text is read.
+TABLE_PATTERN = re.compile(r"(?s)<table[^>]*>(.*?)</table>")
+ROW_PATTERN = re.compile(r"(?s)<tr[^>]*>(.*?)</tr>")
+CELL_PATTERN = re.compile(r"(?s)<t[dh][^>]*>(.*?)</t[dh]>")
+TAG_PATTERN = re.compile(r"(?s)<[^>]+>")
+
+
+def parse_spec_table(html: str) -> dict[str, str]:
+    """Read the specification table out of a product page's HTML.
+
+    Returns a mapping of label to value, empty when the page publishes no
+    table.
+    """
+    specs: dict[str, str] = {}
+    for table in TABLE_PATTERN.finditer(html):
+        for row in ROW_PATTERN.finditer(table.group(1)):
+            cells = [
+                re.sub(r"\s+", " ", TAG_PATTERN.sub("", cell)).strip() for cell in CELL_PATTERN.findall(row.group(1))
+            ]
+            if len(cells) >= 2 and cells[0]:
+                specs.setdefault(cells[0], cells[1])
+    return specs
+
+
+def parse_number(value: str) -> float | None:
+    """Read the first number out of a specification value."""
+    match = re.search(r"\d+(?:\.\d+)?", value or "")
+    return float(match.group(0)) if match else None
+
+
+def parse_weight_grams(value: str) -> float | None:
+    """Read a filament weight out of a string such as "2.3 kg" or "500g"."""
+    match = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|kgs|kilograms?|g|grams?)\b", value or "", re.IGNORECASE)
+    if not match:
+        return None
+    weight = float(match.group(1).replace(",", "."))
+    return weight * 1000 if match.group(2).lower().startswith("k") else weight
+
+
+def parse_diameter(value: str) -> float | None:
+    """Read a filament diameter out of a string such as "2.85 mm"."""
+    match = re.search(r"(\d+(?:\.\d+)?)\s*mm\b", value or "", re.IGNORECASE)
+    if match:
+        return float(match.group(1))
+    # The specification table publishes a bare number ("1.75").
+    if re.fullmatch(r"\d+(?:\.\d+)?", (value or "").strip()):
+        return float(value.strip())
+    return None
+
+
+def parse_temp_range(value: str) -> list[int] | None:
+    """Read a temperature range out of a string such as "190 - 220 °C"."""
+    match = re.search(r"(\d+)\s*[-–]\s*(\d+)", value or "")
+    return [int(match.group(1)), int(match.group(2))] if match else None
+
+
+def parse_temperature(value: str) -> int | None:
+    """Read a single temperature out of a string such as "110 °C"."""
+    match = re.search(r"(\d+)", value or "")
+    return int(match.group(1)) if match else None
