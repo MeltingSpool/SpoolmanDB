@@ -8,15 +8,61 @@ This module provides functionality to:
 
 import json
 import re
-import subprocess
-from pathlib import Path
 from typing import Any
+
 from unidecode import unidecode
 
-# ROOT should point to the project root (SpoolmanDB directory)
-# The script is in scripts/scraper/lib/ so we need to go up 4 levels
-# parent: lib -> parent: scraper -> parent: scripts -> parent: project root
-ROOT = Path(__file__).resolve().parent.parent.parent.parent
+from scripts.scraper.lib.format import run_prettier
+from scripts.scraper.lib.path import ROOT
+
+# The catalog fields a scrape can carry, split by what a merge does with them.
+# They are three separate lists rather than one shared vocabulary because the
+# order each field is written in is part of the output: the merged dictionary is
+# serialized straight to the catalog, so reordering a field reorders the keys of
+# every filament it touches.
+
+# Fields a scraped value replaces wholesale, wherever the scrape states one.
+SCRAPED_OVERRIDE_FIELDS: tuple[str, ...] = (
+    "tolerance",
+    "country_of_origin",
+    "sds_url",
+    "tds_url",
+    "fill",
+    "finish",
+    "pattern",
+    "translucent",
+    "glow",
+    "multi_color_direction",
+)
+
+# Physical properties filled in only where nothing is there yet, so that a scrape
+# publishing less than the catalog never blanks out what it knows.
+SCRAPED_FALLBACK_FIELDS: tuple[str, ...] = (
+    "extruder_temp_range",
+    "bed_temp_range",
+    "extruder_temp",
+    "bed_temp",
+    "density",
+)
+
+# Every field a scrape can contribute to a combined entry, with the density
+# sitting between the specification URLs and the editorial fields.
+SCRAPED_COMBINED_FIELDS: tuple[str, ...] = (
+    "extruder_temp_range",
+    "bed_temp_range",
+    "extruder_temp",
+    "bed_temp",
+    "country_of_origin",
+    "sds_url",
+    "tds_url",
+    "density",
+    "fill",
+    "finish",
+    "pattern",
+    "translucent",
+    "glow",
+    "multi_color_direction",
+)
 
 
 def _get_filename_for_manufacturer(manufacturer: str) -> str:
@@ -58,8 +104,6 @@ def _generate_filament_key(
     weights: list | None = None,
     diameters: list | None = None,
     tolerance: float | None = None,
-    extruder_temp_range: list | None = None,
-    bed_temp_range: list | None = None,
 ) -> tuple:
     """Generate a key for filament grouping based on material + base_name + weights.
 
@@ -74,14 +118,15 @@ def _generate_filament_key(
     Note: temperatures are NOT included in the key because they should be preserved
     from existing data when merging with scraped data, not used to prevent merging.
 
+    The components are unpacked positionally by ``update_local_data``, so their
+    number and order are part of this function's contract.
+
     Args:
         material: The material name
         name: The filament name (may contain {color_name} placeholder)
-        weights: Optional list of weight values for grouping
-        diameters: Optional list of diameter values
+        weights: Optional weight values for grouping
+        diameters: Optional diameter values
         tolerance: Optional tolerance value
-        extruder_temp_range: Optional extruder temperature range (ignored for grouping)
-        bed_temp_range: Optional bed temperature range (ignored for grouping)
 
     Returns:
         Tuple of key components for grouping
@@ -135,12 +180,7 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
         f.write("\n")  # Ensure trailing newline
 
     # Run Prettier to format the file
-    subprocess.run(
-        ["npx", "--yes", "prettier@3.10.2", "--write", str(data_file)],
-        check=True,
-        capture_output=True,
-        text=True,
-    )
+    run_prettier(data_file)
 
 
 def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> list[dict]:
@@ -231,25 +271,14 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         result["colors"] = merge_colors(scraped_entry["colors"], existing_filament.get("colors", []))
 
     # Update other fields from scraped data (only if scraped has non-null values)
-    for field in [
-        "tolerance",
-        "country_of_origin",
-        "sds_url",
-        "tds_url",
-        "fill",
-        "finish",
-        "pattern",
-        "translucent",
-        "glow",
-        "multi_color_direction",
-    ]:
+    for field in SCRAPED_OVERRIDE_FIELDS:
         scraped_value = scraped_entry.get(field)
         if scraped_value is not None:
             result[field] = scraped_value
 
     # Only add temperature/density fields from scraped if they exist AND result doesn't have them
     # and scraped value is not None
-    for field in ["extruder_temp_range", "bed_temp_range", "extruder_temp", "bed_temp", "density"]:
+    for field in SCRAPED_FALLBACK_FIELDS:
         if field not in result and scraped_entry.get(field) is not None:
             result[field] = scraped_entry[field]
 
@@ -287,13 +316,10 @@ def update_local_data(
     scraped_lookup = {}
     for entry in scraped_entries:
         name = entry.get("name", "")
-        base_name = _extract_base_name(name)
         weights = tuple(sorted(_extract_weight(w) for w in entry.get("weights", [])))
         diameters = tuple(sorted(d for d in entry.get("diameters", [])))
         tolerance = entry.get("tolerance")
-        key = _generate_filament_key(
-            entry.get("material", ""), name, list(weights), list(diameters), tolerance, None, None
-        )
+        key = _generate_filament_key(entry.get("material", ""), name, weights, diameters, tolerance)
         if key not in scraped_lookup:
             scraped_lookup[key] = []
         scraped_lookup[key].append(entry)
@@ -313,22 +339,7 @@ def update_local_data(
         }
         # Only add non-null temperature fields from scraped entries
         for entry in entries:
-            for field in [
-                "extruder_temp_range",
-                "bed_temp_range",
-                "extruder_temp",
-                "bed_temp",
-                "country_of_origin",
-                "sds_url",
-                "tds_url",
-                "density",
-                "fill",
-                "finish",
-                "pattern",
-                "translucent",
-                "glow",
-                "multi_color_direction",
-            ]:
+            for field in SCRAPED_COMBINED_FIELDS:
                 if entry.get(field) is not None:
                     combined[field] = entry[field]
 
@@ -346,13 +357,10 @@ def update_local_data(
     existing_groups = {}
     for filament in existing_filaments:
         name = filament.get("name", "")
-        base_name = _extract_base_name(name)
         weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
         diameters = tuple(sorted(d for d in filament.get("diameters", [])))
         tolerance = filament.get("tolerance")
-        key = _generate_filament_key(
-            filament.get("material", ""), name, list(weights), list(diameters), tolerance, None, None
-        )
+        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters, tolerance)
         if key not in existing_groups:
             existing_groups[key] = []
         existing_groups[key].append(filament)
@@ -363,13 +371,10 @@ def update_local_data(
     # Process entries in the order they appear in existing filaments
     for filament in existing_filaments:
         name = filament.get("name", "")
-        base_name = _extract_base_name(name)
         weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
         diameters = tuple(sorted(d for d in filament.get("diameters", [])))
         tolerance = filament.get("tolerance")
-        key = _generate_filament_key(
-            filament.get("material", ""), name, list(weights), list(diameters), tolerance, None, None
-        )
+        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters, tolerance)
 
         if key in processed_keys:
             # Skip - this entry was already combined with a previous entry
@@ -387,7 +392,7 @@ def update_local_data(
                 for weight in other_filament.get("weights", []):
                     if weight not in combined_existing["weights"]:
                         combined_existing["weights"].append(weight)
-                for field in ["extruder_temp_range", "bed_temp_range", "extruder_temp", "bed_temp", "density"]:
+                for field in SCRAPED_FALLBACK_FIELDS:
                     if field not in combined_existing and other_filament.get(field) is not None:
                         combined_existing[field] = other_filament[field]
             # Merge scraped data
