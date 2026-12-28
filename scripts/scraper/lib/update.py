@@ -14,6 +14,7 @@ from typing import Any
 from unidecode import unidecode
 
 from scripts.scraper.lib.format import run_prettier
+from scripts.scraper.lib.materials import default_density
 from scripts.scraper.lib.naming import normalize_for_matching
 from scripts.scraper.lib.path import ROOT
 
@@ -192,12 +193,6 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
     run_prettier(data_file)
 
 
-# The fields a color keeps from the catalog when a scrape finds the same one.
-# A name, a SKU and a swatch are what a contributor researched; the manufacturer's
-# page can disagree with any of them and be wrong.
-PRESERVED_COLOR_FIELDS: tuple[str, ...] = ("name", "sku", "hex")
-
-
 def _warn_no_swatch(color: dict) -> None:
     """Report a scraped color that cannot be written: the schema needs a hex."""
     print(f"  Warning: skipped color {color.get('name', '?')!r} - the manufacturer publishes no swatch")
@@ -244,12 +239,18 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
             merged_colors.append(copy.deepcopy(existing_color))
             continue
 
-        # Color exists in both. The copy keeps the catalog's name, SKU and swatch;
-        # everything else the scrape found is filled in around them.
+        # Color exists in both. The catalog's own value wins wherever it has one,
+        # and everything else the scrape found is filled in around it: a color a
+        # contributor researched is likelier to be right than the manufacturer's
+        # page, which can carry a mistake. A SKU the catalog does not have is
+        # therefore worth taking, and one it does have is left alone.
         merged_color = copy.deepcopy(existing_color)
         for field, value in scraped_color.items():
-            if value is not None and value != "" and field not in PRESERVED_COLOR_FIELDS:
-                merged_color[field] = value
+            if existing_color.get(field) not in (None, ""):
+                continue
+            if value is None or value == "":
+                continue
+            merged_color[field] = value
         merged_colors.append(merged_color)
 
     # A color the catalog does not have at all is new. It is only added when the
@@ -422,6 +423,19 @@ def update_local_data(
             # color, and a color without a swatch is not one it can hold.
             print(f"  Warning: skipped {material} {base_name} - none of its colors has a swatch")
             continue
+        # A density the manufacturer does not publish comes from the material's
+        # default, as CONTRIBUTING.md allows, so one that no scrape found is
+        # filled from materials.json rather than written without it: the schema
+        # requires a density, and an entry without one is not a catalog entry.
+        if "density" not in combined:
+            density = default_density(material)
+            if density is None:
+                print(
+                    f"  Warning: skipped {material} {base_name} - "
+                    "neither the manufacturer nor materials.json publishes a density"
+                )
+                continue
+            combined["density"] = density
         combined_scraped_lookup[key] = combined
 
     # Group existing filaments by their key (material + base_name + weights + diameters)

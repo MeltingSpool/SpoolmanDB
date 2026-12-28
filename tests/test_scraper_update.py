@@ -65,6 +65,16 @@ def _scraped(**overrides) -> dict:
     return entry
 
 
+def _published_density(material: str) -> float:
+    """The density materials.json publishes for a material.
+
+    Read from the file rather than through the scraper's own lookup, so the test
+    is not checking one function against another.
+    """
+    materials = json.loads((ROOT / "materials.json").read_text(encoding="utf-8"))
+    return next(entry["density"] for entry in materials if entry["material"] == material)
+
+
 def _validates(data: dict) -> list[str]:
     """Every way ``data`` fails the catalog schema, as messages."""
     validator = jsonschema.Draft202012Validator(_source_schema())
@@ -118,15 +128,14 @@ def test_scrape_fills_in_what_the_catalog_leaves_blank():
     assert merged == [{"name": "Red", "hex": "D0021B", "glow": True, "translucent": False}]
 
 
-def test_a_scraped_sku_is_not_copied_into_a_color_the_catalog_already_has():
-    # The SKU is one of the fields a scrape never fills in, even where the
-    # catalog has none. The docstring reads as though a missing one should be
-    # filled, so this is worth a deliberate decision rather than an accident.
+def test_a_scraped_sku_is_added_when_the_catalog_has_none():
+    # A SKU the catalog is missing is worth having; one it has is the
+    # contributor's and is left alone.
     merged = merge_colors(
         [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"]}],
         [{"name": "Red", "hex": "D0021B"}],
     )
-    assert merged == [{"name": "Red", "hex": "D0021B"}]
+    assert merged == [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"]}]
 
 
 def test_catalog_wins_where_the_scrape_disagrees():
@@ -137,6 +146,16 @@ def test_catalog_wins_where_the_scrape_disagrees():
         [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"]}],
     )
     assert merged == [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"], "glow": True}]
+
+
+def test_a_scrape_does_not_overwrite_a_field_the_catalog_already_has():
+    # The same rule the filament merge follows: where the two disagree the
+    # catalog wins, whatever the field is.
+    merged = merge_colors(
+        [{"name": "Red", "hex": "D0021B", "glow": False, "finish": "glossy"}],
+        [{"name": "Red", "hex": "D0021B", "glow": True, "finish": "matte"}],
+    )
+    assert merged == [{"name": "Red", "hex": "D0021B", "glow": True, "finish": "matte"}]
 
 
 def test_a_scraped_null_does_not_blank_a_catalog_field():
@@ -334,6 +353,30 @@ def test_combining_does_not_overwrite_the_first_entry():
     scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
     updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
     assert updated["filaments"][0]["density"] == 1.24
+
+
+def test_a_density_the_scrape_lacks_comes_from_materials_json():
+    # CONTRIBUTING.md allows a density the manufacturer does not publish to come
+    # from the material's default, so the entry is not written without one.
+    updated = update_local_data([_scraped(density=None)], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["filaments"][0]["density"] == _published_density("PLA")
+    assert _validates(updated) == []
+
+
+def test_a_density_the_scrape_found_is_not_replaced():
+    updated = update_local_data([_scraped(density=9.99)], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["filaments"][0]["density"] == 9.99
+
+
+def test_a_material_with_no_density_anywhere_is_skipped_and_reported(capsys):
+    # Neither the manufacturer nor materials.json has one, and the schema
+    # requires it, so there is no entry to write.
+    updated = update_local_data(
+        [_scraped(material="PC/PBT", density=None)],
+        {"manufacturer": "123-3D", "filaments": []},
+    )
+    assert updated["filaments"] == []
+    assert "publishes a density" in capsys.readouterr().out
 
 
 def test_a_merged_catalog_satisfies_the_schema():
