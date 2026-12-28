@@ -238,8 +238,10 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
         scraped_color = scraped_by_name.get(normalize_for_matching(existing_color.get("name", "")))
 
         if scraped_color is None:
-            # Color only exists in existing - keep it unchanged
-            merged_colors.append(existing_color)
+            # Color only exists in existing - keep it unchanged. The copy keeps
+            # the caller's own dictionary out of the result, so that editing the
+            # merged colors cannot reach back into what was passed in.
+            merged_colors.append(copy.deepcopy(existing_color))
             continue
 
         # Color exists in both. The copy keeps the catalog's name, SKU and swatch;
@@ -257,7 +259,7 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
         if normalize_for_matching(scraped_color.get("name", "")) in existing_names:
             continue
         if scraped_color.get("hex"):
-            merged_colors.append(scraped_color)
+            merged_colors.append(copy.deepcopy(scraped_color))
         else:
             _warn_no_swatch(scraped_color)
 
@@ -288,19 +290,22 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
 
     # Update weights from scraped data (merge instead of replace to preserve catalog weights)
     if scraped_entry.get("weights"):
-        existing_weights = result.get("weights", [])
+        # Copied before anything is appended to it: the lists below are the
+        # caller's own otherwise, and a merge that edits what it was given is a
+        # merge that corrupts the catalog it is meant to be updating.
+        existing_weights = copy.deepcopy(result.get("weights", []))
         # Create a set of existing weight values
         existing_weight_values = {w.get("weight") for w in existing_weights if isinstance(w, dict)}
         # Add scraped weights that aren't already present
         for scraped_weight in scraped_entry["weights"]:
             weight_val = scraped_weight.get("weight") if isinstance(scraped_weight, dict) else scraped_weight
             if weight_val not in existing_weight_values:
-                existing_weights.append(scraped_weight)
+                existing_weights.append(copy.deepcopy(scraped_weight))
         result["weights"] = existing_weights
 
     # Update diameters from scraped data (merge instead of replace to preserve catalog diameters)
     if scraped_entry.get("diameters"):
-        existing_diameters = result.get("diameters", [])
+        existing_diameters = copy.deepcopy(result.get("diameters", []))
         existing_diameter_set = set(existing_diameters)
         for d in scraped_entry["diameters"]:
             if d not in existing_diameter_set:

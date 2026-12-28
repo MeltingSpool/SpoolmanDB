@@ -1,0 +1,356 @@
+"""Unit tests for the scraper's catalog merge, ``scripts/scraper/lib/update.py``.
+
+The merge is the one part of the scraper that writes to the catalog, and it is
+where the bugs have kept living: a null written where the schema wants a number,
+a color written without the swatch the schema requires, fields dropped between
+two entries that share a key. Everything here is a pure function call on
+fixtures, so no test reaches the network or writes to ``filaments/``.
+"""
+
+import copy
+import json
+from pathlib import Path
+
+import jsonschema
+
+from scripts.scraper.lib.update import (
+    _get_filename_for_manufacturer,
+    merge_colors,
+    merge_filament_data,
+    update_local_data,
+)
+
+ROOT = Path(__file__).parent.parent
+
+
+def _source_schema() -> dict:
+    with (ROOT / "filaments.schema.json").open(encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _filament(**overrides) -> dict:
+    """A catalog entry with everything the schema requires, and nothing else."""
+    filament = {
+        "name": "{color_name}",
+        "material": "PLA",
+        "density": 1.24,
+        "weights": [{"weight": 1000}],
+        "diameters": [1.75],
+        "colors": [{"name": "Red", "hex": "D0021B"}],
+    }
+    filament.update(overrides)
+    return filament
+
+
+def _scraped(**overrides) -> dict:
+    """A scraped entry, which carries None for whatever it did not publish.
+
+    A scrape always has a density: ``expand_to_filament_entries`` fills the gap
+    from the manufacturer's own page or from ``materials.json``, and the schema
+    requires one.
+    """
+    entry = {
+        "name": "{color_name}",
+        "material": "PLA",
+        "density": 1.24,
+        "weights": [{"weight": 1000}],
+        "diameters": [1.75],
+        "colors": [{"name": "Red", "hex": "D0021B"}],
+        "tolerance": None,
+        "extruder_temp_range": None,
+        "bed_temp_range": None,
+        "country_of_origin": None,
+    }
+    entry.update(overrides)
+    return entry
+
+
+def _validates(data: dict) -> list[str]:
+    """Every way ``data`` fails the catalog schema, as messages."""
+    validator = jsonschema.Draft202012Validator(_source_schema())
+    return [f"{list(e.absolute_path)}: {e.message}" for e in validator.iter_errors(data)]
+
+
+# ----------------------------------------------------------------------
+# Filename
+# ----------------------------------------------------------------------
+
+
+def test_filename_is_the_transliterated_stem():
+    # The validator warns when a file's stem is not the manufacturer it names,
+    # so the two have to agree on the spelling of every manufacturer.
+    assert _get_filename_for_manufacturer("123-3D") == "1233d"
+    assert _get_filename_for_manufacturer("Prusament") == "prusament"
+    assert _get_filename_for_manufacturer("Eryone") == "eryone"
+
+
+def test_every_catalog_file_is_named_after_its_manufacturer():
+    # The same rule the validator enforces, checked against the real catalog
+    # rather than a fixture, so a manufacturer added with an awkward name is
+    # caught here instead of by a warning in CI.
+    for path in sorted((ROOT / "filaments").glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        # The validator lower-cases the filename before comparing, so AmazonBasics
+        # and amazonbasics are the same name to it.
+        assert _get_filename_for_manufacturer(data["manufacturer"]) == path.stem.lower(), path.name
+
+
+# ----------------------------------------------------------------------
+# merge_colors
+# ----------------------------------------------------------------------
+
+
+def test_color_only_in_the_catalog_is_kept():
+    # "Green" is one the scrape did not find, so it is kept as it was.
+    merged = merge_colors(
+        [{"name": "Red", "hex": "D0021B"}],
+        [{"name": "Red", "hex": "D0021B"}, {"name": "Green", "hex": "2E7D32"}],
+    )
+    assert {"name": "Green", "hex": "2E7D32"} in merged
+    assert len(merged) == 2
+
+
+def test_scrape_fills_in_what_the_catalog_leaves_blank():
+    merged = merge_colors(
+        [{"name": "Red", "hex": "D0021B", "glow": True, "translucent": False}],
+        [{"name": "Red", "hex": "D0021B"}],
+    )
+    assert merged == [{"name": "Red", "hex": "D0021B", "glow": True, "translucent": False}]
+
+
+def test_a_scraped_sku_is_not_copied_into_a_color_the_catalog_already_has():
+    # The SKU is one of the fields a scrape never fills in, even where the
+    # catalog has none. The docstring reads as though a missing one should be
+    # filled, so this is worth a deliberate decision rather than an accident.
+    merged = merge_colors(
+        [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"]}],
+        [{"name": "Red", "hex": "D0021B"}],
+    )
+    assert merged == [{"name": "Red", "hex": "D0021B"}]
+
+
+def test_catalog_wins_where_the_scrape_disagrees():
+    # A name, a SKU and a swatch are what a contributor researched, so a scrape
+    # that disagrees with any of them fills in around them instead.
+    merged = merge_colors(
+        [{"name": "Red", "hex": "FF0000", "sku": ["GUESS"], "glow": True}],
+        [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"]}],
+    )
+    assert merged == [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"], "glow": True}]
+
+
+def test_a_scraped_null_does_not_blank_a_catalog_field():
+    merged = merge_colors(
+        [{"name": "Red", "hex": "D0021B", "glow": None}],
+        [{"name": "Red", "hex": "D0021B", "glow": True}],
+    )
+    assert merged == [{"name": "Red", "hex": "D0021B", "glow": True}]
+
+
+def test_colors_are_matched_ignoring_punctuation_and_spacing():
+    # 123-3D spells this color "Yellow green" on some products and "Yellow/Green"
+    # on others. Matching on the exact string would add it as a second color.
+    merged = merge_colors([{"name": "Yellow Green", "hex": "749629"}], [{"name": "Yellow/Green", "hex": "749629"}])
+    assert len(merged) == 1
+    assert merged[0]["name"] == "Yellow/Green"
+
+
+def test_a_new_color_is_added_when_the_manufacturer_published_a_swatch():
+    merged = merge_colors([{"name": "Blue", "hex": "0000AA"}], [{"name": "Red", "hex": "D0021B"}])
+    assert [c["name"] for c in merged] == ["Red", "Blue"]
+
+
+def test_a_new_color_without_a_swatch_is_skipped_and_reported(capsys):
+    # The schema requires a hex on every color, so one without it would make the
+    # catalog invalid rather than richer.
+    merged = merge_colors([{"name": "Chartreuse"}], [{"name": "Red", "hex": "D0021B"}])
+    assert [c["name"] for c in merged] == ["Red"]
+    assert "skipped color 'Chartreuse'" in capsys.readouterr().out
+
+
+def test_merge_colors_does_not_share_with_its_inputs():
+    existing = [{"name": "Red", "hex": "D0021B"}]
+    scraped = [{"name": "Blue", "hex": "0000AA"}]
+    merged = merge_colors(scraped, existing)
+    merged[0]["hex"] = "000000"
+    assert existing == [{"name": "Red", "hex": "D0021B"}]
+    assert scraped == [{"name": "Blue", "hex": "0000AA"}]
+
+
+# ----------------------------------------------------------------------
+# merge_filament_data
+# ----------------------------------------------------------------------
+
+
+def test_weights_are_merged_not_replaced():
+    merged = merge_filament_data(
+        _scraped(weights=[{"weight": 1000}, {"weight": 500}]),
+        _filament(weights=[{"weight": 1000}]),
+    )
+    assert merged["weights"] == [{"weight": 1000}, {"weight": 500}]
+
+
+def test_diameters_are_merged_not_replaced():
+    merged = merge_filament_data(_scraped(diameters=[1.75, 2.85]), _filament(diameters=[1.75]))
+    assert merged["diameters"] == [1.75, 2.85]
+
+
+def test_scraped_fields_fill_only_what_the_catalog_leaves_blank():
+    merged = merge_filament_data(
+        _scraped(density=9.99, tolerance=0.05, country_of_origin="US"),
+        _filament(density=1.24, tolerance=0.03),
+    )
+    # The catalog's researched values win; only the tolerance's absence is filled.
+    assert merged["density"] == 1.24
+    assert merged["tolerance"] == 0.03
+    assert merged["country_of_origin"] == "US"
+
+
+def test_a_null_scraped_field_is_not_written():
+    merged = merge_filament_data(_scraped(tolerance=None), _filament())
+    assert "tolerance" not in merged
+
+
+def test_an_existing_null_is_dropped():
+    merged = merge_filament_data(_scraped(), _filament(glow=None))
+    assert "glow" not in merged
+
+
+def test_merge_filament_data_does_not_edit_what_it_was_given():
+    # It appends to the weights and diameters it finds, which are the caller's
+    # own lists unless it copies them first.
+    existing = _filament()
+    before = copy.deepcopy(existing)
+    merge_filament_data(_scraped(weights=[{"weight": 500}], diameters=[2.85]), existing)
+    assert existing == before
+
+
+# ----------------------------------------------------------------------
+# update_local_data
+# ----------------------------------------------------------------------
+
+
+def test_a_filament_the_scrape_did_not_find_is_kept():
+    kept = _filament(name="{color_name}", material="HIPS")
+    updated = update_local_data([_scraped()], {"manufacturer": "123-3D", "filaments": [kept]})
+    # The scrape's PLA is appended beside it; nothing is removed.
+    assert [f for f in updated["filaments"] if f["material"] == "HIPS"] == [kept]
+    assert len(updated["filaments"]) == 2
+
+
+def test_the_manufacturer_is_carried_through():
+    updated = update_local_data([], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["manufacturer"] == "123-3D"
+
+
+def test_a_new_filament_is_appended():
+    updated = update_local_data([_scraped()], {"manufacturer": "123-3D", "filaments": []})
+    assert len(updated["filaments"]) == 1
+    assert updated["filaments"][0]["colors"] == [{"name": "Red", "hex": "D0021B"}]
+
+
+def test_nothing_is_written_where_the_scrape_published_nothing():
+    # The key carries a tolerance, and a scrape can have none. Writing the null
+    # would put a value in the catalog the schema rejects.
+    updated = update_local_data([_scraped(tolerance=None)], {"manufacturer": "123-3D", "filaments": []})
+    assert "tolerance" not in updated["filaments"][0]
+    assert _validates(updated) == []
+
+
+def test_a_published_tolerance_is_written():
+    updated = update_local_data([_scraped(tolerance=0.05)], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["filaments"][0]["tolerance"] == 0.05
+
+
+def test_a_spool_type_survives_the_rebuild():
+    # The weights are rebuilt from the key as bare numbers, so the spool type a
+    # scrape published has to be read back off the entries or it is lost.
+    scraped = _scraped(weights=[{"weight": 1000, "spool_type": "plastic"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["filaments"][0]["weights"] == [{"weight": 1000.0, "spool_type": "plastic"}]
+
+
+def test_no_spool_type_is_invented_for_one_the_scrape_lacks():
+    updated = update_local_data([_scraped(weights=[{"weight": 1000}])], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["filaments"][0]["weights"] == [{"weight": 1000.0}]
+
+
+def test_a_new_filament_with_no_swatched_color_is_not_written(capsys):
+    # Every color it scraped came without a swatch, so there is nothing here the
+    # schema could hold. It is reported rather than written as an empty entry.
+    scraped = _scraped(colors=[{"name": "Chartreuse"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["filaments"] == []
+    assert "skipped color 'Chartreuse'" in capsys.readouterr().out
+
+
+def test_a_swatchless_color_is_dropped_from_a_filament_that_is_written():
+    scraped = _scraped(colors=[{"name": "Red", "hex": "D0021B"}, {"name": "Chartreuse"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": []})
+    assert [c["name"] for c in updated["filaments"][0]["colors"]] == ["Red"]
+
+
+def test_filaments_sharing_a_key_combine():
+    existing = [
+        _filament(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}]),
+        _filament(name="Bio {color_name}", colors=[{"name": "Blue", "hex": "0000AA"}]),
+    ]
+    scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
+    assert len(updated["filaments"]) == 1
+    assert [c["name"] for c in updated["filaments"][0]["colors"]] == ["Red", "Blue"]
+
+
+def test_combining_keeps_every_field_the_second_entry_knew():
+    # Not only its physical properties: an entry split across two files would
+    # otherwise lose its URLs, its SKU and its editorial flags too.
+    existing = [
+        _filament(
+            name="Bio {color_name}",
+            colors=[{"name": "Red", "hex": "AA0000"}],
+            country_of_origin="GB",
+            sds_url="https://example.test/bio-red.pdf",
+            fill="wood",
+        ),
+        _filament(name="Bio {color_name}", colors=[{"name": "Blue", "hex": "0000AA"}], glow=True, translucent=True),
+    ]
+    scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
+    combined = updated["filaments"][0]
+    assert combined["country_of_origin"] == "GB"
+    assert combined["sds_url"] == "https://example.test/bio-red.pdf"
+    assert combined["fill"] == "wood"
+    assert combined["glow"] is True
+    assert combined["translucent"] is True
+
+
+def test_combining_does_not_overwrite_the_first_entry():
+    # The two disagree on a field both know; the first entry in the file wins,
+    # because it is the one a contributor read first.
+    existing = [
+        _filament(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}], density=1.24),
+        _filament(name="Bio {color_name}", colors=[{"name": "Blue", "hex": "0000AA"}], density=9.99),
+    ]
+    scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
+    assert updated["filaments"][0]["density"] == 1.24
+
+
+def test_a_merged_catalog_satisfies_the_schema():
+    # The whole point of the merge: what it produces has to be a catalog the
+    # schema accepts, or CI fails on a file nobody edited by hand.
+    scraped = [
+        _scraped(tolerance=0.05, extruder_temp_range=[210, 230], bed_temp_range=[40, 65], country_of_origin="GB"),
+        _scraped(name="Bio {color_name}", material="PLA", density=1.24),
+        _scraped(name="Matte {color_name}", material="PETG", density=1.27, finish="matte"),
+    ]
+    existing = {"manufacturer": "123-3D", "filaments": [_filament(colors=[{"name": "Red", "hex": "D0021B"}])]}
+    updated = update_local_data(scraped, existing)
+    assert _validates(updated) == []
+
+
+def test_update_local_data_does_not_edit_what_it_was_given():
+    existing = {"manufacturer": "123-3D", "filaments": [_filament(), _filament(name="Bio {color_name}")]}
+    before = copy.deepcopy(existing)
+    update_local_data([_scraped(weights=[{"weight": 500}])], existing)
+    assert existing == before
