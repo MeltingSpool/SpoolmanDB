@@ -86,11 +86,12 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
     if not dry_run:
         output_dir.mkdir(parents=True, exist_ok=True)
 
-        # Save scraped data files
+        # Save scraped data files using save_filament_data
         for path, data in [
             (scraped_data_path, scraped_data),
             (scraped_products_path, scraped_products),
         ]:
+            # Save without prettier in this function (run_prettier called below)
             with path.open("w", encoding="utf-8") as f:
                 json.dump(data, f, indent=2, ensure_ascii=False)
                 f.write("\n")
@@ -107,7 +108,7 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
     }
 
 
-def update_local_catalog(scraper: Any, results: dict, dry_run: bool = False) -> dict:
+def update_local_catalog(scraper: Any, results: dict, existing_data: dict, dry_run: bool = False) -> dict:
     """Update the catalog on disk with scraped information.
 
     This is the step that touches the filesystem: it loads the manufacturer's
@@ -117,6 +118,7 @@ def update_local_catalog(scraper: Any, results: dict, dry_run: bool = False) -> 
     Args:
         scraper: Scraper instance
         results: Results from run_scraper (contains 'filament_entries')
+        existing_data: Existing filament data (pre-loaded to avoid duplicate I/O)
         dry_run: If True, don't save changes
 
     Returns:
@@ -124,7 +126,7 @@ def update_local_catalog(scraper: Any, results: dict, dry_run: bool = False) -> 
     """
     print("Updating local data...")
 
-    updated_data = update_local_data(results["filament_entries"], load_existing_data(scraper.manufacturer_name))
+    updated_data = update_local_data(results["filament_entries"], existing_data)
 
     if dry_run:
         print("  - Dry run: not saving changes")
@@ -208,7 +210,7 @@ Available scrapers:
 
             # Update local data (default behavior unless --dry-run)
             if not args.dry_run:
-                updated_data = update_local_catalog(scraper, results, dry_run=False)
+                updated_data = update_local_catalog(scraper, results, existing_data, dry_run=False)
             else:
                 updated_data = None
 
