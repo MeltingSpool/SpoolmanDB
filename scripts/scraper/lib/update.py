@@ -250,9 +250,9 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
 
         # Color exists in both. The copy keeps the catalog's name, SKU and swatch;
         # everything else the scrape found is filled in around them.
-        merged_color = existing_color.copy()
+        merged_color = copy.deepcopy(existing_color)
         for field, value in scraped_color.items():
-            if value is not None and field not in PRESERVED_COLOR_FIELDS:
+            if value is not None and value != "" and field not in PRESERVED_COLOR_FIELDS:
                 merged_color[field] = value
         merged_colors.append(merged_color)
 
@@ -292,13 +292,26 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
         if value is not None:
             result[key] = value
 
-    # Update weights from scraped data
+    # Update weights from scraped data (merge instead of replace to preserve catalog weights)
     if scraped_entry.get("weights"):
-        result["weights"] = scraped_entry["weights"]
+        existing_weights = result.get("weights", [])
+        # Create a set of existing weight values
+        existing_weight_values = {w.get("weight") for w in existing_weights if isinstance(w, dict)}
+        # Add scraped weights that aren't already present
+        for scraped_weight in scraped_entry["weights"]:
+            weight_val = scraped_weight.get("weight") if isinstance(scraped_weight, dict) else scraped_weight
+            if weight_val not in existing_weight_values:
+                existing_weights.append(scraped_weight)
+        result["weights"] = existing_weights
 
-    # Update diameters from scraped data
+    # Update diameters from scraped data (merge instead of replace to preserve catalog diameters)
     if scraped_entry.get("diameters"):
-        result["diameters"] = scraped_entry["diameters"]
+        existing_diameters = result.get("diameters", [])
+        existing_diameter_set = set(existing_diameters)
+        for d in scraped_entry["diameters"]:
+            if d not in existing_diameter_set:
+                existing_diameters.append(d)
+        result["diameters"] = existing_diameters
 
     # Merge colors
     if scraped_entry.get("colors"):
@@ -374,10 +387,10 @@ def update_local_data(
                 if d not in combined["diameters"]:
                     combined["diameters"].append(d)
             # Track color names already added in this iteration to avoid duplicates from same entry
-            seen_color_names = {c.get("name", "").lower() for c in combined["colors"]}
+            seen_color_names = {c.get("name", "").lower() for c in combined["colors"] if c.get("name")}
             for c in entry.get("colors", []):
-                color_name = c.get("name", "").lower()
-                if color_name not in seen_color_names:
+                color_name = (c.get("name") or "").lower()
+                if color_name and color_name not in seen_color_names:
                     seen_color_names.add(color_name)
                     combined["colors"].append(c)
         combined_scraped_lookup[key] = combined
@@ -420,7 +433,8 @@ def update_local_data(
                     ):
                         combined_existing["colors"].append(copy.deepcopy(color))
                 for weight in other_filament.get("weights", []):
-                    if weight not in combined_existing["weights"]:
+                    # Compare by weight value, not dict identity
+                    if not any(w.get("weight") == weight.get("weight") for w in combined_existing["weights"]):
                         combined_existing["weights"].append(copy.deepcopy(weight))
                 for field in CATALOG_PHYSICAL_FIELDS:
                     if field not in combined_existing and other_filament.get(field) is not None:

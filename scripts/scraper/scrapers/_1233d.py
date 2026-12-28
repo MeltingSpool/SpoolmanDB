@@ -169,7 +169,9 @@ class _123DScraper(ShopifyScraperBase):
         return re.sub(
             r"[A-Za-z]+",
             lambda word: (
-                word.group(0) if word.group(0).isupper() else word.group(0)[:1].upper() + word.group(0)[1:].lower()
+                word.group(0)
+                if word.group(0).isupper()
+                else (word.group(0)[:1].upper() + word.group(0)[1:].lower()) if word.group(0) else ""
             ),
             text,
         )
@@ -217,7 +219,8 @@ class _123DScraper(ShopifyScraperBase):
         which is how the stylesheet is keyed.
         """
         swatch = self._load_swatches().get(name.strip().casefold())
-        return swatch[1] if swatch else None
+        # Safely return the swatch value if the tuple has at least 2 elements
+        return swatch[1] if swatch and len(swatch) >= 2 else None
 
     def _load_swatches(self) -> dict[str, tuple[str, str | list[str]]]:
         """Read the manufacturer's colour swatches from its stylesheet.
@@ -267,7 +270,8 @@ class _123DScraper(ShopifyScraperBase):
             colours: list[str] = []
             # Match 3-digit, 6-digit, and 8-digit hex codes in gradients
             for digit in re.findall(r"#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})", gradient.group(1)):
-                if digit.upper() not in colours:
+                # Validate hex length before adding
+                if digit and digit.upper() not in colours:
                     colours.append(digit.upper())
             return colours or None
 

@@ -23,6 +23,9 @@ from typing import Any
 # when the script is run from any directory.
 SCRIPT_DIR = Path(__file__).resolve().parent
 ROOT = SCRIPT_DIR.parent.parent
+# Validate that ROOT exists and is the expected directory
+if not ROOT.exists():
+    raise RuntimeError(f"ROOT directory not found: {ROOT}")
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 

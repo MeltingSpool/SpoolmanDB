@@ -1,6 +1,6 @@
 # Bug Fix Plan
 
-This document tracks the 15 bugs identified in the code review.
+This document tracks the 15+ bugs identified in the code review.
 
 ## Critical Issues
 
@@ -64,3 +64,50 @@ This document tracks the 15 bugs identified in the code review.
 15. **run.py:314** - Fragile path calculation (pre-existing bug)
     - Fix: Used `SCRIPT_DIR = Path(__file__).resolve().parent` for more reliable path resolution
     - File: `scripts/scraper/run.py`
+
+## New Issues (Post-Fix Review)
+
+16. **update.py:254** - Empty strings overwrite existing color data in `merge_colors`
+    - Fix: Change check from `is not None` to `not in (None, "")`
+
+17. **update.py:377** - Color name normalization mismatch with None handling
+    - Fix: Add safety check for None color names
+
+18. **update.py:422** - Weight comparison by dict identity instead of value
+    - Fix: Compare by weight value, not dict object identity
+
+19. **update.py:369** - Temperature fields unconditionally overwritten in combined
+    - Fix: Check if field already set before overwriting
+
+20. **run.py:24** - Path calculation assumes specific directory structure
+    - Fix: Use Path validation or add error handling
+
+21. **http_client.py:20** - Module-level directory creation without error handling
+    - Fix: Add try/except around directory creation
+
+22. **\_1233d.py:219** - Potential IndexError in _color_swatch
+    - Fix: Check tuple length before indexing
+
+23. **\_1233d.py:171** - Potential string indexing error in _title_case
+    - Fix: Add edge case handling
+
+24. **\_1233d.py:259** - Hex code validation missing
+    - Fix: Validate hex string length matches 3, 6, or 8
+
+25. **update.py:116** - Hardcoded color names limit internationalization
+    - Fix: Use configurable color list or external data
+
+26. **update.py:291** - Scraped weights unconditionally replace existing
+    - Fix: Merge weights instead of replace
+
+27. **update.py:303** - Scraped diameters unconditionally replace existing
+    - Fix: Merge diameters instead of replace
+
+28. **update.py:251** - Shallow copy in merge_colors
+    - Fix: Use deep copy for nested mutable objects
+
+29. **update.py:157** - Weight dict missing 'weight' key defaults incorrectly
+    - Fix: Validate weight dict structure before defaulting
+
+30. **update.py:415** - Deepcopy for weights comparison ineffective
+    - Fix: Compare by weight value, not dict identity

@@ -17,7 +17,11 @@ from urllib3.util.retry import Retry
 from scripts.scraper.lib.path import CACHE_DIR
 
 # Use os.makedirs with exist_ok for thread-safe directory creation
-os.makedirs(CACHE_DIR, exist_ok=True)
+# Wrap in try/except to handle invalid paths gracefully
+try:
+    os.makedirs(CACHE_DIR, exist_ok=True)
+except (OSError, TypeError, ValueError) as e:
+    raise RuntimeError(f"Failed to create cache directory {CACHE_DIR}: {e}") from e
 DEFAULT_CACHE_NAME = CACHE_DIR / "scraping_cache"
 
 
