@@ -6,6 +6,7 @@ This module provides functionality to:
 - Preserve existing data that wasn't scraped (no deletions)
 """
 
+import copy
 import json
 import re
 from typing import Any
@@ -86,13 +87,21 @@ def _get_filename_for_manufacturer(manufacturer: str) -> str:
     return re.sub(r"[^a-z0-9]", "", unidecode((manufacturer or "").lower()))
 
 
-def _extract_weight(value: Any) -> int:
-    """Extract weight value from a dict or direct value."""
-    return value.get("weight", 1000) if isinstance(value, dict) else value
+def _extract_weight(value: Any) -> float:
+    """Extract weight value from a dict or direct value.
+
+    Returns a float to preserve precision from scraped data.
+    """
+    if isinstance(value, dict):
+        return float(value.get("weight", 1000))
+    elif isinstance(value, (int, float)):
+        return float(value)
+    else:
+        return 1000.0
 
 
 def _extract_base_name(name: str) -> str:
-    """Extract base name from filament name by removing color keywords.
+    """Extract base name from filament name by removing common color keywords.
 
     Args:
         name: The filament name (may contain {color_name} placeholder)
@@ -102,9 +111,10 @@ def _extract_base_name(name: str) -> str:
     """
     if "{color_name}" in name:
         return name
+    # Use case-insensitive replacement for common color keywords
     base = name
-    for color in ["Black", "Blue", "Red", "Green", "White", "Yellow", "Grey"]:
-        base = base.replace(color, "")
+    for color in ["black", "blue", "red", "green", "white", "yellow", "grey", "grey", "gray"]:
+        base = base.replace(color.lower(), "")
     return base.strip() or "{color_name}"
 
 
@@ -296,7 +306,7 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
 
     # Everything else is filled in only where the catalog leaves it blank
     for field in SCRAPED_FILL_FIELDS:
-        if field not in result and scraped_entry.get(field) is not None:
+        if field not in result and scraped_entry.get(field) not in (None, ""):
             result[field] = scraped_entry[field]
 
     # Update SKU if available (scraped SKU is used as a fallback if existing doesn't have one)
@@ -354,19 +364,21 @@ def update_local_data(
             "colors": [],
             "tolerance": tolerance,
         }
-        # Only add non-null temperature fields from scraped entries
+        # Only add non-null temperature fields from scraped entries if not already set
         for entry in entries:
             for field in SCRAPED_COMBINED_FIELDS:
-                if entry.get(field) is not None:
+                if field not in combined and entry.get(field) not in (None, ""):
                     combined[field] = entry[field]
 
             for d in entry.get("diameters", []):
                 if d not in combined["diameters"]:
                     combined["diameters"].append(d)
+            # Track color names already added in this iteration to avoid duplicates from same entry
+            seen_color_names = {c.get("name", "").lower() for c in combined["colors"]}
             for c in entry.get("colors", []):
-                if not any(
-                    c.get("name", "").lower() == existing.get("name", "").lower() for existing in combined["colors"]
-                ):
+                color_name = c.get("name", "").lower()
+                if color_name not in seen_color_names:
+                    seen_color_names.add(color_name)
                     combined["colors"].append(c)
         combined_scraped_lookup[key] = combined
 
@@ -399,16 +411,17 @@ def update_local_data(
 
         if key in combined_scraped_lookup:
             # Found a match - combine all existing entries for this key
-            combined_existing = existing_groups[key][0].copy()
+            # Use deepcopy to avoid mutable reference issues
+            combined_existing = copy.deepcopy(existing_groups[key][0])
             for other_filament in existing_groups[key][1:]:
                 for color in other_filament.get("colors", []):
                     if not any(
                         color.get("name", "").lower() == c.get("name", "").lower() for c in combined_existing["colors"]
                     ):
-                        combined_existing["colors"].append(color.copy())
+                        combined_existing["colors"].append(copy.deepcopy(color))
                 for weight in other_filament.get("weights", []):
                     if weight not in combined_existing["weights"]:
-                        combined_existing["weights"].append(weight)
+                        combined_existing["weights"].append(copy.deepcopy(weight))
                 for field in CATALOG_PHYSICAL_FIELDS:
                     if field not in combined_existing and other_filament.get(field) is not None:
                         combined_existing[field] = other_filament[field]

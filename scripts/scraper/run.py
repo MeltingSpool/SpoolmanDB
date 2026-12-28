@@ -14,12 +14,15 @@ Options:
 import argparse
 import json
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 # Add parent directory to path for imports
-# For scripts/scraper/run.py: parent.parent.parent = project root
-ROOT = Path(__file__).resolve().parent.parent.parent
+# Compute ROOT relative to the script's location to ensure correctness
+# when the script is run from any directory.
+SCRIPT_DIR = Path(__file__).resolve().parent
+ROOT = SCRIPT_DIR.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
@@ -71,7 +74,7 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
 
     scraped_data = {
         "manufacturer": scraper.manufacturer_name,
-        "scraped_at": None,  # Will be added if needed
+        "scraped_at": datetime.now(timezone.utc).isoformat(),
         "filaments": entries,
     }
 

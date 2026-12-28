@@ -4,6 +4,7 @@ Uses requests_cache for persistent caching.
 """
 
 import json
+import os
 import time
 from pathlib import Path
 from urllib.parse import urljoin
@@ -15,7 +16,8 @@ from urllib3.util.retry import Retry
 
 from scripts.scraper.lib.path import CACHE_DIR
 
-CACHE_DIR.mkdir(exist_ok=True)
+# Use os.makedirs with exist_ok for thread-safe directory creation
+os.makedirs(CACHE_DIR, exist_ok=True)
 DEFAULT_CACHE_NAME = CACHE_DIR / "scraping_cache"
 
 

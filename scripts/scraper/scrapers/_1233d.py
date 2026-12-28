@@ -9,7 +9,7 @@ they are read from the "Product Specifications" table on each product page.
 import re
 
 from scripts.scraper.lib.Base import FilamentEntry, ScrapedProduct
-from scripts.scraper.lib.http_client import ScrapingError
+from scripts.scraper.lib.http_client import HTTPSession, ScrapingError
 from scripts.scraper.lib.materials import default_density, parse_material
 from scripts.scraper.lib.parse import (
     parse_diameter,
@@ -42,6 +42,18 @@ class _123DScraper(ShopifyScraperBase):
     # 123-3D is a UK manufacturer and every filament it sells is made there.
     COUNTRY_OF_ORIGIN = "GB"
 
+    def __init__(self, session: HTTPSession | None = None, verbose: bool = False) -> None:
+        """Initialize the scraper.
+
+        Args:
+            session: A session to scrape through. Its own verbosity is left
+                alone, since the caller may be sharing it.
+            verbose: Name every URL fetched, and report each step.
+        """
+        super().__init__(session, verbose)
+        # Instance variable for caching swatches per instance
+        self._swatches: dict[str, tuple[str, str | list[str]]] | None = None
+
     # ------------------------------------------------------------------
     # Colour swatches
     # ------------------------------------------------------------------
@@ -53,12 +65,10 @@ class _123DScraper(ShopifyScraperBase):
     SWATCH_STYLESHEET_URL = "https://www.123-3d.co.uk/cdn/shop/t/7/assets/swatches.css"
 
     SWATCH_RULE_PATTERN = re.compile(r"((?:\[data-swatch[^]]*\]\s*,?\s*)+)\{([^}]*)\}")
-    SWATCH_COLOR_PATTERN = re.compile(r"--swatch-color\s*:\s*#([0-9A-Fa-f]{6})")
+    # Match 3-digit (#RGB), 6-digit (#RRGGBB), and 8-digit (#RRGGBBAA) hex codes
+    SWATCH_COLOR_PATTERN = re.compile(r"--swatch-color\s*:\s*#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})")
     SWATCH_IMAGE_PATTERN = re.compile(r"--swatch-image\s*:\s*linear-gradient\(([^)]*)\)")
     SWATCH_KEY_PATTERN = re.compile(r"\[data-swatch\s*=\s*[\"']?([^\"'\]]+?)[\"']?\s*\]")
-
-    # The stylesheet is fetched and parsed once, then kept for the rest of the run.
-    _swatches: dict[str, tuple[str, str | list[str]]] | None = None
 
     # Two colours the stylesheet does not define under the name the catalog
     # uses. "Blonde beer" is spelled "blonde bear" in the sheet, and the
@@ -255,7 +265,8 @@ class _123DScraper(ShopifyScraperBase):
             # A gradient repeats each colour as it stops, so the same HEX
             # appears twice per band; keep each colour once, in order.
             colours: list[str] = []
-            for digit in re.findall(r"#([0-9A-Fa-f]{6})", gradient.group(1)):
+            # Match 3-digit, 6-digit, and 8-digit hex codes in gradients
+            for digit in re.findall(r"#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})", gradient.group(1)):
                 if digit.upper() not in colours:
                     colours.append(digit.upper())
             return colours or None
