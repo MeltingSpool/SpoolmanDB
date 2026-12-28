@@ -113,7 +113,7 @@ def _extract_base_name(name: str) -> str:
         return name
     # Use case-insensitive replacement for common color keywords
     base = name
-    for color in ["black", "blue", "red", "green", "white", "yellow", "grey", "grey", "gray"]:
+    for color in ["black", "blue", "red", "green", "white", "yellow", "grey", "gray"]:
         base = base.replace(color.lower(), "")
     return base.strip() or "{color_name}"
 
@@ -427,10 +427,11 @@ def update_local_data(
                         combined_existing[field] = other_filament[field]
             # Merge scraped data
             merged = merge_filament_data(combined_scraped_lookup[key], combined_existing)
-            # Preserve temperatures
-            if combined_existing.get("extruder_temp_range") is not None:
+            # Preserve temperatures from existing if they exist (scraped data is already merged)
+            # Only overwrite if the scraped data didn't set them
+            if "extruder_temp_range" not in merged and combined_existing.get("extruder_temp_range") is not None:
                 merged["extruder_temp_range"] = combined_existing["extruder_temp_range"]
-            if combined_existing.get("bed_temp_range") is not None:
+            if "bed_temp_range" not in merged and combined_existing.get("bed_temp_range") is not None:
                 merged["bed_temp_range"] = combined_existing["bed_temp_range"]
             updated_filaments.append(merged)
             processed_keys.add(key)

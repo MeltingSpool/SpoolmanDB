@@ -62,6 +62,7 @@ class ScrapedProduct(TypedDict, total=False):
     colors: list[dict[str, Any]]  # name, hex, sku, etc.
     stock_status: str  # "in_stock", "out_of_stock", "discontinued"
     manufacturer_sku: str | None
+    sku: str | None  # SKU for the product (single value)
     extruder_temp_range: list[int] | None
     bed_temp_range: list[int] | None
     body_html: str  # Product description (for extracting temp ranges)
