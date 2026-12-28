@@ -45,17 +45,6 @@ SCRAPED_FILL_FIELDS: tuple[str, ...] = (
     "density",
 )
 
-# The physical properties two catalog entries that share a key carry between
-# each other, so that an entry split across two files does not lose what the
-# other one already knew.
-CATALOG_PHYSICAL_FIELDS: tuple[str, ...] = (
-    "extruder_temp_range",
-    "bed_temp_range",
-    "extruder_temp",
-    "bed_temp",
-    "density",
-)
-
 # Every field a scrape can contribute to a combined entry, with the density
 # sitting between the specification URLs and the editorial fields.
 SCRAPED_COMBINED_FIELDS: tuple[str, ...] = (
@@ -209,6 +198,11 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
 PRESERVED_COLOR_FIELDS: tuple[str, ...] = ("name", "sku", "hex")
 
 
+def _warn_no_swatch(color: dict) -> None:
+    """Report a scraped color that cannot be written: the schema needs a hex."""
+    print(f"  Warning: skipped color {color.get('name', '?')!r} - the manufacturer publishes no swatch")
+
+
 def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> list[dict]:
     """Merge scraped colors with existing colors, preserving existing data.
 
@@ -265,7 +259,7 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
         if scraped_color.get("hex"):
             merged_colors.append(scraped_color)
         else:
-            print(f"  Warning: skipped color {scraped_color.get('name', '?')!r} - the manufacturer publishes no swatch")
+            _warn_no_swatch(scraped_color)
 
     return merged_colors
 
@@ -369,14 +363,31 @@ def update_local_data(
     for key, entries in scraped_lookup.items():
         # Extract components from key: (material, base_name, weights_tuple, diameters_tuple, tolerance)
         material, base_name, weights_tuple, diameters_tuple, tolerance = key
+        # The weights come back out of the key as bare numbers, so the spool type
+        # a scraped entry published for each of them is read back off the entries
+        # here. A weight none of them gives a type for is left without one, since
+        # the catalog would rather have no spool type than a made-up one.
+        spool_types: dict[float, str] = {}
+        for entry in entries:
+            for weight in entry.get("weights", []):
+                if isinstance(weight, dict) and weight.get("spool_type"):
+                    spool_types.setdefault(_extract_weight(weight), weight["spool_type"])
+
         combined = {
             "name": entries[0].get("name", ""),
             "material": material,
-            "weights": [{"weight": w, "spool_type": "plastic"} for w in weights_tuple],
+            "weights": [
+                {"weight": w, "spool_type": spool_types[w]} if w in spool_types else {"weight": w}
+                for w in weights_tuple
+            ],
             "diameters": list(diameters_tuple) if diameters_tuple else [],
             "colors": [],
-            "tolerance": tolerance,
         }
+        # The tolerance is one of the components of the key, and a key can hold
+        # no tolerance. It is written only where there is a value: the schema
+        # takes a number, and a null would make the catalog invalid.
+        if tolerance is not None:
+            combined["tolerance"] = tolerance
         # Only add non-null temperature fields from scraped entries if not already set
         for entry in entries:
             for field in SCRAPED_COMBINED_FIELDS:
@@ -390,9 +401,22 @@ def update_local_data(
             seen_color_names = {c.get("name", "").lower() for c in combined["colors"] if c.get("name")}
             for c in entry.get("colors", []):
                 color_name = (c.get("name") or "").lower()
-                if color_name and color_name not in seen_color_names:
-                    seen_color_names.add(color_name)
-                    combined["colors"].append(c)
+                if not color_name or color_name in seen_color_names:
+                    continue
+                if not c.get("hex"):
+                    # A color with no swatch cannot be written, whatever the
+                    # filament is: the schema requires a hex. merge_colors says
+                    # the same of a filament the catalog already has, and a new
+                    # one needs saying it of too.
+                    _warn_no_swatch(c)
+                    continue
+                seen_color_names.add(color_name)
+                combined["colors"].append(c)
+        if not combined["colors"]:
+            # Nothing here could be written: the catalog takes at least one
+            # color, and a color without a swatch is not one it can hold.
+            print(f"  Warning: skipped {material} {base_name} - none of its colors has a swatch")
+            continue
         combined_scraped_lookup[key] = combined
 
     # Group existing filaments by their key (material + base_name + weights + diameters)
@@ -436,9 +460,13 @@ def update_local_data(
                     # Compare by weight value, not dict identity
                     if not any(w.get("weight") == weight.get("weight") for w in combined_existing["weights"]):
                         combined_existing["weights"].append(copy.deepcopy(weight))
-                for field in CATALOG_PHYSICAL_FIELDS:
-                    if field not in combined_existing and other_filament.get(field) is not None:
-                        combined_existing[field] = other_filament[field]
+                # Everything the other entry knows that the combined one does
+                # not, not only its physical properties: an entry split across
+                # two files would otherwise lose its URLs, its SKU and its
+                # editorial flags along with everything else.
+                for field, value in other_filament.items():
+                    if field not in combined_existing and value is not None:
+                        combined_existing[field] = copy.deepcopy(value)
             # Merge scraped data
             merged = merge_filament_data(combined_scraped_lookup[key], combined_existing)
             # Preserve temperatures from existing if they exist (scraped data is already merged)

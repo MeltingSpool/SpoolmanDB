@@ -9,6 +9,7 @@ a page decides for itself what a page that cannot be fetched means.
 """
 
 import re
+from html import unescape
 
 # The structure of the "Product Specifications" table on a product page: the
 # tables in a page, the rows of one table, the cells of one row, and a tag to
@@ -28,8 +29,13 @@ def parse_spec_table(html: str) -> dict[str, str]:
     specs: dict[str, str] = {}
     for table in TABLE_PATTERN.finditer(html):
         for row in ROW_PATTERN.finditer(table.group(1)):
+            # The entities are resolved before the tags are stripped, so that a
+            # value written as "235&nbsp;-&nbsp;260&nbsp;&deg;C" is read as the
+            # number it is. Left as entities, none of the readers below would
+            # find anything in it and the specification would read as unstated.
             cells = [
-                re.sub(r"\s+", " ", TAG_PATTERN.sub("", cell)).strip() for cell in CELL_PATTERN.findall(row.group(1))
+                re.sub(r"\s+", " ", TAG_PATTERN.sub("", unescape(cell))).strip()
+                for cell in CELL_PATTERN.findall(row.group(1))
             ]
             if len(cells) >= 2 and cells[0]:
                 specs.setdefault(cells[0], cells[1])

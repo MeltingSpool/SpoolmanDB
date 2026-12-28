@@ -65,8 +65,14 @@ class _123DScraper(ShopifyScraperBase):
     SWATCH_STYLESHEET_URL = "https://www.123-3d.co.uk/cdn/shop/t/7/assets/swatches.css"
 
     SWATCH_RULE_PATTERN = re.compile(r"((?:\[data-swatch[^]]*\]\s*,?\s*)+)\{([^}]*)\}")
-    # Match 3-digit (#RGB), 6-digit (#RRGGBB), and 8-digit (#RRGGBBAA) hex codes
-    SWATCH_COLOR_PATTERN = re.compile(r"--swatch-color\s*:\s*#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})")
+    # The manufacturer's own HEX codes: 8-digit (#RRGGBBAA), 6-digit (#RRGGBB)
+    # and 3-digit (#RGB). The alternatives are ordered longest first, and the
+    # lookahead refuses a code that stops inside a longer run of hex digits:
+    # Python's alternation is ordered and nothing anchors it here, so a 3-digit
+    # alternative listed first would read "#1A1A1A" as "#1A1" and quietly drop
+    # the rest.
+    HEX_PATTERN = re.compile(r"#([0-9A-Fa-f]{8}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})(?![0-9A-Fa-f])")
+    SWATCH_COLOR_PATTERN = re.compile(r"--swatch-color\s*:\s*" + HEX_PATTERN.pattern)
     SWATCH_IMAGE_PATTERN = re.compile(r"--swatch-image\s*:\s*linear-gradient\(([^)]*)\)")
     SWATCH_KEY_PATTERN = re.compile(r"\[data-swatch\s*=\s*[\"']?([^\"'\]]+?)[\"']?\s*\]")
 
@@ -228,22 +234,21 @@ class _123DScraper(ShopifyScraperBase):
         Returns a mapping from a lower-cased colour name to the name as the
         manufacturer writes it and its swatch: one HEX where the name is a
         single colour, and a list of them where the name is a gradient of
-        several. The colors the stylesheet does not define are carried through
-        from the catalog.
+        several. The result is read once and kept for the rest of the run.
+
+        A stylesheet that cannot be read is an error rather than a short result.
+        The catalog takes a swatch on every color, so a run with no stylesheet
+        has nothing it could write, and failing here says so once instead of
+        leaving every color the run finds without a swatch.
         """
         if self._swatches is not None:
             return self._swatches
 
+        stylesheet = self.session.get(self.SWATCH_STYLESHEET_URL)
+
         swatches: dict[str, tuple[str, str | list[str]]] = {
             name.casefold(): (name, hex) for name, hex in self.COLOR_SWATCH_FALLBACKS.items()
         }
-        try:
-            stylesheet = self.session.get(self.SWATCH_STYLESHEET_URL)
-        except ScrapingError as e:
-            print(f"  Warning: could not fetch the colour stylesheet: {e}")
-            self._swatches = swatches
-            return swatches
-
         for selectors, declaration in self.SWATCH_RULE_PATTERN.findall(stylesheet):
             swatch = self._parse_swatch(declaration)
             if not swatch:
@@ -257,23 +262,37 @@ class _123DScraper(ShopifyScraperBase):
         return swatches
 
     @staticmethod
+    def _expand_hex(digits: str) -> str:
+        """Spell a 3-digit HEX the way the catalog records it.
+
+        ``#1A1`` and ``#1A1A1A`` are the same colour in CSS, so this is a
+        spelling of a value the manufacturer published, not a value of our own:
+        the catalog takes six or eight digits and nothing shorter.
+        """
+        digits = digits.upper()
+        return digits if len(digits) > 3 else "".join(digit * 2 for digit in digits)
+
+    @staticmethod
     def _parse_swatch(declaration: str) -> str | list[str] | None:
         """Read one swatch declaration into a HEX, or a list of them."""
         single = _123DScraper.SWATCH_COLOR_PATTERN.search(declaration)
         if single:
-            return single.group(1).upper()
+            return _123DScraper._expand_hex(single.group(1))
 
         gradient = _123DScraper.SWATCH_IMAGE_PATTERN.search(declaration)
         if gradient:
             # A gradient repeats each colour as it stops, so the same HEX
             # appears twice per band; keep each colour once, in order.
             colours: list[str] = []
-            # Match 3-digit, 6-digit, and 8-digit hex codes in gradients
-            for digit in re.findall(r"#([0-9A-Fa-f]{3}|[0-9A-Fa-f]{6}|[0-9A-Fa-f]{8})", gradient.group(1)):
-                # Validate hex length before adding
-                if digit and digit.upper() not in colours:
-                    colours.append(digit.upper())
-            return colours or None
+            for digit in _123DScraper.HEX_PATTERN.findall(gradient.group(1)):
+                hex_code = _123DScraper._expand_hex(digit)
+                if hex_code not in colours:
+                    colours.append(hex_code)
+            # Several swatches are recorded as an array of at least two, so a
+            # gradient that turns out to be one color is that color alone.
+            if not colours:
+                return None
+            return colours[0] if len(colours) == 1 else colours
 
         return None
 
@@ -295,27 +314,32 @@ class _123DScraper(ShopifyScraperBase):
         Uses the Shopify products feed to fetch product data, then reads the
         physical properties of each product from its own page.
 
-        Returns empty list if products cannot be scraped.
+        A product that cannot be read is reported and left out. An error that
+        stops the catalog itself from being read is raised rather than returned
+        as a short list: the runner merges whatever it is handed into the
+        catalog, so a failed run has to fail instead of passing for a successful
+        one that found nothing.
         """
+        candidates = [product for product in self.iter_products(self.COLLECTION) if self._is_filament(product)]
+        print(f"  Fetched {len(candidates)} filament products")
+
+        # The swatches are read before the products, so a stylesheet that cannot
+        # be fetched stops the run here rather than once per product.
+        self._load_swatches()
+
         products: list[ScrapedProduct] = []
 
-        try:
-            candidates = [product for product in self.iter_products(self.COLLECTION) if self._is_filament(product)]
-            print(f"  Fetched {len(candidates)} filament products")
+        # The specification table lives on the product page, not in the feed
+        for product in candidates:
+            handle = product.get("handle", "")
+            self.log(f"  - Reading {product.get('title', handle)}")
+            specs = self._fetch_product_specs(handle)
+            scraped_product = self._parse_product(product, specs)
+            if scraped_product:
+                products.append(scraped_product)
 
-            # The specification table lives on the product page, not in the feed
-            for product in candidates:
-                handle = product.get("handle", "")
-                self.log(f"  - Reading {product.get('title', handle)}")
-                specs = self._fetch_product_specs(handle)
-                scraped_product = self._parse_product(product, specs)
-                if scraped_product:
-                    products.append(scraped_product)
-
-        except ScrapingError as e:
-            print(f"Error fetching catalog: {e}")
-        except Exception as e:
-            print(f"Error during scraping: {e}")
+        if candidates and not products:
+            raise ScrapingError(f"Could not read any of the {len(candidates)} filament products")
 
         return products
 
@@ -339,6 +363,12 @@ class _123DScraper(ShopifyScraperBase):
             # Not every product publishes a material in its specification table;
             # those that don't name it in the title instead.
             material, material_phrase = parse_material(specs.get("Material") or title)
+            if material is None:
+                # Neither the table nor the title says what the plastic is.
+                # Recording a guess would put a material in the catalog that the
+                # manufacturer never stated, so the product is left out.
+                print(f"  Warning: skipped {title!r} - it publishes no material")
+                return None
             fragments = self._title_fragments(title, material_phrase)
 
             # The feed describes its variant options by name, so read them by
@@ -528,6 +558,9 @@ class _123DScraper(ShopifyScraperBase):
                     "name": name_pattern,
                     "material": material,
                     "density": group["density"] or published_densities.get(material) or default_density(material),
+                    # The spool type is read off the manufacturer's own product
+                    # photographs, which show a plastic spool on every filament
+                    # it sells, rather than assumed.
                     "weights": [{"weight": weight, "spool_type": "plastic"}],
                     "diameters": [diameter],
                     "colors": group["colors"],

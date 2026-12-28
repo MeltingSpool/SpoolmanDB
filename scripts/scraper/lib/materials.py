@@ -43,7 +43,7 @@ PLUS_MODIFIERS = ("FR", "ESD")
 MODIFIER_PATTERN = re.compile(r"^(CF\d*|GF\d*|FR|ESD|\d+[AD])$")
 
 
-def parse_material(stated: str) -> tuple[str, list[str]]:
+def parse_material(stated: str) -> tuple[str | None, list[str]]:
     """Determine the material and the words that name it.
 
     The published material is the plastic plus any additive that is part of
@@ -55,8 +55,10 @@ def parse_material(stated: str) -> tuple[str, list[str]]:
             specification table or a product title.
 
     Returns:
-        The material, and the words that should be removed from the product
-        title to leave the product line behind.
+        The material, or ``None`` when nothing here names one, and the words
+        that should be removed from the product title to leave the product line
+        behind. A caller with no material has nothing to record and should skip
+        the product rather than fall back to a plastic it was never told about.
     """
     tokens = re.findall(r"[A-Za-z0-9]+(?:[-/][A-Za-z0-9]+)*", (stated or "").strip())
 
@@ -88,7 +90,7 @@ def parse_material(stated: str) -> tuple[str, list[str]]:
             material += joiner + upper
             phrase.append(token)
 
-    return material or "PLA", phrase
+    return material, phrase
 
 
 # The densities from materials.json, read once per process so that every

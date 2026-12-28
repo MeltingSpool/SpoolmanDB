@@ -195,34 +195,46 @@ Available scrapers:
 
     args = parser.parse_args()
 
+    failures: list[str] = []
+
     try:
         for manufacturer in args.manufacturers:
-            print(f"Initializing scraper for {manufacturer}...")
-            scraper = get_scraper(manufacturer)(verbose=args.verbose)
-            scraper.log(f"  - Manufacturer: {scraper.manufacturer_name}")
-            scraper.log(f"  - Base URL: {scraper.base_url}")
+            # One manufacturer's failure is not a reason to abandon the rest of
+            # the run, and its catalog has not been written by then, so the error
+            # is reported here and the next manufacturer is tried.
+            try:
+                print(f"Initializing scraper for {manufacturer}...")
+                scraper = get_scraper(manufacturer)(verbose=args.verbose)
+                scraper.log(f"  - Manufacturer: {scraper.manufacturer_name}")
+                scraper.log(f"  - Base URL: {scraper.base_url}")
 
-            # Load existing data
-            existing_data = load_existing_data(scraper.manufacturer_name)
-            scraper.log(f"  - Found {len(existing_data.get('filaments', []))} existing entries")
+                # Load existing data
+                existing_data = load_existing_data(scraper.manufacturer_name)
+                scraper.log(f"  - Found {len(existing_data.get('filaments', []))} existing entries")
+                print()
+
+                # Run the scraper
+                results = run_scraper(scraper, get_scraper_output_dir(scraper.manufacturer_name), args.dry_run)
+                print()
+
+                # Update local data (default behavior unless --dry-run)
+                if not args.dry_run:
+                    updated_data = update_local_catalog(scraper, results, existing_data, dry_run=False)
+                else:
+                    updated_data = None
+
+                # Print summary
+                print_summary(results, updated_data)
+            except Exception as e:
+                failures.append(manufacturer)
+                print(f"Error scraping {manufacturer}: {e}")
             print()
-
-            # Run the scraper
-            results = run_scraper(scraper, get_scraper_output_dir(scraper.manufacturer_name), args.dry_run)
-            print()
-
-            # Update local data (default behavior unless --dry-run)
-            if not args.dry_run:
-                updated_data = update_local_catalog(scraper, results, existing_data, dry_run=False)
-            else:
-                updated_data = None
-
-            # Print summary
-            print_summary(results, updated_data)
-            print()
-
     except KeyboardInterrupt:
         print("\nScraping interrupted by user.")
+        sys.exit(1)
+
+    if failures:
+        print(f"Failed: {', '.join(failures)}")
         sys.exit(1)
 
 
