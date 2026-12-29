@@ -112,7 +112,7 @@ class HTTPSession:
                 url,
                 params=params,
                 timeout=self.timeout,
-                headers={"User-Agent": "Mozilla/5.0 (SpoolmanDB Scraper; +https://github.com/spoolmandb/spoolmandb)"},
+                headers={"User-Agent": "Mozilla/5.0 (SpoolmanDB Scraper; +https://github.com/MeltingSpool/SpoolmanDB)"},
             )
             response.raise_for_status()
 

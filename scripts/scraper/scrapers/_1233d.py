@@ -502,9 +502,7 @@ class _123DScraper(ShopifyScraperBase):
     # Filament entries
     # ------------------------------------------------------------------
 
-    def expand_to_filament_entries(
-        self, products: list[ScrapedProduct], existing_filaments: list[dict] | None = None
-    ) -> list[FilamentEntry]:
+    def expand_to_filament_entries(self, products: list[ScrapedProduct]) -> list[FilamentEntry]:
         """Convert scraped products to SpoolmanDB filament entries.
 
         Everything that shares a material, name, weight and diameter belongs in
