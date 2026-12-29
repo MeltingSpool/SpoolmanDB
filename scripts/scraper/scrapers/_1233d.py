@@ -100,17 +100,27 @@ class _123DScraper(ShopifyScraperBase):
         "thermoactive": {"multi_color_direction": "thermal"},
     }
 
-    # Surface properties the manufacturer states in its product descriptions
-    # rather than in the specification table, which has no row for any of them.
-    # The contributing guide asks for `finish` only where the manufacturer
-    # states it, so each value is matched against the product's own words.
-    # A "semi-matte" finish is not a matte one, so the qualifier is excluded;
-    # "low-gloss" describes a matte finish and is kept away from `glossy`.
+    # Surface properties the manufacturer states about a filament, read from the
+    # places it states them: a row of its specification table, the name it gives
+    # the product, and — for a fibre — the material itself.
+    #
+    # They are deliberately not read off the product description. A description
+    # is prose about the range rather than a statement about this filament, so
+    # "also available in matte" would mark a glossy product as matte, and the
+    # one word it happens to contain is not what the filament is.
+    #
+    # A "semi-matte" finish is not a matte one and a "low-gloss" one is not a
+    # glossy one, so both qualifiers are excluded.
     SURFACE_PROPERTIES = {
         "fill": {"carbon fiber": r"carbon fib", "glass fiber": r"glass fib", "wood": r"\bwood\b"},
-        "finish": {"matte": r"(?<!semi-)\bmatte\b|non-reflective", "glossy": r"\bglossy\b|gloss finish"},
-        "pattern": {"marble": r"\bmarble\b|natural stone", "sparkle": r"\bsparkle\b|\bglitter\b"},
+        "finish": {"matte": r"(?<!semi-)\bmatte?\b", "glossy": r"(?<!low-)\bgloss(?:y)?\b"},
+        "pattern": {"marble": r"\bmarble\b", "sparkle": r"\bsparkle\b|\bglitter\b"},
     }
+
+    # The fibre a material name says is in it. "PLA-CF10" is a filament with
+    # carbon fiber in it, so reading that back out of the material restates
+    # what the manufacturer published rather than guessing at it.
+    MATERIAL_FILLS = {"CF": "carbon fiber", "GF": "glass fiber"}
 
     # ------------------------------------------------------------------
     # Specification table
@@ -201,19 +211,49 @@ class _123DScraper(ShopifyScraperBase):
                 attributes.update(implied)
         return attributes
 
-    def _surface_properties(self, description: str) -> dict:
-        """Return the surface properties stated in a product description.
+    @staticmethod
+    def _spec_value(specs: dict[str, str], field: str) -> str:
+        """Read a specification row named after a field, empty when there is none.
 
-        Each field takes the first value the manufacturer's words match, since
-        the catalog records one per filament.
+        The label has to name the field rather than merely contain it, so a
+        manufacturer's "Filament Diameter" is not read as a "diameter"
+        specification of the surface.
+        """
+        for label, value in (specs or {}).items():
+            if label.strip().casefold() == field:
+                return (value or "").strip()
+        return ""
+
+    def _surface_properties(self, product_line: str, specs: dict[str, str], material: str) -> dict:
+        """Return the surface properties the manufacturer states about a product.
+
+        Each field takes the first value the manufacturer states for it, since
+        the catalog records one per filament. The specification table is read
+        first because a row named after the field is an explicit statement about
+        the filament; the name the manufacturer gives the product is next; and a
+        fibre named in the material is last, as a restatement of what the
+        manufacturer already said.
         """
         properties: dict = {}
         for field, values in self.SURFACE_PROPERTIES.items():
+            stated = self._spec_value(specs, field) or product_line or ""
             for value, pattern in values.items():
-                if re.search(pattern, description or "", re.IGNORECASE):
+                if re.search(pattern, stated, re.IGNORECASE):
                     properties[field] = value
                     break
+            if field not in properties and field == "fill":
+                fibre = self._material_fill(material)
+                if fibre:
+                    properties[field] = fibre
         return properties
+
+    @classmethod
+    def _material_fill(cls, material: str) -> str | None:
+        """The fibre a material name says is in it, if it names one."""
+        for modifier, fill in cls.MATERIAL_FILLS.items():
+            if re.search(rf"[-+]{modifier}\d*\b", material or ""):
+                return fill
+        return None
 
     def _color_swatch(self, name: str) -> str | list[str] | None:
         """Look up the swatch the manufacturer publishes for a colour name.
@@ -487,10 +527,10 @@ class _123DScraper(ShopifyScraperBase):
             bed_temp_range = parse_temp_range(specs.get("Heated Bed Temp", ""))
             bed_temp = None if bed_temp_range else parse_temperature(specs.get("Heated Bed Temp", ""))
             # The attributes the product line's own name implies, plus whichever
-            # surface properties the description states.
+            # surface properties the manufacturer states about the product.
             attributes = {
                 **self._name_attributes(product_line),
-                **self._surface_properties(product.get("body_html", "")),
+                **self._surface_properties(product_line, specs, material),
             }
 
             for variant in product.get("variants", []):
