@@ -42,29 +42,41 @@ def parse_spec_table(html: str) -> dict[str, str]:
     return specs
 
 
+# A number as a manufacturer writes it. The decimal separator is a dot or a
+# comma: a manufacturer whose locale writes "1,24 g/cm³" has stated 1.24, and
+# reading only the digits before the separator would put 1.0 in the catalog
+# instead — a density that is wrong by a fifth and looks nothing like a guess.
+NUMBER_PATTERN = r"\d+(?:[.,]\d+)?"
+
+
+def _as_float(text: str) -> float:
+    """Read a number written with either decimal separator."""
+    return float(text.replace(",", "."))
+
+
 def parse_number(value: str) -> float | None:
     """Read the first number out of a specification value."""
-    match = re.search(r"\d+(?:\.\d+)?", value or "")
-    return float(match.group(0)) if match else None
+    match = re.search(NUMBER_PATTERN, value or "")
+    return _as_float(match.group(0)) if match else None
 
 
 def parse_weight_grams(value: str) -> float | None:
     """Read a filament weight out of a string such as "2.3 kg" or "500g"."""
-    match = re.search(r"(\d+(?:[.,]\d+)?)\s*(kg|kgs|kilograms?|g|grams?)\b", value or "", re.IGNORECASE)
+    match = re.search(rf"({NUMBER_PATTERN})\s*(kg|kgs|kilograms?|g|grams?)\b", value or "", re.IGNORECASE)
     if not match:
         return None
-    weight = float(match.group(1).replace(",", "."))
+    weight = _as_float(match.group(1))
     return weight * 1000 if match.group(2).lower().startswith("k") else weight
 
 
 def parse_diameter(value: str) -> float | None:
     """Read a filament diameter out of a string such as "2.85 mm"."""
-    match = re.search(r"(\d+(?:\.\d+)?)\s*mm\b", value or "", re.IGNORECASE)
+    match = re.search(rf"({NUMBER_PATTERN})\s*mm\b", value or "", re.IGNORECASE)
     if match:
-        return float(match.group(1))
+        return _as_float(match.group(1))
     # The specification table publishes a bare number ("1.75").
-    if re.fullmatch(r"\d+(?:\.\d+)?", (value or "").strip()):
-        return float(value.strip())
+    if re.fullmatch(NUMBER_PATTERN, (value or "").strip()):
+        return _as_float(value.strip())
     return None
 
 
