@@ -71,8 +71,7 @@
           "hex": "F5C518",
           "sku": ["DHM00141"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Pro {color_name}",
@@ -94,8 +93,7 @@
           "hex": "F57C00",
           "sku": ["DFA11040"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -118,7 +116,6 @@
           "sku": ["DHM00159"]
         }
       ],
-      "country_of_origin": "GB",
       "fill": "carbon fiber",
       "finish": "matte"
     },
@@ -172,8 +169,7 @@
           "hex": "F5C518",
           "sku": ["DHM00155"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -195,8 +191,7 @@
           "hex": "1A1A1A",
           "sku": ["DHM00212"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Bio {color_name}",
@@ -258,8 +253,7 @@
           "hex": "9C6B3F",
           "sku": ["DHM00127"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Glitter {color_name}",
@@ -317,7 +311,6 @@
           "sku": ["DHM00062"]
         }
       ],
-      "country_of_origin": "GB",
       "pattern": "sparkle"
     },
     {
@@ -355,8 +348,7 @@
           "hex": "F5C518",
           "sku": ["DHM00161"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -379,7 +371,6 @@
           "sku": ["DHM00237"]
         }
       ],
-      "country_of_origin": "GB",
       "fill": "carbon fiber"
     },
     {
@@ -403,7 +394,6 @@
           "sku": ["DHM00238"]
         }
       ],
-      "country_of_origin": "GB",
       "fill": "carbon fiber"
     },
     {
@@ -427,7 +417,6 @@
           "sku": ["DHM00208"]
         }
       ],
-      "country_of_origin": "GB",
       "fill": "carbon fiber"
     },
     {
@@ -504,8 +493,7 @@
           "hex": "F5C518",
           "sku": ["DHM00200"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "FR V0 {color_name}",
@@ -532,8 +520,7 @@
           "hex": "FFFFFF",
           "sku": ["DHM00151"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -636,8 +623,7 @@
           "hex": "F5C518",
           "sku": ["DHM00236"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -689,8 +675,7 @@
           "hex": "FFFFFF",
           "sku": ["DHM00129"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -728,8 +713,7 @@
           "translucent": true,
           "sku": ["DHM00192"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -751,8 +735,7 @@
           "hex": "1A1A1A",
           "sku": ["DHM00195"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Matte {color_name}",
@@ -820,7 +803,6 @@
           "sku": ["DHM00243"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "matte"
     },
     {
@@ -837,27 +819,24 @@
       "tolerance": 0.05,
       "extruder_temp_range": [235, 260],
       "bed_temp_range": [60, 85],
+      "translucent": true,
       "colors": [
         {
           "name": "Blue",
           "hex": "1565C0",
-          "translucent": true,
           "sku": ["DHM00135"]
         },
         {
           "name": "Red",
           "hex": "D0021B",
-          "translucent": true,
           "sku": ["DHM00137"]
         },
         {
           "name": "Yellow",
           "hex": "F5C518",
-          "translucent": true,
           "sku": ["DHM00136"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Antibacterial {color_name}",
@@ -884,8 +863,7 @@
           "hex": "FFFFFF",
           "sku": ["DHM00240"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -908,7 +886,6 @@
           "sku": ["DHM00112"]
         }
       ],
-      "country_of_origin": "GB",
       "fill": "carbon fiber",
       "finish": "matte"
     },
@@ -1011,7 +988,6 @@
           "sku": ["DHM00253"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "glossy"
     },
     {
@@ -1150,7 +1126,6 @@
           "sku": ["DHM00006"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "glossy"
     },
     {
@@ -1229,7 +1204,6 @@
           "sku": ["DHM00030"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "glossy"
     },
     {
@@ -1278,7 +1252,6 @@
           "sku": ["DHM00184"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "glossy"
     },
     {
@@ -1317,7 +1290,6 @@
           "sku": ["DHM00188"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "glossy"
     },
     {
@@ -1346,8 +1318,7 @@
           "hex": "749629",
           "sku": ["DHM00109"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "High Speed {color_name}",
@@ -1399,8 +1370,7 @@
           "hex": "F5C518",
           "sku": ["DHM00043"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Lightweight {color_name}",
@@ -1453,7 +1423,6 @@
           "sku": ["DHM00090"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "matte"
     },
     {
@@ -1482,7 +1451,6 @@
           "sku": ["DHM00111"]
         }
       ],
-      "country_of_origin": "GB",
       "pattern": "marble"
     },
     {
@@ -1541,7 +1509,6 @@
           "sku": ["DHM00107"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "matte"
     },
     {
@@ -1605,7 +1572,6 @@
           "sku": ["DHM00053"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "matte"
     },
     {
@@ -1663,8 +1629,7 @@
           "hex": "F5C518",
           "sku": ["DHM00093"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Satin {color_name}",
@@ -1752,7 +1717,6 @@
           "sku": ["DHM00078"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "glossy"
     },
     {
@@ -1802,7 +1766,6 @@
           "sku": ["DHM00116"]
         }
       ],
-      "country_of_origin": "GB",
       "finish": "glossy"
     },
     {
@@ -1826,8 +1789,7 @@
           "sku": ["DHM00265"]
         }
       ],
-      "multi_color_direction": "thermal",
-      "country_of_origin": "GB"
+      "multi_color_direction": "thermal"
     },
     {
       "name": "Tough {color_name}",
@@ -1864,8 +1826,7 @@
           "hex": "FFFFFF",
           "sku": ["DHM00047"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "Transparent {color_name}",
@@ -1913,8 +1874,7 @@
           "hex": "F5C518",
           "sku": ["DHM00080"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -1936,8 +1896,7 @@
           "hex": "1A1A1A",
           "sku": ["DHM00220"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -1995,8 +1954,7 @@
           "glow": true,
           "sku": ["DHM00179"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     },
     {
       "name": "{color_name}",
@@ -2054,8 +2012,7 @@
           "glow": true,
           "sku": ["DHM00171"]
         }
-      ],
-      "country_of_origin": "GB"
+      ]
     }
   ]
 }
