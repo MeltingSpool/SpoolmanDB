@@ -416,7 +416,7 @@ class _123DScraper(ShopifyScraperBase):
 
             # Not every product publishes a material in its specification table;
             # those that don't name it in the title instead.
-            material, material_phrase = parse_material(specs.get("Material") or title)
+            material, material_phrase, recycled = parse_material(specs.get("Material") or title)
             if material is None:
                 # Neither the table nor the title says what the plastic is.
                 # Recording a guess would put a material in the catalog that the
@@ -435,6 +435,13 @@ class _123DScraper(ShopifyScraperBase):
             product_line, title_color = (
                 (" ".join(fragments), None) if "colour" in positions else self._split_color_from_line(fragments)
             )
+
+            # A recycled grade reads as the plastic behind it and its "r" is
+            # stripped from the title with the material, so without this a
+            # recycled black would fold into a regular one. The catalog keeps the
+            # two apart with a name like "Recycled {color_name}".
+            if recycled:
+                product_line = " ".join(part for part in ("Recycled", product_line) if part)
 
             variants = []
             swatches: dict[str, str | list[str]] = {}

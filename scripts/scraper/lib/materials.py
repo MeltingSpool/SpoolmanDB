@@ -29,11 +29,17 @@ BASE_MATERIALS = [
     "PA",
 ]
 
-# Materials that are blends rather than a base plus an additive.
+# Materials that are blends rather than a base plus an additive. The same blend
+# written with each joiner the manufacturers use reads as the one spelling the
+# catalog records, so "PC/PBT" and "PC-PBT" are not read as the plastic PC with
+# the word PBT left over.
 BLEND_MATERIALS = {
     "PC-ABS": "PC+ABS",
     "PC/ABS": "PC+ABS",
     "PC+ABS": "PC+ABS",
+    "PC-PBT": "PC+PBT",
+    "PC/PBT": "PC+PBT",
+    "PC+PBT": "PC+PBT",
 }
 
 # Modifiers that are part of the material rather than the product line:
@@ -79,32 +85,53 @@ def _without_recycled(token: str) -> str:
     return token
 
 
-def parse_material(stated: str) -> tuple[str | None, list[str]]:
-    """Determine the material and the words that name it.
+def _is_recycled_base(token: str) -> bool:
+    """Whether a token names a plastic written with the recycled "r" in front.
+
+    "rPLA" and "rPETG" are recycled grades of the plastic behind them, and a
+    grade written in one word with a fibre ("rPLA-CF10") is too. A fibre written
+    "rCF" and a word like "Rainbow" are not, for the same reason
+    ``_without_recycled`` leaves them alone.
+    """
+    base, _, _ = _split_modifier(token)
+    return base[:1] in ("r", "R") and base[1:].upper() in BASE_MATERIALS
+
+
+def parse_material(stated: str) -> tuple[str | None, list[str], bool]:
+    """Determine the material, the words that name it, and whether it is recycled.
 
     The published material is the plastic plus any additive that is part of
     the material — a fibre, a flame-retardant grade or a shore hardness.
     Anything else ("Satin", "Pro", "FR V0") is a product line.
+
+    A plastic written with the recycled "r" in front ("rPLA") reads as the
+    plastic behind it, and the last value says so: the "r" is a word the
+    manufacturer strips from the title along with the material, so a caller that
+    does nothing else would fold a recycled black into a regular one. The
+    catalog keeps the two apart with a name like ``Recycled {color_name}``, and
+    the caller reads this flag to write it.
 
     Args:
         stated: The material as the manufacturer states it, whether that is a
             specification table or a product title.
 
     Returns:
-        The material, or ``None`` when nothing here names one, and the words
-        that should be removed from the product title to leave the product line
-        behind. A caller with no material has nothing to record and should skip
-        the product rather than fall back to a plastic it was never told about.
+        The material, or ``None`` when nothing here names one; the words that
+        should be removed from the product title to leave the product line
+        behind; and whether the plastic is a recycled grade. A caller with no
+        material has nothing to record and should skip the product rather than
+        fall back to a plastic it was never told about.
     """
     tokens = TOKEN_PATTERN.findall((stated or "").strip())
 
     # A blend is its own material, and whatever follows it is a product line.
     for token in tokens:
         if token.upper() in BLEND_MATERIALS:
-            return BLEND_MATERIALS[token.upper()], [token]
+            return BLEND_MATERIALS[token.upper()], [token], False
 
     material: str | None = None
     phrase: list[str] = []
+    recycled = False
     for token in tokens:
         upper = _without_recycled(token).upper()
         if material is None:
@@ -113,6 +140,7 @@ def parse_material(stated: str) -> tuple[str | None, list[str]]:
             base = _without_recycled(base).upper()
             if base in BASE_MATERIALS:
                 material = base
+                recycled = _is_recycled_base(token)
                 phrase.append(token)
                 if suffix and MODIFIER_PATTERN.match(suffix.upper()):
                     suffix = suffix.upper()
@@ -124,6 +152,7 @@ def parse_material(stated: str) -> tuple[str | None, list[str]]:
                 continue
             if upper in BASE_MATERIALS:
                 material = upper
+                recycled = _is_recycled_base(token)
                 phrase.append(token)
             continue
 
@@ -135,7 +164,7 @@ def parse_material(stated: str) -> tuple[str | None, list[str]]:
             material += joiner + upper
             phrase.append(token)
 
-    return material, phrase
+    return material, phrase, recycled
 
 
 # The densities from materials.json, read once per process so that every

@@ -82,6 +82,22 @@ def test_a_recycled_plastic_is_read_as_the_plastic():
     assert _material("rPLA") == "PLA"
 
 
+def test_a_recycled_plastic_is_flagged_so_the_caller_can_name_it():
+    # The "r" is stripped from the title along with the material, so a caller
+    # that did nothing else would fold a recycled black into a regular one. The
+    # flag is what lets the catalog keep the two apart with "Recycled {color}".
+    assert parse_material("rPLA")[2] is True
+    assert parse_material("rPETG")[2] is True
+    assert parse_material("rPLA-CF10")[2] is True
+    # A plastic with no "r" in front is not recycled, and neither is a word that
+    # merely starts with an "r" without naming a plastic behind it.
+    assert parse_material("PLA")[2] is False
+    assert parse_material("Rainbow")[2] is False
+    # "Recycled PLA" says it in a word the title keeps, so the caller reads the
+    # name off the title and does not need the flag.
+    assert parse_material("Recycled PLA")[2] is False
+
+
 def test_a_blend_is_its_own_material_whatever_order_it_is_written_in():
     # The plus used to be cut off by the tokenizer, so "PC+ABS" never reached
     # the blend table and came back as the plastic PC.
@@ -89,6 +105,14 @@ def test_a_blend_is_its_own_material_whatever_order_it_is_written_in():
     assert _material("PC-ABS") == "PC+ABS"
     assert _material("PC/ABS") == "PC+ABS"
     assert _material("PC-ABS FR V0") == "PC+ABS"
+
+
+def test_a_pc_pbt_blend_is_read_as_the_blend_not_as_pc():
+    # "PC/PBT" used to come back as the plastic PC with the word PBT left over,
+    # which is a different material and would quietly mislabel the filament.
+    assert _material("PC/PBT") == "PC+PBT"
+    assert _material("PC-PBT") == "PC+PBT"
+    assert _material("PC+PBT") == "PC+PBT"
 
 
 # ----------------------------------------------------------------------

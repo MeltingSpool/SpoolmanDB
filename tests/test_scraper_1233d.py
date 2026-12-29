@@ -249,6 +249,21 @@ def test_a_product_naming_no_material_is_left_out():
     assert Scraper()._parse_product(product, {}) is None
 
 
+def test_a_recycled_product_is_named_recycled_so_it_stands_apart_from_the_plain_one():
+    # A recycled black would otherwise read as the same PLA line as a regular
+    # black and fold into it, because the "r" is stripped from the title along
+    # with the material. The catalog keeps the two apart with "Recycled".
+    product = _feed_product(
+        title="123-3D rPLA Filament 1.75mm 1kg",
+        variants=[{"option1": "Red", "option2": "1kg", "option3": "1.75mm", "sku": "DHM00100", "available": True}],
+    )
+    parsed = _scraper()._parse_product(product, {"Material": "rPLA"})
+    assert parsed["material"] == "PLA"
+    assert parsed["product_line"] == "Recycled"
+    entries = _scraper().expand_to_filament_entries([parsed])
+    assert entries[0]["name"] == "Recycled {color_name}"
+
+
 # ----------------------------------------------------------------------
 # The catalog entries
 # ----------------------------------------------------------------------
