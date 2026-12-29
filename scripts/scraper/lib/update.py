@@ -246,6 +246,11 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     3. Existing colors the scrape did not find are kept
     4. A color that cannot be added is reported rather than dropped in silence
 
+    A color is the same color whether it is matched by name or by SKU. The SKU
+    is checked as well because a name is what a contributor chose and what the
+    manufacturer publishes can differ: a color the catalog renamed would
+    otherwise be added beside itself as a second color.
+
     Args:
         scraped_colors: List of scraped color dictionaries
         existing_colors: List of existing color dictionaries
@@ -255,21 +260,35 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     """
     # Names are matched ignoring punctuation and spacing, so that a color the
     # manufacturer spells "Yellow green" is recognised as the catalog's
-    # "Yellow/Green" instead of being added beside it as a second color.
-    scraped_by_name = {normalize_for_matching(c.get("name", "")): c for c in scraped_colors}
-    existing_names = {normalize_for_matching(c.get("name", "")) for c in existing_colors}
+    # "Yellow/Green" instead of being added beside it as a second color. The
+    # indexes hold positions rather than colors so that a color the scrape found
+    # is not also appended as new.
+    scraped_by_name = {normalize_for_matching(c.get("name", "")): i for i, c in enumerate(scraped_colors)}
+    scraped_by_sku: dict[str, int] = {}
+    for index, scraped_color in enumerate(scraped_colors):
+        for sku in scraped_color.get("sku") or []:
+            scraped_by_sku.setdefault(str(sku), index)
 
     merged_colors = []
+    found: set[int] = set()
 
     for existing_color in existing_colors:
-        scraped_color = scraped_by_name.get(normalize_for_matching(existing_color.get("name", "")))
+        index = scraped_by_name.get(normalize_for_matching(existing_color.get("name", "")))
+        if index is None:
+            index = next(
+                (scraped_by_sku[str(sku)] for sku in existing_color.get("sku") or [] if str(sku) in scraped_by_sku),
+                None,
+            )
 
-        if scraped_color is None:
+        if index is None:
             # Color only exists in existing - keep it unchanged. The copy keeps
             # the caller's own dictionary out of the result, so that editing the
             # merged colors cannot reach back into what was passed in.
             merged_colors.append(copy.deepcopy(existing_color))
             continue
+
+        found.add(index)
+        scraped_color = scraped_colors[index]
 
         # Color exists in both. The catalog's own value wins wherever it has one,
         # and everything else the scrape found is filled in around it: a color a
@@ -288,8 +307,8 @@ def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> lis
     # A color the catalog does not have at all is new. It is only added when the
     # manufacturer published a swatch: the schema requires a hex on every color,
     # so one without it would make the catalog invalid rather than richer.
-    for scraped_color in scraped_colors:
-        if normalize_for_matching(scraped_color.get("name", "")) in existing_names:
+    for index, scraped_color in enumerate(scraped_colors):
+        if index in found:
             continue
         if scraped_color.get("hex"):
             merged_colors.append(copy.deepcopy(scraped_color))

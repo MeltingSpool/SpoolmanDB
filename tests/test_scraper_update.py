@@ -191,6 +191,28 @@ def test_colors_are_matched_ignoring_punctuation_and_spacing():
     assert merged[0]["name"] == "Yellow/Green"
 
 
+def test_a_renamed_color_is_still_found_by_its_sku():
+    # A name is what a contributor chose, and it can differ from the one the
+    # manufacturer publishes. Matching on the name alone would add "Red" beside
+    # the entry that is already this color, renamed to "Crimson".
+    existing = [{"name": "Crimson", "hex": "D0021B", "sku": ["DHM00147"]}]
+    scraped = [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147"]}]
+    merged = merge_colors(scraped, existing)
+    assert [c["name"] for c in merged] == ["Crimson"]
+
+
+def test_a_color_matched_by_sku_fills_in_what_the_catalog_left_blank():
+    # Matching on the SKU makes it the same color, so the swatch the catalog did
+    # not have is still worth taking.
+    merged = merge_colors(
+        [{"name": "Red", "hex": "D0021B", "sku": ["DHM00147", "DHM00148"]}],
+        [{"name": "Crimson", "sku": ["DHM00147"]}],
+    )
+    assert len(merged) == 1
+    assert merged[0]["hex"] == "D0021B"
+    assert merged[0]["sku"] == ["DHM00147"]
+
+
 def test_a_new_color_is_added_when_the_manufacturer_published_a_swatch():
     merged = merge_colors([{"name": "Blue", "hex": "0000AA"}], [{"name": "Red", "hex": "D0021B"}])
     assert [c["name"] for c in merged] == ["Red", "Blue"]
