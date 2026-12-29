@@ -238,8 +238,8 @@ button:disabled {
 }
 
 .brand .logo {
-    width: 28px;
-    height: 28px;
+    width: 40px;
+    height: 40px;
     object-fit: contain;
     filter: drop-shadow(0 0 10px alpha(from var(--primary), 0.4));
 }
