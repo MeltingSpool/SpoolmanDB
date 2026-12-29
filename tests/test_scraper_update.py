@@ -14,6 +14,7 @@ from pathlib import Path
 import jsonschema
 
 from scripts.scraper.lib.update import (
+    _filament_path,
     _get_filename_for_manufacturer,
     merge_colors,
     merge_filament_data,
@@ -103,6 +104,22 @@ def test_every_catalog_file_is_named_after_its_manufacturer():
         # The validator lower-cases the filename before comparing, so AmazonBasics
         # and amazonbasics are the same name to it.
         assert _get_filename_for_manufacturer(data["manufacturer"]) == path.stem.lower(), path.name
+
+
+def test_a_mixed_case_catalog_file_is_found():
+    # The stem is lower-cased but the file is not, so a run for AzureFilm has to
+    # land on AzureFilm.json rather than beside it. Asserted on the name the
+    # path resolves to rather than on whether one exists: a filesystem that
+    # ignores case answers "yes" to both, so an existence check would pass here
+    # and break on a case-sensitive one.
+    assert _filament_path("AzureFilm").name == "AzureFilm.json"
+    assert _filament_path("AmazonBasics").name == "AmazonBasics.json"
+    assert _filament_path("Numakers").name == "Numakers.json"
+
+
+def test_a_manufacturer_with_no_file_yet_gets_the_lower_cased_stem():
+    # Nothing on disk to find, so the path a new file is written to is the stem.
+    assert _filament_path("A Manufacturer That Is Not Here").name == "amanufacturerthatisnothere.json"
 
 
 # ----------------------------------------------------------------------

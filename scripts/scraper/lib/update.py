@@ -9,6 +9,7 @@ This module provides functionality to:
 import copy
 import json
 import re
+from pathlib import Path
 from typing import Any
 
 from unidecode import unidecode
@@ -157,6 +158,27 @@ def _generate_filament_key(
     return tuple(parts)
 
 
+def _filament_path(manufacturer: str) -> Path:
+    """The catalog file for a manufacturer, found however its name is cased.
+
+    The stem is lower-cased, because that is how the validator compares it, but
+    the file on disk is not: ``AzureFilm.json``, ``AmazonBasics.json`` and
+    ``Numakers.json`` would each get a second, lower-case file beside them on a
+    case-sensitive filesystem, and the catalog would end up holding the same
+    manufacturer twice under two names.
+
+    The directory is therefore read rather than probed. Testing a lower-cased
+    path for existence cannot tell the two apart on a filesystem that ignores
+    case, so it would pass on a Mac and break in CI.
+    """
+    stem = _get_filename_for_manufacturer(manufacturer)
+    directory = ROOT / "filaments"
+    for path in sorted(directory.glob("*.json")):
+        if path.stem.lower() == stem:
+            return path
+    return directory / f"{stem}.json"
+
+
 def load_existing_data(manufacturer: str) -> dict:
     """Load existing filament data for a manufacturer from the filaments directory.
 
@@ -166,8 +188,7 @@ def load_existing_data(manufacturer: str) -> dict:
     Returns:
         Dictionary with manufacturer name and filaments list
     """
-    filename = _get_filename_for_manufacturer(manufacturer)
-    data_file = ROOT / "filaments" / f"{filename}.json"
+    data_file = _filament_path(manufacturer)
     if data_file.exists():
         with data_file.open("r", encoding="utf-8") as f:
             return json.load(f)
@@ -181,8 +202,7 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
         manufacturer: The manufacturer name
         data: The filament data dictionary to save
     """
-    filename = _get_filename_for_manufacturer(manufacturer)
-    data_file = ROOT / "filaments" / f"{filename}.json"
+    data_file = _filament_path(manufacturer)
 
     # Write JSON with proper formatting
     with data_file.open("w", encoding="utf-8") as f:
