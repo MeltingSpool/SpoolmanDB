@@ -286,8 +286,8 @@ def test_a_new_filament_is_appended():
 
 
 def test_nothing_is_written_where_the_scrape_published_nothing():
-    # The key carries a tolerance, and a scrape can have none. Writing the null
-    # would put a value in the catalog the schema rejects.
+    # A scrape can have no tolerance. Writing the null would put a value in the
+    # catalog the schema rejects.
     updated = update_local_data([_scraped(tolerance=None)], {"manufacturer": "123-3D", "filaments": []})
     assert "tolerance" not in updated["filaments"][0]
     assert _validates(updated) == []
@@ -295,6 +295,25 @@ def test_nothing_is_written_where_the_scrape_published_nothing():
 
 def test_a_published_tolerance_is_written():
     updated = update_local_data([_scraped(tolerance=0.05)], {"manufacturer": "123-3D", "filaments": []})
+    assert updated["filaments"][0]["tolerance"] == 0.05
+
+
+def test_a_scrape_with_no_tolerance_still_matches_the_entry_that_has_one():
+    # The tolerance used to be part of the key, so a scrape that could not read
+    # one looked like a different filament: a second entry was appended beside
+    # the one the catalog already held rather than merged into it.
+    existing = {"manufacturer": "123-3D", "filaments": [_filament(tolerance=0.05)]}
+    updated = update_local_data([_scraped(tolerance=None)], existing)
+    assert len(updated["filaments"]) == 1
+    # The catalog's own value is kept rather than blanked by the scrape's none.
+    assert updated["filaments"][0]["tolerance"] == 0.05
+
+
+def test_a_catalog_tolerance_is_not_overwritten_by_a_scrape():
+    # The two disagree; the catalog is what a contributor researched.
+    existing = {"manufacturer": "123-3D", "filaments": [_filament(tolerance=0.05)]}
+    updated = update_local_data([_scraped(tolerance=0.03)], existing)
+    assert len(updated["filaments"]) == 1
     assert updated["filaments"][0]["tolerance"] == 0.05
 
 

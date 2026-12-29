@@ -126,24 +126,29 @@ class _123DScraper(ShopifyScraperBase):
     # Specification table
     # ------------------------------------------------------------------
 
-    def _fetch_product_specs(self, handle: str) -> dict[str, str]:
+    def _fetch_product_specs(self, handle: str) -> dict[str, str] | None:
         """Read the "Product Specifications" table from a product page.
 
-        Returns a mapping of label to value, empty when the page cannot be
-        fetched or publishes no table. A product page that will not load is not
-        a reason to drop the product: its colours and sizes are still known.
+        Returns ``None`` when the page will not load, which the caller reads as
+        "skip this product" rather than as an empty table. An entry written from
+        half a page says nothing about the filament it is meant to be updating,
+        and is worse than no entry at all: its colours and sizes would be
+        recorded against specifications nobody read.
+
+        A page that loads and publishes no table is an empty table, not a
+        failure — the product is real, the manufacturer simply states nothing.
+
+        A rate limit is raised rather than returned, so the run stops.
         """
         try:
-            html = self.fetch_product_html(handle)
+            return parse_spec_table(self.fetch_product_html(handle))
         except RateLimitedError:
             # The site is asking us to stop, so the run stops rather than moving
             # on to the next product at the pace that earned the limit.
             raise
         except ScrapingError as e:
-            print(f"  Warning: could not fetch specifications for {handle}: {e}")
-            return {}
-
-        return parse_spec_table(html)
+            print(f"  Warning: skipping {handle} - its page would not load: {e}")
+            return None
 
     # ------------------------------------------------------------------
     # Product line
@@ -379,6 +384,10 @@ class _123DScraper(ShopifyScraperBase):
             handle = product.get("handle", "")
             self.log(f"  - Reading {product.get('title', handle)}")
             specs = self._fetch_product_specs(handle)
+            if specs is None:
+                # The page would not load, so there are no specifications to
+                # read and nothing here says what the filament is like.
+                continue
             scraped_product = self._parse_product(product, specs)
             if scraped_product:
                 products.append(scraped_product)

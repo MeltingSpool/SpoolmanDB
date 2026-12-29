@@ -114,20 +114,24 @@ def _generate_filament_key(
     name: str,
     weights: list | None = None,
     diameters: list | None = None,
-    tolerance: float | None = None,
 ) -> tuple:
     """Generate a key for filament grouping based on material + base_name + weights.
 
     This key is used to group filaments that should be merged together.
-    The key is (material, base_name, weights_tuple, diameters_tuple, tolerance) where:
+    The key is (material, base_name, weights_tuple, diameters_tuple) where:
     - material: material name (case preserved as-is)
     - base_name: the template name without color (e.g., "{color_name}" or "Bio {color_name}")
     - weights_tuple: sorted tuple of weights for grouping
     - diameters_tuple: sorted tuple of diameters (so different diameters prevent merging)
-    - tolerance: tolerance value
 
     Note: temperatures are NOT included in the key because they should be preserved
     from existing data when merging with scraped data, not used to prevent merging.
+
+    The tolerance is not in the key either. A scrape that could not read a
+    product's page has no tolerance to offer, and a key carrying one would read
+    that as a different filament: the entry the catalog already holds would not
+    match, and a second one would be appended beside it rather than merged into
+    it. A tolerance is a property of the filament, not a part of its identity.
 
     The components are unpacked positionally by ``update_local_data``, so their
     number and order are part of this function's contract.
@@ -137,7 +141,6 @@ def _generate_filament_key(
         name: The filament name (may contain {color_name} placeholder)
         weights: Optional weight values for grouping
         diameters: Optional diameter values
-        tolerance: Optional tolerance value
 
     Returns:
         Tuple of key components for grouping
@@ -154,7 +157,6 @@ def _generate_filament_key(
         parts.append(diameters_tuple)
     else:
         parts.append(())
-    parts.append(tolerance)
     return tuple(parts)
 
 
@@ -378,8 +380,7 @@ def update_local_data(
         name = entry.get("name", "")
         weights = tuple(sorted(_extract_weight(w) for w in entry.get("weights", [])))
         diameters = tuple(sorted(d for d in entry.get("diameters", [])))
-        tolerance = entry.get("tolerance")
-        key = _generate_filament_key(entry.get("material", ""), name, weights, diameters, tolerance)
+        key = _generate_filament_key(entry.get("material", ""), name, weights, diameters)
         if key not in scraped_lookup:
             scraped_lookup[key] = []
         scraped_lookup[key].append(entry)
@@ -387,8 +388,8 @@ def update_local_data(
     # Combine scraped entries for each key
     combined_scraped_lookup = {}
     for key, entries in scraped_lookup.items():
-        # Extract components from key: (material, base_name, weights_tuple, diameters_tuple, tolerance)
-        material, base_name, weights_tuple, diameters_tuple, tolerance = key
+        # Extract components from key: (material, base_name, weights_tuple, diameters_tuple)
+        material, base_name, weights_tuple, diameters_tuple = key
         # The weights come back out of the key as bare numbers, so the spool type
         # a scraped entry published for each of them is read back off the entries
         # here. A weight none of them gives a type for is left without one, since
@@ -409,9 +410,11 @@ def update_local_data(
             "diameters": list(diameters_tuple) if diameters_tuple else [],
             "colors": [],
         }
-        # The tolerance is one of the components of the key, and a key can hold
-        # no tolerance. It is written only where there is a value: the schema
-        # takes a number, and a null would make the catalog invalid.
+        # The tolerance is read off the entries rather than carried in the key,
+        # so that a scrape with none still matches the catalog entry that has
+        # one. It is written only where there is a value: the schema takes a
+        # number, and a null would make the catalog invalid.
+        tolerance = next((e.get("tolerance") for e in entries if e.get("tolerance") is not None), None)
         if tolerance is not None:
             combined["tolerance"] = tolerance
         # Only add non-null temperature fields from scraped entries if not already set
@@ -464,8 +467,7 @@ def update_local_data(
         name = filament.get("name", "")
         weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
         diameters = tuple(sorted(d for d in filament.get("diameters", [])))
-        tolerance = filament.get("tolerance")
-        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters, tolerance)
+        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters)
         if key not in existing_groups:
             existing_groups[key] = []
         existing_groups[key].append(filament)
@@ -478,8 +480,7 @@ def update_local_data(
         name = filament.get("name", "")
         weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
         diameters = tuple(sorted(d for d in filament.get("diameters", [])))
-        tolerance = filament.get("tolerance")
-        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters, tolerance)
+        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters)
 
         if key in processed_keys:
             # Skip - this entry was already combined with a previous entry
