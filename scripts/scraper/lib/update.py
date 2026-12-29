@@ -160,6 +160,44 @@ def _generate_filament_key(
     return tuple(parts)
 
 
+def _filament_key(filament: dict) -> tuple:
+    """The grouping key of one catalog or scraped entry.
+
+    Every part of the merge reads the key the same way, and a part that read it
+    differently would fail to match the entries the others found.
+    """
+    weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
+    diameters = tuple(sorted(d for d in filament.get("diameters", [])))
+    return _generate_filament_key(filament.get("material", ""), filament.get("name", ""), weights, diameters)
+
+
+def _covering_key(key: tuple, existing_keys: set[tuple]) -> tuple | None:
+    """The catalog entry a scrape of fewer sizes belongs to, when one does.
+
+    A catalog entry can list several weights and diameters where a scraper
+    emits one entry per size. The two are the same filament, and without this
+    the scrape would be appended beside the entry that already covers it.
+
+    Two entries can cover the same size, and folding a scrape into the wrong
+    one is worse than leaving it appended, so the guess is only made where a
+    single entry covers it. A scrape that names no size at all is left to be
+    appended: there is nothing to match on, and its colors could belong to any
+    of the entries.
+    """
+    material, base_name, weights, diameters = key
+    if not weights and not diameters:
+        return None
+
+    covers = {
+        other
+        for other in existing_keys
+        if (other[0], other[1]) == (material, base_name)
+        and set(weights) <= set(other[2])
+        and set(diameters) <= set(other[3])
+    }
+    return covers.pop() if len(covers) == 1 else None
+
+
 def _filament_path(manufacturer: str) -> Path:
     """The catalog file for a manufacturer, found however its name is cased.
 
@@ -393,6 +431,10 @@ def update_local_data(
     4. Does NOT delete anything
     5. Deduplicates filaments with identical keys
 
+    A filament the catalog records in several sizes at once is matched by a
+    scrape of any one of them, rather than appended beside it as a second
+    filament; see ``_covering_key``.
+
     Args:
         scraped_entries: List of scraped filament entries
         existing_data: Existing filament data dictionary
@@ -401,15 +443,20 @@ def update_local_data(
         Updated filament data dictionary
     """
     existing_filaments = existing_data.get("filaments", [])
+    existing_keys = {_filament_key(filament) for filament in existing_filaments}
 
     # Create lookup for scraped entries using material + base name + weights + diameters
     # This allows grouping colors under the same base entry with same weights/diameters
     scraped_lookup = {}
     for entry in scraped_entries:
-        name = entry.get("name", "")
-        weights = tuple(sorted(_extract_weight(w) for w in entry.get("weights", [])))
-        diameters = tuple(sorted(d for d in entry.get("diameters", [])))
-        key = _generate_filament_key(entry.get("material", ""), name, weights, diameters)
+        key = _filament_key(entry)
+        if key not in existing_keys:
+            # The catalog may hold this filament under several sizes at once.
+            # Reading the scrape as belonging to that entry keeps it from being
+            # appended beside the entry that already covers it.
+            covered = _covering_key(key, existing_keys)
+            if covered is not None:
+                key = covered
         if key not in scraped_lookup:
             scraped_lookup[key] = []
         scraped_lookup[key].append(entry)
@@ -493,10 +540,7 @@ def update_local_data(
     # Group existing filaments by their key (material + base_name + weights + diameters)
     existing_groups = {}
     for filament in existing_filaments:
-        name = filament.get("name", "")
-        weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
-        diameters = tuple(sorted(d for d in filament.get("diameters", [])))
-        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters)
+        key = _filament_key(filament)
         if key not in existing_groups:
             existing_groups[key] = []
         existing_groups[key].append(filament)
@@ -506,10 +550,7 @@ def update_local_data(
 
     # Process entries in the order they appear in existing filaments
     for filament in existing_filaments:
-        name = filament.get("name", "")
-        weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
-        diameters = tuple(sorted(d for d in filament.get("diameters", [])))
-        key = _generate_filament_key(filament.get("material", ""), name, weights, diameters)
+        key = _filament_key(filament)
 
         if key in combined_keys:
             # Skip - this entry was already combined with a previous entry

@@ -353,6 +353,42 @@ def test_a_new_filament_is_appended():
     assert updated["filaments"][0]["colors"] == [{"name": "Red", "hex": "D0021B"}]
 
 
+def test_one_size_of_a_filament_the_catalog_lists_in_several_is_merged_into_it():
+    # The catalog records this filament once, in the sizes it is sold in. A
+    # scraper publishes one entry per size, and matching on the exact sizes
+    # appended the 500g entry beside the catalog entry that already covers it.
+    catalog = _filament(weights=[{"weight": 500}, {"weight": 1000}])
+    updated = update_local_data(
+        [_scraped(weights=[{"weight": 500}])], {"manufacturer": "123-3D", "filaments": [catalog]}
+    )
+    assert len(updated["filaments"]) == 1
+    assert updated["filaments"][0]["weights"] == [{"weight": 500}, {"weight": 1000}]
+
+
+def test_a_size_the_catalog_does_not_list_is_still_appended():
+    # Covering is not the same as resembling: a 250g filament is not one of the
+    # catalog's 500g and 1000g entries, and belongs beside them.
+    catalog = _filament(weights=[{"weight": 500}, {"weight": 1000}])
+    updated = update_local_data(
+        [_scraped(weights=[{"weight": 250}])], {"manufacturer": "123-3D", "filaments": [catalog]}
+    )
+    assert [f["weights"] for f in updated["filaments"]] == [[{"weight": 500}, {"weight": 1000}], [{"weight": 250}]]
+
+
+def test_a_size_two_entries_cover_is_appended_rather_than_guessed_between_them():
+    # Folding a scrape into the wrong entry would put its colors on a filament
+    # it was never published for, so an ambiguous cover is left alone.
+    catalog = [
+        _filament(name="Premium {color_name}", weights=[{"weight": 500}, {"weight": 1000}]),
+        _filament(name="Premium {color_name}", weights=[{"weight": 500}, {"weight": 2000}]),
+    ]
+    updated = update_local_data(
+        [_scraped(name="Premium {color_name}", weights=[{"weight": 500}])],
+        {"manufacturer": "123-3D", "filaments": catalog},
+    )
+    assert len(updated["filaments"]) == 3
+
+
 def test_nothing_is_written_where_the_scrape_published_nothing():
     # A scrape can have no tolerance. Writing the null would put a value in the
     # catalog the schema rejects.
