@@ -29,6 +29,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from scripts.scraper.lib.format import run_prettier  # noqa: E402
+from scripts.scraper.lib.http_client import RateLimitedError  # noqa: E402
 from scripts.scraper.lib.scraper_list import get_scraper, list_scrapers  # noqa: E402
 from scripts.scraper.lib.update import (  # noqa: E402
     load_existing_data,
@@ -187,6 +188,10 @@ Available scrapers:
             # One manufacturer's failure is not a reason to abandon the rest of
             # the run, and its catalog has not been written by then, so the error
             # is reported here and the next manufacturer is tried.
+            #
+            # A rate limit is the exception: it stops the run rather than moving
+            # on, because the next manufacturer would be fetched at the same pace
+            # that earned the limit.
             try:
                 print(f"Initializing scraper for {manufacturer}...")
                 scraper = get_scraper(manufacturer)(verbose=args.verbose)
@@ -207,6 +212,9 @@ Available scrapers:
 
                 # Print summary
                 print_summary(results, updated_data)
+            except RateLimitedError as e:
+                print(f"Stopped scraping {manufacturer}: {e}")
+                sys.exit(1)
             except Exception as e:
                 failures.append(manufacturer)
                 print(f"Error scraping {manufacturer}: {e}")

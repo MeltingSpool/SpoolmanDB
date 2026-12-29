@@ -31,6 +31,17 @@ class ScrapingError(Exception):
     pass
 
 
+class RateLimitedError(ScrapingError):
+    """The manufacturer answered a request with a 429.
+
+    Raised rather than retried past: a 429 is the site asking us to slow down,
+    and a run that carries on reads the rest of the catalog half-way, which is
+    worse than a run that stops.
+    """
+
+    pass
+
+
 class RateLimiter:
     """Simple rate limiter to avoid hitting API limits."""
 
@@ -81,10 +92,13 @@ class HTTPSession:
             backend="sqlite",
             expire_after=expire_after,
         )
+        # A 429 is not in the list: retrying it three times and then carrying on
+        # is what let a run write a catalog read half-way. The server errors are
+        # worth another go, a rate limit is not.
         retry_strategy = Retry(
             total=3,
             backoff_factor=1,
-            status_forcelist=[429, 500, 502, 503, 504],
+            status_forcelist=[500, 502, 503, 504],
         )
         adapter = HTTPAdapter(max_retries=retry_strategy)
         self.session.mount("http://", adapter)
@@ -118,6 +132,10 @@ class HTTPSession:
 
             return response.text
 
+        except requests.HTTPError as e:
+            if e.response is not None and e.response.status_code == 429:
+                raise RateLimitedError(f"Rate limited by {url}") from e
+            raise ScrapingError(f"Failed to fetch {url}: {e}") from e
         except requests.RequestException as e:
             raise ScrapingError(f"Failed to fetch {url}: {e}") from e
 

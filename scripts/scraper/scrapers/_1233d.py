@@ -9,7 +9,7 @@ they are read from the "Product Specifications" table on each product page.
 import re
 
 from scripts.scraper.lib.Base import FilamentEntry, ScrapedProduct
-from scripts.scraper.lib.http_client import HTTPSession, ScrapingError
+from scripts.scraper.lib.http_client import HTTPSession, RateLimitedError, ScrapingError
 from scripts.scraper.lib.materials import default_density, parse_material
 from scripts.scraper.lib.parse import (
     parse_diameter,
@@ -135,6 +135,10 @@ class _123DScraper(ShopifyScraperBase):
         """
         try:
             html = self.fetch_product_html(handle)
+        except RateLimitedError:
+            # The site is asking us to stop, so the run stops rather than moving
+            # on to the next product at the pace that earned the limit.
+            raise
         except ScrapingError as e:
             print(f"  Warning: could not fetch specifications for {handle}: {e}")
             return {}
