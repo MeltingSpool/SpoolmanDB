@@ -39,8 +39,44 @@ BLEND_MATERIALS = {
 # Modifiers that are part of the material rather than the product line:
 # fibre additives and TPU shore hardness join with a hyphen,
 # flame-retardant and anti-static grades with a plus.
+#
+# The shore hardness carries two digits before its A or its D. That is what
+# keeps the "3D" in "PLA for 3D printing" from reading as a hardness of one:
+# no plastic is sold at 3 shore, and every shore hardness the catalog lists is
+# written with two.
 PLUS_MODIFIERS = ("FR", "ESD")
-MODIFIER_PATTERN = re.compile(r"^(CF\d*|GF\d*|FR|ESD|\d+[AD])$")
+MODIFIER_PATTERN = re.compile(r"^(?:CF\d*|GF\d*|FR|ESD|\d{2}[AD])$")
+
+# The joiners that belong inside a material name are read as part of the token,
+# so that "PC+ABS" and "PETG-CF10" arrive whole. Cutting at the plus instead
+# would read "PC+ABS" as the plastic PC with the word ABS left over, which is
+# a different material and would quietly mislabel the filament.
+#
+# The trailing plus is optional and stands alone: "PLA+" is a grade the catalog
+# lists, and a joiner with nothing after it is still part of the name.
+TOKEN_PATTERN = re.compile(r"[A-Za-z0-9]+(?:[-/+][A-Za-z0-9]+)*\+?")
+
+
+def _split_modifier(token: str) -> tuple[str, str, str]:
+    """Split "PETG-CF10" into ("PETG", "-", "CF10"), and "PLA" into ("PLA", "", "").
+
+    The middle part is the joiner the manufacturer wrote, which is empty for a
+    word that names a plastic on its own.
+    """
+    parts = re.split(r"([-/+])", token, maxsplit=1)
+    return parts[0], parts[1] if len(parts) > 1 else "", parts[2] if len(parts) > 2 else ""
+
+
+def _without_recycled(token: str) -> str:
+    """Drop the "r" that marks a recycled plastic, so "rPLA" reads as PLA.
+
+    Only a word that is otherwise a base plastic loses it: "Rainbow" and
+    "Reflective" are left alone, and so is a fibre written "rCF", which is not
+    a plastic at all.
+    """
+    if token[:1] in ("r", "R") and token[1:].upper() in BASE_MATERIALS:
+        return token[1:]
+    return token
 
 
 def parse_material(stated: str) -> tuple[str | None, list[str]]:
@@ -60,7 +96,7 @@ def parse_material(stated: str) -> tuple[str | None, list[str]]:
         behind. A caller with no material has nothing to record and should skip
         the product rather than fall back to a plastic it was never told about.
     """
-    tokens = re.findall(r"[A-Za-z0-9]+(?:[-/][A-Za-z0-9]+)*", (stated or "").strip())
+    tokens = TOKEN_PATTERN.findall((stated or "").strip())
 
     # A blend is its own material, and whatever follows it is a product line.
     for token in tokens:
@@ -70,15 +106,21 @@ def parse_material(stated: str) -> tuple[str | None, list[str]]:
     material: str | None = None
     phrase: list[str] = []
     for token in tokens:
-        upper = token.upper()
+        upper = _without_recycled(token).upper()
         if material is None:
-            # "ASA-FR" names the base and the additive in a single word
-            base, separator, suffix = token.partition("-")
-            if base.upper() in BASE_MATERIALS:
-                material = base.upper()
+            # "ASA-FR" and "PETG-CF10" name the base and the additive in one word
+            base, joiner, suffix = _split_modifier(token)
+            base = _without_recycled(base).upper()
+            if base in BASE_MATERIALS:
+                material = base
                 phrase.append(token)
-                if separator and suffix.upper() in PLUS_MODIFIERS:
-                    material += f"+{suffix.upper()}"
+                if suffix and MODIFIER_PATTERN.match(suffix.upper()):
+                    suffix = suffix.upper()
+                    material += ("+" if suffix.startswith(PLUS_MODIFIERS) else "-") + suffix
+                elif joiner == "+" and not suffix:
+                    # "PLA+" is the grade the catalog spells with a plus and
+                    # nothing after it, not the plastic with a mark on it.
+                    material += "+"
                 continue
             if upper in BASE_MATERIALS:
                 material = upper
@@ -86,7 +128,10 @@ def parse_material(stated: str) -> tuple[str | None, list[str]]:
             continue
 
         if MODIFIER_PATTERN.match(upper):
-            joiner = "+" if upper.startswith(PLUS_MODIFIERS) else "-"
+            # A material already carrying a plus takes the next grade onto that
+            # plus rather than adding a second joiner, so "PLA+" and "FR" read
+            # as "PLA+FR" and not as "PLA++FR".
+            joiner = "" if material.endswith("+") else ("+" if upper.startswith(PLUS_MODIFIERS) else "-")
             material += joiner + upper
             phrase.append(token)
 

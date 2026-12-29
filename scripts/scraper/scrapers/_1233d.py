@@ -154,7 +154,11 @@ class _123DScraper(ShopifyScraperBase):
         text = re.sub(r"\bFilament\b", " ", text, flags=re.IGNORECASE)
         text = re.sub(r"\d+(?:[.,]\d+)?\s*(?:mm|kg|kgs|g|m|metres?|meters?)\b", " ", text, flags=re.IGNORECASE)
         for word in material_phrase:
-            text = re.sub(rf"\b{re.escape(word)}\b", " ", text, flags=re.IGNORECASE)
+            # The trailing boundary is a lookahead rather than \b so that a
+            # phrase ending in a joiner is still found: "\bPLA+\b" matches
+            # nothing, because a plus is not a word character and so no
+            # boundary follows it, which would leave "PLA+" in the product line.
+            text = re.sub(rf"\b{re.escape(word)}(?![A-Za-z0-9])", " ", text, flags=re.IGNORECASE)
         return text.split()
 
     def _split_color_from_line(self, fragments: list[str]) -> tuple[str, str | None]:
