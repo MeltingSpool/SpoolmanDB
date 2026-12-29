@@ -94,11 +94,15 @@ class HTTPSession:
         )
         # A 429 is not in the list: retrying it three times and then carrying on
         # is what let a run write a catalog read half-way. The server errors are
-        # worth another go, a rate limit is not.
+        # worth another go, a rate limit is not. A 429 that carries a
+        # Retry-After header would still be retried three times before the run
+        # stopped, because urllib3 honours that header regardless of the
+        # status_forcelist, so the header is not honoured either.
         retry_strategy = Retry(
             total=3,
             backoff_factor=1,
             status_forcelist=[500, 502, 503, 504],
+            respect_retry_after_header=False,
         )
         adapter = HTTPAdapter(max_retries=retry_strategy)
         self.session.mount("http://", adapter)
