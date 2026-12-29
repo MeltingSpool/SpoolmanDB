@@ -539,25 +539,23 @@ class _123DScraper(ShopifyScraperBase):
                     color["sku"] = [variant["sku"]]
                 group["colors"].append(color)
 
-        # A product that does not publish a density is covered by whatever the
-        # manufacturer publishes for the same material elsewhere in the catalog;
-        # materials.json is the last resort.
-        published_densities: dict[str, float] = {}
-        for product in products:
-            density = parse_number((product.get("specs") or {}).get("Density", ""))
-            if density is not None:
-                published_densities.setdefault(product["material"], density)
-
         entries: list[FilamentEntry] = []
         for (material, name_pattern, weight, diameter), group in groups.items():
             entries.append(
                 {
                     "name": name_pattern,
                     "material": material,
-                    "density": group["density"] or published_densities.get(material) or default_density(material),
+                    # A density the manufacturer does not publish comes from
+                    # materials.json, as CONTRIBUTING.md asks for. It is not
+                    # borrowed from another product of the same material: that
+                    # would put a number in the catalog the manufacturer never
+                    # published for this filament, however plausible it looks.
+                    "density": group["density"] or default_density(material),
                     # The spool type is read off the manufacturer's own product
-                    # photographs, which show a plastic spool on every filament
-                    # it sells, rather than assumed.
+                    # photographs rather than assumed. 123-3D ships its filament
+                    # on a plastic spool:
+                    # https://www.123-3d.co.uk/collections/filament/products/123-3d-pla
+                    # https://www.123-3d.co.uk/cdn/shop/files/DHM00001_01.jpg?v=1786078223&width=1214
                     "weights": [{"weight": weight, "spool_type": "plastic"}],
                     "diameters": [diameter],
                     "colors": group["colors"],
