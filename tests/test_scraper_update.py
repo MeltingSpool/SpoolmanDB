@@ -312,6 +312,19 @@ def test_an_empty_scrape_leaves_every_catalog_file_unchanged():
         assert update_local_data([], data) == data, path.name
 
 
+def test_a_catalog_fed_back_as_its_own_scrape_changes_nothing():
+    # The stronger form of the empty-scrape check: every real file is passed
+    # back through the merge as its own scrape and must come out identical. The
+    # merge used to fold entries that share a key into one, so a run that
+    # scraped nothing new still rewrote the catalog — a 1 kg refill and a 1 kg
+    # spool got the same key, and the refill was gone. Feeding the catalog back
+    # is a scrape that publishes exactly what is there, so nothing may move.
+    for path in sorted((ROOT / "filaments").glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        scraped = copy.deepcopy(data["filaments"])
+        assert update_local_data(scraped, data) == data, path.name
+
+
 def test_an_entry_the_scrape_did_not_mention_is_kept_beside_its_neighbours():
     # Two entries share a key and the scrape names neither, so both are kept
     # exactly as they were rather than collapsed into the first.
@@ -326,9 +339,11 @@ def test_an_entry_the_scrape_did_not_mention_is_kept_beside_its_neighbours():
     assert updated["filaments"] == existing["filaments"]
 
 
-def test_combining_keeps_the_skus_of_a_colour_recorded_in_both_entries():
-    # The same colour in two entries that share a key. The second used to be
-    # dropped whole, taking its SKUs and EANs with it.
+def test_a_colour_recorded_in_two_entries_keeps_its_skus_on_both():
+    # The same colour in two entries that share a key. Combining the two would
+    # move the second's SKUs and EANs onto the first and leave the second
+    # thinner, so the merge does not combine them: the scraped data is added to
+    # the one entry it matches and the other is left exactly as it was.
     existing = {
         "manufacturer": "123-3D",
         "filaments": [
@@ -341,10 +356,7 @@ def test_combining_keeps_the_skus_of_a_colour_recorded_in_both_entries():
     }
     scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
     updated = update_local_data([scraped], existing)
-    assert len(updated["filaments"]) == 1
-    assert updated["filaments"][0]["colors"] == [
-        {"name": "Red", "hex": "AA0000", "sku": ["DHM00147"], "eans": ["1234567890123"]}
-    ]
+    assert updated["filaments"] == existing["filaments"]
 
 
 def test_a_new_filament_is_appended():
@@ -387,6 +399,41 @@ def test_a_size_two_entries_cover_is_appended_rather_than_guessed_between_them()
         {"manufacturer": "123-3D", "filaments": catalog},
     )
     assert len(updated["filaments"]) == 3
+
+
+def test_a_colour_only_published_at_one_size_is_not_added_to_an_entry_listing_two(capsys):
+    # CONTRIBUTING.md only allows grouping when every combination is actually
+    # sold: the catalog entry lists 500 g and 1 kg, and the scrape published the
+    # new colour at 500 g alone. Adding it would put a 1 kg variant in the
+    # catalog that nobody confirmed, so it is left out and reported.
+    catalog = _filament(weights=[{"weight": 500}, {"weight": 1000}])
+    scraped = _scraped(weights=[{"weight": 500}], colors=[{"name": "Blue", "hex": "0000AA"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": [catalog]})
+    assert len(updated["filaments"]) == 1
+    assert [c["name"] for c in updated["filaments"][0]["colors"]] == ["Red"]
+    assert "skipped color 'Blue'" in capsys.readouterr().out
+
+
+def test_a_colour_confirmed_at_every_size_of_the_entry_is_added():
+    # The same colour, published at both sizes the catalog lists: it is sold at
+    # every combination, so it belongs in the entry.
+    catalog = _filament(weights=[{"weight": 500}, {"weight": 1000}])
+    scrapes = [
+        _scraped(weights=[{"weight": 500}], colors=[{"name": "Blue", "hex": "0000AA"}]),
+        _scraped(weights=[{"weight": 1000}], colors=[{"name": "Blue", "hex": "0000AA"}]),
+    ]
+    updated = update_local_data(scrapes, {"manufacturer": "123-3D", "filaments": [catalog]})
+    assert len(updated["filaments"]) == 1
+    assert [c["name"] for c in updated["filaments"][0]["colors"]] == ["Red", "Blue"]
+
+
+def test_a_colour_published_at_every_size_of_one_scrape_is_added():
+    # The exact-match case: one scrape that lists both sizes confirms the colour
+    # at both, so the filter that guards the covering case leaves it alone.
+    catalog = _filament(weights=[{"weight": 500}, {"weight": 1000}])
+    scraped = _scraped(weights=[{"weight": 500}, {"weight": 1000}], colors=[{"name": "Blue", "hex": "0000AA"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": [catalog]})
+    assert [c["name"] for c in updated["filaments"][0]["colors"]] == ["Red", "Blue"]
 
 
 def test_nothing_is_written_where_the_scrape_published_nothing():
@@ -434,6 +481,20 @@ def test_no_spool_type_is_invented_for_one_the_scrape_lacks():
     assert updated["filaments"][0]["weights"] == [{"weight": 1000.0}]
 
 
+def test_a_refill_is_not_folded_into_the_spool_of_the_same_weight():
+    # A 1 kg refill and a 1 kg spool are different products, and the key used
+    # to read them as one: a scrape of the spool folded the refill into it,
+    # losing the entry the scrape never mentioned. The spool type is part of
+    # the match, so the refill stands on its own.
+    existing = [
+        _filament(weights=[{"weight": 1000, "spool_type": "plastic"}]),
+        _filament(weights=[{"weight": 1000, "spool_type": "refill"}]),
+    ]
+    scraped = _scraped(weights=[{"weight": 1000, "spool_type": "plastic"}])
+    updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
+    assert updated["filaments"] == existing
+
+
 def test_a_new_filament_with_no_swatched_color_is_not_written(capsys):
     # Every color it scraped came without a swatch, so there is nothing here the
     # schema could hold. It is reported rather than written as an empty entry.
@@ -449,20 +510,26 @@ def test_a_swatchless_color_is_dropped_from_a_filament_that_is_written():
     assert [c["name"] for c in updated["filaments"][0]["colors"]] == ["Red"]
 
 
-def test_filaments_sharing_a_key_combine():
+def test_filaments_sharing_a_key_are_not_combined():
+    # Two entries share a key and the scrape names one of them. Whether the two
+    # are one filament or two is a question for a person, not a merge: a 1 kg
+    # refill and a 1 kg spool share a key, and folding them together would lose
+    # the one the scrape never mentioned. The scrape is added to the entry it
+    # matches and the other is left as it was.
     existing = [
         _filament(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}]),
         _filament(name="Bio {color_name}", colors=[{"name": "Blue", "hex": "0000AA"}]),
     ]
     scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
     updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
-    assert len(updated["filaments"]) == 1
-    assert [c["name"] for c in updated["filaments"][0]["colors"]] == ["Red", "Blue"]
+    assert updated["filaments"] == existing
 
 
-def test_combining_keeps_every_field_the_second_entry_knew():
-    # Not only its physical properties: an entry split across two files would
-    # otherwise lose its URLs, its SKU and its editorial flags too.
+def test_each_entry_sharing_a_key_keeps_the_fields_only_it_knew():
+    # Not only physical properties: an entry carries its URLs, its SKU and its
+    # editorial flags. A merge that folded two entries together would have to
+    # carry all of them across; one that never folds them has nothing to carry,
+    # and each entry keeps what it knew.
     existing = [
         _filament(
             name="Bio {color_name}",
@@ -475,24 +542,25 @@ def test_combining_keeps_every_field_the_second_entry_knew():
     ]
     scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
     updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
-    combined = updated["filaments"][0]
-    assert combined["country_of_origin"] == "GB"
-    assert combined["sds_url"] == "https://example.test/bio-red.pdf"
-    assert combined["fill"] == "wood"
-    assert combined["glow"] is True
-    assert combined["translucent"] is True
+    assert updated["filaments"][0]["country_of_origin"] == "GB"
+    assert updated["filaments"][0]["sds_url"] == "https://example.test/bio-red.pdf"
+    assert updated["filaments"][0]["fill"] == "wood"
+    assert updated["filaments"][1]["glow"] is True
+    assert updated["filaments"][1]["translucent"] is True
 
 
-def test_combining_does_not_overwrite_the_first_entry():
-    # The two disagree on a field both know; the first entry in the file wins,
-    # because it is the one a contributor read first.
+def test_a_scrape_does_not_touch_the_entry_it_did_not_match():
+    # The two entries disagree on a density both know. The scrape matched the
+    # first, and even there the catalog's own value wins over the scrape's; the
+    # second is not the scrape's to change at all.
     existing = [
         _filament(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}], density=1.24),
         _filament(name="Bio {color_name}", colors=[{"name": "Blue", "hex": "0000AA"}], density=9.99),
     ]
-    scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
+    scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}], density=2.58)
     updated = update_local_data([scraped], {"manufacturer": "123-3D", "filaments": existing})
     assert updated["filaments"][0]["density"] == 1.24
+    assert updated["filaments"][1]["density"] == 9.99
 
 
 def test_a_density_the_scrape_lacks_comes_from_materials_json():

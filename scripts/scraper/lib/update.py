@@ -78,19 +78,6 @@ def _get_filename_for_manufacturer(manufacturer: str) -> str:
     return re.sub(r"[^a-z0-9]", "", unidecode((manufacturer or "").lower()))
 
 
-def _extract_weight(value: Any) -> float:
-    """Extract weight value from a dict or direct value.
-
-    Returns a float to preserve precision from scraped data.
-    """
-    if isinstance(value, dict):
-        return float(value.get("weight", 1000))
-    elif isinstance(value, (int, float)):
-        return float(value)
-    else:
-        return 1000.0
-
-
 def _extract_base_name(name: str) -> str:
     """Extract base name from filament name by removing common color keywords.
 
@@ -121,7 +108,7 @@ def _generate_filament_key(
     The key is (material, base_name, weights_tuple, diameters_tuple) where:
     - material: material name (case preserved as-is)
     - base_name: the template name without color (e.g., "{color_name}" or "Bio {color_name}")
-    - weights_tuple: sorted tuple of weights for grouping
+    - weights_tuple: sorted tuple of (weight, spool_type) pairs for grouping
     - diameters_tuple: sorted tuple of diameters (so different diameters prevent merging)
 
     Note: temperatures are NOT included in the key because they should be preserved
@@ -132,6 +119,11 @@ def _generate_filament_key(
     that as a different filament: the entry the catalog already holds would not
     match, and a second one would be appended beside it rather than merged into
     it. A tolerance is a property of the filament, not a part of its identity.
+
+    The spool type is part of the key because a refill and a spool of the same
+    weight are different products: the catalog records them as separate entries,
+    and a merge that read them as one would fold the refill into the spool (or
+    the other way around), losing the entry that was never mentioned.
 
     The components are unpacked positionally by ``update_local_data``, so their
     number and order are part of this function's contract.
@@ -148,7 +140,7 @@ def _generate_filament_key(
     base_name = _extract_base_name(name)
     parts = [material, base_name]
     if weights is not None:
-        weights_tuple = tuple(sorted(_extract_weight(w) for w in weights))
+        weights_tuple = tuple(sorted((_extract_weight_with_spool(w) for w in weights), key=_weight_sort_key))
         parts.append(weights_tuple)
     else:
         parts.append(())
@@ -160,15 +152,43 @@ def _generate_filament_key(
     return tuple(parts)
 
 
+def _weight_sort_key(weight_spool: tuple) -> tuple:
+    """A sort key for (weight, spool_type) pairs that can hold a missing type.
+
+    ``None`` does not compare with a string, so a weight whose spool type the
+    catalog never recorded would raise rather than sort beside the ones that
+    have one. Reading the missing type as the empty string gives every pair a
+    place in the order without making two different spool types agree.
+    """
+    weight, spool_type = weight_spool
+    return (weight, spool_type or "")
+
+
+def _extract_weight_with_spool(value: Any) -> tuple:
+    """Extract (weight, spool_type) from a dict or direct value.
+
+    Returns a tuple to pair the weight with its spool type for the key.
+    """
+    if isinstance(value, dict):
+        return (float(value.get("weight", 1000)), value.get("spool_type"))
+    elif isinstance(value, (int, float)):
+        return (float(value), None)
+    else:
+        return (1000.0, None)
+
+
 def _filament_key(filament: dict) -> tuple:
     """The grouping key of one catalog or scraped entry.
 
     Every part of the merge reads the key the same way, and a part that read it
     differently would fail to match the entries the others found.
     """
-    weights = tuple(sorted(_extract_weight(w) for w in filament.get("weights", [])))
-    diameters = tuple(sorted(d for d in filament.get("diameters", [])))
-    return _generate_filament_key(filament.get("material", ""), filament.get("name", ""), weights, diameters)
+    return _generate_filament_key(
+        filament.get("material", ""),
+        filament.get("name", ""),
+        filament.get("weights", []),
+        filament.get("diameters", []),
+    )
 
 
 def _covering_key(key: tuple, existing_keys: set[tuple]) -> tuple | None:
@@ -256,16 +276,6 @@ def save_filament_data(manufacturer: str, data: dict) -> None:
 def _warn_no_swatch(color: dict) -> None:
     """Report a scraped color that cannot be written: the schema needs a hex."""
     print(f"  Warning: skipped color {color.get('name', '?')!r} - the manufacturer publishes no swatch")
-
-
-def _is_same_color(one: dict, other: dict) -> bool:
-    """Whether two colours are the same colour written two ways.
-
-    The same rule ``merge_colors`` matches on: punctuation and spacing carry no
-    meaning in a colour name, so "Yellow green" and "Yellow/Green" are one
-    colour and not two.
-    """
-    return normalize_for_matching(one.get("name", "")) == normalize_for_matching(other.get("name", ""))
 
 
 def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> list[dict]:
@@ -418,6 +428,143 @@ def merge_filament_data(scraped_entry: dict, existing_filament: dict) -> dict:
     return result
 
 
+def _combine_scraped_entries(entries: list[dict], key: tuple) -> dict | None:
+    """Combine scraped entries that share a key into the shape a merge writes.
+
+    The weights and diameters come from the key — the sizes the entry is being
+    combined for — and the spool type with each weight, so a refill is never
+    written as a spool. Everything else is read off the entries: the tolerance
+    and the physical properties are taken from the first entry that publishes
+    them, and the colors are gathered from all of them.
+
+    Returns ``None`` when nothing here could be written: no color has a swatch,
+    or the material has no density anywhere. The caller reports the skip and
+    leaves the catalog alone.
+    """
+    material, base_name, weights_tuple, diameters_tuple = key
+    combined = {
+        "name": entries[0].get("name", ""),
+        "material": material,
+        "weights": [{"weight": w, "spool_type": st} if st else {"weight": w} for (w, st) in weights_tuple],
+        "diameters": list(diameters_tuple),
+        "colors": [],
+    }
+    # The tolerance is read off the entries rather than carried in the key,
+    # so that a scrape with none still matches the catalog entry that has
+    # one. It is written only where there is a value: the schema takes a
+    # number, and a null would make the catalog invalid.
+    tolerance = next((e.get("tolerance") for e in entries if e.get("tolerance") is not None), None)
+    if tolerance is not None:
+        combined["tolerance"] = tolerance
+    # Only add non-null temperature fields from scraped entries if not already set
+    for entry in entries:
+        for field in SCRAPED_COMBINED_FIELDS:
+            if field not in combined and entry.get(field) not in (None, ""):
+                combined[field] = entry[field]
+
+        for d in entry.get("diameters", []):
+            if d not in combined["diameters"]:
+                combined["diameters"].append(d)
+        # Track color names already added in this iteration to avoid duplicates from same entry
+        seen_color_names = {c.get("name", "").lower() for c in combined["colors"] if c.get("name")}
+        for c in entry.get("colors", []):
+            color_name = (c.get("name") or "").lower()
+            if not color_name or color_name in seen_color_names:
+                continue
+            if not c.get("hex"):
+                # A color with no swatch cannot be written, whatever the
+                # filament is: the schema requires a hex. merge_colors says
+                # the same of a filament the catalog already has, and a new
+                # one needs saying it of too.
+                _warn_no_swatch(c)
+                continue
+            seen_color_names.add(color_name)
+            combined["colors"].append(c)
+    if not combined["colors"]:
+        # Nothing here could be written: the catalog takes at least one
+        # color, and a color without a swatch is not one it can hold.
+        print(f"  Warning: skipped {material} {base_name} - none of its colors has a swatch")
+        return None
+    # A density the manufacturer does not publish comes from the material's
+    # default, as CONTRIBUTING.md allows, so one that no scrape found is
+    # filled from materials.json rather than written without it: the schema
+    # requires a density, and an entry without one is not a catalog entry.
+    if "density" not in combined:
+        density = default_density(material)
+        if density is None:
+            print(
+                f"  Warning: skipped {material} {base_name} - "
+                "neither the manufacturer nor materials.json publishes a density"
+            )
+            return None
+        combined["density"] = density
+    return combined
+
+
+def _sizes_of(entry: dict) -> set[tuple]:
+    """The (weight, diameter) sizes an entry is sold in.
+
+    The weight is its value alone: the spool type tells apart the entries that
+    share a weight and has already done so by the time a scrape reaches here,
+    so it is not part of a size.
+    """
+    return {
+        (w.get("weight") if isinstance(w, dict) else w, d)
+        for w in entry.get("weights", [])
+        for d in entry.get("diameters", [])
+    }
+
+
+def _publishes(entry: dict, color: dict) -> bool:
+    """Whether an entry publishes a colour, matched by name or by SKU.
+
+    The same rule ``merge_colors`` matches on, so a colour the catalog renamed
+    is recognised as the one the scrape published rather than read as new.
+    """
+    name = normalize_for_matching(color.get("name", ""))
+    skus = {str(s) for s in color.get("sku") or []}
+    for published in entry.get("colors", []):
+        if normalize_for_matching(published.get("name", "")) == name:
+            return True
+        if skus and any(str(s) in skus for s in published.get("sku") or []):
+            return True
+    return False
+
+
+def _drop_unconfirmed_colors(combined: dict, target: dict, scraped_for: list[dict]) -> dict:
+    """Drop the new colours the scrape did not confirm at every size of the entry.
+
+    CONTRIBUTING.md only allows grouping when every combination is actually
+    sold: an entry that lists two sizes asserts that both are sold. A colour
+    the scrape published at only one of them would add the other as a variant
+    nobody confirmed, so it is left out and reported. A colour the catalog
+    already has is kept whatever the scrape confirmed — the merge never removes,
+    and a colour a contributor researched stands on its own.
+    """
+    target_sizes = _sizes_of(target)
+    if not target_sizes:
+        return combined
+    kept = []
+    for color in combined.get("colors", []):
+        if _publishes(target, color):
+            kept.append(color)
+            continue
+        confirmed: set[tuple] = set()
+        for entry in scraped_for:
+            if _publishes(entry, color):
+                confirmed |= _sizes_of(entry)
+        if confirmed >= target_sizes:
+            kept.append(color)
+        else:
+            print(
+                f"  Warning: skipped color {color.get('name', '?')!r} - "
+                f"the manufacturer does not publish it at every size of this entry "
+                f"(confirmed at {sorted(confirmed)})"
+            )
+    combined["colors"] = kept
+    return combined
+
+
 def update_local_data(
     scraped_entries: list[dict],
     existing_data: dict,
@@ -425,190 +572,77 @@ def update_local_data(
     """Update local filament data with scraped information.
 
     This function:
-    1. Updates existing filaments with scraped data
-    2. Adds new filaments from scraped data
-    3. Preserves existing filaments/colors that weren't scraped
+    1. Adds the scraped data to the one catalog entry it matches
+    2. Appends scraped data that matches no catalog entry
+    3. Preserves existing filaments and colors that weren't scraped
     4. Does NOT delete anything
-    5. Deduplicates filaments with identical keys
+    5. Does NOT combine existing entries with each other
 
     A filament the catalog records in several sizes at once is matched by a
     scrape of any one of them, rather than appended beside it as a second
     filament; see ``_covering_key``.
 
-    Args:
-        scraped_entries: List of scraped filament entries
-        existing_data: Existing filament data dictionary
-
-    Returns:
-        Updated filament data dictionary
+    Existing entries are never combined with each other. Two entries that
+    share a material, name and sizes are two entries the catalog holds, and
+    whether they are one filament or two is a question for a person, not a
+    merge: a refill and a spool of the same weight are different products, and
+    folding them together loses the one the scrape never mentioned. The spool
+    type is part of the match so that a refill is not read as a spool.
     """
     existing_filaments = existing_data.get("filaments", [])
-    existing_keys = {_filament_key(filament) for filament in existing_filaments}
+    existing_keys = [_filament_key(filament) for filament in existing_filaments]
 
-    # Create lookup for scraped entries using material + base name + weights + diameters
-    # This allows grouping colors under the same base entry with same weights/diameters
-    scraped_lookup = {}
+    # Match each scraped entry to the one catalog entry it belongs to. An exact
+    # match claims the first entry with that key not yet claimed, so two
+    # scraped entries that match two catalog entries sharing a key each land on
+    # their own. A scrape of fewer sizes than a catalog entry is read as
+    # belonging to the entry that covers it, which several scraps may do.
+    claimed = [False] * len(existing_filaments)
+    scraped_for: list[list[dict]] = [[] for _ in existing_filaments]
+    unmatched: list[dict] = []
+
     for entry in scraped_entries:
         key = _filament_key(entry)
-        if key not in existing_keys:
-            # The catalog may hold this filament under several sizes at once.
-            # Reading the scrape as belonging to that entry keeps it from being
-            # appended beside the entry that already covers it.
-            covered = _covering_key(key, existing_keys)
+        target = next((i for i, k in enumerate(existing_keys) if k == key and not claimed[i]), None)
+        if target is None:
+            covered = _covering_key(key, set(existing_keys))
             if covered is not None:
-                key = covered
-        if key not in scraped_lookup:
-            scraped_lookup[key] = []
-        scraped_lookup[key].append(entry)
+                target = next((i for i, k in enumerate(existing_keys) if k == covered), None)
+        if target is None:
+            unmatched.append(entry)
+        else:
+            claimed[target] = True
+            scraped_for[target].append(entry)
 
-    # Combine scraped entries for each key
-    combined_scraped_lookup = {}
-    for key, entries in scraped_lookup.items():
-        # Extract components from key: (material, base_name, weights_tuple, diameters_tuple)
-        material, base_name, weights_tuple, diameters_tuple = key
-        # The weights come back out of the key as bare numbers, so the spool type
-        # a scraped entry published for each of them is read back off the entries
-        # here. A weight none of them gives a type for is left without one, since
-        # the catalog would rather have no spool type than a made-up one.
-        spool_types: dict[float, str] = {}
-        for entry in entries:
-            for weight in entry.get("weights", []):
-                if isinstance(weight, dict) and weight.get("spool_type"):
-                    spool_types.setdefault(_extract_weight(weight), weight["spool_type"])
-
-        combined = {
-            "name": entries[0].get("name", ""),
-            "material": material,
-            "weights": [
-                {"weight": w, "spool_type": spool_types[w]} if w in spool_types else {"weight": w}
-                for w in weights_tuple
-            ],
-            "diameters": list(diameters_tuple) if diameters_tuple else [],
-            "colors": [],
-        }
-        # The tolerance is read off the entries rather than carried in the key,
-        # so that a scrape with none still matches the catalog entry that has
-        # one. It is written only where there is a value: the schema takes a
-        # number, and a null would make the catalog invalid.
-        tolerance = next((e.get("tolerance") for e in entries if e.get("tolerance") is not None), None)
-        if tolerance is not None:
-            combined["tolerance"] = tolerance
-        # Only add non-null temperature fields from scraped entries if not already set
-        for entry in entries:
-            for field in SCRAPED_COMBINED_FIELDS:
-                if field not in combined and entry.get(field) not in (None, ""):
-                    combined[field] = entry[field]
-
-            for d in entry.get("diameters", []):
-                if d not in combined["diameters"]:
-                    combined["diameters"].append(d)
-            # Track color names already added in this iteration to avoid duplicates from same entry
-            seen_color_names = {c.get("name", "").lower() for c in combined["colors"] if c.get("name")}
-            for c in entry.get("colors", []):
-                color_name = (c.get("name") or "").lower()
-                if not color_name or color_name in seen_color_names:
-                    continue
-                if not c.get("hex"):
-                    # A color with no swatch cannot be written, whatever the
-                    # filament is: the schema requires a hex. merge_colors says
-                    # the same of a filament the catalog already has, and a new
-                    # one needs saying it of too.
-                    _warn_no_swatch(c)
-                    continue
-                seen_color_names.add(color_name)
-                combined["colors"].append(c)
-        if not combined["colors"]:
-            # Nothing here could be written: the catalog takes at least one
-            # color, and a color without a swatch is not one it can hold.
-            print(f"  Warning: skipped {material} {base_name} - none of its colors has a swatch")
-            continue
-        # A density the manufacturer does not publish comes from the material's
-        # default, as CONTRIBUTING.md allows, so one that no scrape found is
-        # filled from materials.json rather than written without it: the schema
-        # requires a density, and an entry without one is not a catalog entry.
-        if "density" not in combined:
-            density = default_density(material)
-            if density is None:
-                print(
-                    f"  Warning: skipped {material} {base_name} - "
-                    "neither the manufacturer nor materials.json publishes a density"
-                )
-                continue
-            combined["density"] = density
-        combined_scraped_lookup[key] = combined
-
-    # Group existing filaments by their key (material + base_name + weights + diameters)
-    existing_groups = {}
-    for filament in existing_filaments:
-        key = _filament_key(filament)
-        if key not in existing_groups:
-            existing_groups[key] = []
-        existing_groups[key].append(filament)
-
+    # Add the scraped data to each catalog entry it matched, and leave the rest
+    # exactly as they were.
     updated_filaments = []
-    combined_keys = set()
-
-    # Process entries in the order they appear in existing filaments
-    for filament in existing_filaments:
-        key = _filament_key(filament)
-
-        if key in combined_keys:
-            # Skip - this entry was already combined with a previous entry
-            continue
-
-        if key not in combined_scraped_lookup:
-            # Nothing in the scrape refers to this filament, so there is nothing
-            # to fill in and no reason to touch it. Several catalog entries can
-            # share a key — a product line whose colours were recorded in
-            # batches — and keeping only the first would delete the rest of them
-            # for a run that never mentioned this manufacturer's page.
+    for i, filament in enumerate(existing_filaments):
+        if not scraped_for[i]:
             updated_filaments.append(filament)
             continue
-
-        # Found a match - combine all existing entries for this key
-        # Use deepcopy to avoid mutable reference issues
-        combined_existing = copy.deepcopy(existing_groups[key][0])
-        for other_filament in existing_groups[key][1:]:
-            for color in other_filament.get("colors", []):
-                twin = next(
-                    (c for c in combined_existing["colors"] if _is_same_color(c, color)),
-                    None,
-                )
-                if twin is None:
-                    combined_existing["colors"].append(copy.deepcopy(color))
-                    continue
-                # The same colour recorded in two entries. The first entry's
-                # values win and the second fills in what only it knows, rather
-                # than the second being dropped and taking its SKUs and EANs
-                # with it.
-                for field, value in color.items():
-                    if twin.get(field) in (None, "") and value not in (None, ""):
-                        twin[field] = copy.deepcopy(value)
-            for weight in other_filament.get("weights", []):
-                # Compare by weight value, not dict identity
-                if not any(w.get("weight") == weight.get("weight") for w in combined_existing["weights"]):
-                    combined_existing["weights"].append(copy.deepcopy(weight))
-            # Everything the other entry knows that the combined one does
-            # not, not only its physical properties: an entry split across
-            # two files would otherwise lose its URLs, its SKU and its
-            # editorial flags along with everything else.
-            for field, value in other_filament.items():
-                if field not in combined_existing and value is not None:
-                    combined_existing[field] = copy.deepcopy(value)
-        # Merge scraped data
-        merged = merge_filament_data(combined_scraped_lookup[key], combined_existing)
+        combined = _combine_scraped_entries(scraped_for[i], existing_keys[i])
+        if combined is None:
+            updated_filaments.append(filament)
+            continue
+        combined = _drop_unconfirmed_colors(combined, filament, scraped_for[i])
+        merged = merge_filament_data(combined, filament)
         # Preserve temperatures from existing if they exist (scraped data is already merged)
         # Only overwrite if the scraped data didn't set them
-        if "extruder_temp_range" not in merged and combined_existing.get("extruder_temp_range") is not None:
-            merged["extruder_temp_range"] = combined_existing["extruder_temp_range"]
-        if "bed_temp_range" not in merged and combined_existing.get("bed_temp_range") is not None:
-            merged["bed_temp_range"] = combined_existing["bed_temp_range"]
+        if "extruder_temp_range" not in merged and filament.get("extruder_temp_range") is not None:
+            merged["extruder_temp_range"] = filament["extruder_temp_range"]
+        if "bed_temp_range" not in merged and filament.get("bed_temp_range") is not None:
+            merged["bed_temp_range"] = filament["bed_temp_range"]
         updated_filaments.append(merged)
-        combined_keys.add(key)
 
-    # Add any scraped entries that weren't matched to existing
-    for key, combined_scraped in combined_scraped_lookup.items():
-        if key not in combined_keys:
-            updated_filaments.append(combined_scraped)
+    # Append scraped entries that matched no catalog entry, combined by their
+    # key so that one filament published in several sizes is one entry.
+    unmatched_lookup: dict[tuple, list[dict]] = {}
+    for entry in unmatched:
+        unmatched_lookup.setdefault(_filament_key(entry), []).append(entry)
+    for key, entries in unmatched_lookup.items():
+        combined = _combine_scraped_entries(entries, key)
+        if combined is not None:
+            updated_filaments.append(combined)
 
     return {"manufacturer": existing_data.get("manufacturer", "Unknown"), "filaments": updated_filaments}
