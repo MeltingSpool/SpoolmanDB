@@ -279,6 +279,52 @@ def test_the_manufacturer_is_carried_through():
     assert updated["manufacturer"] == "123-3D"
 
 
+def test_an_empty_scrape_leaves_every_catalog_file_unchanged():
+    # The merge is the only part of the scraper that writes to the catalog, so
+    # this is the check that it cannot quietly remove anything. Every real file
+    # is run through it rather than a fixture: several entries share a key — a
+    # product line whose colours were recorded in batches — and the ones the
+    # scrape did not mention used to be dropped rather than kept.
+    for path in sorted((ROOT / "filaments").glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        assert update_local_data([], data) == data, path.name
+
+
+def test_an_entry_the_scrape_did_not_mention_is_kept_beside_its_neighbours():
+    # Two entries share a key and the scrape names neither, so both are kept
+    # exactly as they were rather than collapsed into the first.
+    existing = {
+        "manufacturer": "123-3D",
+        "filaments": [
+            _filament(name="Matte {color_name}", colors=[{"name": "Red", "hex": "AA0000"}]),
+            _filament(name="Matte {color_name}", colors=[{"name": "Blue", "hex": "0000AA"}]),
+        ],
+    }
+    updated = update_local_data([], existing)
+    assert updated["filaments"] == existing["filaments"]
+
+
+def test_combining_keeps_the_skus_of_a_colour_recorded_in_both_entries():
+    # The same colour in two entries that share a key. The second used to be
+    # dropped whole, taking its SKUs and EANs with it.
+    existing = {
+        "manufacturer": "123-3D",
+        "filaments": [
+            _filament(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}]),
+            _filament(
+                name="Bio {color_name}",
+                colors=[{"name": "Red", "hex": "AA0000", "sku": ["DHM00147"], "eans": ["1234567890123"]}],
+            ),
+        ],
+    }
+    scraped = _scraped(name="Bio {color_name}", colors=[{"name": "Red", "hex": "AA0000"}])
+    updated = update_local_data([scraped], existing)
+    assert len(updated["filaments"]) == 1
+    assert updated["filaments"][0]["colors"] == [
+        {"name": "Red", "hex": "AA0000", "sku": ["DHM00147"], "eans": ["1234567890123"]}
+    ]
+
+
 def test_a_new_filament_is_appended():
     updated = update_local_data([_scraped()], {"manufacturer": "123-3D", "filaments": []})
     assert len(updated["filaments"]) == 1

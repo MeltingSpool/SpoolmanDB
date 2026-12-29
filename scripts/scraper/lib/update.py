@@ -220,6 +220,16 @@ def _warn_no_swatch(color: dict) -> None:
     print(f"  Warning: skipped color {color.get('name', '?')!r} - the manufacturer publishes no swatch")
 
 
+def _is_same_color(one: dict, other: dict) -> bool:
+    """Whether two colours are the same colour written two ways.
+
+    The same rule ``merge_colors`` matches on: punctuation and spacing carry no
+    meaning in a colour name, so "Yellow green" and "Yellow/Green" are one
+    colour and not two.
+    """
+    return normalize_for_matching(one.get("name", "")) == normalize_for_matching(other.get("name", ""))
+
+
 def merge_colors(scraped_colors: list[dict], existing_colors: list[dict]) -> list[dict]:
     """Merge scraped colors with existing colors, preserving existing data.
 
@@ -473,7 +483,7 @@ def update_local_data(
         existing_groups[key].append(filament)
 
     updated_filaments = []
-    processed_keys = set()
+    combined_keys = set()
 
     # Process entries in the order they appear in existing filaments
     for filament in existing_filaments:
@@ -482,49 +492,63 @@ def update_local_data(
         diameters = tuple(sorted(d for d in filament.get("diameters", [])))
         key = _generate_filament_key(filament.get("material", ""), name, weights, diameters)
 
-        if key in processed_keys:
+        if key in combined_keys:
             # Skip - this entry was already combined with a previous entry
             continue
 
-        if key in combined_scraped_lookup:
-            # Found a match - combine all existing entries for this key
-            # Use deepcopy to avoid mutable reference issues
-            combined_existing = copy.deepcopy(existing_groups[key][0])
-            for other_filament in existing_groups[key][1:]:
-                for color in other_filament.get("colors", []):
-                    if not any(
-                        color.get("name", "").lower() == c.get("name", "").lower() for c in combined_existing["colors"]
-                    ):
-                        combined_existing["colors"].append(copy.deepcopy(color))
-                for weight in other_filament.get("weights", []):
-                    # Compare by weight value, not dict identity
-                    if not any(w.get("weight") == weight.get("weight") for w in combined_existing["weights"]):
-                        combined_existing["weights"].append(copy.deepcopy(weight))
-                # Everything the other entry knows that the combined one does
-                # not, not only its physical properties: an entry split across
-                # two files would otherwise lose its URLs, its SKU and its
-                # editorial flags along with everything else.
-                for field, value in other_filament.items():
-                    if field not in combined_existing and value is not None:
-                        combined_existing[field] = copy.deepcopy(value)
-            # Merge scraped data
-            merged = merge_filament_data(combined_scraped_lookup[key], combined_existing)
-            # Preserve temperatures from existing if they exist (scraped data is already merged)
-            # Only overwrite if the scraped data didn't set them
-            if "extruder_temp_range" not in merged and combined_existing.get("extruder_temp_range") is not None:
-                merged["extruder_temp_range"] = combined_existing["extruder_temp_range"]
-            if "bed_temp_range" not in merged and combined_existing.get("bed_temp_range") is not None:
-                merged["bed_temp_range"] = combined_existing["bed_temp_range"]
-            updated_filaments.append(merged)
-            processed_keys.add(key)
-        else:
-            # No match - keep original entry
+        if key not in combined_scraped_lookup:
+            # Nothing in the scrape refers to this filament, so there is nothing
+            # to fill in and no reason to touch it. Several catalog entries can
+            # share a key — a product line whose colours were recorded in
+            # batches — and keeping only the first would delete the rest of them
+            # for a run that never mentioned this manufacturer's page.
             updated_filaments.append(filament)
-            processed_keys.add(key)
+            continue
+
+        # Found a match - combine all existing entries for this key
+        # Use deepcopy to avoid mutable reference issues
+        combined_existing = copy.deepcopy(existing_groups[key][0])
+        for other_filament in existing_groups[key][1:]:
+            for color in other_filament.get("colors", []):
+                twin = next(
+                    (c for c in combined_existing["colors"] if _is_same_color(c, color)),
+                    None,
+                )
+                if twin is None:
+                    combined_existing["colors"].append(copy.deepcopy(color))
+                    continue
+                # The same colour recorded in two entries. The first entry's
+                # values win and the second fills in what only it knows, rather
+                # than the second being dropped and taking its SKUs and EANs
+                # with it.
+                for field, value in color.items():
+                    if twin.get(field) in (None, "") and value not in (None, ""):
+                        twin[field] = copy.deepcopy(value)
+            for weight in other_filament.get("weights", []):
+                # Compare by weight value, not dict identity
+                if not any(w.get("weight") == weight.get("weight") for w in combined_existing["weights"]):
+                    combined_existing["weights"].append(copy.deepcopy(weight))
+            # Everything the other entry knows that the combined one does
+            # not, not only its physical properties: an entry split across
+            # two files would otherwise lose its URLs, its SKU and its
+            # editorial flags along with everything else.
+            for field, value in other_filament.items():
+                if field not in combined_existing and value is not None:
+                    combined_existing[field] = copy.deepcopy(value)
+        # Merge scraped data
+        merged = merge_filament_data(combined_scraped_lookup[key], combined_existing)
+        # Preserve temperatures from existing if they exist (scraped data is already merged)
+        # Only overwrite if the scraped data didn't set them
+        if "extruder_temp_range" not in merged and combined_existing.get("extruder_temp_range") is not None:
+            merged["extruder_temp_range"] = combined_existing["extruder_temp_range"]
+        if "bed_temp_range" not in merged and combined_existing.get("bed_temp_range") is not None:
+            merged["bed_temp_range"] = combined_existing["bed_temp_range"]
+        updated_filaments.append(merged)
+        combined_keys.add(key)
 
     # Add any scraped entries that weren't matched to existing
     for key, combined_scraped in combined_scraped_lookup.items():
-        if key not in processed_keys:
+        if key not in combined_keys:
             updated_filaments.append(combined_scraped)
 
     return {"manufacturer": existing_data.get("manufacturer", "Unknown"), "filaments": updated_filaments}
