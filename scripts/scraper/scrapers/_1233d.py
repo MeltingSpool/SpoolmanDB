@@ -39,9 +39,6 @@ class _123DScraper(ShopifyScraperBase):
     COLLECTION = "filament"
     shopify_vendor = "123-3D"
 
-    # 123-3D is a UK manufacturer and every filament it sells is made there.
-    COUNTRY_OF_ORIGIN = "GB"
-
     def __init__(self, session: HTTPSession | None = None, verbose: bool = False) -> None:
         """Initialize the scraper.
 
@@ -568,7 +565,6 @@ class _123DScraper(ShopifyScraperBase):
                     "extruder_temp_range": group["extruder_temp_range"],
                     "bed_temp_range": group["bed_temp_range"],
                     "bed_temp": group["bed_temp"],
-                    "country_of_origin": self.COUNTRY_OF_ORIGIN,
                     **group["attributes"],
                 }
             )
