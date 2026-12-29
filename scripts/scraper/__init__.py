@@ -8,7 +8,6 @@ Usage:
 
 Examples:
     python scripts/scraper/run.py 123-3d
-    python scripts/scraper/run.py 123-3d --dry-run
     python scripts/scraper/run.py 123-3d --verbose
 """
 

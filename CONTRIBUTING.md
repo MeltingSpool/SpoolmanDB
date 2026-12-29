@@ -37,14 +37,10 @@ To use the scraper framework to scrape a manufacturer's website for data, simply
 
 ```bash
 # Run a scraper for a manufacturer
-uv run python scripts/scraper/run.py <manufacturer>
-
-# Run in dry-run mode (no changes)
-uv run python scripts/scraper/run.py <manufacturer> --dry-run
-
-# Show detailed output
-uv run python scripts/scraper/run.py <manufacturer> --verbose
+uv run python scripts/scraper/run.py <manufacturer...>
 ```
+
+Use the `--verbose` parameter for additional debugging output.
 
 ## Data rules
 

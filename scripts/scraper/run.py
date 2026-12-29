@@ -7,7 +7,6 @@ Usage:
     python scripts/scraper/run.py <manufacturer>... [options]
 
 Options:
-    --dry-run       Run without saving any files or making changes
     --verbose       Show detailed output
 """
 
@@ -48,7 +47,7 @@ def get_scraper_output_dir(manufacturer_name: str) -> Path:
     return ROOT / ".scrapers_cache" / manufacturer_name
 
 
-def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
+def run_scraper(scraper: Any, output_dir: Path) -> dict:
     """Run the scraper and return results.
 
     Progress is narrated through ``scraper.log``, so the runner does not carry
@@ -57,7 +56,6 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
     Args:
         scraper: Scraper instance
         output_dir: Directory to save outputs
-        dry_run: If True, don't save files
 
     Returns:
         Results dictionary
@@ -86,22 +84,21 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
         "products": products,
     }
 
-    if not dry_run:
-        output_dir.mkdir(parents=True, exist_ok=True)
+    output_dir.mkdir(parents=True, exist_ok=True)
 
-        # Save scraped data files using save_filament_data
-        for path, data in [
-            (scraped_data_path, scraped_data),
-            (scraped_products_path, scraped_products),
-        ]:
-            # Save without prettier in this function (run_prettier called below)
-            with path.open("w", encoding="utf-8") as f:
-                json.dump(data, f, indent=2, ensure_ascii=False)
-                f.write("\n")
-                print(f"  - Saved {path.name} to {path}")
+    # Save scraped data files using save_filament_data
+    for path, data in [
+        (scraped_data_path, scraped_data),
+        (scraped_products_path, scraped_products),
+    ]:
+        # Save without prettier in this function (run_prettier called below)
+        with path.open("w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+            f.write("\n")
+            print(f"  - Saved {path.name} to {path}")
 
-        # Run Prettier on scraped data files
-        run_prettier([str(scraped_data_path), str(scraped_products_path)])
+    # Run Prettier on scraped data files
+    run_prettier([str(scraped_data_path), str(scraped_products_path)])
 
     return {
         "products": products,
@@ -111,7 +108,7 @@ def run_scraper(scraper: Any, output_dir: Path, dry_run: bool = False) -> dict:
     }
 
 
-def update_local_catalog(scraper: Any, results: dict, existing_data: dict, dry_run: bool = False) -> dict:
+def update_local_catalog(scraper: Any, results: dict, existing_data: dict) -> dict:
     """Update the catalog on disk with scraped information.
 
     This is the step that touches the filesystem: it loads the manufacturer's
@@ -122,7 +119,6 @@ def update_local_catalog(scraper: Any, results: dict, existing_data: dict, dry_r
         scraper: Scraper instance
         results: Results from run_scraper (contains 'filament_entries')
         existing_data: Existing filament data (pre-loaded to avoid duplicate I/O)
-        dry_run: If True, don't save changes
 
     Returns:
         Updated data dictionary
@@ -131,17 +127,13 @@ def update_local_catalog(scraper: Any, results: dict, existing_data: dict, dry_r
 
     updated_data = update_local_data(results["filament_entries"], existing_data)
 
-    if dry_run:
-        print("  - Dry run: not saving changes")
-        print(f"  - Would update {len(updated_data['filaments'])} entries")
-    else:
-        save_filament_data(scraper.manufacturer_name, updated_data)
-        print(f"  - Updated {len(updated_data['filaments'])} entries")
+    save_filament_data(scraper.manufacturer_name, updated_data)
+    print(f"  - Updated {len(updated_data['filaments'])} entries")
 
     return updated_data
 
 
-def print_summary(results: dict, updated_data: dict | None) -> None:
+def print_summary(results: dict, updated_data: dict) -> None:
     """Print a summary of the scraping results."""
     print()
     print("=" * 60)
@@ -153,10 +145,9 @@ def print_summary(results: dict, updated_data: dict | None) -> None:
     print(f"Filament entries:       {len(results['filament_entries'])}")
     print()
 
-    if updated_data:
-        print("Updated Data:")
-        print(f"  - Total entries:        {len(updated_data['filaments'])}")
-        print()
+    print("Updated Data:")
+    print(f"  - Total entries:        {len(updated_data['filaments'])}")
+    print()
 
 
 def main():
@@ -170,7 +161,6 @@ def main():
         epilog=f"""
 Examples:
     python scripts/scraper/run.py 123-3d
-    python scripts/scraper/run.py 123-3d --dry-run
     python scripts/scraper/run.py 123-3d --verbose
 
 Available scrapers:
@@ -181,11 +171,6 @@ Available scrapers:
         "manufacturers",
         nargs="+",
         help="Manufacturer(s) to scrape",
-    )
-    parser.add_argument(
-        "--dry-run",
-        action="store_true",
-        help="Run without saving any files or making changes",
     )
     parser.add_argument(
         "--verbose",
@@ -214,14 +199,11 @@ Available scrapers:
                 print()
 
                 # Run the scraper
-                results = run_scraper(scraper, get_scraper_output_dir(scraper.manufacturer_name), args.dry_run)
+                results = run_scraper(scraper, get_scraper_output_dir(scraper.manufacturer_name))
                 print()
 
-                # Update local data (default behavior unless --dry-run)
-                if not args.dry_run:
-                    updated_data = update_local_catalog(scraper, results, existing_data, dry_run=False)
-                else:
-                    updated_data = None
+                # Update the local catalog
+                updated_data = update_local_catalog(scraper, results, existing_data)
 
                 # Print summary
                 print_summary(results, updated_data)
